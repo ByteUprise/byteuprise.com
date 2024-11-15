@@ -1,16 +1,18 @@
+import Navbar1 from "./Navbar1"
 import Navbar3 from "./Navbar3"
+import Navbar4 from "./Navbar4"
 
 const header = () => {
   return (
-    <header className=" flex relative justify-around items-center ">
+    <header className=" flex relative justify-around items-center w-[98.7vw] z-10">
       <div className=" content-center"><h2 className=" tracking-[-1.3px] text-[#9161f1] bricolage-grotesque text-3xl cursor-pointer">ByteUprise</h2></div>
       <nav className=" content-center">
         <ul className="flex text-sm font-light items-center montserrat-400  ">
-          <li className="px-2  tracking-[-0.23px] cursor-pointer"><span className="hover:text-[#8C52FF]">Program We Offer</span> <i className="bi bi-chevron-down"></i> </li>
-          <li className="px-2  tracking-[-0.23px] cursor-pointer"><span className="hover:text-[#8C52FF]">Services We Provide</span> <i className="bi bi-chevron-down"></i> </li>
-          <li className="px-2   "><Navbar3 /> </li>
-          <li className="px-2  tracking-[-0.23px] cursor-pointer"><span className="hover:text-[#8C52FF]">Who We Are</span> <i className="bi bi-chevron-down"></i> </li>
-          <li className="px-2  tracking-[-0.23px] cursor-pointer"><span className="hover:text-[#8C52FF]">Careers</span> <i className="bi bi-chevron-down"></i> </li>
+          <li className="px-2"> <Navbar1 /> </li>
+          <li className="px-2">Services We Provide <i className="bi bi-chevron-down"></i>  </li>
+          <li className="px-2"><Navbar3 /> </li>
+          <li className="px-2"><Navbar4 /> </li>
+          <li className="px-2"><span className="hover:text-[#8C52FF]">Careers</span> <i className="bi bi-chevron-down"></i> </li>
 
         </ul>
       </nav>

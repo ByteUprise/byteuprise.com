@@ -1,9 +1,11 @@
 
 import Header from './components/header/Header';
+import Hero from './components/homeComponents/Hero';
 const App = () => {
   return (
-    <div>
+    <div className=' min-w-screen overflow-x-hidden'>
       <Header />
+      <Hero />
     </div>
   )
 }
