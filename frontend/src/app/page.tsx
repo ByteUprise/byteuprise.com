@@ -1,7 +1,9 @@
 import Image from "next/image";
+import Footer from '@/components/footer'
+
 
 export default function Home() {
   return (
-   <h1 className="text-center p-10">Welcome to byteUprise project</h1>
+    <Footer/>
   );
 }
