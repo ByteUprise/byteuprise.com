@@ -64,7 +64,7 @@
   display: block;
   width: 100%; /* Full width */
   height: 2px; /* Thickness of the line */
-  background-color: white; /* White color */
+   /* White color */
   position: absolute;
   bottom: 0; /* Position it at the bottom of the marquee */
   left: 0;

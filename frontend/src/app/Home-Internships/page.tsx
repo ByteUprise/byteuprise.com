@@ -191,7 +191,7 @@ import Link from 'next/link'
     </div>
     }
  ]
-const page = () => {
+ const page = () => {
         const scrollContainerRef=useRef(null);
         const scrollLeft=()=>{
             if(scrollContainerRef.current){
@@ -206,15 +206,64 @@ const page = () => {
 
   return (
     <div className='bg-black'>
+        <section className='p-16'>
+            <h1 className='text-white text-center  text-[57px] font-bold pb-16'>Students Testimonials </h1>
+            <div className='flex flex-row gap-4'>
+                <div>
+                    <Image src={'/images/studentpart.png'} alt='student' width={960} height={573}></Image>
+                </div>
+                <div className='grid grid-cols-1 gap-4'>
+                    <div className=' flex flex-col justify-between border-2  border-[#A5A5A5] rounded-xl my-auto px-4'>
+                        <h1 className='text-white font-bold text-[32px] pt-2'>I'm very flexible with time zone communications</h1>
+                        <Image src={'/images/studentpart1.png'} alt='student' width={250} height={394} className='mx-auto'></Image>
+                    </div>
+                    <div className=' flex items-center justify-evenly border-2 border-solid border-[#A5A5A5] rounded-xl px-4'>
+                        <div className=''>
+                        <p className='text-gray-300 py-4'>I constantly try to improve</p>
+                        <h1 className='text-white font-bold text-[32px]'>My tech stack</h1>
+                        </div>
+                        <div className='grid grid-cols-2 gap-2'>
+                            <span className='bg-gray-700 text-white p-2 rounded-xl'>MongoDb</span>
+                            <span className='bg-gray-700 text-white p-2 rounded-xl'>Express</span>
+                            <span className='bg-gray-700 text-white p-2 rounded-xl'>React Js</span>
+                            <span className='bg-gray-700 text-white p-2 rounded-xl'>web-3</span>
+                            <span className='bg-gray-700 text-white p-2 rounded-xl'>Foundary</span>
+                            <span className='bg-gray-700 text-white p-2 rounded-xl'>solidatary</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
         <MarqueeScroll/>
-        <div className='grid grid-cols-1 md:grid-cols-2 p-16'>
-            <div className='relative overflow-hidden w-full'>
-            <div className='basis-3/4 flex flex-row absolute animate-scroll-infinite'>
+        <div className='grid grid-cols-1 lg:grid-cols-2 gap-4'>
+            <div className='grid grid-cols-1 gap-2'>
+                <div className='flex'>
+                    <div className='relative'>
+                        <h1 className='bg-transparent text-white font-bold text-[38px] border-2  border-[#A5A5A5] rounded-2xl p-8 mb-auto'>Tech enthusiast with a passion for development</h1>
+                        <div className='flex flex-col  gap-2 bg-gray-500 bg-opacity-30 rounded-2xl w-[200px] h-[15s0px] ml-auto p-8'>
+                           <div className='bg-gray-700 bg-opacity-50 rounded-2xl w-30 h-10'></div>
+                           <div className='bg-gray-700 bg-opacity-50 rounded-2xl w-30 h-10'></div>
+                       </div>
+                    </div>
+                    
+                </div>
+                <div className='border-2  border-[#A5A5A5] rounded-2xl p-16  bg-gradient-to-bl from-indigo-900 via-red-900 to-indigo-900'>
+                    <h1 className='text-white font-bold text-[38px] pb-16'>Do you want to project together</h1>
+                    <button className='p-4 bg-gray-500 bg-opacity-20 rounded-2xl text-xl ml-16'>Copy my email</button>
+                </div>
+            </div>
+            <div>
+                <Image src={'/images/studentpart2.png'} alt='student' width={961} height={915}></Image> 
+            </div>
+        </div>
+        </section>
+        <div className='grid grid-cols-1 lg:grid-cols-2 p-16'>
+            <div className='py-64 relative overflow-hidden w-full'>
+            <div className=' flex flex-row absolute animate-scroll-infinite'>
                 <Image src={'/images/graduates.png'} alt='graduate' width={1400} height={690}></Image>
                 <Image src={'/images/graduates.png'} alt='graduate' width={1400} height={690}></Image>
             </div>
             </div>
-            <div className='px-16 basis-1/4'>
+            <div className='px-16'>
                 <p className='text-[#8C52FF] text-[22px] font-bold'>Achievements</p>
                 <h1 className='text-white text-[57px] font-bold'>CodeHelp graduates:Powering Top Tech Gaints</h1>
                 <p className='text-white text-[22px]'>At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert solutions in [core areas/services, e.g., UX/UI design, software development]. We work closely with clients to bring their visions to life</p>
@@ -222,13 +271,13 @@ const page = () => {
         </div>
         <section className='p-16'>
             <div className='flex flex-col items-center gap-6'>
-                <button className='border-2 border-solid border-gray-300 px-6 py-4 text-lg rounded-full  text-white'>Benifits</button>
+                <button className='border-2 border-solid  border-[#A5A5A5] px-6 py-4 text-lg rounded-full  text-white '>Benifits</button>
                 <h1 className='text-white text-[60px]  font-bold mb-16'>Experience the key benefits
                 </h1>
             </div>
             <div className='grid grid-cols-1 md:grid-cols-3 gap-4'>
                {ExperienceBenifits.map((item,index)=>(
-                    <div key={index} className='flex flex-col gap-8 p-8 border-2 rounded-2xl border-[#8C52FF] bg-gradient-to-tl from-indigo-900 to-indigo hover:bg-gradient-to-tl from-[#8C52FF] via-[#000000] via-[#000000] to-[#000000] hover:transition-10ss '>
+                    <div key={index} className='flex flex-col gap-8 p-8 border-2 rounded-2xl border-[#8C52FF]  bg-gradient-to-r from-black via-black to-indigo'>
                         <img src={item.logo} alt="benifts"className='w-[60px] h-[60px]'/>
                         <h1 className='text-[25px] text-white font-bold'>{item.title}</h1>
                         <p className='text-[25px] text-white'>{item.description}</p>
@@ -281,11 +330,12 @@ const page = () => {
                    
                 ))}
                 </div>
-                <div className='flex gap-4 mr-[500px]'>
-                   <button className='bg-gray-700 p-4 text-xl text-white ' onClick={scrollLeft}>&#8592;</button>
-                    <button className='bg-gray-700 p-4 text-xl text-white' onClick={scrollRight}>&#8594;</button>
+                <div className='flex'>
+                <div className='ml-auto flex gap-6'>
+                <button className='bg-gray-700 p-4 text-xl text-white' onClick={scrollLeft}>&lt;</button>
+                <button className='bg-gray-700 p-4 text-xl text-white' onClick={scrollRight}>&gt;</button>
                 </div>
-               
+                </div>
             </div>
         </section>
         <section className='px-16 py-20'>
