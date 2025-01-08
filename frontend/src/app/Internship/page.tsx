@@ -5,6 +5,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { Search, UserSearch } from 'lucide-react';
 import Footer from '@/components/footer';
+import Morquee1 from '@/components/morquee1';
 
 interface Plan {
     title: string;
@@ -523,36 +524,9 @@ const Hero: React.FC = () => {
         </div>
       </div>
 
-      <section className="text-center bg-black py-5">
+      <section className="text-center bg-black py-5 px-16">
         <h2 className="text-lg font-bold mb-4 text-white">Our students placed in company</h2>
-        <div className="overflow-hidden relative flex justify-center max-w-full  mt-14 ">
-          <div className="flex animate-scroll-infinite gap-10 items-center">
-            <div className="flex items-center">
-              <Image src={"/google.jpeg"} alt="Google" width={34} height={34} className="w-8 h-8" />
-              <span className="text-white text-2xl ml-2">Google</span>
-            </div>
-            <div className="flex items-center">
-              <Image src={"/ipsum1.jpeg"} alt="Logoipsum" width={34} height={34} className="w-8 h-8" />
-              <span className="text-white text-2xl ml-2">Logoipsum</span>
-            </div>
-            <div className="flex items-center">
-              <Image src={"/twitter.jpeg"} alt="Twitter" width={34} height={34} className="w-8 h-8" />
-              <span className="text-white text-2xl ml-2">Twitter</span>
-            </div>
-            <div className="flex items-center">
-              <Image src={"/ipsum.jpeg"} alt="Logoipsum" width={34} height={34} className="w-8 h-8" />
-              <span className="text-white text-2xl ml-2">Logoipsum</span>
-            </div>
-            <div className="flex items-center">
-              <Image src={"/google.jpeg"} alt="Google" width={34} height={34} className="w-8 h-8" />
-              <span className="text-white text-2xl ml-2">Google</span>
-            </div>
-            <div className="flex items-center">
-              <Image src={"/twitter.jpeg"} alt="Twitter" width={34} height={34} className="w-8 h-8" />
-              <span className="text-white text-2xl ml-2">Twitter</span>
-            </div>
-          </div>
-        </div>
+        <Morquee1/>
       </section>
       
       <section>
@@ -787,7 +761,7 @@ const Hero: React.FC = () => {
             <div className='grid grid-cols-1 gap-2'>
                 <div className='flex'>
                     <div className='relative p-4'>
-                        <h1 className='bg-transparent text-white font-bold text-[38px] border-2  border-[#A5A5A5] rounded-2xl p-8 mb-auto'>Tech enthusiast with a passion for development</h1>
+                        <h1 className='bg-transparent text-white font-bold text-3xl border-2  border-[#A5A5A5] rounded-2xl p-8 mb-auto'>Tech enthusiast with a passion for development</h1>
                         <div className='relative flex flex-col  gap-2 bg-gray-500 bg-opacity-30 rounded-2xl w-[200px] h-[150px] top-[-70] ml-auto  p-8'>
                            <div className='bg-gray-700 bg-opacity-50 rounded-2xl w-30 h-10'></div>
                            <div className='bg-gray-700 bg-opacity-50 rounded-2xl w-30 h-10'></div>
@@ -796,7 +770,7 @@ const Hero: React.FC = () => {
                     
                 </div>
                 <div className='border-2  border-[#A5A5A5] rounded-2xl p-16  bg-gradient-to-bl from-indigo-900 via-red-900 to-indigo-900'>
-                    <h1 className='text-white font-bold text-[38px] pb-16'>Do you want to project together</h1>
+                    <h1 className='text-white font-bold text-3xl pb-16'>Do you want to project together</h1>
                     <button className='p-4 bg-gray-500 bg-opacity-20 rounded-2xl text-xl ml-16'>Copy my email</button>
                 </div>
             </div>

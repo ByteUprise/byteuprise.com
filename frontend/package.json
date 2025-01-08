@@ -9,13 +9,11 @@
     "lint": "next lint"
   },
   "dependencies": {
-<<<<<<< HEAD
     "lucide-react": "^0.469.0",
     "next": "15.1.3",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "tailwind-scrollbar-hide": "^2.0.0"
-=======
+    "tailwind-scrollbar-hide": "^2.0.0",
 
     "next": "^15.1.3",
     "react": "^19.0.0",
@@ -27,7 +25,6 @@
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
 
->>>>>>> 14cdb9be6e652dddc82bc35a1540f58e24ed843e
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",

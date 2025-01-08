@@ -12,47 +12,31 @@ export default {
         background: "var(--background)",
         foreground: "var(--foreground)",
       },
-<<<<<<< HEAD
-      animation:{
-=======
       animation: {
-
->>>>>>> 14cdb9be6e652dddc82bc35a1540f58e24ed843e
         'scroll-infinite': 'scroll 10s linear infinite',
-         marquee: 'marquee 20s linear infinite',
       },
-      keyframes: {
-        scroll: {
-          '0%': { transform: 'translateX(0)' },
-          '100%': { transform: 'translateX(-50%)' },
-        },
-<<<<<<< HEAD
-        marquee: 'marquee 20s linear infinite',
-      },
+  
       keyframes: {
         marquee: {
           '0%': { transform: 'translateX(100%)' },
           '100%': { transform: 'translateX(-100%)' },
         },
       },
-    },
-  },
-=======
       marquee: {
      '0%': { transform: 'translateX(100%)' },
      '100%': { transform: 'translateX(-100%)' },
     },
      
        
-      },
+  },
 
       
 
-    },
   },
   
->>>>>>> 14cdb9be6e652dddc82bc35a1540f58e24ed843e
+  
+
   plugins: [
-    // require('tailwind-scrollbar-hide')
+     require('tailwind-scrollbar-hide')
   ],
 } satisfies Config;
