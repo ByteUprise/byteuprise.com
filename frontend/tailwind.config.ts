@@ -12,8 +12,7 @@ export default {
         background: "var(--background)",
         foreground: "var(--foreground)",
       },
-      animation: {
-<<<<<<< HEAD
+      animation:{
         'scroll-infinite': 'scroll 10s linear infinite',
       },
       keyframes: {
@@ -21,7 +20,6 @@ export default {
           '0%': { transform: 'translateX(0)' },
           '100%': { transform: 'translateX(-50%)' },
         },
-=======
         marquee: 'marquee 20s linear infinite',
       },
       keyframes: {
@@ -30,9 +28,7 @@ export default {
           '100%': { transform: 'translateX(-100%)' },
         },
       },
->>>>>>> 8de09be5dda7181584d597dec09ce38707dfb879
     },
-  },
   },
   plugins: [
     require('tailwind-scrollbar-hide')
