@@ -1,0 +1,90 @@
+.my-marquee-container {
+  /* Bright purple background */
+  padding: 33px 0; /* Vertical padding */
+  overflow: hidden; /* Hides content outside the bounds */
+  position: relative;
+   /* Ensures relative positioning for children */
+}
+
+.my-marquee-content {
+  display: flex;
+  white-space: nowrap; /* Prevent content wrapping */
+  align-items: center; /* Vertically align items */
+}
+
+.my-marquee-animate {
+  display: flex;
+  animation: scroll 35s linear infinite; /* Smooth horizontal scrolling */
+  width: calc(200%); 
+/* Account for the doubled content for seamless looping */
+}
+
+.my-marquee-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 100px; 
+  border-color: gray;
+  border-width: 2px;
+  padding: 25px;
+  border-radius: 5px;/* Space between each logo item */
+}
+
+.my-marquee-item-logo {
+  width: 70px; /* Adjust the size of the logo images */
+  height: 40px;
+  border-radius: 10px; /* Circular logo shape */
+  margin-right: 10px;
+  object-fit: cover; /* Ensures the image fits within the dimensions */
+  background-color: None; /* Background for logos to match the example */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.my-marquee-item-text {
+  font-size: 17px;
+  color: white; /* White text color */
+  font-family: Arial, sans-serif; /* Clean font */
+}
+
+/* Add scrolling effect using keyframes */
+@keyframes scroll {
+  0% {
+    transform: translateX(0); /* Start at the initial position */
+  }
+  100% {
+    transform: translateX(-50%); /* Move halfway since content is doubled */
+  }
+}
+
+.my-marquee-container::after {
+  content: '';
+  display: block;
+  width: 100%; /* Full width */
+  height: 2px; /* Thickness of the line */
+  background-color: white; /* White color */
+  position: absolute;
+  bottom: 0; /* Position it at the bottom of the marquee */
+  left: 0;
+}
+
+/* Optional: Pause animation on hover for better UX */
+.my-marquee-animate:hover {
+  animation-play-state: paused;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  .my-marquee-item {
+    margin-right: 50px; /* Reduce space between items */
+  }
+  .my-marquee-item-logo {
+    width: 50px; /* Smaller logos */
+    height: 30px;
+  }
+  .my-marquee-item-text {
+    font-size: 14px; /* Smaller font size */
+  }
+}

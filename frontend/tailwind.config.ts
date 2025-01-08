@@ -12,7 +12,18 @@ export default {
         background: "var(--background)",
         foreground: "var(--foreground)",
       },
+      animation: {
+        'scroll-infinite': 'scroll 10s linear infinite',
+      },
+      keyframes: {
+        scroll: {
+          '0%': { transform: 'translateX(0)' },
+          '100%': { transform: 'translateX(-50%)' },
+        },
     },
   },
-  plugins: [],
+  },
+  plugins: [
+    require('tailwind-scrollbar-hide')
+  ],
 } satisfies Config;
