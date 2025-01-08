@@ -153,7 +153,94 @@ const Hero: React.FC = () => {
     top: `calc(50% + ${Math.sin((angle * Math.PI) / 180) * radius}px)`,
     transform: "translate(-50%, -50%)",
   });
+  
 
+  const [gradientPosition, setGradientPosition] = useState({ x: 0, y: 0 });
+
+  const handleMouseMove = (e) => {
+    // Get mouse position relative to the div
+    const rect = e.target.getBoundingClientRect();
+    const x = e.clientX - rect.left; // x-coordinate within the div
+    const y = e.clientY - rect.top; // y-coordinate within the div
+
+    setGradientPosition({ x, y });
+  };
+
+
+  const cards = [
+    {
+      title: "Web Development",
+      description:
+        "At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert solutions in core areas/services, e.g., UX/UI design, software development. We work closely with clients to bring their visions to life, redefining standards in the industry. Join us as we shape a future where creativity meets excellence.",
+      imageSrc: "/code.png", // Add image URL
+      altText: "Web Development",
+    },
+    {
+      title: "Software Development",
+      description:
+        "At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert solutions in core areas/services, e.g., UX/UI design, software development. We work closely with clients to bring their visions to life, redefining standards in the industry. Join us as we shape a future where creativity meets excellence.",
+      imageSrc: "/software.jpg", // Add image URL
+      altText: "Software Development",
+    },
+    {
+      title: "Android Development",
+      description:
+        "At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert solutions in core areas/services, e.g., UX/UI design, software development. We work closely with clients to bring their visions to life, redefining standards in the industry. Join us as we shape a future where creativity meets excellence.",
+      imageSrc: "/Android.png", // Add image URL
+      altText: "Android Development",
+    },
+    {
+      title: "Machine Learning",
+      description:
+        "At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert solutions in core areas/services, e.g., UX/UI design, software development. We work closely with clients to bring their visions to life, redefining standards in the industry. Join us as we shape a future where creativity meets excellence.",
+      imageSrc: "/machine.jpg", // Add image URL
+      altText: "Machine Learning",
+    },
+    {
+      title: "Data Science",
+      description:
+        "At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert solutions in core areas/services, e.g., UX/UI design, software development. We work closely with clients to bring their visions to life, redefining standards in the industry. Join us as we shape a future where creativity meets excellence.",
+      imageSrc: "/data.jpg", // Add image URL
+      altText: "Data Science",
+    },
+    {
+      title: "Java Programming",
+      description:
+        "At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert solutions in core areas/services, e.g., UX/UI design, software development. We work closely with clients to bring their visions to life, redefining standards in the industry. Join us as we shape a future where creativity meets excellence.",
+      imageSrc: "/java.jpg", // Add image URL
+      altText: "Java Programming",
+    },
+    {
+      title: "Cyber Security",
+      description:
+        "At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert solutions in core areas/services, e.g., UX/UI design, software development. We work closely with clients to bring their visions to life, redefining standards in the industry. Join us as we shape a future where creativity meets excellence.",
+      imageSrc: "/cyber.avif", // Add image URL
+      altText: "Cyber Security",
+    },
+    {
+      title: "Python Programming",
+      description:
+        "At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert solutions in core areas/services, e.g., UX/UI design, software development. We work closely with clients to bring their visions to life, redefining standards in the industry. Join us as we shape a future where creativity meets excellence.",
+      imageSrc: "/python.jpg", // Add image URL
+      altText: "Python Programming",
+    },
+    {
+      title: "UI/UX Designing",
+      description:
+        "At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert solutions in core areas/services, e.g., UX/UI design, software development. We work closely with clients to bring their visions to life, redefining standards in the industry. Join us as we shape a future where creativity meets excellence.",
+      imageSrc: "/UIUX.jpg", // Add image URL
+      altText: "UI/UX Designing",
+    },
+    {
+      title: "Artificial Intelligence",
+      description:
+        "At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert solutions in core areas/services, e.g., UX/UI design, software development. We work closely with clients to bring their visions to life, redefining standards in the industry. Join us as we shape a future where creativity meets excellence.",
+      imageSrc: "/AI.jpg", // Add image URL
+      altText: "Artificial Intelligence",
+    },
+  ];
+
+ 
  
   return (
 
@@ -255,7 +342,7 @@ const Hero: React.FC = () => {
               <button
                 key={index}
                 ref={(ref) => (buttonRefs.current[button.name.toLowerCase()] = ref)}
-                className="absolute transition ease-in-out duration-300 text-xs inter-100-bold border-solid px-5 py-2 border-[1.5px] rounded-s-2xl rounded-e-2xl text-white border-gray-600 hover:bg-[#8357DA] hover:text-white hover:border-[#8357DA] hover:scale-125"
+                className="absolute transition ease-in-out duration-300 text-xs inter-100-bold border-solid px-5 py-2 border-[1.5px] rounded-s-2xl rounded-e-2xl text-white border-gray-600 hover:bg-[#8357DA] hover:text-white hover:border-[#8357DA] hover:scale-125 hover:px-6"
                 style={calculatePosition(button.angle)}
               >
                 {button.name}
@@ -267,7 +354,9 @@ const Hero: React.FC = () => {
 
       <section className="text-center bg-black py-5">
         <h2 className="text-lg font-bold mb-4 text-white">Our students placed in company</h2>
-        <div className="overflow-hidden relative flex justify-center max-w-full  mt-14 ml-[150px]">
+
+       
+        <div className="overflow-hidden relative flex justify-center max-w-full  mt-14 ml-[100px]">
           <div className="flex animate-marquee gap-10 items-center">
             <div className="flex items-center">
               <Image src={"/google.jpeg"} alt="Google" width={34} height={34} className="w-8 h-8" />
@@ -314,46 +403,44 @@ const Hero: React.FC = () => {
       </div>
 
       {/* Content Section */}
-      <div className="mt-12 max-w-5xl mx-auto flex flex-col lg:flex-row items-center rounded-xl overflow-hidden bg-zinc-950 shadow-lg border border-purple-700 relative">
-        {/* Left Content */}
-        <div className="p-8 text-left lg:w-1/2">
-          <h2 className="text-purple-400 text-2xl font-semibold">Web Development</h2>
-          <p className="text-gray-300 mt-4">
-            At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert
-            solutions in core areas/services, e.g., UX/UI design, software development. We work
-            closely with clients to bring their visions to life, redefining standards in the
-            industry. Join us as we shape a future where creativity meets excellence.
-          </p>
-          <button className="border-[1.5px] border-[#8357DA] border-solid rounded-2xl text-[#8357DA] px-5 text-xs py-2 mr-6  mt-6 hover:bg-[#8357DA] hover:text-white transition-all duration-300"
-               onMouseEnter={() => setHover(true)}
-               onMouseLeave={() => setHover(false)}
-               >
-               Apply Now <span className="ml-2 text-xl">&rarr;</span>
-                <i
-                  className={`bi bi-arrow-right ml-1 transition-all ease-in-out duration-300 transform ${
-                    hover ? "translate-x-0 inline-block" : "-translate-x-2 hidden"
-                  }`}
-                />
+      <div className="max-w-5xl mx-auto mt-12 overflow-x-scroll scrollbar-hide">
+      <div className="flex space-x-6">
+        {cards.map((card, index) => (
+          <div
+            key={index}
+            className="flex-shrink-0 w-[350px] flex flex-row lg:w-[1000px] lg:h-[350px] rounded-xl mx-auto overflow-hidden bg-zinc-950 shadow-lg border border-purple-700 relative"
+          >
+            {/* Left Content */}
+            <div className="p-8 text-left w-[960px]">
+              <h2 className="text-purple-400 text-2xl font-semibold">{card.title}</h2>
+              <p className="text-gray-300 mt-4">{card.description}</p>
+              <button className="border-[1.5px] border-[#8357DA] border-solid rounded-2xl text-[#8357DA] px-5 text-xs py-2 mt-16 hover:bg-[#8357DA] hover:text-white transition-all duration-300">
+                Apply Now <span className="ml-2 text-xl">&rarr;</span>
               </button>
-            {/* <span className="ml-2 text-xl">&rarr;</span> */}
-         
-        </div>
+            </div>
 
-        {/* Right Image */}
-        <div className="lg:w-1/2 relative">
-          <Image
-            src={"/code.png"}
-            alt="Web Development"
-            className="h-auto object-cover ml-[100px]"
-            width={300}
-            height={200}
-          />
-        </div>
+            {/* Right Image */}
+            <div className="relative">
+              <Image
+                src={card.imageSrc}
+                alt={card.altText}
+                className=" h-[300px] w-[500px] mt-6 mr-8  object-cover"
+                width={800}
+                height={700}
+              />
+            </div>
+          </div>
+        ))}
       </div>
+    </div>
       </section>
 
       <section>
-      <div className="max-w-6xl mx-auto bg-zinc-950 flex flex-row items-center rounded-xl  border border-solid border-purple-800 shadow-lg p-10 relative mt-[100px] ">
+      <div className="max-w-6xl mx-auto bg-zinc-950 flex flex-row items-center rounded-xl  border border-solid border-purple-800 shadow-lg p-10 relative mt-[100px] " onMouseMove={handleMouseMove}
+      style={{
+        background: `radial-gradient(circle at ${gradientPosition.x}px ${gradientPosition.y}px, rgba(131, 87, 218, 0.4), transparent 80%)`,
+        transition: "background 0.1s ease",
+      }}>
         {/* Top Section */}
         <div className="mb-10">
           <h3 className="text-purple-400 text-sm uppercase tracking-wide">Who are We</h3>
@@ -481,7 +568,7 @@ const Hero: React.FC = () => {
                   className={`w-full py-3 rounded-full font-medium  ${
                     index === 1
                       ? "bg-purple-600 text-white hover:bg-purple-700"
-                      : "border border-solid border-purple-600 text-purple-400 hover:bg-purple-600/10 "
+                      : "border border-solid border-purple-600 text-purple-400 hover:bg-purple-600 hover:text-white"
                   }`}
                 >
                   Let's Connect
