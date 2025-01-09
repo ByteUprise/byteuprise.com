@@ -132,7 +132,7 @@ const Hero: React.FC = () => {
 
   const [gradientPosition, setGradientPosition] = useState({ x: 0, y: 0 });
 
-  const handleMouseMove = (e) => {
+  const handleMouseMove = (e: { target: { getBoundingClientRect: () => any; }; clientX: number; clientY: number; }) => {
     // Get mouse position relative to the div
     const rect = e.target.getBoundingClientRect();
     const x = e.clientX - rect.left; // x-coordinate within the div
