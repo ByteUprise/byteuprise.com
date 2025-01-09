@@ -68,7 +68,7 @@ const Footer = () => {
           <ul className="space-y-2">
             {['Privacy policy', 'Terms & Condition', 'Refund', 'Cancelation Policy', 'Support'].map((item) => (
               <li key={item}>
-                <Link href="#" className="hover:text-purple-500 transition-colors">
+                <Link href="/Internship" className="hover:text-purple-500 transition-colors">
                   {item}
                 </Link>
               </li>
