@@ -857,13 +857,10 @@ const Hero: React.FC = () => {
                 <h1 className="bg-transparent text-white font-bold text-3xl border-2  border-[#A5A5A5] rounded-2xl p-8 mb-auto">
                   Tech enthusiast with a passion for development
                 </h1>
-                <div className="relative flex flex-col  gap-2 bg-gray-500 bg-opacity-30 rounded-2xl w-[200px] h-[150px] top-[-70] ml-auto  p-8">
-                  <div className="bg-gray-700 bg-opacity-50 rounded-2xl w-30 h-10"></div>
-                  <div className="bg-gray-700 bg-opacity-50 rounded-2xl w-30 h-10"></div>
-                </div>
+                <Image src={'/images/Frame.png'} alt='frame' width={200} height={200} className=' relative top-[-70] ml-auto pr-8'></Image>
               </div>
             </div>
-            <div className="border-2  border-[#A5A5A5] rounded-2xl p-16  bg-gradient-to-bl from-indigo-900 via-red-900 to-indigo-900">
+            <div className="border-2  border-[#A5A5A5] rounded-2xl p-16  bg-gradient-to-bl from-purple-900 via-red-700 to-blue">
               <h1 className="text-white font-bold text-3xl pb-16">
                 Do you want to project together
               </h1>
