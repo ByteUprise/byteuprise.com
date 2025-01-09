@@ -9,7 +9,7 @@ const specificQuestion = [
       ans: (
         <div className="text-white">
           <p className="text-white text-xl pb-8">
-            Thank you for your interest in Accenture's services. Please provide
+            Thank you for your interest in Accentures services. Please provide
             the following information about your business needs to help us serve
             you better. This information will enable us to route your request to
             the appropriate person. You should receive a response within one to
@@ -230,7 +230,7 @@ const specificQuestion = [
       que: "News and Media Updates",
       ans: (
         <div>
-          <h1 className="text-white font-bold text-[50px] pb-6 border-b-2 border-solid border-white">
+          <h1 className="text-white font-bold text-3xl pb-6 border-b-2 border-solid border-white">
             Media Contacts
           </h1>
           <div className="flex flex-col lg:flex-row gap-6">
