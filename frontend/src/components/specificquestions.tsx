@@ -1,0 +1,302 @@
+import React from "react";
+import Link from "next/link";
+
+
+
+const specificQuestion = [
+    {
+      que: "Send us your inquiries",
+      ans: (
+        <div className="text-white">
+          <p className="text-white text-xl pb-8">
+            Thank you for your interest in Accenture's services. Please provide
+            the following information about your business needs to help us serve
+            you better. This information will enable us to route your request to
+            the appropriate person. You should receive a response within one to
+            two business days.
+          </p>
+          <div className="flex flex-col gap-4">
+            <div>
+              <label className="text-white text-2xl" htmlFor="fname">
+                {" "}
+                First name
+              </label>
+              <input
+                type="text"
+                name="fname"
+                className="bg-black border-white border-2 w-full p-2"
+              ></input>
+            </div>
+            <div>
+              <label className="text-white text-2xl" htmlFor="lname">
+                {" "}
+                Last name
+              </label>
+              <input
+                type="text"
+                name="lname"
+                className="bg-black border-white border-2 w-full p-2"
+              ></input>
+            </div>
+            <div>
+              <label className="text-white text-2xl" htmlFor="email">
+                Email address
+              </label>
+              <input
+                type="text"
+                name="email"
+                className="bg-black border-white border-2 w-full p-2"
+              ></input>
+            </div>
+            <div>
+              <label className="text-white text-2xl" htmlFor="country">
+                Country region
+              </label>
+              <input
+                type="text"
+                name="country"
+                className="bg-black border-white border-2 w-full p-2"
+              ></input>
+            </div>
+            <div>
+              <label className="text-white text-2xl" htmlFor="help">
+                How can help you?
+              </label>
+              <input
+                type="text"
+                name="help"
+                className="bg-black border-white border-2 w-full p-2"
+              ></input>
+            </div>
+          </div>
+        </div>
+      ),
+    },
+    {
+      que: "Explore Internship Domains",
+      ans: (
+        <div className="pr-20">
+          <h1 className="text-white font-bold text-[30px]">
+            want to look at current job listings
+          </h1>
+          <Link href="" className="">
+            <span className="text-blue font-u">
+              SEARCH JOB AND SUBMIT YOUR RESUME
+            </span>
+          </Link>
+          <p className="text-white text-xl">
+            Accenture seeks a diverse range of proffesnols to delivar
+            specialized capabulities and solutions to clients across all
+            industries.
+          </p>
+          <h1 className="text-white font-bold text-[30px]">Send us an Email</h1>
+          <p className="text-white">
+            Please complete all fields below so that we are respond to enqery
+          </p>
+          <div className="flex flex-col gap-4">
+            <div>
+              <label className="text-white text-2xl" htmlFor="fname">
+                {" "}
+                First name
+              </label>
+              <input
+                type="text"
+                name="fname"
+                className="bg-black border-white border-2 w-full p-2"
+              ></input>
+            </div>
+            <div>
+              <label className="text-white text-2xl" htmlFor="lname">
+                {" "}
+                Last name
+              </label>
+              <input
+                type="text"
+                name="lname"
+                className="bg-black border-white border-2 w-full p-2"
+              ></input>
+            </div>
+            <div>
+              <label className="text-white text-2xl" htmlFor="email">
+                Email address
+              </label>
+              <input
+                type="text"
+                name="email"
+                className="bg-black border-white border-2 w-full p-2"
+              ></input>
+            </div>
+            <div>
+              <label className="text-white text-2xl" htmlFor="country">
+                Country region
+              </label>
+              <input
+                type="text"
+                name="country"
+                className="bg-black border-white border-2 w-full p-2"
+              ></input>
+            </div>
+            <div>
+              <label className="text-white text-2xl" htmlFor="help">
+                How can help you?
+              </label>
+              <input
+                type="text"
+                name="help"
+                className="bg-black border-white border-2 w-full p-2"
+              ></input>
+            </div>
+          </div>
+        </div>
+      ),
+    },
+    {
+      que: "For Job Seekers",
+      ans: (
+        <div className="pr-20">
+          <h1 className="text-white font-bold text-[30px]">
+            want to look at current job listings
+          </h1>
+          <Link href="" className="">
+            <span className="text-blue font-u">
+              SEARCH JOB AND SUBMIT YOUR RESUME
+            </span>
+          </Link>
+          <p className="text-white text-xl">
+            Accenture seeks a diverse range of proffesnols to delivar
+            specialized capabulities and solutions to clients across all
+            industries.
+          </p>
+          <h1 className="text-white font-bold text-[30px]">Send us an Email</h1>
+          <p className="text-white">
+            Please complete all fields below so that we are respond to enqery
+          </p>
+          <div className="flex flex-col gap-4">
+            <div>
+              <label className="text-white text-2xl" htmlFor="fname">
+                First name
+              </label>
+              <input
+                type="text"
+                name="fname"
+                className="bg-black border-white border-2 w-full p-2"
+              ></input>
+            </div>
+            <div>
+              <label className="text-white text-2xl" htmlFor="lname">
+                Last name
+              </label>
+              <input
+                type="text"
+                name="lname"
+                className="bg-black border-white border-2 w-full p-2"
+              ></input>
+            </div>
+            <div>
+              <label className="text-white text-2xl" htmlFor="email">
+                Email address
+              </label>
+              <input
+                type="text"
+                name="email"
+                className="bg-black border-white border-2 w-full p-2"
+              ></input>
+            </div>
+            <div>
+              <label className="text-white text-2xl" htmlFor="country">
+                Country region
+              </label>
+              <input
+                type="text"
+                name="country"
+                className="bg-black border-white border-2 w-full p-2"
+              ></input>
+            </div>
+            <div>
+              <label className="text-white text-2xl" htmlFor="help">
+                How can help you?
+              </label>
+              <input
+                type="text"
+                name="help"
+                className="bg-black border-white border-2 w-full p-2"
+              ></input>
+            </div>
+          </div>
+        </div>
+      ),
+    },
+    {
+      que: "News and Media Updates",
+      ans: (
+        <div>
+          <h1 className="text-white font-bold text-[50px] pb-6 border-b-2 border-solid border-white">
+            Media Contacts
+          </h1>
+          <div className="flex flex-col lg:flex-row gap-6">
+            <div className="">
+              <h2 className="text-white font-bold text-[30px] p-6">
+                ByteUprise corporate communications and media relations
+              </h2>
+              <div className="flex flex-col md:flex-row gap-4">
+                <div className="border-2 border-white p-4 rounded-xl">
+                  <h1 className="text-white text-xl font-bold">Pratik Dahat</h1>
+                  <p className="text-white text-xl">pratikdahat01@gmail.com</p>
+                </div>
+                <div className="border-2 border-white p-4 rounded-xl">
+                  <h1 className="text-white text-xl font-bold">Pratik Dahat</h1>
+                  <p className="text-white text-xl">pratikdahat01@gmail.com</p>
+                </div>
+              </div>
+            </div>
+            <div>
+              <h2 className="text-white font-bold text-[30px]">New Queries</h2>
+              <div className="border-2 border-white p-4 rounded-xl">
+                <h1 className="text-white text-xl font-bold">Pratik Dahat</h1>
+                <p className="text-white text-xl">pratikdahat01@gmail.com</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      ),
+    },
+  ];
+
+const SpecificQue=()=>{
+    return(
+      <section className="px-16 py-20">
+      <h1 className="text-white text-center text-5xl  font-bold mb-16">
+        For specific questions, get in touch below
+      </h1>
+      {specificQuestion.map((item, index) => (
+        <div key={index} className="mb-6">
+          <details className="group border-2 border-[#8C52FF] bg-black">
+            <summary className="flex justify-between items-center w-full p-6 cursor-pointer list-none bg-gray">
+              <span className="text-white font-[FK Grotesk Neue Trial] font-semibold text-xl ml-6">
+                {item.que}
+              </span>
+              <svg
+                width="24"
+                height="14"
+                viewBox="0 0 24 14"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  fillRule="evenodd"
+                  clipRule="evenodd"
+                  d="M23.5227 2.96689L13.1523 13.3373C12.5159 13.9737 11.4841 13.9737 10.8477 13.3373L0.477287 2.96689C-0.159096 2.33051 -0.159096 1.29873 0.477287 0.662344C1.11367 0.025962 2.14545 0.025962 2.78183 0.662344L12 9.88052L21.2182 0.662345C21.8546 0.0259629 22.8863 0.0259629 23.5227 0.662345C24.1591 1.29873 24.1591 2.33051 23.5227 2.96689Z"
+                  fill="white"
+                />
+              </svg>
+            </summary>
+            <div className="p-4 bg-black border-t border-blue-500">
+              {item.ans}
+            </div>
+          </details>
+        </div>
+      ))}
+    </section>
+    )};
+
+export default SpecificQue;

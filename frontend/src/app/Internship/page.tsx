@@ -6,6 +6,8 @@ import Image from "next/image";
 import { Search, UserSearch } from "lucide-react";
 import Footer from "@/components/footer";
 import Morquee1 from "@/components/morquee1";
+import Cards from "@/components/cards";
+import SpecificQue from "@/components/specificquestions";
 
 interface Plan {
   title: string;
@@ -141,79 +143,7 @@ const Hero: React.FC = () => {
     setGradientPosition({ x, y });
   };
 
-  const cards = [
-    {
-      title: "Web Development",
-      description:
-        "At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert solutions in core areas/services, e.g., UX/UI design, software development. We work closely with clients to bring their visions to life, redefining standards in the industry. Join us as we shape a future where creativity meets excellence.",
-      imageSrc: "/code.png", // Add image URL
-      altText: "Web Development",
-    },
-    {
-      title: "Software Development",
-      description:
-        "At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert solutions in core areas/services, e.g., UX/UI design, software development. We work closely with clients to bring their visions to life, redefining standards in the industry. Join us as we shape a future where creativity meets excellence.",
-      imageSrc: "/software.jpg", // Add image URL
-      altText: "Software Development",
-    },
-    {
-      title: "Android Development",
-      description:
-        "At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert solutions in core areas/services, e.g., UX/UI design, software development. We work closely with clients to bring their visions to life, redefining standards in the industry. Join us as we shape a future where creativity meets excellence.",
-      imageSrc: "/Android.png", // Add image URL
-      altText: "Android Development",
-    },
-    {
-      title: "Machine Learning",
-      description:
-        "At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert solutions in core areas/services, e.g., UX/UI design, software development. We work closely with clients to bring their visions to life, redefining standards in the industry. Join us as we shape a future where creativity meets excellence.",
-      imageSrc: "/machine.jpg", // Add image URL
-      altText: "Machine Learning",
-    },
-    {
-      title: "Data Science",
-      description:
-        "At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert solutions in core areas/services, e.g., UX/UI design, software development. We work closely with clients to bring their visions to life, redefining standards in the industry. Join us as we shape a future where creativity meets excellence.",
-      imageSrc: "/data.jpg", // Add image URL
-      altText: "Data Science",
-    },
-    {
-      title: "Java Programming",
-      description:
-        "At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert solutions in core areas/services, e.g., UX/UI design, software development. We work closely with clients to bring their visions to life, redefining standards in the industry. Join us as we shape a future where creativity meets excellence.",
-      imageSrc: "/java.jpg", // Add image URL
-      altText: "Java Programming",
-    },
-    {
-      title: "Cyber Security",
-      description:
-        "At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert solutions in core areas/services, e.g., UX/UI design, software development. We work closely with clients to bring their visions to life, redefining standards in the industry. Join us as we shape a future where creativity meets excellence.",
-      imageSrc: "/cyber.avif", // Add image URL
-      altText: "Cyber Security",
-    },
-    {
-      title: "Python Programming",
-      description:
-        "At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert solutions in core areas/services, e.g., UX/UI design, software development. We work closely with clients to bring their visions to life, redefining standards in the industry. Join us as we shape a future where creativity meets excellence.",
-      imageSrc: "/python.jpg", // Add image URL
-      altText: "Python Programming",
-    },
-    {
-      title: "UI/UX Designing",
-      description:
-        "At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert solutions in core areas/services, e.g., UX/UI design, software development. We work closely with clients to bring their visions to life, redefining standards in the industry. Join us as we shape a future where creativity meets excellence.",
-      imageSrc: "/UIUX.jpg", // Add image URL
-      altText: "UI/UX Designing",
-    },
-    {
-      title: "Artificial Intelligence",
-      description:
-        "At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert solutions in core areas/services, e.g., UX/UI design, software development. We work closely with clients to bring their visions to life, redefining standards in the industry. Join us as we shape a future where creativity meets excellence.",
-      imageSrc: "/AI.jpg", // Add image URL
-      altText: "Artificial Intelligence",
-    },
-  ];
-
+  
   const ExperienceBenifits = [
     {
       logo: "/images/experience.png",
@@ -280,264 +210,7 @@ const Hero: React.FC = () => {
         "At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert solutions in [core areas/services, e.g., [UX/UI design, software development]. ",
     },
   ];
-  const specificfaqs = [
-    {
-      faq: "Send us your inquiries",
-      ans: (
-        <div className="text-white">
-          <p className="text-white text-xl pb-8">
-            Thank you for your interest in Accenture's services. Please provide
-            the following information about your business needs to help us serve
-            you better. This information will enable us to route your request to
-            the appropriate person. You should receive a response within one to
-            two business days.
-          </p>
-          <div className="flex flex-col gap-4">
-            <div>
-              <label className="text-white text-2xl" htmlFor="fname">
-                {" "}
-                First name
-              </label>
-              <input
-                type="text"
-                name="fname"
-                className="bg-black border-white border-2 w-full p-2"
-              ></input>
-            </div>
-            <div>
-              <label className="text-white text-2xl" htmlFor="lname">
-                {" "}
-                Last name
-              </label>
-              <input
-                type="text"
-                name="lname"
-                className="bg-black border-white border-2 w-full p-2"
-              ></input>
-            </div>
-            <div>
-              <label className="text-white text-2xl" htmlFor="email">
-                Email address
-              </label>
-              <input
-                type="text"
-                name="email"
-                className="bg-black border-white border-2 w-full p-2"
-              ></input>
-            </div>
-            <div>
-              <label className="text-white text-2xl" htmlFor="country">
-                Country region
-              </label>
-              <input
-                type="text"
-                name="country"
-                className="bg-black border-white border-2 w-full p-2"
-              ></input>
-            </div>
-            <div>
-              <label className="text-white text-2xl" htmlFor="help">
-                How can help you?
-              </label>
-              <input
-                type="text"
-                name="help"
-                className="bg-black border-white border-2 w-full p-2"
-              ></input>
-            </div>
-          </div>
-        </div>
-      ),
-    },
-    {
-      faq: "Explore Internship Domains",
-      ans: (
-        <div className="pr-20">
-          <h1 className="text-white font-bold text-[30px]">
-            want to look at current job listings
-          </h1>
-          <Link href="" className="">
-            <span className="text-blue font-u">
-              SEARCH JOB AND SUBMIT YOUR RESUME
-            </span>
-          </Link>
-          <p className="text-white text-xl">
-            Accenture seeks a diverse range of proffesnols to delivar
-            specialized capabulities and solutions to clients across all
-            industries.
-          </p>
-          <h1 className="text-white font-bold text-[30px]">Send us an Email</h1>
-          <p className="text-white">
-            Please complete all fields below so that we are respond to enqery
-          </p>
-          <div className="flex flex-col gap-4">
-            <div>
-              <label className="text-white text-2xl" htmlFor="fname">
-                {" "}
-                First name
-              </label>
-              <input
-                type="text"
-                name="fname"
-                className="bg-black border-white border-2 w-full p-2"
-              ></input>
-            </div>
-            <div>
-              <label className="text-white text-2xl" htmlFor="lname">
-                {" "}
-                Last name
-              </label>
-              <input
-                type="text"
-                name="lname"
-                className="bg-black border-white border-2 w-full p-2"
-              ></input>
-            </div>
-            <div>
-              <label className="text-white text-2xl" htmlFor="email">
-                Email address
-              </label>
-              <input
-                type="text"
-                name="email"
-                className="bg-black border-white border-2 w-full p-2"
-              ></input>
-            </div>
-            <div>
-              <label className="text-white text-2xl" htmlFor="country">
-                Country region
-              </label>
-              <input
-                type="text"
-                name="country"
-                className="bg-black border-white border-2 w-full p-2"
-              ></input>
-            </div>
-            <div>
-              <label className="text-white text-2xl" htmlFor="help">
-                How can help you?
-              </label>
-              <input
-                type="text"
-                name="help"
-                className="bg-black border-white border-2 w-full p-2"
-              ></input>
-            </div>
-          </div>
-        </div>
-      ),
-    },
-    {
-      faq: "For Job Seekers",
-      ans: (
-        <div className="pr-20">
-          <h1 className="text-white font-bold text-[30px]">
-            want to look at current job listings
-          </h1>
-          <Link href="" className="">
-            <span className="text-blue font-u">
-              SEARCH JOB AND SUBMIT YOUR RESUME
-            </span>
-          </Link>
-          <p className="text-white text-xl">
-            Accenture seeks a diverse range of proffesnols to delivar
-            specialized capabulities and solutions to clients across all
-            industries.
-          </p>
-          <h1 className="text-white font-bold text-[30px]">Send us an Email</h1>
-          <p className="text-white">
-            Please complete all fields below so that we are respond to enqery
-          </p>
-          <div className="flex flex-col gap-4">
-            <div>
-              <label className="text-white text-2xl" htmlFor="fname">
-                First name
-              </label>
-              <input
-                type="text"
-                name="fname"
-                className="bg-black border-white border-2 w-full p-2"
-              ></input>
-            </div>
-            <div>
-              <label className="text-white text-2xl" htmlFor="lname">
-                Last name
-              </label>
-              <input
-                type="text"
-                name="lname"
-                className="bg-black border-white border-2 w-full p-2"
-              ></input>
-            </div>
-            <div>
-              <label className="text-white text-2xl" htmlFor="email">
-                Email address
-              </label>
-              <input
-                type="text"
-                name="email"
-                className="bg-black border-white border-2 w-full p-2"
-              ></input>
-            </div>
-            <div>
-              <label className="text-white text-2xl" htmlFor="country">
-                Country region
-              </label>
-              <input
-                type="text"
-                name="country"
-                className="bg-black border-white border-2 w-full p-2"
-              ></input>
-            </div>
-            <div>
-              <label className="text-white text-2xl" htmlFor="help">
-                How can help you?
-              </label>
-              <input
-                type="text"
-                name="help"
-                className="bg-black border-white border-2 w-full p-2"
-              ></input>
-            </div>
-          </div>
-        </div>
-      ),
-    },
-    {
-      faq: "News and Media Updates",
-      ans: (
-        <div>
-          <h1 className="text-white font-bold text-[50px] pb-6 border-b-2 border-solid border-white">
-            Media Contacts
-          </h1>
-          <div className="flex flex-col lg:flex-row gap-6">
-            <div className="">
-              <h2 className="text-white font-bold text-[30px] p-6">
-                ByteUprise corporate communications and media relations
-              </h2>
-              <div className="flex flex-col md:flex-row gap-4">
-                <div className="border-2 border-white p-4 rounded-xl">
-                  <h1 className="text-white text-xl font-bold">Pratik Dahat</h1>
-                  <p className="text-white text-xl">pratikdahat01@gmail.com</p>
-                </div>
-                <div className="border-2 border-white p-4 rounded-xl">
-                  <h1 className="text-white text-xl font-bold">Pratik Dahat</h1>
-                  <p className="text-white text-xl">pratikdahat01@gmail.com</p>
-                </div>
-              </div>
-            </div>
-            <div>
-              <h2 className="text-white font-bold text-[30px]">New Queries</h2>
-              <div className="border-2 border-white p-4 rounded-xl">
-                <h1 className="text-white text-xl font-bold">Pratik Dahat</h1>
-                <p className="text-white text-xl">pratikdahat01@gmail.com</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      ),
-    },
-  ];
+  
   const scrollContainerRef = useRef(null);
   const scrollLeft = () => {
     if (scrollContainerRef.current) {
@@ -694,40 +367,8 @@ const Hero: React.FC = () => {
             More About Internships
           </h1>
         </div>
-
-        {/* Content Section */}
-        <div className="max-w-5xl mx-auto mt-12 overflow-x-scroll scrollbar-hide">
-          <div className="flex space-x-6">
-            {cards.map((card, index) => (
-              <div
-                key={index}
-                className="flex-shrink-0 w-[350px] flex flex-row lg:w-[1000px] lg:h-[350px] rounded-xl mx-auto overflow-hidden bg-zinc-950 shadow-lg border border-purple-700 relative"
-              >
-                {/* Left Content */}
-                <div className="p-8 text-left w-[960px]">
-                  <h2 className="text-purple-400 text-2xl font-semibold">
-                    {card.title}
-                  </h2>
-                  <p className="text-gray-300 mt-4">{card.description}</p>
-                  <button className="border-[1.5px] border-[#8357DA] border-solid rounded-2xl text-[#8357DA] px-5 text-xs py-2 mt-16 hover:bg-[#8357DA] hover:text-white transition-all duration-300">
-                    Apply Now <span className="ml-2 text-xl">&rarr;</span>
-                  </button>
-                </div>
-
-                {/* Right Image */}
-                <div className="relative">
-                  <Image
-                    src={card.imageSrc}
-                    alt={card.altText}
-                    className=" h-[300px] w-[500px] mt-6 mr-8  object-cover"
-                    width={800}
-                    height={700}
-                  />
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
+         <Cards/>
+        
       </section>
 
       <section>
@@ -960,13 +601,10 @@ const Hero: React.FC = () => {
                 <h1 className="bg-transparent text-white font-bold text-3xl border-2  border-[#A5A5A5] rounded-2xl p-8 mb-auto">
                   Tech enthusiast with a passion for development
                 </h1>
-                <div className="relative flex flex-col  gap-2 bg-gray-500 bg-opacity-30 rounded-2xl w-[200px] h-[150px] top-[-70] ml-auto  p-8">
-                  <div className="bg-gray-700 bg-opacity-50 rounded-2xl w-30 h-10"></div>
-                  <div className="bg-gray-700 bg-opacity-50 rounded-2xl w-30 h-10"></div>
-                </div>
+                <Image src={'/images/Frame.png'} alt='frame' width={200} height={200} className=' relative top-[-70] ml-auto pr-8'></Image>
               </div>
             </div>
-            <div className="border-2  border-[#A5A5A5] rounded-2xl p-16  bg-gradient-to-bl from-indigo-900 via-red-900 to-indigo-900">
+            <div className="border-2  border-[#A5A5A5] rounded-2xl p-16  bg-gradient-to-bl from-purple-900 via-red-700 to-blue">
               <h1 className="text-white font-bold text-3xl pb-16">
                 Do you want to project together
               </h1>
@@ -1155,40 +793,7 @@ const Hero: React.FC = () => {
           </div>
         </div>
       </section>
-      {/*specific questions */}
-      <section className="px-16 py-20">
-        <h1 className="text-white text-center text-5xl  font-bold mb-16">
-          For specific questions, get in touch below
-        </h1>
-        {specificfaqs.map((item, index) => (
-          <div key={index} className="mb-6">
-            <details className="group border-2 border-[#8C52FF] bg-black">
-              <summary className="flex justify-between items-center w-full p-6 cursor-pointer list-none bg-gray">
-                <span className="text-white font-[FK Grotesk Neue Trial] font-semibold text-xl ml-6">
-                  {item.faq}
-                </span>
-                <svg
-                  width="24"
-                  height="14"
-                  viewBox="0 0 24 14"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
-                >
-                  <path
-                    fillRule="evenodd"
-                    clipRule="evenodd"
-                    d="M23.5227 2.96689L13.1523 13.3373C12.5159 13.9737 11.4841 13.9737 10.8477 13.3373L0.477287 2.96689C-0.159096 2.33051 -0.159096 1.29873 0.477287 0.662344C1.11367 0.025962 2.14545 0.025962 2.78183 0.662344L12 9.88052L21.2182 0.662345C21.8546 0.0259629 22.8863 0.0259629 23.5227 0.662345C24.1591 1.29873 24.1591 2.33051 23.5227 2.96689Z"
-                    fill="white"
-                  />
-                </svg>
-              </summary>
-              <div className="p-4 bg-black border-t border-blue-500">
-                {item.ans}
-              </div>
-            </details>
-          </div>
-        ))}
-      </section>
+      <SpecificQue/>
       <Footer />
     </main>
   );
