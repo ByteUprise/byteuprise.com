@@ -23,10 +23,11 @@
   display: flex;
   align-items: center;
   justify-content: center;
+  gap: 3px;
   margin-right: 100px; 
   border-color: gray;
   border-width: 2px;
-  padding: 25px;
+  padding: 15px ;
   border-radius: 5px;/* Space between each logo item */
 }
 .my-marquee1-item{
@@ -42,7 +43,7 @@
 .my-marquee-item-logo {
   width: 70px; /* Adjust the size of the logo images */
   height: 40px;
-  border-radius: 10px; /* Circular logo shape */
+  border-radius: 8px; /* Circular logo shape */
   margin-right: 10px;
   object-fit: cover; /* Ensures the image fits within the dimensions */
   background-color: None; /* Background for logos to match the example */

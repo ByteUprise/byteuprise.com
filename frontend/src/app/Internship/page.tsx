@@ -545,7 +545,7 @@ const Hero: React.FC = () => {
                 <h1 className="bg-transparent text-white font-bold text-3xl border-2  border-[#A5A5A5] rounded-2xl p-8 mb-auto">
                   Tech enthusiast with a passion for development
                 </h1>
-                <Image src={'/images/Frame.png'} alt='frame' width={200} height={200} className=' relative top-[-70] ml-auto pr-8'></Image>
+                <Image src={'/images/Frame.png'} alt='frame' width={200} height={200} className=' relative top-[-50] ml-auto pr-8'></Image>
               </div>
             </div>
             <div className="border-2  border-[#A5A5A5] rounded-2xl p-6 md:p-16  bg-gradient-to-bl from-purple-900 via-red-700 to-blue">
