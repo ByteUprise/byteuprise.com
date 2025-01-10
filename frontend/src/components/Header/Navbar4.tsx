@@ -1,0 +1,62 @@
+import React from 'react';
+
+interface NavbarItem {
+  label: string;
+  link?: string;
+}
+
+const aboutUsItems: NavbarItem[] = [
+  { label: "About ByteUprise" },
+  { label: "Why ByteUprise Internship" },
+  { label: "Our Team" },
+  { label: "Our Stats" }
+];
+
+const teamItems: NavbarItem[] = [
+  { label: "Team" },
+  { label: "Culture" }
+];
+
+const Navbar4: React.FC = () => {
+  return (
+    <div className="inline-block group py-5">
+      <span className="group-hover:text-[#8C52FF] tracking-[-0.23px] cursor-pointer">
+        Who We Are
+      </span>{" "}
+      <img
+        src="/icon/Expand Arrow.png"
+        className="inline-block w-4 group-hover:-rotate-180 duration-300"
+        alt=""
+      />
+      <div className="absolute w-screen overflow-x-hidden min-h-[70vh] left-0 top-[100%] border-b-[1px] border-t-[1px] border-[#8C52FF] roboto-regular bg-[#202020] hidden group-hover:block hover:block text-[#bbbb] px-12">
+        <h2 className="py-5 font-bold text-3xl text-white">Who We Are</h2>
+        <div className="flex justify-start overflow-x-hidden">
+          <div className="w-1/3 pe-16">
+            <h3 className="uppercase text-[#8C52FF] text-lg">About Us</h3>
+            {aboutUsItems.map((item, index) => (
+              <h2
+                key={index}
+                className="text-2xl hover:text-[#8C52FF] cursor-pointer"
+              >
+                {item.label}
+              </h2>
+            ))}
+          </div>
+          <div className="w-1/3 pe-16">
+            <h3 className="uppercase text-[#8C52FF] text-lg">Team</h3>
+            {teamItems.map((item, index) => (
+              <h2
+                key={index}
+                className="text-2xl hover:text-[#8C52FF] cursor-pointer"
+              >
+                {item.label}
+              </h2>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default Navbar4;
