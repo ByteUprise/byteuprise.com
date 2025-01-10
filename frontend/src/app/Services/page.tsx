@@ -5,7 +5,7 @@ import Image from "next/image";
 import Footer from "@/components/footer";
 // import Header from "@/components/Header/Header";
 import { Search, UserSearch } from "lucide-react";
-// import Morquee1 from "@/components/morquee1";
+import Morquee1 from "@/components/morquee1";
 
 
  
@@ -90,23 +90,24 @@ export default function Services() {
 
 
   return (
-    <div className="bg-black text-white min-h-screen ">
+    <main className="bg-black text-white min-h-screen ">
       {/* Hero Section */}
-      <section className="bg-gradient-to-r from-purple-600 to-purple-700  py-2">
-        <div className=" container mx-auto   px-2 ">
+      <section className="max-w-6xl bg-gradient-to-r from-purple-600 to-purple-700 mx-auto py-2 ">
+        <div className=" container mx-auto  px-2 ">
           <h1 className="text-4xl font-bold text-black">Services</h1>
         </div>
       </section>
 
-      <section>
-      <div className=" max-w-6xl h-[600px] mx-auto bg-[url('/image.jpg')] bg-cover bg-center ">
+      <section className="mt-8">
+      <div className=" max-w-6xl h-[600px] mx-auto bg-[url('/images/image.png')] bg-cover bg-center ">
       <h1 className="text-white text-4xl font-bold pt-[60px] ml-[50px]">Services</h1>
       <p className="pt-8 inter-100 text-gray-400 ml-[50px]">Embark on a transformative journey with ByteUprise Dreams evolve<br></br> into skills, aspirations flourish into expertise. Join us, where visionary<br></br> paths converge into real-world mastery.</p>
 
       </div>
+     
      </section>
      
-     {/* </Morquee> */}
+     <Morquee1/>
      
 
      
@@ -145,7 +146,7 @@ export default function Services() {
               <div className="p-4 bg-white text-black ">
                 <h3 className="text-xl font-bold">{service.title}</h3>
                 <p className="mt-2 text-black">{service.description}</p>
-                <button className="mt-4 px-10 py-2  border-gray text-purple-600 rounded-full hover:bg-purple-500  transition-transform hover:scale-110">
+                <button className="mt-4 px-10 py-2  border-gray text-purple-600 rounded-full hover:bg-purple-500  transition-transform hover:scale-110 hover:text-white">
                   Explore Now
                 </button>
               </div>
@@ -156,7 +157,7 @@ export default function Services() {
 
      {/* Footer */}
       <Footer />
-     </div>
+     </main>
  );
 }
 
