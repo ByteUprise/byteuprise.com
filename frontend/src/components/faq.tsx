@@ -1,7 +1,6 @@
 import React from 'react'
 import Image from 'next/image'
-
-
+import { useState } from 'react';
 const frequentfaqs = [
     {
       question: "What is ByteUprise?",
@@ -32,6 +31,14 @@ const frequentfaqs = [
 
 
 const Faq = () => {
+  const [rotations, setRotations] = useState([false, false, false,false,false,false]);
+
+  // Function to handle rotation toggle for an item
+  const handleClick = (index) => {
+    const newRotations = [...rotations];
+    newRotations[index] = !newRotations[index]; // Toggle the rotation for the clicked item
+    setRotations(newRotations);
+  };
   return (
     <section className="px-16 py-20">
     <p className="text-white  text-center text-[40px]">
@@ -53,8 +60,8 @@ const Faq = () => {
         {frequentfaqs.map((item, index) => (
           <div key={index} className="mb-6">
             <details className="group border-2 border-[#8C52FF] rounded-xl bg-black px-4">
-              <summary className="flex justify-between items-center w-full p-4  cursor-pointer list-none bg-black">
-                <span className="text-white font-[FK Grotesk Neue Trial] font-semibold text-xl ml-6">
+              <summary className="flex justify-between items-center w-full p-4  cursor-pointer list-none bg-black" onClick={()=>handleClick(index)}>
+                <span className={`font-[FK Grotesk Neue Trial] font-semibold text-xl ml-6 ${rotations[index]?'text-[#8C52FF]': 'text-white'}`}>
                   {item.question}
                 </span>
                 <svg
@@ -63,6 +70,7 @@ const Faq = () => {
                   viewBox="0 0 24 14"
                   fill="none"
                   xmlns="http://www.w3.org/2000/svg"
+                  className={`${rotations[index]? 'rotate-180' : 'rotate-0'}`}
                 >
                   <path
                     fillRule="evenodd"

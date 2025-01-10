@@ -1,7 +1,7 @@
+"use client"
 import React from "react";
 import Link from "next/link";
-
-
+import { useState } from "react";
 
 const specificQuestion = [
     {
@@ -263,6 +263,14 @@ const specificQuestion = [
   ];
 
 const SpecificQue=()=>{
+ const [rotations, setRotations] = useState([false, false, false,false]);
+ 
+  
+   const handleClick = (index) => {
+     const newRotations = [...rotations];
+     newRotations[index] = !newRotations[index]; 
+     setRotations(newRotations);
+   };
     return(
       <section className="px-16 py-20">
       <h1 className="text-white text-center text-5xl  font-bold mb-16">
@@ -271,8 +279,8 @@ const SpecificQue=()=>{
       {specificQuestion.map((item, index) => (
         <div key={index} className="mb-6">
           <details className="group border-2 border-[#8C52FF] bg-black">
-            <summary className="flex justify-between items-center w-full p-6 cursor-pointer list-none bg-gray">
-              <span className="text-white font-[FK Grotesk Neue Trial] font-semibold text-xl ml-6">
+            <summary className="flex justify-between items-center w-full p-6 cursor-pointer list-none bg-gray" onClick={()=>handleClick(index)}>
+              <span className={` font-[FK Grotesk Neue Trial] font-semibold text-xl ml-6 ${rotations[index]?'text-[#8C52FF]': 'text-white'}`}>
                 {item.que}
               </span>
               <svg
@@ -281,6 +289,7 @@ const SpecificQue=()=>{
                 viewBox="0 0 24 14"
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
+                className={`${rotations[index]? 'rotate-180' : 'rotate-0'}`}
               >
                 <path
                   fillRule="evenodd"

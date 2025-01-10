@@ -9,7 +9,8 @@ import SpecificQue from "@/components/specificquestions";
 import ByteupriseNews from "@/components/byteupriseNews";
 import Faq from "@/components/faq";
 import Hero from "@/components/Hero";
-
+import Header from "@/components/Header/Header";
+import GraduateScroll from "@/components/graduateScroll";
 interface Plan {
   title: string;
   description: string;
@@ -105,6 +106,7 @@ const Internship: React.FC = () => {
   
   return (
     <main className="bg-black min-h-screen">
+      <Header/>
       {/* Toggle Switch */}
       <Hero/>
     
@@ -390,23 +392,8 @@ const Internship: React.FC = () => {
           </div>
         </div>
       </section>
-      <div className="grid grid-cols-1 md:grid-cols-2 p-8 md:p-16">
-        <div className="pb-64 lg:pb-0 relative overflow-hidden w-full">
-          <div className=" flex flex-row absolute animate-scroll-infinite">
-            <Image
-              src={"/images/graduates.png"}
-              alt="graduate"
-              width={1400}
-              height={690}
-            ></Image>
-            <Image
-              src={"/images/graduates.png"}
-              alt="graduate"
-              width={1400}
-              height={690}
-            ></Image>
-          </div>
-        </div>
+      <div className="grid grid-cols-1 md:grid-cols-2 p-8 md:p-8">
+        <GraduateScroll/>
         <div className="md:px-8 flex flex-col gap-4">
           <p className="text-[#8C52FF] text-[22px] font-bold">Achievements</p>
           <h1 className="text-white text-5xl font-bold">

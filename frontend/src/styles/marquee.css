@@ -15,7 +15,7 @@
 .my-marquee-animate {
   display: flex;
   animation: scroll 35s linear infinite; /* Smooth horizontal scrolling */
-  width: calc(200%); 
+
 /* Account for the doubled content for seamless looping */
 }
 
