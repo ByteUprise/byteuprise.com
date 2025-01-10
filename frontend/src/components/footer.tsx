@@ -20,33 +20,34 @@ const Footer = () => {
 
         {/* Services We Provide */}
         <div className="lg:col-span-2">
-          <h3 className="text-purple-500 font-semibold mb-4">Services We Provide</h3>
-          <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-            {[
-              'UI/UX Designing',
-              'Web App Development',
-              'Mobile App Development',
-              'E-Commerce Solutions',
-              'Custom Software Development',
-              'Digital Marketing & SEO',
-              'DevOps Services',
-              'Cloud Solutions & Hosting',
-              'API Development & Interation',
-              'Cybersecurity',
-              'Data Analytics & Power BI',
-              'Machine Learning & AI Solution',
-              'Blockchain Development',
-              'IT Support & Maintanance',
-              'Consulting'
-            ].map((service) => (
-              <li key={service}>
-                <Link href="#" className="hover:text-purple-500 transition-colors">
-                  {service}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </div>
+  <h3 className="text-purple-500 font-semibold mb-4">Services We Provide</h3>
+  <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+    {[
+      { name: 'UI/UX Designing', href: '/uiux' },
+      { name: 'Web App Development', href: '#' },
+      { name: 'Mobile App Development', href: '#' },
+      { name: 'E-Commerce Solutions', href: '#' },
+      { name: 'Custom Software Development', href: '#' },
+      { name: 'Digital Marketing & SEO', href: '#' },
+      { name: 'DevOps Services', href: '#' },
+      { name: 'Cloud Solutions & Hosting', href: '#' },
+      { name: 'API Development & Integration', href: '#' },
+      { name: 'Cybersecurity', href: '#' },
+      { name: 'Data Analytics & Power BI', href: '#' },
+      { name: 'Machine Learning & AI Solution', href: '#' },
+      { name: 'Blockchain Development', href: '#' },
+      { name: 'IT Support & Maintenance', href: '#' },
+      { name: 'Consulting', href: '#' }
+    ].map(({ name, href }) => (
+      <li key={name}>
+        <Link href={href} className="hover:text-purple-500 transition-colors">
+          {name}
+        </Link>
+      </li>
+    ))}
+  </ul>
+</div>
+
 
         {/* Company */}
         <div>
