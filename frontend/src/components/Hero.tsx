@@ -1,15 +1,8 @@
 "use client"
-import Link from 'next/link'
 import { useCallback, useEffect, useRef, useState } from "react";
-import Image from "next/image";
-import { Search, UserSearch } from 'lucide-react';
 
-interface Plan {
-    title: string;
-    description: string;
-    duration: string;
-    features: string[];
-  }
+
+
 
 
 export default function Hero(){
@@ -17,15 +10,8 @@ export default function Hero(){
   const [isInternship, setIsInternship] = useState(true);
   const [currentTech, setCurrentTech] = useState(0);
   const buttonRefs = useRef<{ [key: string]: HTMLButtonElement | null }>({});
-  const [activeTab, setActiveTab] = useState<string>("WEB DEVELOPMENT");
 
-  const tabs: string[] = [
-    "WEB DEVELOPMENT",
-    "SOFTWARE DEVELOPMENT",
-    "APP DEVELOPMENT",
-    "MACHINE LEARNING",
-    "VIEW ALL",
-  ];
+
   
   const technologies: string[] = [
     "WEB DEVELOPMENT",
@@ -89,31 +75,6 @@ export default function Hero(){
     transform: "translate(-50%, -50%)",
   });
   
-
-  const [gradientPosition, setGradientPosition] = useState({ x: 0, y: 0 });
-
-  const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
-    // Get mouse position relative to the div
-    const rect = e.currentTarget.getBoundingClientRect();
-    const x = e.clientX - rect.left; // x-coordinate within the div
-    const y = e.clientY - rect.top; // y-coordinate within the div
-  
-    setGradientPosition({ x, y });
-  };
-  const scrollContainerRef = useRef<HTMLDivElement>(null);
-
-const scrollLeft = () => {
-  if (scrollContainerRef.current) {
-    scrollContainerRef.current.scrollBy({ left: 200, behavior: 'smooth' });
-  }
-};
-
-const scrollRight = () => {
-  if (scrollContainerRef.current) {
-    scrollContainerRef.current.scrollBy({ left: -200, behavior: 'smooth' });
-  }
-};
-
   return (
     <main className="bg-black min-h-screen">
       {/* Toggle Switch */}

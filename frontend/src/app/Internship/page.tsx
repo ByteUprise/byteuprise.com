@@ -1,19 +1,14 @@
 "use client";
 import MarqueeScroll from "@/components/morquee";
-import Link from "next/link";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useState } from "react";
 import Image from "next/image";
-import { Search, UserSearch } from "lucide-react";
 import Footer from "@/components/footer";
 import Morquee1 from "@/components/morquee1";
 import Cards from "@/components/cards";
 import SpecificQue from "@/components/specificquestions";
-<<<<<<< HEAD
 import ByteupriseNews from "@/components/byteupriseNews";
 import Faq from "@/components/faq";
-=======
 import Hero from "@/components/Hero";
->>>>>>> 6ecd3af0451f98a3f1b5b7786c262b7845a08e39
 
 interface Plan {
   title: string;
@@ -24,9 +19,6 @@ interface Plan {
 
 const Internship: React.FC = () => {
   const [hover, setHover] = useState(false);
-  const [isInternship, setIsInternship] = useState(true);
-  const [currentTech, setCurrentTech] = useState(0);
-  const buttonRefs = useRef<{ [key: string]: HTMLButtonElement | null }>({});
   const [activeTab, setActiveTab] = useState<string>("WEB DEVELOPMENT");
 
   const tabs: string[] = [
@@ -123,7 +115,7 @@ const Internship: React.FC = () => {
         <Morquee1 />
       </section>
 
-      <section>
+      <section className="px-4">
         <div className="text-center mt-[100px]">
           <button
             className="transition-all ease-in-out duration-300 border-solid border-[1.5px] border-zinc-500 rounded-2xl px-4 text-xs py-2 hover:px-6 hover:bg-[#8357DA] hover:text-white group text-white"
@@ -239,14 +231,14 @@ const Internship: React.FC = () => {
         <div className="max-w-6xl mx-auto space-y-8 mt-[80px]">
           {/* Tabs */}
           <div className="flex justify-center">
-            <div className="bg-gray-900/50 p-2 rounded-full flex gap-2">
+            <div className="bg-gray-900/50 p-2 md:rounded-full rounded-xl flex flex-col md:flex-row gap-2">
               {tabs.map((tab) => (
                 <button
                   key={tab}
                   onClick={() => setActiveTab(tab)}
                   className={`px-4 py-2 rounded-full transition-all ${
                     activeTab === tab
-                      ? "bg-purple-600 text-white"
+                      ? "bg-purple-600 text-white" 
                       : "text-gray-400 hover:text-white"
                   }`}
                 >
@@ -257,7 +249,7 @@ const Internship: React.FC = () => {
           </div>
 
           {/* Pricing Cards */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 px-4">
             {plans.map((plan, index) => (
               <div
                 key={index}
