@@ -143,7 +143,7 @@ const Internship: React.FC = () => {
       <section>
         <div
           className="max-w-6xl mx-auto bg-zinc-950 flex lg:flex-row sm:flex-col items-center rounded-xl  border border-solid border-purple-800 shadow-lg p-10 relative mt-[100px] "
-          onMouseOver={handleMouseMove}
+          onMouseMove={handleMouseMove}
           style={{
             background: `radial-gradient(circle at ${gradientPosition.x}px ${gradientPosition.y}px, rgba(131, 87, 218, 0.4), transparent 80%)`,
             transition: "background 0.1s ease",
