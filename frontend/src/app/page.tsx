@@ -106,7 +106,7 @@ const Internship: React.FC = () => {
   ];
   
   return (
-    <main className="bg-black min-h-screen">
+    <main className="bg-black text-white  min-h-screen">
       <Header/>
       {/* Toggle Switch */}
       <Hero/>
