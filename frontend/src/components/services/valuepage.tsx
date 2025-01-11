@@ -1,0 +1,65 @@
+"use client";
+
+import React, { useState } from "react";
+
+const ValuePage: React.FC = () => {
+  const [mousePosition, setMousePosition] = useState<{ x: number; y: number } | null>(null);
+
+  const handleMouseMove = (e: React.MouseEvent<HTMLDivElement, MouseEvent>) => {
+    const rect = e.currentTarget.getBoundingClientRect();
+    setMousePosition({ x: e.clientX - rect.left, y: e.clientY - rect.top });
+  };
+
+  const handleMouseLeave = () => {
+    setMousePosition(null);
+  };
+
+  return (
+    <div className="flex items-center justify-center min-h-screen bg-black px-6 py-8">
+      <div
+        className="relative w-[90vw] h-[75vh] bg-black p-16 md:p-28 rounded-2xl shadow-xl text-center border border-purple-500 overflow-hidden"
+        onMouseMove={handleMouseMove}
+        onMouseLeave={handleMouseLeave}
+      >
+        {mousePosition && (
+          <div
+            className="absolute top-0 left-0 w-full h-full pointer-events-none transition-all duration-500 ease-out"
+            style={{
+              background: `radial-gradient(circle at ${mousePosition.x}px ${mousePosition.y}px, rgba(138, 43, 226, 0.3), transparent 80%)`,
+            }}
+          />
+        )}
+        <div className="w-full h-full flex flex-col items-center justify-center">
+          {/* Gradient Heading */}
+          <h1
+            className="text-5xl md:text-6xl font-extrabold bg-clip-text text-transparent mb-8 leading-tight tracking-wide"
+            style={{
+              fontFamily: '"Bricolage Grotesque", sans-serif',
+              backgroundImage: "linear-gradient(to right, #8C52FF, #8C52FF, #8C52FF)",
+            }}
+          >
+            From Vision to Value
+            <br />
+            Connecting Startups and Customers
+          </h1>
+          <p className="text-lg md:text-xl text-gray-300 mb-12 leading-relaxed max-w-4xl">
+            At ByteUprise, we bridge the gap between innovative startups and customers
+            looking for cutting-edge solutions. Whether you're a startup ready to showcase
+            your ideas or a customer seeking tailored products and services, we provide the
+            perfect platform to connect, grow, and succeed together.
+          </p>
+          <div className="flex justify-center space-x-6">
+            <button className="bg-purple-600 text-white text-lg font-medium py-4 px-8 rounded-full hover:bg-purple-800 hover:scale-110 transition duration-300">
+              Join The Platform
+            </button>
+            <button className="border border-purple-600 text-purple-400 text-lg font-medium py-4 px-8 rounded-full hover:bg-purple-800 hover:text-white hover:scale-110 transition duration-300">
+              Find Your Solution
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default ValuePage;
