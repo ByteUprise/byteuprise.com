@@ -29,7 +29,7 @@ const Morquee1 = () => {
                 alt={logo.name}
                 className="w-34"
               />
-              <span className="text-white text-2xl font-bold">{logo.name}</span>
+              <span className="text-gray-300 text-xl font-bold">{logo.name}</span>
             </div>
           ))}
         </div>

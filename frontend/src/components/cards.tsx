@@ -92,9 +92,10 @@ return (
                     <h2 className="text-purple-400 text-2xl font-semibold">
                       {card.title}
                     </h2>
-                    <p className="text-gray-300 mt-4">{card.description}</p>
-                    <button className="border-[1.5px] border-[#8357DA] border-solid rounded-2xl text-[#8357DA] px-5 text-xs py-2 mt-16 hover:bg-[#8357DA] hover:text-white transition-all duration-300">
+                    <p className="text-white-300 mt-4">{card.description}</p>
+                    <button className="border-[1.5px] border-[#8357DA] border-solid rounded-xl text-[#8357DA] px-5 text-xs py-2 mt-16 hover:bg-[#8357DA] hover:text-white transition-all duration-300">
                       Apply Now <span className="ml-2 text-xl">&rarr;</span>
+                     
                     </button>
                   </div>
   
@@ -112,6 +113,8 @@ return (
               ))}
             </div>
           </div>
+          
+          
 );
 };
 export default card;
