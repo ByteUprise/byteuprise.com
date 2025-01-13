@@ -31,7 +31,7 @@ const MarqueeScroll = () => {
               <img
                 src={logo.image}
                 alt={logo.name}
-                className="my-marquee-item-logo"
+                className="my-marquee-item-logo font-sm"
               />
               <span className="my-marquee-item-text">{logo.name}</span>
             </div>
