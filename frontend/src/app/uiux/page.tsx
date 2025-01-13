@@ -108,16 +108,20 @@ const UIUXDesignPage: React.FC = () => {
 
 
         {/* Call to Action */}
-        <div className="mt-16 bg-purple-600 text-center py-8 rounded-xl">
-          <h3 className="text-3xl font-bold py-5">Your Ideas and Our Empirical Solutions</h3>
-          <p className="text-gray-200 mt-2 py-5">
-            We offer creatively elegant and functionally articulate designs for
-            enhancing your visual presence.
-          </p>
-          <button className="dm-sans px-5 py-2 rounded-s-full rounded-e-full bg-[black] border-[1px] border-[#8C52FF] hover:bg-transparent hover:border-white transition-all duration-300 m-2">
-            Reach Us
-          </button>
-        </div>
+        <div className="mt-16 bg-purple-600 text-center py-8 rounded-xl flex flex-col items-center">
+  <h3 className="text-3xl font-bold py-5">Your Ideas and Our Empirical Solutions</h3>
+  <p className="text-gray-200 mt-2 py-5">
+    We offer creatively elegant and functionally articulate designs for
+    enhancing your visual presence.
+  </p>
+  <button className="dm-sans px-5 py-2 rounded-s-full rounded-e-full bg-[white] border-[1px] border-[#8C52FF] hover:bg-transparent hover:border-white transition-all duration-300 m-2 text-black flex justify-center items-center">
+    Read More
+    <svg width="24" height="20" xmlns="http://www.w3.org/2000/svg" fill-rule="evenodd" clip-rule="evenodd" className="ml-2">
+      <path d="M21.883 12l-7.527 6.235.644.765 9-7.521-9-7.479-.645.764 7.529 6.236h-21.884v1h21.883z"/>
+    </svg>
+  </button>
+</div>
+
 
         {/* Serving Every Industry */}
         <div className="mt-16 bg-black text-white py-8">
