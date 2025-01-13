@@ -42,7 +42,7 @@ const Future: React.FC = () => {
             key={index}
             className="relative w-[540px] h-[562px] bg-black rounded-2xl overflow-hidden"
           >
-            <div className="absolute w-[540px] h-[320px] left-0 top-0 rounded-2xl overflow-hidden">
+            <div className="absolute w-[540px] h-[300px] left-0 top-0 rounded-2xl overflow-hidden">
               <Image
                 src={story.image}
                 alt={story.title}
@@ -51,11 +51,13 @@ const Future: React.FC = () => {
                 className="object-cover"
               />
             </div>
-            <div className="absolute w-[489px] h-[284px] left-12 top-[278px] bg-black border-l-2 border-[#8C52FF] p-6 flex flex-col items-center gap-4">
+            <div className="absolute w-[600px] h-[270px] left-12 top-[238px] bg-black border-l-2 border-[#8C52FF] p-6 flex flex-col items-center gap-4">
+              <div className='absolute left-4'>
               <h2 className="text-[#8D8D8D] font-montserrat text-xl">Stories</h2>
-              <h3 className="font-neue text-3xl text-white mb-2">{story.title}</h3>
-              <p className="text-lg font-roboto">{story.description}</p>
+              <h3 className="font-neue text-2xl  text-white mb-2 mt-4 ">{story.title}</h3>
+              <p className="text-s font-roboto mt-3 mr-[200px] mb-6">{story.description}</p>
               <a href="#" className="text-[#8C52FF] font-bold text-lg">Read more →</a>
+              </div>
             </div>
           </div>
         ))}

@@ -2,8 +2,8 @@ import Link from 'next/link'
 
 const Footer = () => {
   return (
-    <footer className="bg-black text-white py-12 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
+    <footer className="bg-black text-white py-4 px-2 sm:px-2 lg:px-2">
+      <div className="max-w-8xl mx-12 grid grid-cols-1 md:grid-cols-1 lg:grid-cols-5 gap-2">
         {/* Quick Links */}
         <div>
           <h3 className="text-purple-500 font-semibold mb-4">Quick Links</h3>
@@ -19,9 +19,9 @@ const Footer = () => {
         </div>
 
         {/* Services We Provide */}
-        <div className="lg:col-span-2">
+        <div className="lg:col-span-1 mr-4">
   <h3 className="text-purple-500 font-semibold mb-4">Services We Provide</h3>
-  <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+  <ul className="grid grid-cols-1 sm:grid-cols-1 gap-3">
     {[
       { name: 'UI/UX Designing', href: '/uiux' },
       { name: 'Web App Development', href: '#' },
@@ -64,7 +64,7 @@ const Footer = () => {
         </div>
 
         {/* Legal */}
-        <div>
+        <div className=''>
           <h3 className="text-purple-500 font-semibold mb-4">Legal</h3>
           <ul className="space-y-2">
             {['Privacy policy', 'Terms & Condition', 'Refund', 'Cancelation Policy', 'Support'].map((item) => (
@@ -76,10 +76,10 @@ const Footer = () => {
             ))}
           </ul>
         </div>
-      </div>
 
+        
       {/* Address and Contact */}
-      <div className="mt-12 text-right">
+      <div className="text-right">
         <h3 className="text-purple-500 font-semibold mb-2">Address</h3>
         <p>Nagpur, Maharashtra, India</p>
         <Link href="#" className="text-purple-500 hover:underline">
@@ -87,9 +87,9 @@ const Footer = () => {
         </Link>
         <p className="mt-2">byteuprise@gmail.com</p>
         <p>+917263020556</p>
-      </div>
 
-      {/* Social Media Links */}
+
+          {/* Social Media Links */}
       <div className="mt-8 text-right space-y-2">
         {['Twitter', 'Facebook', 'Instagram', 'LinkedIn'].map((social) => (
           <p key={social}>
@@ -100,14 +100,19 @@ const Footer = () => {
         ))}
       </div>
 
+      </div>
+      </div>
+
+
       {/* Newsletter */}
-      <div className="mt-12">
-        <h2 className="text-2xl font-bold mb-4">ByteUprise Newsletter</h2>
-        <form className="flex">
+      <div className="mt-8">
+        
+        <form className="flex mt-12">
+        <h2 className="text-3xl font-bold mb-4 pl-8">ByteUprise Newsletter</h2>
           <input
             type="email"
             placeholder="Email"
-            className="flex-grow bg-transparent border-b border-purple-500 focus:outline-none focus:border-purple-300 mr-4 pb-2"
+            className="w-[400px] ml-12 bg-transparent border-b border-purple-500 focus:outline-none focus:border-purple-300 mr-4 pb-2"
           />
           <button type="submit" className="text-purple-500">
             →
@@ -116,8 +121,10 @@ const Footer = () => {
       </div>
 
       {/* Logo */}
-      <div className="mt-12">
-        <h1 className="text-purple-500 text-6xl sm:text-8xl font-bold">ByteUprise</h1>
+      <div className="container mx-auto mt-10 overflow-hidden ml-2">
+        <h2 className="text-[#8B5CF6] text-[18vw] font-bold leading-none whitespace-nowrap">
+          ByteUprise
+        </h2>
       </div>
     </footer>
   )

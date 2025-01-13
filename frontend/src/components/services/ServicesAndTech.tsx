@@ -1,117 +1,222 @@
-import { ArrowRight, Bell, Users, Activity } from 'lucide-react'
+'use client'
 
+import { useState } from 'react'
+import { Search, ArrowRight, LayoutGrid, Users, Bell, Compass } from 'lucide-react'
+import Link from 'next/link'
+import React, { ButtonHTMLAttributes, InputHTMLAttributes } from 'react'
 
-export default function ServicesPage() {
-  const services = [
-    { title: "UX/UI Design", href: "#" },
-    { title: "Software", href: "#" },
-    { title: "Web/App Development", href: "#" },
-    { title: "AI/ML", href: "#" },
-    { title: "Cyber Security", href: "#" },
-    { title: "Data Science", href: "#" },
-    { title: "Cloud Services & Hosting", href: "#" },
-    { title: "Blockchain Development", href: "#" },
-  ]
+// UI Components
+const Button: React.FC<ButtonHTMLAttributes<HTMLButtonElement>> = ({ className, ...props }) => (
+  <button
+    className={`inline-flex items-center justify-center rounded-3xl text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 ${className}`}
+    {...props}
+  />
+)
+
+const Input: React.FC<InputHTMLAttributes<HTMLInputElement>> = ({ className, ...props }) => (
+  <input
+    className={`flex h-[50px] w-full rounded-3lg border border-input bg-background px-3 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 ${className}`}
+    {...props}
+  />
+)
+
+// Hero Section
+function HeroSection() {
+  const [showSearch, setShowSearch] = useState(false)
 
   return (
-    <div className="min-h-screen bg-black text-white">
-      {/* Hero Section */}
-      <section className="container mx-auto px-4 py-20">
-        <h1 className="text-4xl md:text-5xl font-bold text-center mb-6">
-          Services and Technologies
-        </h1>
-        <p className="text-lg text-gray-400 text-center max-w-4xl mx-auto">
-          From Next Generation to cutting edge hybrid cloud solutions to the deep expertise of ByteUprise,
-          ByteUprise has what it takes to help you reinvent how your business works in all services.
-        </p>
-      </section>
+    <section className="max-w-7xl mx-auto text-center mb-16">
+      <h1 className="text-4xl md:text-5xl font-bold mb-6">Services and Technologies</h1>
+      <div className="relative max-w-3xl mx-auto">
+        {showSearch ? (
+          <div className="relative ">
+            <Input
+              type="text"
+              placeholder="Search services..."
+              className="w-full pr-10 py-2 text-xl text-white bg-gray-800 rounded-3xl focus:outline-none focus:ring-2 focus:ring-purple-500"
+            />
+          </div>
+        ) : (
+          <p className="text-lg text-gray-300 mr-12  pr-6">
+            From Next Generation to cutting edge hybrid cloud solutions to the deep expertise of ByteUprise,
+            ByteUprise has what it takes to help you reinvent how your business works in all services.
+          </p>
+        )}
+        <Button
+          onClick={() => setShowSearch(!showSearch)}
+          className={`absolute -right-2 top-1/3 transform -translate-y-1/2 mt-2 ${
+            showSearch
+              ? 'bg-transparent hover:bg-transparent text-gray-400 hover:text-white'
+              : 'bg-purple-500 hover:bg-purple-600 text-white'
+          } rounded-full p-2 transition-colors duration-200`}
+        >
+          <Search className="w-12 h-8 " />
+        </Button>
+      </div>
+    </section>
+  )
+}
 
-      {/* Services Grid */}
-      <section className="container mx-auto px-4 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          {services.map((service) => (
-            <div key={service.title} className="group bg-zinc-900 border-zinc-800 p-6 hover:border-purple-500 transition-all">
-              <div className="flex justify-between items-start">
-                <h3 className="text-lg font-semibold text-purple-400">{service.title}</h3>
-                <ArrowRight className="h-5 w-5 text-purple-400 group-hover:translate-x-1 transition-transform" />
-              </div>
-            </div>
-          ))}
+// Services Grid
+const services = [
+  { 
+    title: 'UX/UI Design', 
+    href: '/services/ux-ui',
+    description: 'Create intuitive and visually appealing user interfaces for web and mobile applications.'
+  },
+  { 
+    title: 'Software', 
+    href: '/services/software',
+    description: 'Develop custom software solutions tailored to your business needs and requirements.'
+  },
+  { 
+    title: 'Web/App Development', 
+    href: '/services/web-app',
+    description: 'Build responsive websites and powerful mobile applications for various platforms.'
+  },
+  { 
+    title: 'AI/ML', 
+    href: '/services/ai-ml',
+    description: 'Implement artificial intelligence and machine learning solutions to optimize your business processes.'
+  },
+  { 
+    title: 'Cyber Security', 
+    href: '/services/security',
+    description: 'Protect your digital assets with advanced cybersecurity measures and threat detection systems.'
+  },
+  { 
+    title: 'Data Science', 
+    href: '/services/data-science',
+    description: 'Analyze and interpret complex data to derive valuable insights for informed decision-making.'
+  },
+  { 
+    title: 'Cloud Services & Hosting', 
+    href: '/services/cloud',
+    description: 'Leverage cloud technologies for scalable, secure, and efficient hosting solutions.'
+  },
+  { 
+    title: 'Blockchain Development', 
+    href: '/services/blockchain',
+    description: 'Develop decentralized applications and implement blockchain solutions for various industries.'
+  },
+]
+
+function ServicesGrid() {
+  return (
+    <div className="max-w-7xl mx-auto grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+      {services.map((service) => (
+        <Link
+          key={service.title}
+          href={service.href}
+          className="group flex flex-col p-6 bg-[#111] rounded-xl transition-all duration-300 ease-in-out hover:bg-[#8c52FF]"
+        >
+          <div className="flex-grow flex flex-col">
+            <h3 className="text-lg font-medium text-purple-500 mb-4 group-hover:opacity-0 group-hover:h-0 group-hover:mb-0 transition-all duration-300 ease-in-out group-hover:text-white">
+              {service.title}
+            </h3>
+            <p className="text-sm text-gray-400 opacity-0 h-0 group-hover:opacity-100 group-hover:h-auto group-hover:flex-grow transition-all duration-300 ease-in-out group-hover:text-white">
+              {service.description}
+            </p>
+          </div>
+          <div className="flex justify-between items-center mt-4">
+            <LayoutGrid className="w-8 h-8 text-purple-500 group-hover:text-white transition-colors duration-300 ease-in-out" />
+            <ArrowRight className="text-purple-500 group-hover:text-white transition-colors duration-300 ease-in-out" />
+          </div>
+        </Link>
+      ))}
+    </div>
+  )
+}
+
+// Stats Section
+function StatsSection() {
+  return (
+    <div className="grid grid-cols-3 gap-4 mt-8">
+      <div className="text-left">
+        <div className="text-2xl md:text-3xl font-bold text-purple-500">1.0m</div>
+        <div className="text-sm text-gray-400">Total sales</div>
+      </div>
+      <div className="text-left">
+        <div className="text-2xl md:text-3xl font-bold text-purple-500">7m+</div>
+        <div className="text-sm text-gray-400">Total revenue</div>
+      </div>
+      <div className="text-left">
+        <div className="text-2xl md:text-3xl font-bold text-purple-500">2100+</div>
+        <div className="text-sm text-gray-400">Happy Customer</div>
+      </div>
+    </div>
+  )
+}
+
+// Features
+const features = [
+  {
+    icon: Users,
+    title: "Multiple user support",
+    description:
+      "Streamline and manage your department's service delivery end-to-end, and enable digital transformation in a matter of days, not years."
+  },
+  {
+    icon: Bell,
+    title: "Push notification",
+    description:
+      "Streamline and manage your department's service delivery end-to-end, and enable digital transformation in a matter of days, not years."
+  },
+  {
+    icon: Compass,
+    title: "Track from everywhere",
+    description:
+      "Streamline and manage your department's service delivery end-to-end, and enable digital transformation in a matter of days, not years."
+  }
+]
+
+function Features() {
+  return (
+    <div className="space-y-8">
+      {features.map((feature) => (
+        <div key={feature.title} className="flex gap-4 text-left">
+          <feature.icon className="w-6 h-6 text-purple-500 flex-shrink-0" />
+          <div>
+            <h4 className="font-semibold mb-2">{feature.title}</h4>
+            <p className="text-gray-400 text-sm">{feature.description}</p>
+          </div>
         </div>
-      </section>
+      ))}
+    </div>
+  )
+}
 
-      {/* Business Excellence Section */}
-      <section className="container mx-auto px-4 py-20">
-        <h2 className="text-3xl md:text-4xl font-bold text-center mb-16">
+// Main Page Component
+export default function Page() {
+  return (
+    <main className="min-h-screen bg-black text-white px-4 py-12 md:px-6 lg:px-8">
+      <HeroSection />
+
+      <ServicesGrid />
+
+      <section className="max-w-7xl mx-auto my-24 text-center">
+        <h2 className="text-4xl md:text-5xl font-bold mb-16">
           Where Technology Meets Business Excellence
         </h2>
-
-        <div className="bg-black rounded-3xl p-8 md:p-12 border-[1.5px] border-[#8C52FF] m-8">
-          <div className="grid md:grid-cols-2 gap-12">
-            <div>
-              <h3 className="text-3xl md:text-4xl font-bold mb-6">
+        
+        <div className="bg-[#111] rounded-3xl p-8 md:p-12">
+          <div className="grid lg:grid-cols-2 gap-12">
+            <div className="space-y-6">
+              <h3 className="text-3xl md:text-4xl font-bold text-left">
                 Stay connected with<br />
                 Our cloud software
               </h3>
-              <p className="text-gray-400 mb-8">
+              <p className="text-gray-400 text-left">
                 Streamline and manage your department's service delivery end-to-end, and
                 enable digital transformation in a matter of days, not years.
               </p>
-              
-              {/* Stats */}
-              <div className="flex flex-wrap gap-8">
-                <div>
-                  <div className="text-2xl font-bold text-blue-400">1.0m</div>
-                  <div className="text-sm text-gray-400">Total sales</div>
-                </div>
-                <div>
-                  <div className="text-2xl font-bold text-green-400">7m+</div>
-                  <div className="text-sm text-gray-400">Total revenue</div>
-                </div>
-                <div>
-                  <div className="text-2xl font-bold text-pink-400">2100+</div>
-                  <div className="text-sm text-gray-400">Happy Customer</div>
-                </div>
-              </div>
+              <StatsSection />
             </div>
-
-            {/* Features */}
-            <div className="space-y-8">
-              <div className="flex gap-4">
-                <Users className="h-6 w-6 text-purple-400 flex-shrink-0" />
-                <div>
-                  <h4 className="font-semibold mb-2">Multiple user support</h4>
-                  <p className="text-gray-400">
-                    Streamline and manage your department's service delivery end-to-end,
-                    and enable digital transformation in a matter of days, not years.
-                  </p>
-                </div>
-              </div>
-              <div className="flex gap-4">
-                <Bell className="h-6 w-6 text-purple-400 flex-shrink-0" />
-                <div>
-                  <h4 className="font-semibold mb-2">Push notification</h4>
-                  <p className="text-gray-400">
-                    Streamline and manage your department's service delivery end-to-end,
-                    and enable digital transformation in a matter of days, not years.
-                  </p>
-                </div>
-              </div>
-              <div className="flex gap-4">
-                <Activity className="h-6 w-6 text-purple-400 flex-shrink-0" />
-                <div>
-                  <h4 className="font-semibold mb-2">Track from everywhere</h4>
-                  <p className="text-gray-400">
-                    Streamline and manage your department's service delivery end-to-end,
-                    and enable digital transformation in a matter of days, not years.
-                  </p>
-                </div>
-              </div>
-            </div>
+            <Features />
           </div>
         </div>
       </section>
-    </div>
+    </main>
   )
 }
 
