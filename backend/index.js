@@ -8,6 +8,10 @@ const authRoutes = require('./routes/authRoutes');
 dotenv.config();
 const app = express();
 
+// Log environment variables to ensure they are loaded
+console.log('JWT_SECRET:', process.env.JWT_SECRET);
+console.log('MONGO_URI:', process.env.MONGO_URI);
+
 // Middleware
 app.use(cors());
 app.use(bodyParser.json());
