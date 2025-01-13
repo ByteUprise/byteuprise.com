@@ -121,16 +121,11 @@ const Internship: React.FC = () => {
       <section className="px-4">
         <div className="text-center mt-[100px]">
           <button
-            className="transition-all ease-in-out duration-300 border-solid border-[1.5px] border-zinc-500 rounded-2xl px-4 text-xs py-2 hover:px-6 hover:bg-[#8357DA] hover:text-white group text-white"
-            onMouseEnter={() => setHover(true)}
-            onMouseLeave={() => setHover(false)}
+            className="border-2 border-solid  border-[#A5A5A5] px-6 py-4 rounded-full  text-white"
+           
           >
             Internship Domain
-            <i
-              className={`bi bi-arrow-right ml-1 transition-all ease-in-out duration-300 transform ${
-                hover ? "translate-x-0 inline-block" : "-translate-x-2 hidden"
-              }`}
-            />
+           
           </button>
           <h1 className="text-white text-4xl font-bold mt-10">
             More About Internships
@@ -151,7 +146,7 @@ const Internship: React.FC = () => {
         >
           {/* Top Section */}
           <div className="mb-10">
-            <h3 className="text-purple-400 text-sm uppercase tracking-wide">
+            <h3 className="text-purple-400 text-2xl uppercase font-bold">
               Who are We
             </h3>
             <h1 className="text-white text-4xl font-bold mt-2">
@@ -180,8 +175,8 @@ const Internship: React.FC = () => {
           <div className=" ml-8">
             {/* Feature 1 */}
             <div className="flex flex-col items-start">
-              <div className="w-12 h-12 bg-green-500 text-black flex items-center justify-center rounded-full ml-2">
-                <span className="text-xl">🚀</span>
+              <div className="w-12 h-12 border-white-500 text-black flex items-center justify-center rounded-full ml-2">
+                <span className="text-2xl">🚀</span>
               </div>
               <div className="ml-4 mt-4">
                 <h3 className="text-white font-semibold text-lg">
@@ -196,8 +191,8 @@ const Internship: React.FC = () => {
 
             {/* Feature 2 */}
             <div className="flex flex-col items-start mt-8">
-              <div className="w-12 h-12 bg-orange-500 text-black flex items-center justify-center rounded-full ml-2">
-                <span className="text-xl">📚</span>
+              <div className="w-12 h-12 text-black border-white-500 flex items-center justify-center rounded-full ml-2">
+                <span className="text-2xl">📚</span>
               </div>
               <div className="ml-4 mt-4">
                 <h3 className="text-white font-semibold text-lg">
@@ -216,16 +211,11 @@ const Internship: React.FC = () => {
       <section>
         <div className="text-center mt-[100px]">
           <button
-            className="transition-all ease-in-out duration-300 border-solid border-[1.5px] border-zinc-500 rounded-2xl px-4 text-xs py-2 hover:px-6 hover:bg-[#8357DA] hover:text-white group text-white"
-            onMouseEnter={() => setHover(true)}
-            onMouseLeave={() => setHover(false)}
+            className=" border-2 border-solid  border-[#A5A5A5] px-6 py-4 rounded-full  text-white "
+            
           >
             Internships
-            <i
-              className={`bi bi-arrow-right ml-1 transition-all ease-in-out duration-300 transform ${
-                hover ? "translate-x-0 inline-block" : "-translate-x-2 hidden"
-              }`}
-            />
+          
           </button>
           <h1 className="text-white text-4xl font-bold mt-10">
             Internship Durations and Plans
@@ -252,12 +242,12 @@ const Internship: React.FC = () => {
           </div>
 
           {/* Pricing Cards */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 px-4">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 px-4  ">
             {plans.map((plan, index) => (
               <div
                 key={index}
-                className={`rounded-2xl p-6 bg-gray-900/30 border ${
-                  index === 1 ? "border-purple-500" : "border-gray-800"
+                className={`rounded-2xl p-6 bg-gray-900/30 border shadow-lg hover:scale-105 transition-transform ${
+                  index === 1 ? "border-purple-500 shadow-lg hover:scale-105 transition-transform" : "border-gray-800 "
                 }`}
               >
                 <div className="space-y-4">
@@ -268,14 +258,14 @@ const Internship: React.FC = () => {
                     <span className="text-4xl font-bold text-white">
                       {plan.duration}
                     </span>
-                    <span className="text-gray-400 ml-2">Internship</span>
+                    <span className="text-white-400 ml-2">Internship</span>
                   </div>
 
                   <div className="space-y-2">
                     <p className="text-white font-medium">What's included</p>
                     <ul className="space-y-2">
                       {plan.features.map((feature, i) => (
-                        <li key={i} className="flex items-center text-gray-400">
+                        <li key={i} className="flex items-center text-white-400">
                           <span className="mr-2">•</span>
                           {feature}
                         </li>
@@ -301,7 +291,7 @@ const Internship: React.FC = () => {
 
       {/* student testimonals */}
       <section className="p-16">
-        <h1 className="text-white text-center  text-5xl font-bold pb-16">
+        <h1 className="text-white text-center  text-4xl font-bold pb-16">
           Students Testimonials
         </h1>
         <div className="flex flex-col md:flex-row gap-4">
@@ -400,7 +390,7 @@ const Internship: React.FC = () => {
           <h1 className="text-white text-5xl font-bold">
             CodeHelp graduates Powering Top Tech Gaints
           </h1>
-          <p className="text-white text-xl">
+          <p className="text-white text-white-300">
             At ByteUprise, we’re a dedicated team with a passion for innovation,
             providing expert solutions in [core areas/services, e.g., UX/UI
             design, software development]. We work closely with clients to bring
@@ -415,7 +405,7 @@ const Internship: React.FC = () => {
           <button className="border-2 border-solid  border-[#A5A5A5] px-6 py-4 text-lg rounded-full  text-white ">
             Benifits
           </button>
-          <h1 className="text-white text-5xl  font-bold mb-16">
+          <h1 className="text-white text-4xl  font-bold mb-16">
             Experience the key benefits
           </h1>
         </div>
@@ -433,10 +423,10 @@ const Internship: React.FC = () => {
                   width={60}
                   height={60}
                 ></Image>
-                <h1 className="text-[25px] text-white font-bold">
+                <h1 className="text-white-400 text-[24px] font-bold mt-4">
                   {item.title}
                 </h1>
-                <p className="text-[22px] text-white">{item.description}</p>
+                <p className="text-white-300 mt-4">{item.description}</p>
               </div>
             </div>
           ))}

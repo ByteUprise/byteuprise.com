@@ -46,27 +46,27 @@ export default function Hero(){
   }, [parallax]);
 
   const internshipButtons = [
-    { name: "Software Development", angle: 0 },
-    { name: "Web Development", angle: 40 },
-    { name: "Python", angle: 80 },
+    { name: "Python", angle: 0 },
+    { name: "Data Science", angle: 40 },
+    { name: "UI/UX Designer", angle: 80 },
     { name: "Cyber Security", angle: 120 },
-    { name: "UI/UX Designer", angle: 160 },
-    { name: "Data Science", angle: 200 },
+    { name: "Software Development", angle: 160 },
+    { name: "Web Development", angle: 200 },
     { name: "Graphics Designer", angle: 240 },
-    { name: "AI Developer", angle: 280 },
-    { name: "Machine Learning", angle: 320 },
+    { name: "Machine Learning", angle: 280 },
+    { name: "AI Developer", angle: 320 },
   ];
 
   const serviceButtons = [
-    { name: "Web Design", angle: 0 },
-    { name: "App Development", angle: 40 },
+    { name: "DevOps", angle: 0 },
+    { name: "E-commerce", angle: 40 },
     { name: "Cloud Services", angle: 80 },
     { name: "Digital Marketing", angle: 120 },
-    { name: "IT Consulting", angle: 160 },
-    { name: "DevOps", angle: 200 },
-    { name: "E-commerce", angle: 240 },
-    { name: "Blockchain", angle: 280 },
-    { name: "AI Solutions", angle: 320 },
+    { name: "App Development", angle: 160 },
+    { name: "Web Design", angle: 200 },
+    { name: "IT Consulting", angle: 240 },
+    { name: "AI Solutions", angle: 280 },
+    { name: "Blockchain", angle: 320 },
   ];
 
   const calculatePosition = (angle: number, radius = 250) => ({
@@ -76,7 +76,7 @@ export default function Hero(){
   });
   
   return (
-    <main className="bg-black min-h-screen">
+    <main className="bg-black min-h-screen pl-12 pr-12">
       {/* Toggle Switch */}
       <div className="flex justify-center pt-8">
         <div className="relative inline-flex bg-zinc-900 rounded-full p-1 shadow-lg">
@@ -108,11 +108,11 @@ export default function Hero(){
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
           {/* Left Column */}
           <section className="pt-10 lg:pt-0">
-            <h1 className="uppercase text-4xl lg:text-5xl font-bold inter-800 text-white">
+            <h1 className="uppercase text-4xl lg:text-4xl font-bold inter-800 text-white italic">
               CONNECTING YOU TO THE {" "}
-              <span className="inter-100-italic text-white">WORLD</span>,<br />
+              <span className="inter-100-italic text-white font-normal">WORLD</span>,<br />
               EXPLORE {" "}
-              <span className="text-[#8357DA] transition-all duration-500">
+              <span className="text-[#8357DA] transition-all duration-500   font-normal">
                 {technologies[currentTech]}
               </span>
             </h1>
@@ -162,28 +162,29 @@ export default function Hero(){
           </section>
 
           {/* Right Column */}
-          <section className="relative h-[600px] hidden lg:block">
+          <section className="relative h-[600px] hidden lg:block ">
             <button
               onClick={() => setIsInternship(!isInternship)}
-              className="absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2 text-4xl py-3 px-8 border-solid border-2 rounded-s-[30px] rounded-e-[30px] border-dashed text-white border-[#8357DA] hover:bg-[#8357DA] hover:text-white hover:border-solid transition-all duration-300 cursor-pointer z-10 ml-12 mt-8"
+              className="absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2 text-4xl py-3 px-8 border-solid border-2 rounded-s-[30px] rounded-e-[30px] border-dashed text-white border-white font-bold cursor-pointer z-10 ml-10 mt-10"
             >
               {isInternship ? "Internships" : "Services"}
             </button>
 
             {(isInternship ? internshipButtons : serviceButtons).map((button, index) => (
-              
               <button
-                key={index}
-                ref={(ref) => {
-                  if (ref) {
-                    buttonRefs.current[button.name.toLowerCase()] = ref;
-                  }
-                }}
-                className="absolute transition ease-in-out duration-300 text-xs inter-100-bold border-solid px-5 py-2 border-[1.5px] rounded-s-2xl rounded-e-2xl text-white border-gray-600 hover:bg-[#8357DA] hover:text-white hover:border-[#8357DA] hover:scale-125 hover:px-6"
-                style={calculatePosition(button.angle)}
-              >
-                {button.name}
-              </button>
+              key={index}
+              ref={(ref) => {
+                if (ref) {
+                  buttonRefs.current[button.name.toLowerCase()] = ref;
+                }
+              }}
+              className="transform absolute transition-transform ease-in-out duration-300 text-xs  inter-100-bold border-solid px-5 py-2 border-[1.5px] rounded-s-2xl rounded-e-2xl text-white border-gray-600 rounded-lg hover:bg-purple-400 hover:text-[#8357DA] hover:border-[#8357DA] hover:border-[2.2px] shadow-lg  hover:scale-125  hover:px-10  shadow-md  hover:shadow-lg hover:shadow-purple-500/30 "
+              style={calculatePosition(button.angle)}
+            >
+              {button.name}
+            </button>
+            
+              
               
             ))}
           </section>

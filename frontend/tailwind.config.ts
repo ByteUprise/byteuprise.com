@@ -14,6 +14,7 @@ export default {
       },
       animation: {
         'scroll-infinite': 'scroll 10s linear infinite',
+        
       },
   
       keyframes: {
@@ -21,6 +22,7 @@ export default {
           '0%': { transform: 'translateX(100%)' },
           '100%': { transform: 'translateX(-100%)' },
         },
+       
       },
       marquee: {
      '0%': { transform: 'translateX(100%)' },

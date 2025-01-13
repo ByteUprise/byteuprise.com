@@ -41,7 +41,7 @@ const ByteupriseNews = () => {
 
   return (
     <section className="px-16 py-20">
-      <h1 className="text-white text-center text-5xl  font-bold mb-16">
+      <h1 className="text-white text-center text-4xl  font-bold mb-16">
         ByteUprise news
       </h1>
       <div className="relative">
@@ -64,7 +64,7 @@ const ByteupriseNews = () => {
                 <p className="text-white text-right text-[20px] font-boldt mb-4">
                   {item.date}
                 </p>
-                <p className="text-white text-[30px] font-boldt">
+                <p className="text-white text-[26px] font-bold">
                   {item.description}
                 </p>
               </div>
