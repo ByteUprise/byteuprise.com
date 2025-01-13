@@ -76,7 +76,7 @@ export default function Hero(){
   });
   
   return (
-    <main className="bg-black min-h-screen">
+    <main className="bg-black min-h-screen pl-12 pr-12">
       {/* Toggle Switch */}
       <div className="flex justify-center pt-8">
         <div className="relative inline-flex bg-zinc-900 rounded-full p-1 shadow-lg">

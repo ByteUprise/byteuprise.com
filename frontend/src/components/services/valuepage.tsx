@@ -32,7 +32,7 @@ const ValuePage: React.FC = () => {
         <div className="w-full h-full flex flex-col items-center justify-center">
           {/* Gradient Heading */}
           <h1
-            className="text-5xl md:text-6xl font-extrabold bg-clip-text text-transparent mb-8 leading-tight tracking-wide"
+            className="text-4xl md:text-6xl font-extrabold bg-clip-text text-transparent mb-8 leading-tight tracking-wide"
             style={{
               fontFamily: '"Bricolage Grotesque", sans-serif',
               backgroundImage: "linear-gradient(to right, #8C52FF, #8C52FF, #8C52FF)",
