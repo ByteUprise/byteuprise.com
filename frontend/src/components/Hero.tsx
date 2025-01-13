@@ -1,5 +1,5 @@
 "use client"
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState, MouseEvent } from "react";
 
 
 
@@ -10,6 +10,27 @@ export default function Hero(){
   const [isInternship, setIsInternship] = useState(true);
   const [currentTech, setCurrentTech] = useState(0);
   const buttonRefs = useRef<{ [key: string]: HTMLButtonElement | null }>({});
+
+
+
+
+   const handleMouseEnter = (e: MouseEvent<HTMLButtonElement>) => {
+      const button = e.currentTarget;
+      const ripple = button.querySelector('.ripple') as HTMLElement;
+      
+      // Center the ripple effect on the button
+      ripple.style.left = '-5%';
+      ripple.style.top = '50%';
+      ripple.classList.add('animate-ripple');
+    };
+  
+    const handleMouseLeave = (e: MouseEvent<HTMLButtonElement>) => {
+      const button = e.currentTarget;
+      const ripple = button.querySelector('.ripple') as HTMLElement;
+      ripple.classList.remove('animate-ripple');
+    };
+
+
 
 
   
@@ -40,36 +61,38 @@ export default function Hero(){
     });
   }, []);
 
-  useEffect(() => {
-    document.addEventListener("mousemove", parallax);
-    return () => document.removeEventListener("mousemove", parallax);
-  }, [parallax]);
+  // useEffect(() => {
+  //   document.addEventListener("mousemove", parallax);
+  //   return () => document.removeEventListener("mousemove", parallax);
+  // }, [parallax]);
 
   const internshipButtons = [
-    { name: "Python", angle: 0 },
-    { name: "Data Science", angle: 40 },
-    { name: "UI/UX Designer", angle: 80 },
-    { name: "Cyber Security", angle: 120 },
-    { name: "Software Development", angle: 160 },
-    { name: "Web Development", angle: 200 },
-    { name: "Graphics Designer", angle: 240 },
-    { name: "Machine Learning", angle: 280 },
-    { name: "AI Developer", angle: 320 },
+    { name: "Python", angle: 620 },
+    { name: "Data Science", angle: 20 },  //40
+    { name: "AI Development", angle: 90 }, //80
+    { name: "Cyber Security", angle: 330 },  //120
+    { name: "Software Development", angle: 175 },
+    { name: "Web Development", angle: 220 },  //200
+    { name: "Graphics Designer", angle: 400 },  //240
+    { name: "Machine Learning", angle: 500 },  //280
+    { name: "UI/UX Designer", angle: 310 },  //320
   ];
 
   const serviceButtons = [
-    { name: "DevOps", angle: 0 },
-    { name: "E-commerce", angle: 40 },
-    { name: "Cloud Services", angle: 80 },
-    { name: "Digital Marketing", angle: 120 },
-    { name: "App Development", angle: 160 },
-    { name: "Web Design", angle: 200 },
-    { name: "IT Consulting", angle: 240 },
-    { name: "AI Solutions", angle: 280 },
-    { name: "Blockchain", angle: 320 },
+    { name: "UI/UX Designer", angle: 620 },
+    { name: "UI/UX Designer", angle: 20 }, //40
+    { name: "UI/UX Designer", angle: 90 },
+    { name: "UI/UX Designer", angle: 330 },
+    { name: "UI/UX Designer", angle: 175 },
+    { name: "UI/UX Designer", angle: 220 },
+    { name: "UI/UX Designer", angle: 400 },
+    { name: "UI/UX Designer", angle: 500 },
+    { name: "UI/UX Designer", angle: 310 },
   ];
 
-  const calculatePosition = (angle: number, radius = 250) => ({
+  
+
+  const calculatePosition = (angle: number,  radius = 200) => ({
     left: `calc(50% + ${Math.cos((angle * Math.PI) / 180) * radius}px)`,
     top: `calc(50% + ${Math.sin((angle * Math.PI) / 180) * radius}px)`,
     transform: "translate(-50%, -50%)",
@@ -104,10 +127,10 @@ export default function Hero(){
       </div>
 
       {/* Hero Section */}
-      <div className="container mx-auto px-4">
+      <div className="container mx-auto px-2  ">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
           {/* Left Column */}
-          <section className="pt-10 lg:pt-0">
+          <section className="pt-10 lg:pt-0 pb-14">
             <h1 className="uppercase text-4xl lg:text-4xl font-bold inter-800 text-white italic">
               CONNECTING YOU TO THE {" "}
               <span className="inter-100-italic text-white font-normal">WORLD</span>,<br />
@@ -162,15 +185,17 @@ export default function Hero(){
           </section>
 
           {/* Right Column */}
-          <section className="relative h-[600px] hidden lg:block ">
+          <section className="relative h-[500px] hidden lg:block pb-6 ">
             <button
               onClick={() => setIsInternship(!isInternship)}
-              className="absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2 text-4xl py-3 px-8 border-solid border-2 rounded-s-[30px] rounded-e-[30px] border-dashed text-white border-white font-bold cursor-pointer z-10 ml-10 mt-10"
+              className="absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2 text-4xl py-3 px-8 border-solid border-2 rounded-s-[30px] rounded-e-[30px] border-dashed text-white border-white font-bold cursor-pointer z-10 mt-6"
             >
               {isInternship ? "Internships" : "Services"}
             </button>
 
             {(isInternship ? internshipButtons : serviceButtons).map((button, index) => (
+
+
               <button
               key={index}
               ref={(ref) => {
@@ -178,9 +203,12 @@ export default function Hero(){
                   buttonRefs.current[button.name.toLowerCase()] = ref;
                 }
               }}
-              className="transform absolute transition-transform ease-in-out duration-300 text-xs  inter-100-bold border-solid px-5 py-2 border-[1.5px] rounded-s-2xl rounded-e-2xl text-white border-gray-600 rounded-lg hover:bg-purple-400 hover:text-[#8357DA] hover:border-[#8357DA] hover:border-[2.2px] shadow-lg  hover:scale-125  hover:px-10  shadow-md  hover:shadow-lg hover:shadow-purple-500/30 "
+              onMouseEnter={handleMouseEnter}
+        onMouseLeave={handleMouseLeave}
+        className="animated-button absolute border-[1px] w-[190px]  text-xs border-gray-600 hover:bg-purple-400 hover:text-[#8357DA] hover:border-[#8357DA] hover:border-[2.2px] shadow-md  hover:shadow-lg  hover:shadow-purple-500/30 hover:px-8 px-5 py-2 rounded-s-2xl rounded-e-2xl mr-4 transition-all duration-300 overflow-hidden mt-16 "
+              
               style={calculatePosition(button.angle)}
-            >
+            >   <span className="ripple absolute w-4 h-4 bg-white/30 rounded-full -translate-x-1/2 -translate-y-1/2"></span>
               {button.name}
             </button>
             
