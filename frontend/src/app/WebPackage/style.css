@@ -1,224 +1,223 @@
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-  }
-  body {
-    background-color: black;
-  }
-  
-  .container {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 1.5rem;
-    justify-content: space-around;
-    padding: 3rem;
-    margin-top: 2rem;
-  }
-  
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: black;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: space-around;
+  padding: 3rem;
+  margin-top: 2rem;
+}
+
+.flex-item {
+  padding: 20px;
+  flex: 1 1 30%;
+}
+
+@media (max-width: 600px) {
   .flex-item {
-    padding: 20px;
+    flex: 1 1 100%;
+  }
+
+  .button {
+    font-size: 10px;
+    margin-top: 0.5rem;
+  }
+}
+
+@media (min-width: 600px) and (max-width: 1030px) {
+  .button {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 900px) {
+  .flex-item {
+    flex: 1 1 45%;
+  }
+}
+
+@media (min-width: 901px) {
+  .flex-item {
     flex: 1 1 30%;
   }
-  
-  @media (max-width: 600px) {
-    .flex-item {
-      flex: 1 1 100%;
-    }
-  
-    .button {
-      font-size: 10px;
-      margin-top: 0.5rem;
-    }
-  }
-  
-  @media (min-width: 600px) and (max-width: 1030px) {
-    .button {
-      font-size: 15px;
-    }
-  }
-  
-  @media (max-width: 900px) {
-    .flex-item {
-      flex: 1 1 45%;
-    }
-  }
-  
-  @media (min-width: 901px) {
-    .flex-item {
-      flex: 1 1 30%;
-    }
-  }
-  
-  /* Starter Style */
-  
-  .image {
-    width: 100%;
-    max-width: 400px;
-    height: auto;
-  }
-  
-  .head-1,
-  .head-2,
-  .head-3 {
-    color: white;
-  }
-  .head-2 {
-    margin-top: 1rem;
-    color: #8c52ff;
-  }
-  
-  .head-3 {
-    font-size: 1.5rem;
-    margin-top: 1rem;
-  }
-  
-  .para {
-    color: white;
-    font-size: 0.8rem;
-  }
-  
-  .price,
-  .price1 {
-    color: white;
-  }
-  
-  .price1 {
-    text-decoration: line-through;
-    text-decoration-color: #8c52ff;
-    text-decoration-thickness: 2px;
-  }
-  .amt {
-    display: flex;
-    gap: 1rem;
-    margin: 1rem;
-  }
-  
-  .main-div,
-  .inside-div {
-    display: flex;
-  }
-  
-  .inside-div div {
-    background-color: white;
-    height: 2rem;
-    width: 2rem;
-    margin-left: 0.1rem;
-    margin-top: 1.5rem;
-    text-align: center;
-  }
-  
-  .sub,
-  .add:hover {
-    cursor: pointer;
-  }
-  
-  .button button {
-    color: rgba(255, 255, 255, 0.5);
-    margin: 1.4rem 2rem;
-    padding: 5px 10px 5px 10px;
-    border-radius: 25px;
-    border: 1px solid white;
-  }
-  
-  .button button:hover {
-    cursor: pointer;
-    color: white;
-  }
-  
-  /* DESC SECTION */
-  
-  .cutom-hr {
-    border: none;
-    height: 1px;
-    margin-bottom: 2rem;
-    background: linear-gradient(to right, #8c52ff 5%, white 5%);
-  }
-  
-  .desc-container {
-    padding: 4rem;
-  }
-  
-  .desc {
-    color: white;
-    margin: 1rem 0 1rem 0;
-  }
-  
-  .desc-para {
-    color: white;
-    margin: 1rem 0 1rem 0;
-  }
-  
-  .feature {
-    color: white;
-    font-size: 1.2rem;
-    margin-bottom: 0.5rem;
-  }
-  
-  .feature-cont > h3 {
-    color: white;
-    font-size: 0.8rem;
-    font-weight: 800;
-  }
-  
-  .feature-cont p {
-    color: white;
-    font-size: 0.8rem;
-    margin: 0.5rem;
-  }
-  
-  /* RELATED PRODUCT */
-  
-  .card {
-    height: 300px;
-    width: 250px;
-    background-color: white;
-    display: flex;
-    flex-direction: column;
-    text-align: center;
-    margin-bottom: 2rem;
-    border-radius: 10px;
-  }
-  
-  .product {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-around;
-    gap: 0.5rem;
-    padding: 3rem;
-  }
-  
-  .card > img {
-    padding: 20px;
-  }
-  
-  .read-btn button {
-    color: rgba(0, 0, 0, 0.5);
-    margin: 1rem 2rem;
-    padding: 5px 10px 5px 10px;
-    border-radius: 25px;
-    border: 1px solid black;
-  }
-  
-  .read-btn button:hover {
-    color: black;
-  }
-  
-  .card p {
-    font-weight: 500;
-  }
-  
+}
+
+/* Starter Style */
+
+.image {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+}
+
+.head-1,
+.head-2,
+.head-3 {
+  color: white;
+}
+.head-2 {
+  margin-top: 1rem;
+  color: #8c52ff;
+}
+
+.head-3 {
+  font-size: 1.5rem;
+  margin-top: 1rem;
+}
+
+.para {
+  color: white;
+  font-size: 0.8rem;
+}
+
+.price,
+.price1 {
+  color: white;
+}
+
+.price1 {
+  text-decoration: line-through;
+  text-decoration-color: #8c52ff;
+  text-decoration-thickness: 2px;
+}
+.amt {
+  display: flex;
+  gap: 1rem;
+  margin: 1rem;
+}
+
+.main-div,
+.inside-div {
+  display: flex;
+}
+
+.inside-div div {
+  background-color: white;
+  height: 2rem;
+  width: 2rem;
+  margin-left: 0.1rem;
+  margin-top: 1.5rem;
+  text-align: center;
+}
+
+.sub,
+.add:hover {
+  cursor: pointer;
+}
+
+.button button {
+  color: rgba(255, 255, 255, 0.5);
+  margin: 1.4rem 2rem;
+  padding: 5px 10px 5px 10px;
+  border-radius: 25px;
+  border: 1px solid white;
+}
+
+.button button:hover {
+  cursor: pointer;
+  color: white;
+}
+
+/* DESC SECTION */
+
+.cutom-hr {
+  border: none;
+  height: 1px;
+  margin-bottom: 2rem;
+  background: linear-gradient(to right, #8c52ff 5%, white 5%);
+}
+
+.desc-container {
+  padding: 4rem;
+}
+
+.desc {
+  color: white;
+  margin: 1rem 0 1rem 0;
+}
+
+.desc-para {
+  color: white;
+  margin: 1rem 0 1rem 0;
+}
+
+.feature {
+  color: white;
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.feature-cont > h3 {
+  color: white;
+  font-size: 0.8rem;
+  font-weight: 800;
+}
+
+.feature-cont p {
+  color: white;
+  font-size: 0.8rem;
+  margin: 0.5rem;
+}
+
+/* RELATED PRODUCT */
+
+.card {
+  height: 350px;
+  width: 300px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  margin-bottom: 2rem;
+  border-radius: 10px;
+}
+
+.product {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 0.5rem;
+  padding: 3rem;
+}
+
+.card > img {
+  padding: 20px;
+}
+
+.read-btn button {
+  color: rgba(0, 0, 0, 0.5);
+  margin: 1rem 2rem;
+  padding: 5px 10px 5px 10px;
+  border-radius: 25px;
+  border: 1px solid black;
+}
+
+.read-btn button:hover {
+  color: black;
+}
+
+.card p {
+  font-weight: 500;
+}
+
+.prod-head {
+  color: white;
+  margin-left: 8rem;
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+@media (max-width: 900px) {
   .prod-head {
-    color: white;
-    margin-left: 8rem;
-    font-size: 1.5rem;
-    font-weight: 500;
+    text-align: center;
+    margin: 0;
   }
-  
-  @media (max-width: 900px) {
-    .prod-head {
-      text-align: center;
-      margin: 0;
-    }
-  }
-  
+}
