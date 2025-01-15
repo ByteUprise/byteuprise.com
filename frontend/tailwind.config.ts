@@ -14,7 +14,7 @@ export default {
       },
       animation: {
         'scroll-infinite': 'scroll 10s linear infinite',
-        
+        "loop-scroll" : "loop-scroll 8s infinite linear",
       },
   
       keyframes: {
@@ -22,13 +22,19 @@ export default {
           '0%': { transform: 'translateX(100%)' },
           '100%': { transform: 'translateX(-100%)' },
         },
+        "loop-scroll" : {
+          from : {transform : "translateX(0)"},
+          to : {transform : "translateX(-100 %)"},
+        },
        
       },
       marquee: {
      '0%': { transform: 'translateX(100%)' },
      '100%': { transform: 'translateX(-100%)' },
     },
-     
+    backgroundImage: {
+      'custom-gradient': 'linear-gradient(148deg, black 65%, #8C52FF 98%)',
+    },
        
   },
 
