@@ -27,7 +27,7 @@ const MarqueeScroll = () => {
       <div className="my-marquee-content">
         <div className="my-marquee-animate">
           {logos.map((logo, idx) => (
-            <div key={idx} className="my-marquee-item flex flex-col border-none">
+            <div key={idx} className="my-marquee-item flex flex-col w-[100px] h-[100px] ">
               <img
                 src={logo.image}
                 alt={logo.name}

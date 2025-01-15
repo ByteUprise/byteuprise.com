@@ -41,11 +41,7 @@
 }
 
 .my-marquee-item-logo {
-<<<<<<< HEAD
   width: full; /* Adjust the size of the logo images */
-=======
-  width: 60px; /* Adjust the size of the logo images */
->>>>>>> 7a282acf48101ae42637d4fdce11582f62bf68c9
   height: 40px;
   border-radius: 8px; /* Circular logo shape */
   margin-right: 10px;
