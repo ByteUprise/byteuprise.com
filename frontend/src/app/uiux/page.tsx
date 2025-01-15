@@ -10,9 +10,7 @@ const UIUXDesignPage: React.FC = () => {
     <div className="bg-black text-white min-h-screen">
       {/* Header Section */}
       <Header />
-      <div className="bg-purple-600 p-4 text-center rounded-xl">
-  <h1 className="text-2xl font-bold text-black">UI/UX Design</h1>
-</div>
+      
 
 {/* Main Content Section */}
 <div className="max-w-7xl mx-auto px-4 py-16 bg-black text-white relative">
