@@ -12,8 +12,13 @@ export default function RelatedProduct() {
           <p>Business Web Package</p>
           <p>&#8377;19,999.00</p>
           <div className="read-btn">
-            <button >
-              Read More
+          <button
+              className="border-[1.5px] border-[#8357DA] border-solid rounded-2xl text-white px-6 text-xs py-6 mr-6  mt-10 hover:bg-[#8357DA] hover:px-8 hover:text-white transition-all duration-300  "
+             
+            >
+              Add to basket
+             
+            
             </button>
           </div>
         </div>
@@ -23,8 +28,13 @@ export default function RelatedProduct() {
           <p>Business Web Package</p>
           <p>&#8377;19,999.00</p>
           <div className="read-btn">
-            <button>
-              Read More
+          <button
+              className="border-[1.5px] border-[#8357DA] border-solid rounded-2xl text-white px-6 text-xs py-6 mr-6  mt-10 hover:bg-[#8357DA] hover:px-8 hover:text-white transition-all duration-300  "
+             
+            >
+              Add to basket
+             
+            
             </button>
           </div>
         </div>
@@ -34,12 +44,19 @@ export default function RelatedProduct() {
           <p>Business Web Package</p>
           <p>&#8377;19,999.00</p>
           <div className="read-btn">
-            <button>
-              Read More
+          <button
+              className="border-[1.5px] border-[#8357DA] border-solid rounded-2xl text-black px-6 text-xs py-6 mr-6  mt-10 hover:bg-[#8357DA] hover:px-8 hover:text-white transition-all duration-300  "
+             
+            >
+              Add to basket
+             
+            
             </button>
           </div>
         </div>
       </section>
+      <br /><br /><br /> <br /><br /><br />
     </div>
+     
   );
 }

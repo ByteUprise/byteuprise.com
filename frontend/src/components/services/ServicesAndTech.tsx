@@ -1,6 +1,6 @@
 'use client'
 
-import { useState } from 'react'
+import { useState, MouseEvent } from 'react'
 import { Search, ArrowRight, LayoutGrid, Users, Bell, Compass } from 'lucide-react'
 import Link from 'next/link'
 import React, { ButtonHTMLAttributes, InputHTMLAttributes } from 'react'
@@ -103,12 +103,13 @@ const services = [
 
 function ServicesGrid() {
   return (
-    <div className="max-w-7xl mx-auto grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+    <div className="max-w-7xl mx-auto grid md:grid-cols-2 lg:grid-cols-3 gap-8"> {/* Adjusted grid columns and gap */}
       {services.map((service) => (
         <Link
           key={service.title}
           href={service.href}
           className="group flex flex-col p-6 bg-[#111] rounded-xl transition-all duration-300 ease-in-out hover:bg-[#8c52FF]"
+          style={{ width: '350px', height: '250px' }} // Increased width and height
         >
           <div className="flex-grow flex flex-col">
             <h3 className="text-lg font-medium text-purple-500 mb-4 group-hover:opacity-0 group-hover:h-0 group-hover:mb-0 transition-all duration-300 ease-in-out group-hover:text-white">
@@ -133,15 +134,15 @@ function StatsSection() {
   return (
     <div className="grid grid-cols-3 gap-4 mt-8">
       <div className="text-left">
-        <div className="text-2xl md:text-3xl font-bold text-purple-500">1.0m</div>
+        <div className="text-2xl md:text-3xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-purple-800 via-red-600 to-red-800">1.0m</div>
         <div className="text-sm text-gray-400">Total sales</div>
       </div>
       <div className="text-left">
-        <div className="text-2xl md:text-3xl font-bold text-purple-500">7m+</div>
+        <div className="text-2xl md:text-3xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-purple-800 via-red-600 to-red-800">7m+</div>
         <div className="text-sm text-gray-400">Total revenue</div>
       </div>
       <div className="text-left">
-        <div className="text-2xl md:text-3xl font-bold text-purple-500">2100+</div>
+        <div className="text-2xl md:text-3xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-purple-800 via-red-600 to-red-800">2100+</div>
         <div className="text-sm text-gray-400">Happy Customer</div>
       </div>
     </div>
@@ -188,6 +189,19 @@ function Features() {
 
 // Main Page Component
 export default function Page() {
+  const [glowStyle, setGlowStyle] = useState({});
+
+  const handleMouseMove = (e: MouseEvent<HTMLDivElement>) => {
+    const { left, top } = e.currentTarget.getBoundingClientRect();
+    const x = e.clientX - left;
+    const y = e.clientY - top;
+    setGlowStyle({
+      background: `radial-gradient(circle at ${x}px ${y}px, rgba(140, 82, 255, 0.7), transparent 60%)`,
+      transition: 'background 0.1s ease-out',
+      transform: 'scale(1.02)',
+    });
+  };
+
   return (
     <main className="min-h-screen bg-black text-white px-4 py-12 md:px-6 lg:px-8">
       <HeroSection />
@@ -199,8 +213,16 @@ export default function Page() {
           Where Technology Meets Business Excellence
         </h2>
         
-        <div className="bg-[#111] rounded-3xl p-8 md:p-12">
-          <div className="grid lg:grid-cols-2 gap-12">
+        <div
+          className="bg-black rounded-3xl p-8 md:p-12"
+          style={{
+            ...glowStyle,
+            border: '1px solid #8c52FF',
+          }}
+          onMouseMove={handleMouseMove}
+          onMouseLeave={() => setGlowStyle({ transform: 'scale(1)' })}
+        >
+          <div className="grid lg:grid-cols-2 gap-8">
             <div className="space-y-6">
               <h3 className="text-3xl md:text-4xl font-bold text-left">
                 Stay connected with<br />
@@ -219,4 +241,3 @@ export default function Page() {
     </main>
   )
 }
-

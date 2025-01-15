@@ -1,9 +1,14 @@
 import React from "react";
 import "./style.css";
+import Header from "@/components/Header/Header";
+
 
 export default function Starter() {
   return (
+    <main className="bg-black text-white">
+      <Header/>
     <div>
+    
       <section className="container">
         <div className="flex-item test">
           <img src="images/starter.png" alt="starter-img" className="image" />
@@ -34,12 +39,20 @@ export default function Starter() {
               <div className="add">+</div>
             </div >
             <div className="button">
-            <button >Add to basket</button>
+            <button
+              className="border-[1.5px] border-[#8357DA] border-solid rounded-2xl text-white px-6 text-xs py-6 mr-6  mt-10 hover:bg-[#8357DA] hover:px-8 hover:text-white transition-all duration-300  "
+             
+            >
+              Add to basket
+             
+            
+            </button>
             </div>
             
           </div>
         </div>
       </section>
     </div>
+    </main>
   );
 }
