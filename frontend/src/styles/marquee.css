@@ -39,9 +39,9 @@
   margin-right: 100px; 
   
 }
-.m
+
 .my-marquee-item-logo {
-  width: 60px; /* Adjust the size of the logo images */
+  width: full; /* Adjust the size of the logo images */
   height: 40px;
   border-radius: 8px; /* Circular logo shape */
   margin-right: 10px;

@@ -4,7 +4,7 @@ import Header from '@/components/Header/Header'
 import React from 'react'
 import Image from 'next/image'
 import Byteuprisemorquee from '@/components/byteuprisemorquee'
-import { Link } from 'lucide-react'
+import ReadMorebutton from '@/components/Buttons/ReadMorebutton'
 const successStories=[
     {
         name:'MoKeriy',
@@ -184,9 +184,12 @@ const Success = () => {
                 <div key={index} className={`flex flex-row flex-shrink-0 gap-16 w-[700] h-[260] px-10 pt-10 ${item.color}`}>
                     <div className='relative overflow-hidden '>
                     <Image src={item.image} alt='success' width={230} height={200} className=' relative'></Image>
-                    <svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg" className='p-4 hover:stroke-white  stroke-[#8C52FF] hover:bg-[#8C52FF] rounded-full bg-white top-[-215px]  relative' >
+                    {/* <svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg" className='p-4 hover:stroke-white  stroke-[#8C52FF] hover:bg-[#8C52FF] rounded-full bg-white top-[-215px]  relative' >
                      <path d="M10.417 36.1118V13.8895C10.417 12.0571 10.417 11.1399 10.8026 10.5977C11.1392 10.1245 11.6579 9.81384 12.2338 9.73956C12.8934 9.65449 13.7024 10.086 15.3181 10.9477L36.1514 22.0588L36.159 22.0621C37.9446 23.0144 38.8377 23.4908 39.1307 24.1257C39.3863 24.6796 39.3863 25.3189 39.1307 25.8728C38.8373 26.5086 37.942 26.9869 36.1514 27.9419L15.3181 39.053C13.7013 39.9153 12.8937 40.3451 12.2338 40.26C11.6579 40.1857 11.1392 39.8751 10.8026 39.4019C10.417 38.8597 10.417 37.9442 10.417 36.1118Z"  strokeWidth="6" strokeLinecap="round" strokeLinejoin="round"/>
-                    </svg>
+                    </svg>   */}
+                    <a href='/video.mp4' target='-blank'>
+                        <Image src={'/images/Play-1.svg'} alt='play' width={60} height={60} className='p-4   rounded-full bg-white top-[-215px]  relative'></Image>
+                    </a>
                     </div>
                     <div className='flex flex-col items-center '>
                         <Image src={'/images/monkey.png'} alt='monkey' width={150} height={100} className=''></Image>
@@ -240,7 +243,7 @@ const Success = () => {
                 <div className='flex-1'>
                     <h2 className='text-white font-bold text-xl mb-4'>Design agency Nietzsche manages clients and projects in one place with ByteUprise</h2>
                     <p className='text-gray-600 text-lg mb-4'>Nietzsche is a design agency founded in 2017. We spoke with their co-founders, Bobby Barrett and Jillian McTigue, about how they manage clients and projects in one place with ByteUprise.</p>
-                    <button className='text-[#8C52FF] px-6 py-4 rounded-full border-gray-200 border-2 border-solid hover:bg-indigo-900 hover:border-indigo-900 hover:text-white'>Read More</button>
+                    <ReadMorebutton/>
                 </div>
             </div>
             ))}
@@ -248,11 +251,11 @@ const Success = () => {
        </section>
        <section className='mb-16 px-4'>
        <h1 className='text-white font-bold text-4xl text-center mb-16'>We’ve built  partnerships <br/>with the ambitious brands across the globe</h1>
-       <div className='grid grid-cols-2 md:grid-cols-5 md:px-20 gap-16'>
+       <div className='grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 md:px-20 gap-16'>
         {companies.map((item,index)=>(
             <div key={index} className='flex items-center gap-4'>
                 <Image src={item.logo} alt='logo' width={30} height={30} className=''></Image>
-                <h1 className='text-white font-bold text-xl'>{item.name}</h1>
+                <h1 className='text-white font-bold text-xl hover:text-[#8C52FF]'>{item.name}</h1>
             </div>
         ))}
        </div>
