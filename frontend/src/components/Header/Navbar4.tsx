@@ -28,26 +28,28 @@ const Navbar4: React.FC = () => {
         className="inline-block w-4 group-hover:-rotate-180 duration-300"
         alt=""
       />
-      <div className="absolute w-screen overflow-x-hidden min-h-[70vh] left-0 top-[100%] border-b-[1px] border-t-[1px] border-[#8C52FF] roboto-regular bg-[#202020] hidden group-hover:block hover:block text-[#bbbb] px-12">
-        <h2 className="py-5 font-bold text-3xl text-white">Who We Are</h2>
-        <div className="flex justify-start overflow-x-hidden">
-          <div className="w-1/3 pe-16">
-            <h3 className="uppercase text-[#8C52FF] text-lg">About Us</h3>
+      <div className="absolute w-full left-0 top-[100%] min-h-[70vh] border-b-[1px] border-t-[1px] border-[#8C52FF] roboto-regular bg-[#202020] hidden group-hover:block hover:block text-[#bbbb] px-4 md:px-12">
+        <h2 className="py-5 font-bold text-2xl md:text-3xl text-white">
+          Who We Are
+        </h2>
+        <div className="flex flex-col md:flex-row justify-start w-full gap-4 md:gap-8">
+          <div className="w-full md:w-1/3 pe-4 md:pe-16">
+            <h3 className="uppercase text-[#8C52FF] text-lg pb-1">About Us</h3>
             {aboutUsItems.map((item, index) => (
               <h2
                 key={index}
-                className="text-2xl hover:text-[#8C52FF] cursor-pointer"
+                className="text-[1.25rem] md:text-2xl hover:text-[#8C52FF] cursor-pointer mb-2"
               >
                 {item.label}
               </h2>
             ))}
           </div>
-          <div className="w-1/3 pe-16">
-            <h3 className="uppercase text-[#8C52FF] text-lg">Team</h3>
+          <div className="w-full md:w-1/3 pe-4 md:pe-16">
+            <h3 className="uppercase text-[#8C52FF] text-lg pb-1">Team</h3>
             {teamItems.map((item, index) => (
               <h2
                 key={index}
-                className="text-2xl hover:text-[#8C52FF] cursor-pointer"
+                className="text-[1.25rem] md:text-2xl hover:text-[#8C52FF] cursor-pointer mb-2"
               >
                 {item.label}
               </h2>
