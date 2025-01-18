@@ -24,7 +24,7 @@ const Navbar4: React.FC = () => {
         Who We Are
       </span>{" "}
       <img
-        src="/icon/Expand Arrow.png"
+        src="/images/Expand Arrow.png"
         className="inline-block w-4 group-hover:-rotate-180 duration-300"
         alt=""
       />
