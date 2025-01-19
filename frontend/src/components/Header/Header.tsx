@@ -1,3 +1,4 @@
+"use client"
 import React, { useState } from 'react';
 import Button from "../Buttons/Button";
 import Navbar1 from "./Navbar1";

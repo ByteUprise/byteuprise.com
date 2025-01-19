@@ -36,7 +36,7 @@ const Future: React.FC = () => {
   return (
     <div className="pl-12 bg-black max-w-[2000px] m-[80px] my-20 p-10 bg-black text-white rounded-2xl border-[1.5px] border-[#8C52FF]">
       <h1 className="text-center text-4xl mb-10 font-bold">Shaping the Future of Business</h1>
-      
+
       <div className="flex items-center bg-[#111] bg-black rounded-2xl overflow-hidden mb-10">
         <div
           className="relative"
@@ -51,7 +51,7 @@ const Future: React.FC = () => {
             className="rounded-l-2xl object-cover transition-opacity duration-300"
           />
         </div>
-        <div className="absolute h-[350px] w-[600px] left-[760px] top-[1280px] pl-8 pt-2 bg-black border-t-2 mr-12 border-[#8C52FF]">
+        <div className="absolute h-[350px] w-[600px] left-[760px] top-[1080px] pl-8 pt-2 bg-black border-t-2 mr-12 border-[#8C52FF]">
           <h2 className="text-[#8D8D8D] mb-2 font-montserrat text-xl">Stories</h2>
           <h3 className="text-white text-4xl mb-4 font-neue">Empowering Businesses with ByteUprise Innovation</h3>
           <p className="mb-6 text-lg font-roboto">
@@ -61,11 +61,11 @@ const Future: React.FC = () => {
         </div>
       </div>
 
-      <div className="flex overflow-x-auto scrollbar-hide gap-5">
+      <div className="flex overflow-x-auto scrollbar-hide gap-10">
         {storyData.map((story, index) => (
           <div
             key={index}
-            className="relative w-[540px] h-[562px] bg-black rounded-2xl overflow-hidden flex-shrink-0"
+            className="relative w-[500px] h-[562px] bg-black rounded-2xl overflow-hidden flex-shrink-0"
           >
             <div className="absolute w-[540px] h-[320px] left-0 top-0 rounded-2xl overflow-hidden">
               <Image
@@ -76,11 +76,15 @@ const Future: React.FC = () => {
                 className="object-cover"
               />
             </div>
-            <div className="absolute w-[489px] h-[284px] left-12 top-[278px] bg-black border-l-2 border-[#8C52FF] p-6 flex flex-col items-center gap-4">
-              <h2 className="text-[#8D8D8D] font-montserrat text-xl">Stories</h2>
-              <h3 className="font-neue text-3xl text-white mb-2">{story.title}</h3>
-              <p className="text-lg font-roboto">{story.description}</p>
-              <a href="#" className="text-[#8C52FF] font-bold text-lg">Read more →</a>
+            <div className="absolute w-[489px] h-[284px] left-12 top-[258px] bg-black border-l-2 border-[#8C52FF] p-6 flex flex-col items-center gap-4">
+              <div className='absolute left-8 top-8 '>
+                <h2 className="text-[#8D8D8D] font-montserrat text-xl mb-6">Stories</h2>
+                <h3 className="font-neue text-3xl text-white mb-2">{story.title}</h3>
+                <p className="text-lg font-roboto">{story.description}</p>
+              
+              </div>
+
+              <a href="#" className="absolute bottom-0 mb-4  left-8 text-[#8C52FF] font-bold text-lg ">Read more →</a>             
             </div>
           </div>
         ))}

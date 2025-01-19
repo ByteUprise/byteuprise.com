@@ -15,9 +15,9 @@ const ValuePage: React.FC = () => {
   };
 
   return (
-    <div className="flex items-center justify-center min-h-screen bg-black px-6 py-8">
+    <div className="flex items-center justify-center min-h-screen bg-black md:px-6 md:py-8">
       <div
-        className="relative w-[90vw] h-[75vh] bg-black p-16 md:p-28 rounded-2xl shadow-xl text-center border border-purple-500 overflow-hidden"
+        className="relative w-[90vw] h-[75vh] bg-black  md:p-28 rounded-2xl shadow-xl text-center border border-purple-500 overflow-hidden"
         onMouseMove={handleMouseMove}
         onMouseLeave={handleMouseLeave}
       >
@@ -29,10 +29,10 @@ const ValuePage: React.FC = () => {
             }}
           />
         )}
-        <div className="w-full h-full flex flex-col items-center justify-center">
+        <div className=" flex flex-col items-center justify-center">
           {/* Gradient Heading */}
           <h1
-            className="text-4xl md:text-6xl font-extrabold bg-clip-text text-transparent mb-8 leading-tight tracking-wide"
+            className="text-4xl md:text-5xl font-extrabold bg-clip-text text-transparent md:mb-8 leading-tight tracking-wide"
             style={{
               fontFamily: '"Bricolage Grotesque", sans-serif',
               backgroundImage: "linear-gradient(to right, #8C52FF, #8C52FF, #8C52FF)",
@@ -42,17 +42,17 @@ const ValuePage: React.FC = () => {
             <br />
             Connecting Startups and Customers
           </h1>
-          <p className="text-lg md:text-xl text-gray-300 mb-12 leading-relaxed max-w-4xl">
+          <p className="text-lg md:text-xl text-gray-300 md:mb-12 leading-relaxed max-w-4xl">
             At ByteUprise, we bridge the gap between innovative startups and customers
             looking for cutting-edge solutions. Whether you're a startup ready to showcase
             your ideas or a customer seeking tailored products and services, we provide the
             perfect platform to connect, grow, and succeed together.
           </p>
           <div className="flex justify-center space-x-6">
-            <button className="bg-purple-600 text-white text-lg font-medium py-4 px-8 rounded-full hover:bg-purple-800 hover:scale-110 transition duration-300">
+            <button className="bg-purple-600 text-white text-lg font-medium md:py-4 md:px-8 rounded-full hover:bg-purple-800 hover:scale-110 transition duration-300">
               Join The Platform
             </button>
-            <button className="border border-purple-600 text-purple-400 text-lg font-medium py-4 px-8 rounded-full hover:bg-purple-800 hover:text-white hover:scale-110 transition duration-300">
+            <button className="border border-purple-600 text-purple-400 text-lg font-medium md:py-4 md:px-8 rounded-full hover:bg-purple-800 hover:text-white hover:scale-110 transition duration-300">
               Find Your Solution
             </button>
           </div>

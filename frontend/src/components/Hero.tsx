@@ -135,7 +135,7 @@ export default function Hero(){
                 />
               </button>
             </div>
-            <div className="flex items-center border-[1.5px] border-[#8357DA] rounded-s-3xl rounded-e-3xl w-[22rem] py-3">
+            <div className="flex items-center border-[1.5px] border-[#8357DA] rounded-s-3xl rounded-e-3xl md:w-[22rem] py-3">
               <section className="relative w-36 ms-3">
                 <div className="rounded-full w-8 h-8 border-[1px] content-center bg-[url('/stud1.jpeg')] bg-cover bg-center absolute left-0 top-[-16px]"></div>
                 <div className="rounded-full w-8 h-8 border-[1px] content-center bg-[url('/stud2.jpeg')] bg-cover bg-center absolute left-4 top-[-16px]"></div>
