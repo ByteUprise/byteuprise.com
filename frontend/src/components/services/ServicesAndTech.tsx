@@ -108,8 +108,8 @@ function ServicesGrid() {
         <Link
           key={service.title}
           href={service.href}
-          className="group flex flex-col p-6 bg-[#111] rounded-xl transition-all duration-300 ease-in-out hover:bg-[#8c52FF]"
-          style={{ width: '350px', height: '250px' }} // Increased width and height
+          className="group flex flex-col  p-6 bg-[#111] rounded-xl transition-all duration-300 ease-in-out hover:bg-[#8c52FF]"
+          style={{ width: '340px', height: '250px' }} // Increased width and height
         >
           <div className="flex-grow flex flex-col">
             <h3 className="text-lg font-medium text-purple-500 mb-4 group-hover:opacity-0 group-hover:h-0 group-hover:mb-0 transition-all duration-300 ease-in-out group-hover:text-white">
