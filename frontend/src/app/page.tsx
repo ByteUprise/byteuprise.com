@@ -137,11 +137,7 @@ const Internship: React.FC = () => {
 
       <section className="px-2">
         <div
-<<<<<<< HEAD
           className="max-w-6xl mx-auto bg-zinc-950 flex md:flex-row flex-col items-center rounded-xl  border border-solid border-purple-800 shadow-lg p-10 relative mt-[100px] "
-=======
-          className="max-w-6xl mx-auto bg-zinc-950 flex lg:flex-row sm:flex-col items-center rounded-[35px]  border-2 border-solid border-purple-800 shadow-lg p-10 relative mt-[100px] "
->>>>>>> 9e5e20115b928523265c36d95255d4706f69b403
           onMouseMove={handleMouseMove}
           style={{
             background: `radial-gradient(circle at ${gradientPosition.x}px ${gradientPosition.y}px, rgba(131, 87, 218, 0.4), transparent 80%)`,
@@ -337,7 +333,7 @@ const Internship: React.FC = () => {
                     React Js
                   </span>
                 </div>
-                <div className="flex flex-col gap-6 mt-8 mr-2">
+                <div className="flex flex-col gap-6 m-8">
                   <span className="bg-gray-900 text-white text-center p-2 rounded-xl">
                     web-3
                   </span>
@@ -369,7 +365,7 @@ const Internship: React.FC = () => {
               <h1 className="text-white font-bold text-3xl md:pb-16">
                 Do you want to project together
               </h1>
-              <button className="flex items-center justify-center w-[270px] gap-4 p-4 bg-gray-500 bg-opacity-20 rounded-2xl text-xl md:ml-16  hover:bg-[#8C52FF] hover:text-white">
+              <button className="flex items-center justify-center w-[150px] md:w-[270px] gap-4 p-4 bg-gray-500 bg-opacity-20 rounded-2xl text-lg md:text-xl md:ml-16  hover:bg-[#8C52FF] hover:text-white">
                 Copy my email
                 <Image src={'/images/Copy.png'} alt="copy" width={20} height={20}></Image>
               </button>
