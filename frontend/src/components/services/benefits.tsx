@@ -14,14 +14,19 @@ const Benefits = () => {
       <h1 className="text-3xl md:text-5xl font-bold mb-12 text-center">
         Experience the key benefits
       </h1>
-      <div className="flex flex-col md:flex-row space-y-6 md:space-y-0 md:space-x-6">
+
+      <div className="flex flex-col md:flex-row space-y-2 md:space-y-0 md:space-x-6">
         {[1, 2, 3].map((item) => (
           <div
             key={item}
+<<<<<<< HEAD
             className="flex flex-col justify-center items-center p-6 md:p-10 gap-4 w-full  bg-gradient-to-br from-black via-black to-purple-900 rounded-2xl border border-gray-600"
+=======
+            className="flex flex-col justify-center items-center p-4 md:p-6 gap-4 w-full md:w-[450px] h-auto md:h-[300px] bg-gradient-to-br from-black via-black to-purple-900 rounded-2xl border border-gray-600"
+>>>>>>> 9e5e20115b928523265c36d95255d4706f69b403
           >
-            <div className="flex flex-col justify-between items-start gap-4 w-full">
-              <div className="w-12 h-12 bg-white text-black p-2 rounded-full flex items-center justify-center">
+            <div className="flex flex-col items-start gap-4 w-full">
+              <div className="w-10 h-10 bg-white text-black p-2 rounded-full flex items-center justify-center">
                 <Image
                   src="/images/find.png"
                   alt="Icon"
@@ -38,6 +43,7 @@ const Benefits = () => {
           </div>
         ))}
       </div>
+
     </div>
   );
 };

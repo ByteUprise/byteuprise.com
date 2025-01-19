@@ -24,6 +24,7 @@
   align-items: center;
   justify-content: center;
   gap: 3px;
+  padding: 10px;
   margin-right: 100px; 
   border-color: gray;
   border-width: 2px;
@@ -35,7 +36,7 @@
   justify-items: center;
   align-items: center;
   flex-direction: row;
-  padding: 25px;
+  padding: 30px;
   margin-right: 100px; 
   
 }
@@ -44,17 +45,18 @@
   width: full; /* Adjust the size of the logo images */
   height: 40px;
   border-radius: 8px; /* Circular logo shape */
-  margin-right: 10px;
   object-fit: cover; /* Ensures the image fits within the dimensions */
   background-color: None; /* Background for logos to match the example */
   display: flex;
   justify-content: center;
   align-items: center;
   margin-bottom: 10px;
+  
 }
 
 .my-marquee-item-text {
-  font-size: 17px;
+  font-size: 15px;
+  text-align: center;
   color: white; /* White text color */
   font-family: Arial, sans-serif; /* Clean font */
 }

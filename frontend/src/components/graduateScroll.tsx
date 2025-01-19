@@ -68,7 +68,7 @@ const GraduateScroll = () => {
   const graduates1 = [...Graduates1, ...Graduates1]; // Duplicate the list of logos for seamless looping.
 
   return (
-    <div className='flex flex-col gap-3'>
+    <div className='flex flex-col gap-6'>
     <div className="relative overflow-hidden">
       <div className="my-marquee-content">
         <div className="my-marquee-animate gap-2 md:gap-6">
@@ -90,7 +90,7 @@ const GraduateScroll = () => {
         </div>
       </div>
     </div>
-    <div className="relative overflow-hidden">
+    <div className="relative overflow-hidden pl-12 ">
       <div className="my-marquee-content">
         <div className="my-marquee-animate gap-2 md:gap-6">
           {graduates1.map((item, idx) => (
@@ -111,7 +111,7 @@ const GraduateScroll = () => {
         </div>
       </div>
     </div>
-    <div className="relative overflow-hidden">
+    <div className="relative overflow-hidden pr-8">
       <div className="my-marquee-content">
         <div className="my-marquee-animate gap-2 md:gap-4">
           {graduates.map((item, idx) => (
