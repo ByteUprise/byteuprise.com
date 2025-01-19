@@ -1,4 +1,4 @@
-
+'use client'
 import Footer from '@/components/footer'
 import Hero from '@/components/Hero'
 import Header from '@/components/Header/Header';

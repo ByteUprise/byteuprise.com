@@ -103,13 +103,13 @@ const services = [
 
 function ServicesGrid() {
   return (
-    <div className="max-w-7xl mx-auto grid md:grid-cols-2 lg:grid-cols-3 gap-8"> {/* Adjusted grid columns and gap */}
+    <div className="max-w-7xl mx-auto grid md:grid-cols-2 lg:grid-cols-4 gap-8"> {/* Adjusted grid columns and gap */}
       {services.map((service) => (
         <Link
           key={service.title}
           href={service.href}
           className="group flex flex-col p-6 bg-[#111] rounded-xl transition-all duration-300 ease-in-out hover:bg-[#8c52FF]"
-          style={{ width: '350px', height: '250px' }} // Increased width and height
+          style={{ width: '300px', height: '220px' }} // Increased width and height
         >
           <div className="flex-grow flex flex-col">
             <h3 className="text-lg font-medium text-purple-500 mb-4 group-hover:opacity-0 group-hover:h-0 group-hover:mb-0 transition-all duration-300 ease-in-out group-hover:text-white">
@@ -208,8 +208,8 @@ export default function Page() {
 
       <ServicesGrid />
 
-      <section className="max-w-7xl mx-auto my-24 text-center">
-        <h2 className="text-4xl md:text-5xl font-bold mb-16">
+      <section className="max-w-7xl mx-auto my-24 text-center mb-12">
+        <h2 className="text-4xl md:text-5xl font-bold mb-12 ">
           Where Technology Meets Business Excellence
         </h2>
         
