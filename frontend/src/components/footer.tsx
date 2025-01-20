@@ -49,19 +49,26 @@ const Footer = () => {
 </div>
 
 
-        {/* Company */}
-        <div>
-          <h3 className="text-purple-500 font-semibold mb-4">Company</h3>
-          <ul className="space-y-2">
-            {['About ByteUprise', 'Departments', 'Meet Our Team', 'Careers', 'FAQs', 'Contact Us'].map((item) => (
-              <li key={item}>
-                <Link href="#" className="hover:text-purple-500 transition-colors">
-                  {item}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </div>
+<div>
+  <h3 className="text-purple-500 font-semibold mb-4">Company</h3>
+  <ul className="space-y-2">
+    {[
+      { label: 'About ByteUprise', href: '/aboutByteUprise' },
+      { label: 'Departments', href: '#' },
+      { label: 'Meet Our Team', href: '#' },
+      { label: 'Careers', href: '#' },
+      { label: 'FAQs', href: '#' },
+      { label: 'Contact Us', href: '#' },
+    ].map((item) => (
+      <li key={item.label}>
+        <Link href={item.href} className="hover:text-purple-500 transition-colors">
+          {item.label}
+        </Link>
+      </li>
+    ))}
+  </ul>
+</div>
+
 
         {/* Legal */}
         <div className=''>
