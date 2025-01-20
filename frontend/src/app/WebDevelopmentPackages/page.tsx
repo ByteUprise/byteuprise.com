@@ -29,7 +29,7 @@ function page() {
             <img className='h-[26rem] w-[18rem] absolute left-14 bottom-8' src="images/Vector.png" alt="" />
 
             <img className='h-56 w-96  rounded-md border mr-16 absolute right-14 bottom-56 inset-0 object-cover' src="images/Rectangle543.png" alt="hhih" />
-            <img className=' h-56 w-96  rounded-md mt-20 ml-16 border absolute right-14 bottom-40 inset-0 object-cover' src="images/Rectangle544.png" alt="hihi" />
+            <img className=' h-56 w-94  rounded-md mt-20 ml-16 border absolute right-14 bottom-40 inset-0 object-cover' src="images/Rectangle544.png" alt="hihi" />
 
           </div>
         </div>

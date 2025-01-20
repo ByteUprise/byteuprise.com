@@ -116,7 +116,7 @@ export default function Services() {
     <input
       type="text"
       placeholder="Search the course"
-      className="flex-1 px-4 py-3 border-none rounded-l-full focus:outline-none focus:ring-2 focus:ring-purple-600"
+      className="flex-1 px-4 py-3 w-full border-none rounded-l-full focus:outline-none focus:ring-2 focus:ring-purple-600"
     />
     
     {/* Search Button */}

@@ -19,7 +19,7 @@ const Benefits = () => {
         {[1, 2, 3].map((item) => (
           <div
             key={item}
-            className="flex flex-col justify-center items-center p-4 md:p-6 gap-4 w-full md:w-[450px] h-auto md:h-[300px] bg-gradient-to-br from-black via-black to-purple-900 rounded-2xl border border-gray-600"
+            className="flex flex-col justify-center items-center p-6 md:p-10 gap-4 w-full  bg-gradient-to-br from-black via-black to-purple-900 rounded-2xl border border-gray-600"
           >
             <div className="flex flex-col items-start gap-4 w-full">
               <div className="w-10 h-10 bg-white text-black p-2 rounded-full flex items-center justify-center">
