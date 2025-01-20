@@ -9,7 +9,7 @@ const Difference = () => {
       <h2 className="compare">COMPARISON </h2>
       <h3 className="diff">ByteUprise Differentiator</h3>
 
-      <div className="main-container">
+      <div className="main-container ">
         <div className="inside-item">
           <div className="first-div">
             <h1>Features</h1>

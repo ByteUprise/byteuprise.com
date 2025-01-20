@@ -70,7 +70,6 @@ const Internship: React.FC = () => {
     },
   ];
 
-<<<<<<< HEAD
 
 
   const [gradientPosition, setGradientPosition] = useState({ x: 0, y: 0 });
@@ -83,11 +82,6 @@ const Internship: React.FC = () => {
 
     setGradientPosition({ x, y });
   };
-=======
- 
-
- 
->>>>>>> 3d3c4cc0793a25f69cdf54f1f64ea9cbcdb983fc
 
 
   const ExperienceBenifits = [
@@ -142,7 +136,6 @@ const Internship: React.FC = () => {
       </section>
 
       <section>
-<<<<<<< HEAD
         <div
           className="max-w-6xl mx-auto bg-zinc-950 flex lg:flex-row sm:flex-col items-center rounded-[35px]  border-2 border-solid border-purple-800 shadow-lg p-10 relative mt-[100px] "
           onMouseMove={handleMouseMove}
@@ -175,57 +168,6 @@ const Internship: React.FC = () => {
                   }`}
               />
             </button>
-=======
-      <div
-        className="max-w-7xl mx-auto bg-zinc-950 flex lg:flex-row sm:flex-col items-center rounded-xl border border-solid border-purple-800 shadow-lg p-10 relative mt-[100px]"
-        onMouseMove={handleMouseMove}
-        onMouseEnter={handleMouseEnter}
-        onMouseLeave={handleMouseLeave}
-        style={{
-          background: isHovered
-            ? `radial-gradient(circle at ${gradientPosition.x}px ${gradientPosition.y}px, rgba(131, 87, 218, 0.4), transparent 80%)`
-            : "transparent",
-          transition: "background 0.1s ease",
-        }}
-      >
-        {/* Top Section */}
-        <div className="mb-10">
-          <h3 className="text-purple-400 text-2xl uppercase font-bold">
-            Who are We
-          </h3>
-          <h1 className="text-white text-4xl font-bold mt-2">
-            Empowering Coders, <br /> Enabling Dreams
-          </h1>
-          <p className="text-gray-300 mt-4">
-            Unveil the essence of ByteUprise: a community-driven platform
-            <br />
-            dedicated to empowering coders of all levels. Discover who we are
-            and how we’re shaping the future of coding education.
-          </p>
-          <button
-            className="border-[1.5px] border-[#8357DA] border-solid rounded-full text-white px-5 text-2xs py-2 mr-6 mt-10 hover:bg-[#8357DA] hover:text-white transition-all duration-300 bg-[#8357DA]"
-          >
-            Lets Connect<span className="ml-2 text-xl">&rarr;</span>
-          </button>
-        </div>
-
-        {/* Features Section */}
-        <div className="ml-8">
-          {/* Feature 1 */}
-          <div className="flex flex-col items-start">
-            <div className="w-12 h-12 border-white-500 text-black flex items-center justify-center rounded-full ml-2">
-              <span className="text-2xl">🚀</span>
-            </div>
-            <div className="ml-4 mt-4">
-              <h3 className="text-white font-semibold text-lg">
-                Grow: Elevate Your Career
-              </h3>
-              <p className="text-gray-300 mt-2">
-                Climb with ByteUprise Grow. Upskill through ByteUprise and
-                achieve career success.
-              </p>
-            </div>
->>>>>>> 3d3c4cc0793a25f69cdf54f1f64ea9cbcdb983fc
           </div>
 
           {/* Features Section */}
@@ -263,14 +205,8 @@ const Internship: React.FC = () => {
             </div>
           </div>
         </div>
-<<<<<<< HEAD
       </section>
 
-=======
-      </div>
-    </section>
-     
->>>>>>> 3d3c4cc0793a25f69cdf54f1f64ea9cbcdb983fc
       <section>
         <div className="text-center mt-[100px]">
           <button

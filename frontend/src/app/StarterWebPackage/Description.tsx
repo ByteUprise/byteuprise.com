@@ -7,7 +7,7 @@ export default function Description() {
       <section className="desc-container">
         <hr className="cutom-hr" />
         <h1 className="desc">Description</h1>
-        <p className="desc-para">
+        <p className="desc-para ">
           Embark on your online journey with simplicity and impact. Our Starter
           Web Package is perfect for personal portfolios and small businesses
           venturing into the digital space. For just &#8377; 7,999 (discounted
