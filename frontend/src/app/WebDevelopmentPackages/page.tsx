@@ -1,5 +1,6 @@
+'use client'
 import React from 'react'
-import Cards from '@/components/Packages/Cards'
+import Cards from '@/components/WebDevelopmentPackages/Cards'
 import Header from '@/components/Header/Header'
 import Footer from '@/components/footer'
 
@@ -12,20 +13,20 @@ function page() {
       <Header />
       {/* Hero section start */}
       <div>
-        <div className='mt-20 flex flex-col sm:flex-row justify-center sm:justify-between space-x-0  items-center max-w-6xl mx-auto mb-20 md:mb-44 flex-wrap relative'>
+        <div className='mt-12 flex flex-col sm:flex-row justify-center sm:justify-between space-x-0  items-center max-w-7xl mx-auto mb-20 md:mb-44 flex-wrap relative '>
           {/* left */}
           <div className='space-y-4 order-2 md:order-1 mt-28 md:mt-0 flex flex-col'>
-            <h1 className='font-bold text-5xl text-center'>
+            <h1 className='font-bold text-6xl '>
               Website Development <br /> Packages</h1>
-            <p className='text-center md:text-start'>Are you looking for affordable website development packages in India?</p>
-            <p className='text-center md:text-start'>RankON Technologies offers affordable website development <br />
+            <p className='text-center text-xl md:text-start pt-4'>Are you looking for affordable website development packages in India?</p>
+            <p className='text-center text-xl md:text-start pt-4'>RankON Technologies offers affordable website development <br />
               packages for small businesses at very affordable prices.
             </p>
           </div>
 
           {/* right images */}
-          <div className='relative order-1 md:order-2 w-96 h-96 right-16 top-14'>
-            <img className='h-[24rem] w-[16rem] absolute left-14 bottom-8' src="images/Vector.png" alt="" />
+          <div className='relative order-1 md:order-2 w-96 h-96 right-10 top-16'>
+            <img className='h-[26rem] w-[18rem] absolute left-14 bottom-8' src="images/Vector.png" alt="" />
 
             <img className='h-56 w-96  rounded-md border mr-16 absolute right-14 bottom-56 inset-0 object-cover' src="images/Rectangle543.png" alt="hhih" />
             <img className=' h-56 w-96  rounded-md mt-20 ml-16 border absolute right-14 bottom-40 inset-0 object-cover' src="images/Rectangle544.png" alt="hihi" />
@@ -43,8 +44,8 @@ function page() {
 
         {/* slider */}
 
-        <div className='max-w-[100vw] md:max-w-5xl overflow-hidden'>
-          <div className='flex space-x-16 items-center mb-16 animate-loop-scroll max-w-5xl'>
+        <div className='max-w-[100vw] md:max-w-10xl overflow-hidden'>
+          <div className='flex space-x-16 items-center mb-16 animate-loop-scroll max-w-7xl'>
             <div className='flex space-x-16'>
 
               <div className='flex space-x-1 items-center'>
@@ -105,6 +106,14 @@ function page() {
               <div className='flex space-x-1 items-center'>
                 <img className='h-7' src="Images/TwitterX.png" alt="" /><span>Twitter</span>
               </div>
+
+              <div className='flex space-x-1 items-center'>
+                <img className='h-7' src="Images/logoipsum1.png" alt="" /><span>Logoipsum</span>
+              </div>
+
+              <div className='flex space-x-1 items-center'>
+                <img className='h-7' src="Images/logoipsum2.png" alt="" /><span>Logoipsum</span>
+              </div>
             </div>
 
             {/* copy3 icon */}
@@ -124,6 +133,14 @@ function page() {
               </div>
 
               <div className='flex space-x-1 items-center'>
+                <img className='h-7' src="Images/logoipsum1.png" alt="" /><span>Logoipsum</span>
+              </div>
+
+              <div className='flex space-x-1 items-center'>
+                <img className='h-7' src="Images/logoipsum2.png" alt="" /><span>Logoipsum</span>
+              </div>
+
+              <div className='flex space-x-1 items-center'>
                 <img className='h-7' src="Images/TwitterX.png" alt="" /><span>Twitter</span>
               </div>
             </div>
@@ -132,11 +149,11 @@ function page() {
         </div>
         {/* end slider */}
 
-        <div className='flex flex-col md:flex-row items-center justify-center md:justify-between space-x-0
+        <div className='flex mt-12 flex-col md:flex-row items-center justify-center md:justify-between space-x-0
      md:space-x-48'>
           {/* left */}
           <div>
-            <h1 className='font-bold text-3xl text-nowrap mb-5 text-center'>About Website <br /> Development <br /> Packages</h1>
+            <h1 className='font-bold text-5xl text-nowrap mb-5 '>About Website<br />Development <br /> Packages</h1>
           </div>
 
           {/* right */}
@@ -150,10 +167,11 @@ function page() {
       {/* Company section ends */}
 
       <Cards />
-      <div className='max-w-5xl m-auto flex flex-col justify-center items-center space-y-6 mt-10 md:mt-20 mb-20'>
-        <h1 className='font-bold text-2xl text-center'>Why Should You Invest In Website Development Packages</h1>
-        <p className='text-center mx-5'>Website development packages are affordable and affordable for Indian web development companies. It’s always a good decision to outsource website development to India to reduce the cost of website development. We at RankON Technologies understand the guidelines and features that make a website great so we don’t waste time on experiments and we always work to save the cost of website development for our clients so they don’t have to invest more in website development packages. We also offer affordable website maintenance packages to our clients so they can easily run their website with a small investment.</p>
+      <div className='max-w-6xl m-auto flex flex-col justify-center items-center space-y-6 mt-10 md:mt-20 mb-24'>
+        <h1 className='font-bold text-3xl text-center'>Why Should You Invest In Website Development Packages</h1>
+        <p className='text-center text-xl  mx-7'>Website development packages are affordable and affordable for Indian web development companies. It’s always a good decision to outsource website development to India to reduce the cost of website development. We at RankON Technologies understand the guidelines and features that make a website great so we don’t waste time on experiments and we always work to save the cost of website development for our clients so they don’t have to invest more in website development packages. We also offer affordable website maintenance packages to our clients so they can easily run their website with a small investment.</p>
       </div>
+
 
       <Footer />
     </div>
