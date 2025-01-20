@@ -38,3 +38,21 @@
   display: none; /* Chrome, Safari, and Opera */
 }
 
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-scroll {
+  display: flex;
+  white-space: nowrap;
+}
+
+.animation-paused {
+  animation-play-state: paused !important;
+}
+
