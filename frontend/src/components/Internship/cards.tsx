@@ -116,14 +116,14 @@ const Card: React.FC = () => {
   }, []);
 
   return (
-    <div className="max-w-6xl mx-auto mt-12 overflow-hidden">
+    <div className="max-w-6xl mx-auto mt-12 overflow-hidden ">
       {/* Infinite scrolling container */}
       <div ref={containerRef} className="relative">
-        <div className="scroll-container flex">
+        <div className="scroll-container flex justify-between gap-6 ">
           {duplicatedCards.map((card, index) => (
             <div
               key={index}
-              className="flex-shrink-0 w-[350px] flex flex-row lg:w-[1000px] lg:h-[350px] rounded-xl mx-auto overflow-hidden bg-zinc-950 shadow-lg border border-purple-700 relative"
+              className="flex-shrink-0 w-[350px] flex flex-row justify-between lg:w-[1000px] lg:h-[350px] rounded-xl mx-auto overflow-hidden bg-zinc-950 shadow-lg border border-purple-700 relative "
             >
               {/* Left Content */}
               <div className="p-8 text-left w-[960px]">
