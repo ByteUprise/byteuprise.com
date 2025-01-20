@@ -23,6 +23,26 @@ const Internship: React.FC = () => {
   const [hover, setHover] = useState(false);
   const [activeTab, setActiveTab] = useState<string>("WEB DEVELOPMENT");
 
+  const [gradientPosition, setGradientPosition] = useState({ x: 0, y: 0 });
+  const [isHovered, setIsHovered] = useState(false);
+
+  const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
+    const rect = e.currentTarget.getBoundingClientRect();
+    setGradientPosition({
+      x: e.clientX - rect.left,
+      y: e.clientY - rect.top,
+    });
+  };
+
+  const handleMouseEnter = () => {
+    setIsHovered(true);
+  };
+
+  const handleMouseLeave = () => {
+    setIsHovered(false);
+    setGradientPosition({ x: 0, y: 0 });
+  };
+
   const tabs: string[] = [
     "WEB DEVELOPMENT",
     "SOFTWARE DEVELOPMENT",
@@ -70,7 +90,7 @@ const Internship: React.FC = () => {
     },
   ];
 
-
+ 
 
   const [gradientPosition, setGradientPosition] = useState({ x: 0, y: 0 });
 
@@ -137,7 +157,7 @@ const Internship: React.FC = () => {
 
       <section>
         <div
-          className="max-w-6xl mx-auto bg-zinc-950 flex lg:flex-row sm:flex-col items-center rounded-[35px]  border-2 border-solid border-purple-800 shadow-lg p-10 relative mt-[100px] "
+          className="max-w-6xl mx-auto bg-zinc-950 flex lg:flex-row sm:flex-col items-center rounded-xl  border border-solid border-purple-800 shadow-lg p-10 relative mt-[100px] "
           onMouseMove={handleMouseMove}
           style={{
             background: `radial-gradient(circle at ${gradientPosition.x}px ${gradientPosition.y}px, rgba(131, 87, 218, 0.4), transparent 80%)`,
@@ -164,51 +184,53 @@ const Internship: React.FC = () => {
             >
               Lets Connect<span className="ml-2 text-xl">&rarr;</span>
               <i
-                className={`bi bi-arrow-right ml-1 transition-all ease-in-out duration-300 transform ${hover ? "translate-x-0 inline-block" : "-translate-x-2 hidden"
-                  }`}
+                className={`bi bi-arrow-right ml-1 transition-all ease-in-out duration-300 transform ${
+                  hover ? "translate-x-0 inline-block" : "-translate-x-2 hidden"
+                }`}
               />
             </button>
           </div>
 
-          {/* Features Section */}
-          <div className=" ml-8">
-            {/* Feature 1 */}
-            <div className="flex flex-col items-start">
-              <div className="w-12 h-12 border-white-500 text-black flex items-center justify-center rounded-full ml-2">
-                <span className="text-2xl">🚀</span>
-              </div>
-              <div className="ml-4 mt-4">
-                <h3 className="text-white font-semibold text-lg">
-                  Grow: Elevate Your Career
-                </h3>
-                <p className="text-gray-300 mt-2">
-                  Climb with ByteUprise Grow. Upskill through ByteUprise and
-                  achieve career success.
-                </p>
-              </div>
+        {/* Features Section */}
+        <div className="ml-8">
+          {/* Feature 1 */}
+          <div className="flex flex-col items-start">
+            <div className="w-12 h-12 border-white-500 text-black flex items-center justify-center rounded-full ml-2">
+              <span className="text-2xl">🚀</span>
             </div>
+            <div className="ml-4 mt-4">
+              <h3 className="text-white font-semibold text-lg">
+                Grow: Elevate Your Career
+              </h3>
+              <p className="text-gray-300 mt-2">
+                Climb with ByteUprise Grow. Upskill through ByteUprise and
+                achieve career success.
+              </p>
+            </div>
+          </div>
 
-            {/* Feature 2 */}
-            <div className="flex flex-col items-start mt-8">
-              <div className="w-12 h-12 text-black border-white-500 flex items-center justify-center rounded-full ml-2">
-                <span className="text-2xl">📚</span>
-              </div>
-              <div className="ml-4 mt-4">
-                <h3 className="text-white font-semibold text-lg">
-                  Grow: Elevate Your Career
-                </h3>
-                <p className="text-gray-300 mt-2">
-                  Climb with ByteUprise Grow. Upskill through ByteUprise and
-                  achieve career success.
-                </p>
-              </div>
+          {/* Feature 2 */}
+          <div className="flex flex-col items-start mt-8">
+            <div className="w-12 h-12 text-black border-white-500 flex items-center justify-center rounded-full ml-2">
+              <span className="text-2xl">📚</span>
+            </div>
+            <div className="ml-4 mt-4">
+              <h3 className="text-white font-semibold text-lg">
+                Learn: Build Your Skills
+              </h3>
+              <p className="text-gray-300 mt-2">
+                Access knowledge and gain expertise through ByteUprise’s
+                resources.
+              </p>
             </div>
           </div>
         </div>
-      </section>
+      </div>
+    </section>
 
+     
       <section>
-        <div className="text-center mt-[100px]">
+        <div className="text-center mt-[100px]  ">
           <button
             className=" border-2 border-solid  border-[#A5A5A5] px-6 py-4 rounded-full  text-white "
 
