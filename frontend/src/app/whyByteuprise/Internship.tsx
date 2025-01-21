@@ -6,7 +6,7 @@ const Internship = () => {
       <h1 className="head">Why ByteUprise Internship</h1>
       <section className="container">
         <div className="item div1">
-          <h2 className="heading">Why ByteUprise</h2>
+          <h2 className="heading text-xl">Why ByteUprise</h2>
           <p className="p1">
             Fueling futures , empowering students choose excellence , choose
             ByteUprise.

@@ -90,7 +90,7 @@ const AboutByteUprise: React.FC = () => {
                         ByteUprise isn’t just an educational platform, It’s a vibrant global community where the enthusiasts converge, collaborate, and innovate. Through our exclusive real-world internships, we bridge the gap between theory and practice, preparing learners for the challenges of the professional world.
 
                     </p>
-                        <ReadMoreButton/>
+                    <ReadMoreButton />
                 </div>
             </div>
 
