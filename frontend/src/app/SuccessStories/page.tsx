@@ -232,8 +232,8 @@ const Success = () => {
         {Stories.map((item,index)=>(
             <div key={index} className='flex flex-col p-8 '>
                 <div  className='flex flex-row  bg-black-900   mb-4'>
-                    <div className='relative  overflow-hidden  rounded-l-2xl bg-[#BFBFBF] w-[230px] h-[200px] md:w-[430px] md:h-[300px]'>
-                    <img src={'/images/success.png'} alt='success'  className=' px-4 md:px-8 lg:px-16 relative w-[400px] h-full top-[50px] md:top-[110px] '/>
+                    <div className='relative  overflow-hidden  rounded-l-2xl bg-[#BFBFBF] w-[230px] h-[200px] md:w-[400px] md:h-[350px]'>
+                    <img src={'/images/success.png'} alt='success'  className=' px-4 md:px-8 lg:px-16 relative w-[400px] h-full md:h-[625px] top-[70px] md:top-[20px] '/>
                     </div>
                     <div className={`flex items-center rounded-r-2xl md:gap-6  md:p-8  ${item.color}`}>
                         <img src={item.logo} alt='logo' className='w-[30px] h-[30px]'/>
