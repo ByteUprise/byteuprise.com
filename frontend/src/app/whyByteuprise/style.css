@@ -1,0 +1,279 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    background-color: black;
+    color: white;
+  }
+  
+  .head {
+    font-size: 2.9rem;
+    text-align: center;
+    margin: 3rem 0 2rem 0;
+    font-weight: 500;
+  }
+  
+  .container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: space-around;
+    padding: 2rem;
+  }
+  
+  .item {
+    flex: 1 1 45%;
+    padding-left: 2rem;
+  }
+  
+  @media (max-width: 900px) {
+    .item {
+      flex: 1 1 45%;
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .item {
+      flex: 1 1 100%;
+      padding: 0;
+    }
+  
+    .p2 {
+      padding: 0 !important;
+    }
+    .p1 {
+      padding: 0 !important;
+    }
+    .heading {
+      text-align: center !important;
+      padding: 0 !important;
+    }
+  
+    .image {
+      padding: 0 !important;
+    }
+  }
+  
+  @media (min-width: 901px) {
+    .item {
+      flex: 1 1 30%;
+    }
+  }
+  
+  .image {
+    width: 100%;
+    height: auto;
+    max-width: 450px;
+    margin-top: 2rem;
+    padding-left: 2rem;
+  }
+  
+  .image img {
+    width: 100%;
+    height: 400px;
+    margin-top: 4rem;
+  }
+  
+  .div1 h2 {
+    font-size: 2.1rem;
+    font-weight: 500;
+    padding-left: 3.5rem;
+  }
+  
+  .div1 p {
+    padding-top: 10px;
+    font-size: 1rem;
+  }
+  
+  .p2 {
+    margin: 2rem 0 2rem 0;
+    padding-left: 3.5rem;
+    padding-right: 3rem;
+  }
+  
+  .p1 {
+    margin-top: 1rem;
+    padding-left: 3.5rem;
+  }
+  
+  .check-div {
+    display: flex;
+    gap: 1rem;
+    margin-top: 0.6rem;
+    align-items: center;
+    padding-left: 3.5rem;
+  }
+  
+  .head-2 {
+    padding-left: 3.5rem;
+    font-weight: 500;
+  }
+  
+  .check-div p {
+    font-size: 0.7rem;
+  }
+  
+  .compare {
+    font-size: 1.4rem;
+    text-align: center;
+    color: #8c52ff;
+    margin-top: 4rem;
+  }
+  
+  .diff {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 500;
+    margin-top: 1rem;
+  }
+  
+  .title {
+    margin-top: 3rem;
+  }
+  
+  /* DIFF CSS */
+  
+  .main-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: space-between;
+    padding: 4rem 6rem 6rem 6rem;
+  }
+  
+  .inside-item h1 {
+    font-weight: 500;
+  }
+  .inside-item {
+    flex: 1 1 45%;
+  }
+  
+  @media (max-width: 600px) {
+    .inside-item {
+      flex: 1 1 100%;
+    }
+  
+    .card-1 {
+      margin: 0 !important;
+    }
+  
+    .inside-item h1 {
+      text-align: center;
+      padding: 5px 0 0 0 !important;
+    }
+  
+    .main-container {
+      padding: 1rem !important;
+    }
+  
+    div .inside-item {
+      display: flex;
+      justify-content: center;
+    }
+  }
+  
+  @media (min-width: 601px) and (max-width: 1050px) {
+    .inside-item {
+      flex: 1 1 33%;
+    }
+  
+    .inside-item {
+      display: flex;
+      justify-content: center;
+    }
+    .first-div {
+      overflow: hidden;
+    }
+  
+    .main-container {
+      padding: 6rem !important;
+    }
+    .cross {
+      height: auto;
+      width: 40% !important;
+      margin-top: 1rem;
+    }
+  }
+  
+  @media (min-width: 1100px) {
+    .inside-item {
+      flex: 1 1 30%;
+    }
+  }
+  
+  .first-div {
+    height: 410px;
+    width: 100%;
+    max-width: 80%;
+    border: 1px solid white;
+    border-radius: 5px;
+  }
+  
+  .custom-hr {
+    margin: 1rem 0 0.5rem 0;
+  }
+  
+  .first-div h1 {
+    padding: 5px 0 0 20px;
+    color: #8c52ff;
+  }
+  
+  .diff-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2px 20px 2px 20px;
+    margin-bottom: 0.5rem;
+    font-size: 0.7rem;
+  }
+  
+  .diff-card p {
+    opacity: 0.6;
+  }
+  
+  .diff-card p:hover {
+    opacity: 1;
+    cursor: pointer;
+  }
+  
+  /* CARD CSS */
+  
+  .card-div {
+    height: 100%;
+    width: 100%;
+    background-color: #8c52ff;
+  }
+  
+  .price-card {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    padding: 3rem 6rem 2rem 6rem;
+    margin-top: 2rem;
+  }
+  
+  .card-1 {
+    height: 150px;
+    width: 150px;
+    background-color: white;
+    border-radius: 10px;
+    margin-right: 3rem;
+  }
+  
+  .head-text,
+  .para {
+    color: black;
+    text-align: center;
+    font-weight: 500;
+  }
+  
+  .head-text {
+    font-size: 2.5rem;
+  }
+  

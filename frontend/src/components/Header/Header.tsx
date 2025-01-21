@@ -21,26 +21,23 @@ const Header: React.FC = () => {
                     ByteUprise
                 </h2>
             </div>
-            <nav className="w-full sm:w-auto">
+            <nav className="w-full sm:w-auto flex justify-center ">
                 {/* Hamburger Icon */}
                 <button
                     className="sm:hidden flex flex-col justify-center items-center space-y-2"
                     onClick={toggleMenu}
                 >
                     <div
-                        className={`w-6 h-0.5 bg-[#8C52FF] transition-transform duration-300 ${
-                            isMenuOpen ? 'rotate-45 translate-y-2' : ''
-                        }`}
+                        className={`w-6 h-0.5 bg-[#8C52FF] transition-transform duration-300 ${isMenuOpen ? 'rotate-45 translate-y-2' : ''
+                            }`}
                     ></div>
                     <div
-                        className={`w-6 h-0.5 bg-[#8C52FF] transition-opacity duration-300 ${
-                            isMenuOpen ? 'opacity-0' : 'opacity-100'
-                        }`}
+                        className={`w-6 h-0.5 bg-[#8C52FF] transition-opacity duration-300 ${isMenuOpen ? 'opacity-0' : 'opacity-100'
+                            }`}
                     ></div>
                     <div
-                        className={`w-6 h-0.5 bg-[#8C52FF] transition-transform duration-300 ${
-                            isMenuOpen ? '-rotate-45 -translate-y-2' : ''
-                        }`}
+                        className={`w-6 h-0.5 bg-[#8C52FF] transition-transform duration-300 ${isMenuOpen ? '-rotate-45 -translate-y-2' : ''
+                            }`}
                     ></div>
                 </button>
                 <ul className={`
@@ -62,21 +59,21 @@ const Header: React.FC = () => {
                     <li className="px-2">
                         <Navbar5 />
                     </li>
-                    <li className="px-2">
-                        <Button />
-                    </li>
-                    <li className="px-2">
-                        <button className="dm-sans px-5 py-2 rounded-s-full rounded-e-full text-[#8C52FF] border-[1px] border-white hover:bg-[#8C52FF] hover:text-white hover:border-[#8C52FF] transition-all duration-300 transform">
-                            Lets Connect
-                        </button>
-                    </li>
-                    <li className="px-2">
-                        <button className="dm-sans px-5 py-2 rounded-s-full rounded-e-full bg-[#8C52FF] border-[1px] border-[#8C52FF] hover:bg-transparent hover:border-white transition-all duration-300 m-2">
-                            LogIn
-                        </button>
-                    </li>
+
                 </ul>
             </nav>
+
+        
+                <div className="flex space-x-4 ">
+                    
+                        <Button />
+                  
+                    <button className="dm-sans px-5 py-2 rounded-s-full rounded-e-full bg-[#8C52FF] border-[1px] border-[#8C52FF] hover:bg-transparent hover:border-white transition-all duration-300 m-2">
+                        LogIn
+                    </button>
+
+                </div>
+         
         </header>
     );
 };

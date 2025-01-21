@@ -12,7 +12,7 @@ interface CardDataType {
 const Cards: React.FC = () => {
   return (
     <div className="max-w-5xl flex flex-col justify-center items-center mx-auto">
-      <h1 className="font-bold text-2xl mb-3">Packages</h1>
+      <h1 className="font-bold text-4xl mb-3 mt-10">Packages</h1>
       <div className="flex items-center flex-wrap justify-center">
         {CardData.map((data: CardDataType, index: number) => (
           <Card key={index} cardData={data} />
