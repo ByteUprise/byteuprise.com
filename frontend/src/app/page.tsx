@@ -1,4 +1,3 @@
-
 "use client";
 import MarqueeScroll from "@/components/morquee";
 import { useState } from "react";
@@ -12,8 +11,7 @@ import Faq from "@/components/Internship/faq";
 import Hero from "@/components/Hero";
 import Header from "@/components/Header/Header";
 import GraduateScroll from "@/components/graduateScroll";
-      
-
+import WhoWeAre from "./WhoWeAre/page";
 import EmpowerCoders from "@/components/EmpowerCoders";
 import Benefits from "@/components/services/ExperienceKeyBenefits";
 interface Plan {
@@ -24,7 +22,6 @@ interface Plan {
 }
 
 const Internship: React.FC = () => {
- 
   const [activeTab, setActiveTab] = useState<string>("WEB DEVELOPMENT");
 
   const tabs: string[] = [
@@ -74,7 +71,6 @@ const Internship: React.FC = () => {
     },
   ];
 
-
   const ExperienceBenifits = [
     {
       logo: "/images/experience.png",
@@ -111,30 +107,21 @@ const Internship: React.FC = () => {
 
       <section className="px-4">
         <div className="text-center mt-[100px]">
-          <button
-            className="border-2 border-solid  border-[#A5A5A5] px-6 py-4 rounded-full  text-white"
-
-          >
+          <button className="border-2 border-solid  border-[#A5A5A5] px-6 py-4 rounded-full  text-white">
             Internship Domain
-
           </button>
           <h1 className="text-white text-4xl font-bold mt-10">
             More About Internships
           </h1>
         </div>
         <Cards />
-
       </section>
 
-    <EmpowerCoders/>
+      <EmpowerCoders />
       <section>
         <div className="text-center mt-[100px]">
-          <button
-            className=" border-2 border-solid  border-[#A5A5A5] px-6 py-4 rounded-full  text-white "
-
-          >
+          <button className=" border-2 border-solid  border-[#A5A5A5] px-6 py-4 rounded-full  text-white ">
             Internships
-
           </button>
           <h1 className="text-white text-4xl font-bold mt-10">
             Internship Durations and Plans
@@ -148,10 +135,11 @@ const Internship: React.FC = () => {
                 <button
                   key={tab}
                   onClick={() => setActiveTab(tab)}
-                  className={`px-4 py-2 rounded-full transition-all ${activeTab === tab
-                    ? "bg-purple-600 text-white"
-                    : "text-gray-400 hover:text-white"
-                    }`}
+                  className={`px-4 py-2 rounded-full transition-all ${
+                    activeTab === tab
+                      ? "bg-purple-600 text-white"
+                      : "text-gray-400 hover:text-white"
+                  }`}
                 >
                   {tab}
                 </button>
@@ -164,28 +152,35 @@ const Internship: React.FC = () => {
             {plans.map((plan, index) => (
               <div
                 key={index}
-                className={`rounded-2xl p-6 bg-gray-900/30 border shadow-lg transition-transform ${index === 1
+                className={`rounded-2xl p-6 bg-gray-900/30 border shadow-lg transition-transform ${
+                  index === 1
                     ? "border-gray-700 shadow-lg transform scale-205 bg-gradient-to-r from-[#000000] via-[#000000] to-[#8C52FF] " // Slight zoom out
                     : "border-gray-800 scale-95"
-                  }`}
-                  style={{
-                    background: index === 1 
-                      ? 'linear-gradient(155.35deg, transparent 19.47%, transparent 68.78%, #8C52FF 98.36%)' 
-                      : ''
-                  }}
+                }`}
+                style={{
+                  background:
+                    index === 1
+                      ? "linear-gradient(155.35deg, transparent 19.47%, transparent 68.78%, #8C52FF 98.36%)"
+                      : "",
+                }}
               >
                 <div className="space-y-4">
                   <h3 className="text-xl font-bold text-white">{plan.title}</h3>
                   <p className="text-gray-400 text-sm">{plan.description}</p>
                   <div className="py-4">
-                    <span className="text-4xl font-bold text-white">{plan.duration}</span>
+                    <span className="text-4xl font-bold text-white">
+                      {plan.duration}
+                    </span>
                     <span className="text-white-400 ml-2">Internship</span>
                   </div>
                   <div className="space-y-2">
                     <p className="text-white font-medium">What's included</p>
                     <ul className="space-y-2">
                       {plan.features.map((feature, i) => (
-                        <li key={i} className="flex items-center text-white-400">
+                        <li
+                          key={i}
+                          className="flex items-center text-white-400"
+                        >
                           <span className="mr-2">•</span>
                           {feature}
                         </li>
@@ -193,10 +188,11 @@ const Internship: React.FC = () => {
                     </ul>
                   </div>
                   <button
-                    className={`w-full py-3 rounded-full font-medium ${index === 1
+                    className={`w-full py-3 rounded-full font-medium ${
+                      index === 1
                         ? "bg-purple-600 text-white"
                         : "border border-solid border-purple-600 text-purple-400 flex flex-row justify-center items-center px-6 py-4 gap-2 isolate w-[300px] h-[40px] rounded-[40px] flex-none order-1 self-stretch flex-grow-0"
-                      }`}
+                    }`}
                   >
                     Let's Connect
                   </button>
@@ -204,8 +200,6 @@ const Internship: React.FC = () => {
               </div>
             ))}
           </div>
-
-
         </div>
       </section>
 
@@ -242,9 +236,7 @@ const Internship: React.FC = () => {
                 <p className="text-gray-300 py-4">
                   I constantly try to improve
                 </p>
-                <h1 className="text-white font-bold text-4xl">
-                  My tech stack
-                </h1>
+                <h1 className="text-white font-bold text-4xl">My tech stack</h1>
               </div>
               <div className="flex flex-col  md:flex-row gap-2 ml-auto md:p-0">
                 <div className="flex flex-col gap-6 m-8">
@@ -283,7 +275,13 @@ const Internship: React.FC = () => {
                 <h1 className="bg-transparent text-white font-bold text-3xl border-2  border-[#717171] rounded-2xl p-8 mb-auto">
                   Tech enthusiast with a passion for development
                 </h1>
-                <Image src={'/images/Frame.png'} alt='frame' width={200} height={200} className=' relative top-[-50] ml-auto pr-8'></Image>
+                <Image
+                  src={"/images/Frame.png"}
+                  alt="frame"
+                  width={200}
+                  height={200}
+                  className=" relative top-[-50] ml-auto pr-8"
+                ></Image>
               </div>
             </div>
             <div className="border-2  border-[#717171] rounded-2xl p-6 md:p-16  bg-gradient-to-bl from-purple-900 via-red-700 to-blue">
@@ -292,7 +290,12 @@ const Internship: React.FC = () => {
               </h1>
               <button className="flex items-center justify-center w-[150px] md:w-[270px] gap-4 p-4 bg-gray-500 bg-opacity-20 rounded-2xl text-lg md:text-xl md:ml-16  hover:bg-[#8C52FF] hover:text-white">
                 Copy my email
-                <Image src={'/images/Copy.png'} alt="copy" width={20} height={20}></Image>
+                <Image
+                  src={"/images/Copy.png"}
+                  alt="copy"
+                  width={20}
+                  height={20}
+                ></Image>
               </button>
             </div>
           </div>
@@ -306,7 +309,6 @@ const Internship: React.FC = () => {
           </div>
         </div>
       </section>
-
 
       <div className="grid grid-cols-1 md:grid-cols-2 p-8 md:p-8">
         <GraduateScroll />
@@ -325,12 +327,12 @@ const Internship: React.FC = () => {
       </div>
 
       {/* experience benifits */}
-      
 
-      <Benefits/>
+      <Benefits />
       <Faq />
       <ByteupriseNews />
       <SpecificQue />
+      <WhoWeAre />
       <Footer />
     </main>
   );
