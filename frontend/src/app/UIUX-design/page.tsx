@@ -55,7 +55,7 @@ const joinProcess = [
     {
       title:'UI Design Fundamentals',
       description:'Master the principles of visual design,typography,color theory, and layout composition.',
-      logo:'/programLearn2.png'
+      logo:'/UI1.png'
     },
     {
       title:'UI Design Fundamentals',
@@ -65,7 +65,7 @@ const joinProcess = [
     {
       title:'UI Design Fundamentals',
       description:'Master the principles of visual design,typography,color theory, and layout composition.',
-      logo:'/programLearn2.png'
+      logo:'/IDP10.png'
     }
   ]
 
@@ -79,19 +79,19 @@ const UiUxDesign = () => {
       setGlowStyle({
         background: `radial-gradient(circle at ${x}px ${y}px, rgba(140, 82, 255, 0.7), transparent 60%)`,
         transition: 'background 0.1s ease-out',
-        transform: 'scale(1.02)',
+        transform: 'scale(1.0)',
       });
     };
   return (
     <div className='bg-black text-white'>
         <Header/>
-        <section className='px-4 md:px-20 grid drid-cols-1 md:grid-cols-2 mt-16'>
-          <div className='mt-24 flex flex-col gap-8'>
+        <section className='px-4  grid drid-cols-1 md:grid-cols-2 '>
+          <div className=' mt-20 flex flex-col gap-8'>
             <h1 className='text-white font-bold text-6xl'>Launch Your Career in <span className='text-[#8C52FF]'>UIUX Design</span></h1>
             <p className='text-white text-2xl'>Join our internship program and work on realprojects with experienced designers.Learn modern tools and methodologies while building your portfilio.</p>
             <Startapplicationbutton/>
           </div>
-          <Image src={'/uiuxlogo.png'} alt='logo' width={800} height={580}></Image>
+     <Image src={'/uiuxlogo.png'} alt='logo' width={800} height={580}></Image> 
         </section>
         <section className="max-w-7xl mx-auto my-24 text-center mb-12 px-2">
         <div
@@ -108,7 +108,7 @@ const UiUxDesign = () => {
           <div className="grid grid grid-cols-1 md:grid-cols-3 gap-8">
            {
             programsLearn.map((item,index)=>(
-              <div key={index} className='flex flex-col items-center gap-4'>
+              <div key={index} className='flex flex-col items-center gap-4 md:p-12'>
                 <Image src={item.logo} alt='learn' width={100} height={100} className='p-4 bg-[#8c52FF] rounded-2xl'></Image>
                 <h1 className='text-white font-SemiBold text-2xl'>{item.title}</h1>
                 <p className='text-lg'>{item.description}</p>
