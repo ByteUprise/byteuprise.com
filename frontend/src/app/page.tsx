@@ -12,6 +12,8 @@ import Faq from "@/components/Internship/faq";
 import Hero from "@/components/Hero";
 import Header from "@/components/Header/Header";
 import GraduateScroll from "@/components/graduateScroll";
+      
+
 interface Plan {
   title: string;
   description: string;
@@ -137,7 +139,7 @@ const Internship: React.FC = () => {
 
       <section>
         <div
-          className="max-w-6xl mx-auto bg-zinc-950 flex lg:flex-row sm:flex-col items-center rounded-[35px]  border-2 border-solid border-purple-800 shadow-lg p-10 relative mt-[100px] "
+          className="max-w-7xl h-[500px] mx-auto bg-zinc-950 flex lg:flex-row sm:flex-col items-center rounded-[35px]  border-2 border-solid border-purple-800 shadow-lg p-10 relative mt-[100px] "
           onMouseMove={handleMouseMove}
           style={{
             background: `radial-gradient(circle at ${gradientPosition.x}px ${gradientPosition.y}px, rgba(131, 87, 218, 0.4), transparent 80%)`,
@@ -158,14 +160,13 @@ const Internship: React.FC = () => {
               who we are and how we’re shaping the future of coding education.
             </p>
             <button
-              className="border-[1.5px] border-[#8357DA] border-solid rounded-2xl text-white px-5 text-xs py-2 mr-6  mt-10 hover:bg-[#8357DA] hover:text-white transition-all duration-300  bg-[#8357DA]"
+              className="flex flex-row justify-center items-center px-[17px] mt-10 py-[13px] gap-2.5 w-[174px] h-[57px] bg-[#8C52FF] border-[1.5px] border-[#8357DA] border-solid rounded-[100px] text-white text-xs mt-10 hover:bg-[#8357DA] hover:text-white transition-all duration-300"
               onMouseEnter={() => setHover(true)}
               onMouseLeave={() => setHover(false)}
             >
               Lets Connect<span className="ml-2 text-xl">&rarr;</span>
               <i
-                className={`bi bi-arrow-right ml-1 transition-all ease-in-out duration-300 transform ${hover ? "translate-x-0 inline-block" : "-translate-x-2 hidden"
-                  }`}
+                className={`bi bi-arrow-right ml-1 transition-all ease-in-out duration-300 transform ${hover ? "translate-x-0 inline-block" : "-translate-x-2 hidden"}`}
               />
             </button>
           </div>
@@ -229,8 +230,8 @@ const Internship: React.FC = () => {
                   key={tab}
                   onClick={() => setActiveTab(tab)}
                   className={`px-4 py-2 rounded-full transition-all ${activeTab === tab
-                      ? "bg-purple-600 text-white"
-                      : "text-gray-400 hover:text-white"
+                    ? "bg-purple-600 text-white"
+                    : "text-gray-400 hover:text-white"
                     }`}
                 >
                   {tab}
@@ -240,24 +241,27 @@ const Internship: React.FC = () => {
           </div>
 
           {/* Pricing Cards */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 px-4  ">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 px-4">
             {plans.map((plan, index) => (
               <div
                 key={index}
-                className={`rounded-2xl p-6 bg-gray-900/30 border shadow-lg hover:scale-105 transition-transform ${index === 1 ? "border-purple-500 shadow-lg hover:scale-105 transition-transform" : "border-gray-800 "
+                className={`rounded-2xl p-6 bg-gray-900/30 border shadow-lg transition-transform ${index === 1
+                    ? "border-gray-700 shadow-lg transform scale-205 bg-gradient-to-r from-[#000000] via-[#000000] to-[#8C52FF] " // Slight zoom out
+                    : "border-gray-800 scale-95"
                   }`}
+                  style={{
+                    background: index === 1 
+                      ? 'linear-gradient(155.35deg, transparent 19.47%, transparent 68.78%, #8C52FF 98.36%)' 
+                      : ''
+                  }}
               >
                 <div className="space-y-4">
                   <h3 className="text-xl font-bold text-white">{plan.title}</h3>
                   <p className="text-gray-400 text-sm">{plan.description}</p>
-
                   <div className="py-4">
-                    <span className="text-4xl font-bold text-white">
-                      {plan.duration}
-                    </span>
+                    <span className="text-4xl font-bold text-white">{plan.duration}</span>
                     <span className="text-white-400 ml-2">Internship</span>
                   </div>
-
                   <div className="space-y-2">
                     <p className="text-white font-medium">What's included</p>
                     <ul className="space-y-2">
@@ -269,11 +273,10 @@ const Internship: React.FC = () => {
                       ))}
                     </ul>
                   </div>
-
                   <button
-                    className={`w-full py-3 rounded-full font-medium  ${index === 1
-                        ? "bg-purple-600 text-white hover:bg-purple-700"
-                        : "border border-solid border-purple-600 text-purple-400 hover:bg-purple-600 hover:text-white"
+                    className={`w-full py-3 rounded-full font-medium ${index === 1
+                        ? "bg-purple-600 text-white"
+                        : "border border-solid border-purple-600 text-purple-400 flex flex-row justify-center items-center px-6 py-4 gap-2 isolate w-[300px] h-[40px] rounded-[40px] flex-none order-1 self-stretch flex-grow-0"
                       }`}
                   >
                     Let's Connect
@@ -282,12 +285,14 @@ const Internship: React.FC = () => {
               </div>
             ))}
           </div>
+
+
         </div>
       </section>
 
       {/* student testimonals */}
-      <section className="p-16">
-        <h1 className="text-white text-center  text-4xl font-bold pb-16">
+      <section className="p-[70px] mt-16">
+        <h1 className="text-white text-center text-4xl font-montreal font-bold pb-16">
           Students Testimonials
         </h1>
         <div className="flex flex-col md:flex-row gap-4">
@@ -297,10 +302,11 @@ const Internship: React.FC = () => {
               alt="student"
               width={940}
               height={550}
+              className="rounded-[20px]"
             ></Image>
           </div>
           <div className="flex flex-col gap-6">
-            <div className=" flex flex-col justify-center md:justify-between border-2  border-[#A5A5A5] rounded-xl  px-4">
+            <div className=" flex flex-col justify-center md:justify-between border-2  border-gray-600 rounded-[30px]  px-4">
               <h1 className="text-white font-bold text-2xl p-2 md:p-8">
                 I'm very flexible with time zone communications
               </h1>
@@ -312,7 +318,7 @@ const Internship: React.FC = () => {
                 className="mx-auto"
               ></Image>
             </div>
-            <div className="flex flex-row border-2 border-solid border-[#A5A5A5] rounded-xl px-4">
+            <div className="flex flex-row border-2 border-solid border-gray-600 rounded-[30px] px-4">
               <div className=" flex flex-col justify-center">
                 <p className="text-gray-300 py-4">
                   I constantly try to improve
@@ -351,17 +357,17 @@ const Internship: React.FC = () => {
         <MarqueeScroll />
 
         {/* Tech Enthusiast */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 mt-12">
           <div className="grid grid-cols-1 gap-2">
-            <div className="flex">
+            <div className="flex h-[203px]">
               <div className="relative p-4">
-                <h1 className="bg-transparent text-white font-bold text-3xl border-2  border-[#A5A5A5] rounded-2xl p-8 mb-auto">
+                <h1 className="bg-transparent text-white font-bold text-3xl border-2  border-[#717171] rounded-2xl p-8 mb-auto">
                   Tech enthusiast with a passion for development
                 </h1>
                 <Image src={'/images/Frame.png'} alt='frame' width={200} height={200} className=' relative top-[-50] ml-auto pr-8'></Image>
               </div>
             </div>
-            <div className="border-2  border-[#A5A5A5] rounded-2xl p-6 md:p-16  bg-gradient-to-bl from-purple-900 via-red-700 to-blue">
+            <div className="border-2  border-[#717171] rounded-2xl p-6 md:p-16  bg-gradient-to-bl from-purple-900 via-red-700 to-blue">
               <h1 className="text-white font-bold text-3xl md:pb-16">
                 Do you want to project together
               </h1>
@@ -413,9 +419,10 @@ const Internship: React.FC = () => {
           {ExperienceBenifits.map((item, index) => (
             <div
               key={index}
-              className=" group relative flex flex-col gap-8 p-4 md:p-8 border-2 rounded-2xl border-[#8C52FF]  bg-gradient-to-tl from-gray-700 via-black to-black transition-all duration-300 ease-in-out"
+              className=" group relative flex flex-col gap-8 p-4 md:p-8 border-2 rounded-2xl border-[#717171]  transition-all duration-300 ease-in-out"
             >
-              <div className="absolute border-2 rounded-2xl border-[#8C52FF] inset-0 bg-gradient-to-tl from-[#8C52FF] via-black to-black opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              
+              <div className="absolute border-1 rounded-2xl border-[#8C52FF] inset-0 bg-gradient-to-tl from-[#8C52FF] via-black to-black opacity-0 opacity-50 transition-opacity duration-300"></div>
               <div className="realative z-10">
                 <Image
                   src={item.logo}
@@ -430,8 +437,11 @@ const Internship: React.FC = () => {
               </div>
             </div>
           ))}
+          
         </div>
       </section>
+
+      
       <Faq />
       <ByteupriseNews />
       <SpecificQue />

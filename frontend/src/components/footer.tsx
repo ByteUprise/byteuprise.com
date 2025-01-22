@@ -114,7 +114,7 @@ const Footer = () => {
       {/* Newsletter */}
       <div className="mt-8">
         
-        <form className="flex mt-12">
+        <form className="flex mt-12 mb-0">
         <h2 className="text-3xl font-bold mb-4 pl-8">ByteUprise Newsletter</h2>
           <input
             type="email"
@@ -128,7 +128,7 @@ const Footer = () => {
       </div>
 
       {/* Logo */}
-      <div className="container mx-auto mt-10 overflow-hidden ml-2">
+      <div className="container mx-auto mt-10 overflow-hidden ml-2 mb-0 ">
         <h2 className="text-[#8B5CF6] text-[18vw] font-bold leading-none whitespace-nowrap">
           ByteUprise
         </h2>

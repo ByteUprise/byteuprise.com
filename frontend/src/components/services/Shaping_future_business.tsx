@@ -1,10 +1,12 @@
 'use client'
 
-import React, { useState } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import Image from 'next/image';
 
 const Future: React.FC = () => {
   const [hovered, setHovered] = useState(false);
+  const [isScrolling, setIsScrolling] = useState(true);
+  const scrollContainerRef = useRef<HTMLDivElement>(null);
 
   const storyData = [
     {
@@ -33,8 +35,33 @@ const Future: React.FC = () => {
     },
   ];
 
+  // Automatic scroll effect
+  useEffect(() => {
+    const scrollContainer = scrollContainerRef.current;
+    if (!scrollContainer) return;
+
+    let interval: NodeJS.Timeout;
+
+    const startScrolling = () => {
+      interval = setInterval(() => {
+        if (scrollContainer.scrollLeft + scrollContainer.offsetWidth >= scrollContainer.scrollWidth) {
+          // If we reached the end, reset scroll to the start
+          scrollContainer.scrollLeft = 0;
+        } else {
+          scrollContainer.scrollLeft += 1; // Scroll horizontally by 1px
+        }
+      }, 30); // Adjust the speed of scroll by changing the interval (lower = faster)
+    };
+
+    if (isScrolling) {
+      startScrolling();
+    }
+
+    return () => clearInterval(interval); // Cleanup interval on unmount
+  }, [isScrolling]); // Effect depends on the `isScrolling` state
+
   return (
-    <div className="pl-12 bg-black max-w-[2000px] m-[80px] my-20 p-10 bg-black text-white rounded-2xl border-[1.5px] border-[#8C52FF]">
+    <div className="pl-12 bg-black max-w-[2000px] m-[80px] my-20 p-10 bg-black text-white rounded-3xl border-[1.5px] border-[#8C52FF]">
       <h1 className="text-center text-4xl mb-10 font-bold">Shaping the Future of Business</h1>
 
       <div className="flex items-center bg-[#111] bg-black rounded-2xl overflow-hidden mb-10">
@@ -44,11 +71,14 @@ const Future: React.FC = () => {
           onMouseLeave={() => setHovered(false)}
         >
           <Image
-            src={hovered ? '/images/hover_image.png' : '/images/glass_man.png'}
+            src={'/images/glass_man.png'}
             alt="Main Story"
             width={700}
             height={450}
-            className="rounded-l-2xl object-cover transition-opacity duration-300"
+            className={`rounded-l-2xl object-cover transition-transform duration-200 ${hovered ? 'scale-110' : 'scale-100'}`}
+            style={{
+              transformOrigin: 'center center', // Make sure the image scales from the center
+            }}
           />
         </div>
         <div className="absolute h-[350px] w-[600px] left-[760px] top-[1080px] pl-8 pt-2 bg-black border-t-2 mr-12 border-[#8C52FF]">
@@ -61,7 +91,13 @@ const Future: React.FC = () => {
         </div>
       </div>
 
-      <div className="flex overflow-x-auto scrollbar-hide gap-10">
+      {/* Scrollable Stories */}
+      <div
+        className="flex overflow-x-auto gap-10 scrollbar-hide"
+        ref={scrollContainerRef}
+        onMouseEnter={() => setIsScrolling(false)} // Stop scrolling on hover
+        onMouseLeave={() => setIsScrolling(true)}  // Resume scrolling after hover
+      >
         {storyData.map((story, index) => (
           <div
             key={index}
@@ -77,14 +113,13 @@ const Future: React.FC = () => {
               />
             </div>
             <div className="absolute w-[489px] h-[284px] left-12 top-[258px] bg-black border-l-2 border-[#8C52FF] p-6 flex flex-col items-center gap-4">
-              <div className='absolute left-8 top-8 '>
+              <div className='absolute left-8 top-8'>
                 <h2 className="text-[#8D8D8D] font-montserrat text-xl mb-6">Stories</h2>
                 <h3 className="font-neue text-3xl text-white mb-2">{story.title}</h3>
                 <p className="text-lg font-roboto">{story.description}</p>
-              
               </div>
 
-              <a href="#" className="absolute bottom-0 mb-4  left-8 text-[#8C52FF] font-bold text-lg ">Read more →</a>             
+              <a href="#" className="absolute bottom-0 mb-4 left-8 text-[#8C52FF] font-bold text-lg ">Read more →</a>
             </div>
           </div>
         ))}
