@@ -12,10 +12,16 @@ export default {
         background: "var(--background)",
         foreground: "var(--foreground)",
       },
+      
       animation: {
         'scroll-infinite': 'scroll 10s linear infinite',
         "loop-scroll" : "loop-scroll 8s infinite linear",
+        'left-to-right': 'left-to-right 0.5s forwards',
+        'right-to-left': 'right-to-left 0.5s forwards',
       },
+      
+        
+    
   
       keyframes: {
         marquee: {
@@ -25,6 +31,14 @@ export default {
         "loop-scroll" : {
           from : {transform : "translateX(0)"},
           to : {transform : "translateX(-100 %)"},
+        },
+        "left-to-right": {
+          '0%': { transform: 'scaleX(0)', transformOrigin: 'left' },
+          '100%': { transform: 'scaleX(1)', transformOrigin: 'left' },
+        },
+        "right-to-left": {
+          '0%': { transform: 'scaleX(1)', transformOrigin: 'right' },
+          '100%': { transform: 'scaleX(0)', transformOrigin: 'right' },
         },
        
       },

@@ -59,11 +59,10 @@ const Plan = () => {
               <button
                 key={tab}
                 onClick={() => setActiveTab(tab)}
-                className={`px-4 py-2 rounded-full transition-all ${
-                  activeTab === tab
+                className={`px-4 py-2 rounded-full transition-all ${activeTab === tab
                     ? 'bg-purple-600 text-white'
                     : 'text-gray-400 hover:text-white'
-                }`}
+                  }`}
               >
                 {tab}
               </button>
@@ -72,52 +71,56 @@ const Plan = () => {
         </div>
 
         {/* Pricing Cards */}
+
+        {/* Pricing Cards */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 px-4">
           {plans.map((plan, index) => (
             <div
               key={index}
-              className={`rounded-2xl p-6 bg-gray-900/30 border shadow-lg transition-transform ${
-                index === 1
-                  ? 'border-purple-500 bg-gradient-to-br from-transparent to-purple-700'
-                  : 'border-gray-800'
-              }`}
+              className={`rounded-2xl p-6 bg-gray-900/30 border shadow-lg transition-transform ${index === 1
+                ? "border-gray-700 shadow-lg transform scale-205 bg-gradient-to-r from-[#000000] via-[#000000] to-[#8C52FF] " // Slight zoom out
+                : "border-gray-800 scale-95"
+                }`}
+              style={{
+                background: index === 1
+                  ? 'linear-gradient(155.35deg, transparent 19.47%, transparent 68.78%, #8C52FF 98.36%)'
+                  : ''
+              }}
             >
               <div className="space-y-4">
                 <h3 className="text-xl font-bold text-white">{plan.title}</h3>
                 <p className="text-gray-400 text-sm">{plan.description}</p>
-
                 <div className="py-4">
-                  <span className="text-4xl font-bold text-white">
-                    {plan.duration}
-                  </span>
+                  <span className="text-4xl font-bold text-white">{plan.duration}</span>
                   <span className="text-white-400 ml-2">Internship</span>
                 </div>
-
                 <div className="space-y-2">
                   <p className="text-white font-medium">What's included</p>
                   <ul className="space-y-2">
                     {plan.features.map((feature, i) => (
                       <li key={i} className="flex items-center text-white-400">
-                        <span className="mr-2">✔</span>
+                        <span className="mr-2">•</span>
                         {feature}
                       </li>
                     ))}
                   </ul>
                 </div>
-
                 <button
-                  className={`w-full py-3 rounded-full font-medium ${
-                    index === 1
-                      ? 'bg-purple-600 text-white hover:bg-purple-700'
-                      : 'border border-solid border-purple-600 text-purple-400 hover:bg-purple-600 hover:text-white'
-                  }`}
+                  className={`w-full py-3 rounded-full font-medium ${index === 1
+                    ? "bg-purple-600 text-white border-2 border-[#717171]"
+                    : "border border-solid border-purple-600 text-purple-400 hover:bg-[#8c52ff]  hover:text-white hover:scale-102 flex flex-row justify-center items-center px-6 py-4 gap-2 isolate w-[300px] h-[40px] rounded-[40px] flex-none order-1 self-stretch flex-grow-0"
+                    }`}
                 >
+                  
                   Let's Connect
                 </button>
+                
               </div>
             </div>
           ))}
         </div>
+
+
       </div>
     </section>
   );

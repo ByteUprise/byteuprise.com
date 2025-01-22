@@ -196,25 +196,25 @@ export default function Page() {
     const x = e.clientX - left;
     const y = e.clientY - top;
     setGlowStyle({
-      background: `radial-gradient(circle at ${x}px ${y}px, rgba(140, 82, 255, 0.7), transparent 60%)`,
+      background: `radial-gradient(circle at ${x}px ${y}px, rgba(140, 82, 255, 0.7), transparent 40%)`,
       transition: 'background 0.1s ease-out',
       transform: 'scale(1.02)',
     });
   };
 
   return (
-    <main className="min-h-screen bg-black text-white px-4 py-12 md:px-6 lg:px-8">
+    <main className="min-h-screen bg-black text-white px-4 py-12 m-6  md:px-6 lg:px-8">
       <HeroSection />
 
       <ServicesGrid />
 
-      <section className="max-w-7xl mx-auto my-24 text-center mb-12">
-        <h2 className="text-4xl md:text-5xl font-bold mb-12 ">
+      <section className="max-w-8xl  mx-auto my-24 text-center mb-2">
+        <h2 className="text-4xl md:text-5xl font-bold mb-16 ">
           Where Technology Meets Business Excellence
         </h2>
         
         <div
-          className="bg-black rounded-3xl p-8 md:p-12"
+          className="bg-black h-[500px] rounded-[30px] p-8 md:p-12 "
           style={{
             ...glowStyle,
             border: '1px solid #8c52FF',
@@ -222,13 +222,13 @@ export default function Page() {
           onMouseMove={handleMouseMove}
           onMouseLeave={() => setGlowStyle({ transform: 'scale(1)' })}
         >
-          <div className="grid lg:grid-cols-2 gap-8">
+          <div className="grid lg:grid-cols-2 gap-12 mt-12">
             <div className="space-y-6">
-              <h3 className="text-3xl md:text-4xl font-bold text-left">
-                Stay connected with<br />
-                Our cloud software
+              <h3 className="text-3xl lg:text-4xl font-bold text-left">
+                Stay connected with
+                Our <br></br>cloud software
               </h3>
-              <p className="text-gray-400 text-left">
+              <p className="text-gray-400 text-[18px]  pb-16 text-left">
                 Streamline and manage your department's service delivery end-to-end, and
                 enable digital transformation in a matter of days, not years.
               </p>
