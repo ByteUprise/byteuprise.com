@@ -6,15 +6,15 @@ interface NavbarItem {
 }
 
 const aboutUsItems: NavbarItem[] = [
-  { label: "About ByteUprise" },
-  { label: "Why ByteUprise Internship" },
-  { label: "Our Team" },
-  { label: "Our Stats" }
+  { label: "About ByteUprise", link: "/about" },
+  { label: "Why ByteUprise Internship", link: "/why-byteuprise-internship" },
+  { label: "Our Team", link: "/our-team" },
+  { label: "Our Stats", link: "/our-stats" }
 ];
 
 const teamItems: NavbarItem[] = [
-  { label: "Team" },
-  { label: "Culture" }
+  { label: "Team", link: "/team" },
+  { label: "Culture", link: "/culture" }
 ];
 
 const Navbar4: React.FC = () => {
@@ -36,23 +36,27 @@ const Navbar4: React.FC = () => {
           <div className="w-full md:w-1/3 pe-4 md:pe-16">
             <h3 className="uppercase text-[#8C52FF] text-lg pb-1">About Us</h3>
             {aboutUsItems.map((item, index) => (
-              <h2
-                key={index}
-                className="text-[1.25rem] md:text-2xl hover:text-[#8C52FF] cursor-pointer mb-2"
-              >
-                {item.label}
-              </h2>
+              <div key={index} className="mb-2">  {/* Wrap each item in a div for better line control */}
+                <a
+                  href={item.link}
+                  className="text-[1.25rem] md:text-2xl hover:text-[#8C52FF] cursor-pointer"
+                >
+                  {item.label}
+                </a>
+              </div>
             ))}
           </div>
           <div className="w-full md:w-1/3 pe-4 md:pe-16">
             <h3 className="uppercase text-[#8C52FF] text-lg pb-1">Team</h3>
             {teamItems.map((item, index) => (
-              <h2
-                key={index}
-                className="text-[1.25rem] md:text-2xl hover:text-[#8C52FF] cursor-pointer mb-2"
-              >
-                {item.label}
-              </h2>
+              <div key={index} className="mb-2">  {/* Wrap each item in a div for better line control */}
+                <a
+                  href={item.link}
+                  className="text-[1.25rem] md:text-2xl hover:text-[#8C52FF] cursor-pointer"
+                >
+                  {item.label}
+                </a>
+              </div>
             ))}
           </div>
         </div>
