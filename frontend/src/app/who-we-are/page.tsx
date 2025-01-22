@@ -2,10 +2,14 @@
 import { useState } from "react";
 import { motion, useAnimationControls } from "framer-motion";
 import { Layout, FileCode, Smartphone, Palette, Shield } from "lucide-react";
+import MarqueeSection from "@/components/marquee-section";
 import { FileText } from "lucide-react";
-import { Twitter, Github, Linkedin, Youtube, Instagram } from "lucide-react";
 import { LineChartIcon as ChartLine, User2, Volume2 } from "lucide-react";
-import { HoverCard, HoverCardContent, HoverCardTrigger} from "@/components/ui/hover-card";
+import {
+  HoverCard,
+  HoverCardContent,
+  HoverCardTrigger,
+} from "@/components/ui/hover-card";
 
 const roles = [
   {
@@ -43,31 +47,31 @@ interface Option {
 
 const options: Option[] = [
   {
-    icon: <Layout className="w-6 h-6" />,
+    icon: <Layout className="w-10 h-10" />,
     title: "New Website",
     description:
       "Need a new website? Great, we can help with that we can help clarify and realize your vision for your new website.",
   },
   {
-    icon: <FileCode className="w-6 h-6" />,
+    icon: <FileCode className="w-10 h-10" />,
     title: "Redesign an Existing Website",
     description:
       "Do you have a current website that needs to be updated? That's great because we specialize in website redesign. Please check out our portfolio to see the many before and after examples of redesigned websites.",
   },
   {
-    icon: <Smartphone className="w-6 h-6" />,
+    icon: <Smartphone className="w-10 h-10" />,
     title: "Mobile Responsive website",
     description:
       "Over 20% of all website traffic comes from mobile devices and that number32e is only growing. All of teh sites we design and develop are fully mobile responsive and are designed to adapt for the iPhone, iPad and other mobile devices.",
   },
   {
-    icon: <Palette className="w-6 h-6" />,
+    icon: <Palette className="w-10 h-10" />,
     title: "A beautiful Design",
     description:
       "We pride ourselves in designing beautiful and interesting websites. Check out our portfolio to view our work and judge for yourself.",
   },
   {
-    icon: <Shield className="w-6 h-6" />,
+    icon: <Shield className="w-10 h-10" />,
     title: "Someone I Can trust",
     description:
       "We have over 50 five star reviews. Our reputation is our most valuable asset. We believe trust is something you must earn which is why we have our free mockup offer. Give us a try and we promise not to let you down.",
@@ -122,19 +126,6 @@ const services = [
   },
 ];
 
-// Marquee Tag
-
-type SocialItemProps = {
-  icon: React.ElementType;
-  name: string;
-};
-const socialItems: SocialItemProps[] = [
-  { icon: Twitter, name: "Twitter" },
-  { icon: Github, name: "Github" },
-  { icon: Linkedin, name: "LinkedIn" },
-  { icon: Youtube, name: "YouTube" },
-  { icon: Instagram, name: "Instagram" },
-];
 const Marquee: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const controls = useAnimationControls();
   const [isHovered, setIsHovered] = useState(false);
@@ -178,31 +169,26 @@ const Marquee: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   );
 };
 
-const SocialItem: React.FC<SocialItemProps> = ({ icon: Icon, name }) => (
-  <div className="flex items-center gap-2 text-white/70 hover:text-white/90 transition-colors">
-    <Icon className="w-5 h-5" />
-    <span className="text-sm font-medium">{name}</span>
-  </div>
-);
 export default function WhoWeAre() {
   const [isPaused, setIsPaused] = useState(false);
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
 
   return (
-    <div className="min-h-screen bg-black text-white ">
-      {/* Header */}
+    <div className="min-h-screen bg-black text-white  ">
+      {/* Header Section start Here  */}
+
       <div className="bg-[#8C52FF] text-black font-extrabold rounded-lg mx-4 sm:mx-8 p-4 mb-8">
         <h2 className="text-xl font-semibold">Who We Are</h2>
       </div>
-      <div className="min-h-screen mx-10 bg-gradient-to-b from-[#8C52FF] via-[#9159FF] to-[#E4D5FF] overflow-hidden rounded-lg  ">
+      <div className="  bg-gradient-to-b from-[#8C52FF] via-[#9A66FF] to-black overflow-hidden rounded-lg  ">
         <motion.div
           className=" mx-auto px-4  md:py-20 lg:py-20"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
         >
-          <div className=" ">
+          <div className=" mx-20">
             <motion.h1
               className="text-md md:text-5xl lg:text-7xl font-bold text-white/90  "
               initial={{ opacity: 0, y: 20 }}
@@ -215,7 +201,7 @@ export default function WhoWeAre() {
             <br />
             <br />
             <motion.p
-              className="text-lg md:text-xl lg:text-2xl from-neutral-50 leading-relaxed "
+              className="text-lg md:text-xl lg:text-2xl  text-[#fffff] leading-relaxed mt-5"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.4 }}
@@ -226,54 +212,44 @@ export default function WhoWeAre() {
             </motion.p>
           </div>
         </motion.div>
-        {/* Marquee Section  */}
-
-        <motion.div
-          className=" bg-black/10 backdrop-blur-sm bottom-0 mt- "
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 0.9, delay: 0.6 }}
-        >
-          <Marquee>
-            {socialItems.map((item, index) => (
-              <div key={index} className="px-4">
-                <SocialItem {...item} />
-              </div>
-            ))}
-          </Marquee>
-        </motion.div>
+        <MarqueeSection />
       </div>
-      <h1 className="text-4xl font-bold text-center mb-16 mt-8">
+
+      {/* Who Are You Section  Start Here  */}
+
+      <h1 className="text-4xl font-bold text-center mb-16 mt-20">
         What Are You ?
       </h1>
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-36 sm:gap-3 lg:gap-2 justify-items-center md:mx-72">
         {roles.map((role) => (
           <HoverCard key={role.title} openDelay={200}>
             <HoverCardTrigger asChild>
-              <button className="group flex flex-col items-center gap-4 transition-transform hover:scale-105">
-                <div className="relative rounded-full bg-white p-8 aspect-square">
+              <button className="group flex flex-col items-center gap-2 sm:gap-3 transition-transform hover:scale-105">
+                <div className="relative rounded-full bg-white p-2 sm:p-3 aspect-square">
                   <role.icon
-                    className="w-12 h-12 text-violet-600 group-hover:text-white transition-colors"
+                    className="w-6 h-6 sm:w-8 sm:h-8 lg:w-10 lg:h-10 text-violet-600 group-hover:text-white transition-colors"
                     strokeWidth={1.5}
                   />
                   <div className="absolute inset-0 rounded-full bg-violet-600 opacity-0 group-hover:opacity-100 transition-opacity" />
                   <div className="absolute inset-0 rounded-full flex items-center justify-center">
                     <role.icon
-                      className="w-12 h-12 text-violet-600 group-hover:text-white transition-colors"
+                      className="w-6 h-6 sm:w-8 sm:h-8 lg:w-10 lg:h-10 text-violet-600 group-hover:text-white transition-colors"
                       strokeWidth={1.5}
                     />
                   </div>
                 </div>
-                <span className="text-xl font-medium text-center">
+                <span className="text-base sm:text-lg font-medium text-center">
                   {role.title}
                 </span>
               </button>
             </HoverCardTrigger>
-            <HoverCardContent className="w-80 bg-white backdrop-blur-lg border-white/20">
+            <HoverCardContent className="w-64 sm:w-72 lg:w-80 bg-white backdrop-blur-lg border-white/20 text-black">
               <div className="flex justify-between space-x-4">
                 <div className="space-y-1">
-                  <h4 className="text-lg font-semibold">{role.title}</h4>
-                  <p className="text-sm text-muted-foreground">
+                  <h4 className="text-base sm:text-lg font-semibold">
+                    {role.title}
+                  </h4>
+                  <p className="text-xs sm:text-sm text-muted-foreground">
                     {role.description}
                   </p>
                 </div>
@@ -282,20 +258,19 @@ export default function WhoWeAre() {
           </HoverCard>
         ))}
       </div>
-      <br />
-      <br />
-      <br />
-      <div className="min-h-screen bg-black py-16 px-4 sm:px-6 lg:px-8">
+
+      {/* What are You Looking for Section Start Here  */}
+
+      <div className="w-full bg-black py-16 px-4 sm:px-6 lg:px-8 md:mt-32 ">
         <div className="max-w-7xl mx-auto">
-          <h1 className="text-4xl font-bold text-center mb-16">
+          <h1 className="text-4xl font-bold text-center mb-16 mt-9">
             What Are You Looking For?
           </h1>
-
-          <div className="space-y-6">
+          <div className="py-4 space-y-7 ">
             {options.map((option, index) => (
               <div
                 key={index}
-                className="group relative"
+                className="group "
                 onMouseEnter={() => setActiveIndex(index)}
                 onMouseLeave={() => setActiveIndex(null)}
               >
@@ -303,19 +278,15 @@ export default function WhoWeAre() {
                   {/* Icon container */}
                   <div
                     className={`
-                  flex-shrink-0 w-12 h-12 rounded-lg 
+                  flex-shrink-0 w-14 h-14 rounded-lg 
                   flex items-center justify-center
+                   text-[#8C52FF]
                   transition-all duration-300
-                  ${
-                    activeIndex === index
-                      ? "bg-gradient-to-r from-purple-600 to-[#8C52FF] text-white"
-                      : "bg-white text-purple-400"
-                  }
                 `}
                   >
                     {option.icon}
                   </div>
-
+                  <h2>{option.title}</h2>
                   {/* Content container */}
                   <div
                     className={`
@@ -323,28 +294,20 @@ export default function WhoWeAre() {
                   transition-all duration-300
                   ${
                     activeIndex === index
-                      ? "bg-[#8C52FF] "
-                      : " bg-white text-white"
+                      ? "bg-[#8C52FF] text-black"
+                      : "bg-white text-black"
                   }
                 `}
                   >
-                    <h3
-                      className={`
-                    text-lg font-semibold mb-2
-                    transition-colors duration-300
-                    ${activeIndex === index ? "text-black" : "text-white"}
+                    <div className="">
+                      <p
+                        className={`
+                    transition-colors duration-300 
                   `}
-                    >
-                      {option.title}
-                    </h3>
-                    <p
-                      className={`
-                    transition-colors duration-300
-                    ${activeIndex === index ? "text-black" : "text-black"}
-                  `}
-                    >
-                      {option.description}
-                    </p>
+                      >
+                        {option.description}
+                      </p>
+                    </div>
                   </div>
 
                   {/* Gradient border effect */}
@@ -352,7 +315,7 @@ export default function WhoWeAre() {
                     className={`
                   absolute inset-0 -z-10 rounded-lg
                   transition-opacity duration-300
-                  bg-gradient-to-r from-purple-600 to-purple-800
+                  bg-gradient-to-r from-[#AE85FF] to-[#8C52FF]
                   opacity-0 group-hover:opacity-100
                   blur-sm
                 `}
@@ -362,59 +325,61 @@ export default function WhoWeAre() {
             ))}
           </div>
         </div>
+      </div>
 
-        <div className="min-h-screen bg-black text-white py-16 px-4 sm:px-6 lg:px-8">
-          <div className="max-w-7xl mx-auto">
-            <h1 className="text-4xl md:text-4xl font-bold text-center mb-16">
-              When Do you need it by?
-            </h1>
+      {/* When Do You need it by  Section Start Here  */}
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
-              {cards.map((card, index) => (
-                <div
-                  key={index}
-                  className="relative group"
-                  onMouseEnter={() => setHoveredIndex(index)}
-                  onMouseLeave={() => setHoveredIndex(null)}
-                >
-                  <div className="relative z-10 h-full">
-                    <div
-                      className={`
-                  rounded-xl p-6 h-full
-                  transition-all duration-500 ease-in-out
-                  bg-gradient-to-br
-                  ${
-                    hoveredIndex === index
-                      ? "from-black via-purple-900/50 to-[#8C52FF]"
-                      : "from-zinc-900 to-black"
-                  }
-                `}
-                    >
-                      <div className="flex flex-col h-full">
-                        <div className="mb-4">
-                          <FileText className="w-8 h-8 text-white" />
-                        </div>
-                        <h2 className="text-xl font-semibold mb-4">
-                          {card.title}
-                        </h2>
-                        <p className="text-gray-400 text-sm flex-grow">
-                          {card.description}
-                        </p>
-                      </div>
-                    </div>
-                  </div>
+      <div className="w-full bg-black text-white py-16 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto">
+          <h1 className="text-4xl md:text-4xl font-bold text-center mb-16">
+            When Do you need it by?
+          </h1>
 
-                  {/* Animated gradient background */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+            {cards.map((card, index) => (
+              <div
+                key={index}
+                className="relative group"
+                onMouseEnter={() => setHoveredIndex(index)}
+                onMouseLeave={() => setHoveredIndex(null)}
+              >
+                <div className="relative z-10 h-full from-black via-zinc-900 to-[#8C52FF]">
                   <div
                     className={`
+                  rounded-xl p-6 h-full
+                  transition-all duration-500 ease-in-out
+                  bg-gradient-to-br  border outline-yellow-50
+                  ${
+                    hoveredIndex === index
+                      ? "from-black via-[#9D6BFF] to-[#8C52FF]"
+                      : "from-black via-black  to-[#8C52FF]"
+                  }
+                `}
+                  >
+                    <div className="flex flex-col h-full">
+                      <div className="mb-4">
+                        <FileText className="w-8 h-8 text-white" />
+                      </div>
+                      <h2 className="text-xl font-semibold mb-4">
+                        {card.title}
+                      </h2>
+                      <p className="text-white text-sm flex-grow">
+                        {card.description}
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Animated gradient background */}
+                <div
+                  className={`
                 absolute inset-0 rounded-xl transition-opacity duration-500
                 bg-gradient-to-br from-purple-600 via-[#9159FF] to-[#8C52FF] 
                 opacity-0 group-hover:opacity-20 blur-xl
               `}
-                  />
-                </div>
-              ))}
-            </div>
+                />
+              </div>
+            ))}
           </div>
         </div>
       </div>
