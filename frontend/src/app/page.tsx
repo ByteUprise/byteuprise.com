@@ -12,8 +12,6 @@ import Faq from "@/components/Internship/faq";
 import Hero from "@/components/Hero";
 import Header from "@/components/Header/Header";
 import GraduateScroll from "@/components/graduateScroll";
-      
-
 interface Plan {
   title: string;
   description: string;
@@ -22,7 +20,7 @@ interface Plan {
 }
 
 const Internship: React.FC = () => {
-  const [hover, setHover] = useState(false);
+ 
   const [activeTab, setActiveTab] = useState<string>("WEB DEVELOPMENT");
 
   const tabs: string[] = [
@@ -71,19 +69,6 @@ const Internship: React.FC = () => {
       ],
     },
   ];
-
-
-
-  const [gradientPosition, setGradientPosition] = useState({ x: 0, y: 0 });
-
-  const handleMouseMove = (e: { target: { getBoundingClientRect: () => any; }; clientX: number; clientY: number; }) => {
-    // Get mouse position relative to the div
-    const rect = e.target.getBoundingClientRect();
-    const x = e.clientX - rect.left; // x-coordinate within the div
-    const y = e.clientY - rect.top; // y-coordinate within the div
-
-    setGradientPosition({ x, y });
-  };
 
 
   const ExperienceBenifits = [
@@ -139,7 +124,7 @@ const Internship: React.FC = () => {
 
       <section>
         <div
-          className="max-w-7xl h-[500px] mx-auto bg-zinc-950 flex lg:flex-row sm:flex-col items-center rounded-[35px]  border-2 border-solid border-purple-800 shadow-lg p-10 relative mt-[100px] "
+          className="max-w-6xl mx-auto bg-zinc-950 flex lg:flex-row sm:flex-col items-center rounded-[35px]  border-2 border-solid border-purple-800 shadow-lg p-10 relative mt-[100px] "
           onMouseMove={handleMouseMove}
           style={{
             background: `radial-gradient(circle at ${gradientPosition.x}px ${gradientPosition.y}px, rgba(131, 87, 218, 0.4), transparent 80%)`,
@@ -160,13 +145,14 @@ const Internship: React.FC = () => {
               who we are and how we’re shaping the future of coding education.
             </p>
             <button
-              className="flex flex-row justify-center items-center px-[17px] mt-10 py-[13px] gap-2.5 w-[174px] h-[57px] bg-[#8C52FF] border-[1.5px] border-[#8357DA] border-solid rounded-[100px] text-white text-xs mt-10 hover:bg-[#8357DA] hover:text-white transition-all duration-300"
+              className="border-[1.5px] border-[#8357DA] border-solid rounded-2xl text-white px-5 text-xs py-2 mr-6  mt-10 hover:bg-[#8357DA] hover:text-white transition-all duration-300  bg-[#8357DA]"
               onMouseEnter={() => setHover(true)}
               onMouseLeave={() => setHover(false)}
             >
               Lets Connect<span className="ml-2 text-xl">&rarr;</span>
               <i
-                className={`bi bi-arrow-right ml-1 transition-all ease-in-out duration-300 transform ${hover ? "translate-x-0 inline-block" : "-translate-x-2 hidden"}`}
+                className={`bi bi-arrow-right ml-1 transition-all ease-in-out duration-300 transform ${hover ? "translate-x-0 inline-block" : "-translate-x-2 hidden"
+                  }`}
               />
             </button>
           </div>
