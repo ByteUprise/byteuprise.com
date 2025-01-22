@@ -24,7 +24,7 @@ const ApplyNowbutton = () => {
       <button
         onMouseEnter={handleMouseEnter}
         onMouseLeave={handleMouseLeave}
-        className="animated-button text-[#8C52FF] relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] hover:text-[white] px-8 py-4 rounded-s-full rounded-e-full m-2 transition-all duration-300 overflow-hidden"
+        className="mb-24 animated-button text-[#8C52FF] relative inline-block border-[1px] border-white hover:bg-[#8C52FF] hover:text-[white] px-16 py-4 rounded-s-full rounded-e-full m-2 transition-all duration-300 overflow-hidden"
       >
         <span className="ripple absolute w-4 h-4 bg-white/30 rounded-full -translate-x-1/2 -translate-y-1/2"></span>
         Apply Now →
