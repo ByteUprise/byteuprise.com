@@ -5,12 +5,14 @@ interface WebPackage {
   title: string;
   icon: string;
   description: string;
+  link: string; // Added link property
 }
 
 interface Service {
   id: number;
   icon: string;
   title: string;
+  link: string; // Added link property
 }
 
 const Navbar2: FC = () => {
@@ -20,40 +22,43 @@ const Navbar2: FC = () => {
       title: "Starter Web Package",
       icon: "/images/Group 18.png",
       description: "Ideal for small businesses with custom homepages, SEO, and mobile design.",
+      link: "/starter-web-package", // Link added
     },
     {
-      id: 2, 
+      id: 2,
       title: "Business Web Package",
       icon: "/images/Vector11.png",
       description: "Comprehensive site for growing business: multi-pages, SEO, analytics, and lead forms.",
+      link: "/business-web-package", // Link added
     },
     {
       id: 3,
-      title: "Enterprise Web Package", 
+      title: "Enterprise Web Package",
       icon: "/images/Group 19.png",
       description: "Scalable solution for large organizations custom design, APIs, e-commerce, SEO, security.",
+      link: "/enterprise-web-package", // Link added
     },
   ];
 
   const services1: Service[] = [
-    { id: 1, icon: "/images/web development.png", title: "UI/UX Design" },
-    { id: 2, icon: "/images/Group (1).png", title: "Web Application Development" },
-    { id: 3, icon: "/images/Group 20 (1).png", title: "Mobile Application Development" },
-    { id: 4, icon: "/images/34 ecommerce 2.png", title: "E-Commerce Solutions" },
-    { id: 5, icon: "/images/Group 17 (1).png", title: "Custom Software Development" },
-    { id: 6, icon: "/images/Group 24.png", title: "Digital Marketing & SEO" },
-    { id: 7, icon: "/images/Layer 2 (2).png", title: "DevOPs Services" },
-    { id: 8, icon: "/images/Vector (1).png", title: "Cloud Solutions & Hosting" },
+    { id: 1, icon: "/images/web development.png", title: "UI/UX Design", link: "/ui-ux-design" },
+    { id: 2, icon: "/images/Group (1).png", title: "Web Application Development", link: "/web-application-development" },
+    { id: 3, icon: "/images/Group 20 (1).png", title: "Mobile Application Development", link: "/mobile-application-development" },
+    { id: 4, icon: "/images/34 ecommerce 2.png", title: "E-Commerce Solutions", link: "/e-commerce-solutions" },
+    { id: 5, icon: "/images/Group 17 (1).png", title: "Custom Software Development", link: "/custom-software-development" },
+    { id: 6, icon: "/images/Group 24.png", title: "Digital Marketing & SEO", link: "/digital-marketing-seo" },
+    { id: 7, icon: "/images/Layer 2 (2).png", title: "DevOps Services", link: "/devops-services" },
+    { id: 8, icon: "/images/Vector (1).png", title: "Cloud Solutions & Hosting", link: "/cloud-solutions-hosting" },
   ];
 
   const services2: Service[] = [
-    { id: 1, icon: "/images/Vector (2).png", title: "API Development & Integration" },
-    { id: 2, icon: "/images/Group (4).png", title: "Cybersecurity Services" },
-    { id: 3, icon: "/images/Vector (3).png", title: "Data Analytics & Power BI" },
-    { id: 4, icon: "/images/Layer 2.png", title: "Machine Learning & AI Solutions" },
-    { id: 5, icon: "/images/blockchain_1_.png", title: "Blockchain Development" },
-    { id: 6, icon: "/images/Page-1 (1).png", title: "IT Support & Maintenance" },
-    { id: 7, icon: "/images/Vector (4).png", title: "Consulting Services" },
+    { id: 1, icon: "/images/Vector (2).png", title: "API Development & Integration", link: "/api-development-integration" },
+    { id: 2, icon: "/images/Group (4).png", title: "Cybersecurity Services", link: "/cybersecurity-services" },
+    { id: 3, icon: "/images/Vector (3).png", title: "Data Analytics & Power BI", link: "/data-analytics-power-bi" },
+    { id: 4, icon: "/images/Layer 2.png", title: "Machine Learning & AI Solutions", link: "/machine-learning-ai-solutions" },
+    { id: 5, icon: "/images/blockchain_1_.png", title: "Blockchain Development", link: "/blockchain-development" },
+    { id: 6, icon: "/images/Page-1 (1).png", title: "IT Support & Maintenance", link: "/it-support-maintenance" },
+    { id: 7, icon: "/images/Vector (4).png", title: "Consulting Services", link: "/consulting-services" },
   ];
 
   return (
@@ -64,7 +69,7 @@ const Navbar2: FC = () => {
       <img
         src="/images/Expand Arrow.png"
         className="inline-block w-4 group-hover:-rotate-180 duration-300"
-        alt=""
+        alt="expand"
       />
       <div className="absolute w-full left-0 top-[100%] min-h-[90vh] border-b-[1px] border-t-[1px] border-[#8C52FF] roboto-regular bg-[#202020] hidden group-hover:block hover:block text-[#bbbb] px-4 md:px-12">
         <h2 className="py-5 font-bold text-2xl md:text-3xl text-white">
@@ -76,27 +81,27 @@ const Navbar2: FC = () => {
               Website Development Package
             </h3>
             {webPackages.map((item) => (
-              <div key={item.id} className="cursor-pointer mb-4">
-                <h2 className="text-[1.25rem] md:text-[1.5rem] hover:text-[#8C52FF] flex items-center">
+              <a key={item.id} href={item.link} className="cursor-pointer mb-4">
+                <h2 className="text-[1.25rem] mt-4 md:text-[1.5rem] hover:text-[#8C52FF] flex items-center">
                   <img className="w-6 mr-2" src={item.icon} alt={item.title} />
                   {item.title}
                 </h2>
                 <p className="roboto-regular text-[10px] md:text-[11px] ps-7 pb-2 leading-4">
                   {item.description}
                 </p>
-              </div>
+              </a>
             ))}
           </div>
           <div className="w-full md:w-fit pe-4 md:pe-16">
             <h3 className="uppercase text-[#8C52FF] text-lg pb-1">Services</h3>
             <div>
               {services1.map((item) => (
-                <div key={item.id} className="cursor-pointer pb-3">
-                  <h2 className="text-[1.25rem] md:text-[1.5rem] hover:text-[#8C52FF] flex items-center">
+                <a key={item.id} href={item.link} className="cursor-pointer pb-3">
+                  <h2 className="text-[1.25rem] mt-4 md:text-[1.5rem] hover:text-[#8C52FF] flex items-center">
                     <img className="w-6 mr-2" src={item.icon} alt={item.title} />
                     {item.title}
                   </h2>
-                </div>
+                </a>
               ))}
             </div>
           </div>
@@ -105,12 +110,12 @@ const Navbar2: FC = () => {
             <h3 className="uppercase text-[#8C52FF] text-lg pb-1">Services</h3>
             <div>
               {services2.map((item) => (
-                <div key={item.id} className="cursor-pointer pb-3">
-                  <h2 className="text-[1.25rem] md:text-[1.5rem] hover:text-[#8C52FF] flex items-center">
+                <a key={item.id} href={item.link} className="cursor-pointer pb-3">
+                  <h2 className="text-[1.25rem] mt-4 md:text-[1.5rem] hover:text-[#8C52FF] flex items-center">
                     <img className="w-6 mr-2" src={item.icon} alt={item.title} />
                     {item.title}
                   </h2>
-                </div>
+                </a>
               ))}
             </div>
           </div>

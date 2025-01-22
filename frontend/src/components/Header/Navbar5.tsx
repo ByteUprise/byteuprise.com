@@ -2,30 +2,32 @@ import React from 'react';
 
 interface NavSection {
   title: string;
-  items: string[];
+  items: { label: string; link: string }[]; // Update items to include both label and link
 }
 
 const navSections: NavSection[] = [
   {
     title: "Search for jobs",
-    items: [""]
-  },
-  {
-    title: "life at byteuprise",
     items: [
-      "Your Journey Here",
-      "Perks & Benefits",
-      "Our Community",
-      "Work Culture",
-      "Careers Insights"
+      { label: "Search Jobs", link: "/search-jobs" } // Example link
     ]
   },
   {
-    title: "jobs and internships",
+    title: "Life at ByteUprise",
     items: [
-      "Paid Internship",
-      "Stipend Internship",
-      "Free Internship"
+      { label: "Your Journey Here", link: "/journey" },
+      { label: "Perks & Benefits", link: "/perks-benefits" },
+      { label: "Our Community", link: "/community" },
+      { label: "Work Culture", link: "/work-culture" },
+      { label: "Careers Insights", link: "/careers-insights" }
+    ]
+  },
+  {
+    title: "Jobs and Internships",
+    items: [
+      { label: "Paid Internship", link: "/paid-internship" },
+      { label: "Stipend Internship", link: "/stipend-internship" },
+      { label: "Free Internship", link: "/free-internship" }
     ]
   }
 ];
@@ -52,12 +54,14 @@ const Navbar5: React.FC = () => {
                 {section.title}
               </h3>
               {section.items.map((item, index) => (
-                <h2
-                  key={`${sectionIndex}-${index}`}
-                  className="text-[1.25rem] md:text-2xl hover:text-[#8C52FF] cursor-pointer mb-2"
-                >
-                  {item}
-                </h2>
+                <div key={`${sectionIndex}-${index}`} className="mb-2">
+                  <a
+                    href={item.link}
+                    className="text-[1.25rem] md:text-2xl hover:text-[#8C52FF] cursor-pointer"
+                  >
+                    {item.label}
+                  </a>
+                </div>
               ))}
             </div>
           ))}
