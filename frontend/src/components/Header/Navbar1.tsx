@@ -106,7 +106,7 @@ const Navbar1: FC = () => {
                 <p className="roboto-regular text-[10px] md:text-[11px] ps-7 pb-2 leading-4">
                   {item.description}
                 </p>
-              </a>
+              </div>
             ))}
           </div>
 
@@ -127,7 +127,6 @@ const Navbar1: FC = () => {
             </div>
           </div>
 
-
           {/* Training Programs */}
           <div className="w-full md:w-1/3 pe-4 md:pe-16">
             <h3 className="uppercase text-[#8C52FF] text-lg pb-1">
@@ -143,7 +142,7 @@ const Navbar1: FC = () => {
                   <p className="roboto-regular text-[10px] md:text-[11px] pb-2 ps-5">
                     {item.description}
                   </p>
-                </a>
+                </div>
               ))}
             </div>
           </div>
