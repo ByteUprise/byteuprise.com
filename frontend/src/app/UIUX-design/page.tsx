@@ -85,13 +85,15 @@ const UiUxDesign = () => {
   return (
     <div className='bg-black text-white'>
         <Header/>
-        <section className='px-4  grid drid-cols-1 md:grid-cols-2 '>
+        <section className='px-4 md:px-12  grid drid-cols-1 md:grid-cols-2 '>
           <div className=' mt-20 flex flex-col gap-8'>
             <h1 className='text-white font-bold text-6xl'>Launch Your Career in <span className='text-[#8C52FF]'>UIUX Design</span></h1>
             <p className='text-white text-2xl'>Join our internship program and work on realprojects with experienced designers.Learn modern tools and methodologies while building your portfilio.</p>
             <Startapplicationbutton/>
           </div>
-     <Image src={'/uiuxlogo.png'} alt='logo' width={800} height={580}></Image> 
+          <div className='p-4'>
+         <Image src={'/uiuxlogo.gif'} alt='logo' width={810} height={698}></Image>
+        </div> 
         </section>
         <section className="max-w-7xl mx-auto my-24 text-center mb-12 px-2">
         <div
