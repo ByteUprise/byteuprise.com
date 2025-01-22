@@ -1,16 +1,19 @@
 import { FC } from 'react';
+import Link from 'next/link';  
 
 interface InternshipPackage {
   id: number;
   title: string;
   icon: string;
   description: string;
+  link: string; 
 }
 
 interface InternshipDomain {
   id: number;
   icon: string;
   title: string;
+  link: string; 
 }
 
 interface TrainingProgram {
@@ -18,6 +21,7 @@ interface TrainingProgram {
   title: string;
   icon: string;
   description: string;
+  link: string; 
 }
 
 const Navbar1: FC = () => {
@@ -27,32 +31,35 @@ const Navbar1: FC = () => {
       title: "Essential Plan",
       icon: "/images/Group.png",
       description: "A short-term program ideal for gaining basic exposure and hands-on experience in specific domains",
+      link: "#", 
     },
     {
       id: 2,
       title: "Web Development",
       icon: "/images/Group 16.png",
       description: "A medium-term internship offering a more in-depth learning experience, including real-world projects.",
+      link: "#", 
     },
     {
       id: 3,
       title: "Mastery Plan",
       icon: "/images/Vector1.png",
       description: "A comprehensive program designed for those who want to develop significant expertise through long-term projects and mentorship",
+      link: "#",
     },
   ];
 
   const internshipDomains: InternshipDomain[] = [
-    { id: 1, icon: "/images/Group (1).png", title: "Web Development" },
-    { id: 2, icon: "/images/Group 17.png", title: "Software Development" },
-    { id: 3, icon: "/images/Group 20.png", title: "Android Development" },
-    { id: 4, icon: "/images/Layer 2.png", title: "Machine Learning" },
-    { id: 5, icon: "/images/Group 21.png", title: "Data Science" },
-    { id: 6, icon: "/images/Group (2).png", title: "Cyber Security" },
-    { id: 7, icon: "/images/Vector4.png", title: "Java Programming" },
-    { id: 8, icon: "/images/Vector5.png", title: "Python Programming" },
-    { id: 9, icon: "/images/Group (3).png", title: "UI/UX Design" },
-    { id: 10, icon: "/images/Page-1.png", title: "Artificial Intelligence" },
+    { id: 1, icon: "/images/Group (1).png", title: "Web Development", link: "#" },
+    { id: 2, icon: "/images/Group 17.png", title: "Software Development", link: "#" },
+    { id: 3, icon: "/images/Group 20.png", title: "Android Development", link: "#" },
+    { id: 4, icon: "/images/Layer 2.png", title: "Machine Learning", link: "#" },
+    { id: 5, icon: "/images/Group 21.png", title: "Data Science", link: "#" },
+    { id: 6, icon: "/images/Group (2).png", title: "Cyber Security", link: "#" },
+    { id: 7, icon: "/images/Vector4.png", title: "Java Programming", link: "#" },
+    { id: 8, icon: "/images/Vector5.png", title: "Python Programming", link: "#" },
+    { id: 9, icon: "/images/Group (3).png", title: "UI/UX Design", link: "#" },
+    { id: 10, icon: "/images/Page-1.png", title: "Artificial Intelligence", link: "#" },
   ];
 
   const trainingPrograms: TrainingProgram[] = [
@@ -61,18 +68,21 @@ const Navbar1: FC = () => {
       title: "Web Development",
       icon: "/images/Group (1).png",
       description: "Learn front-end and back-end coding skills to build functional websites.",
+      link: "#",
     },
     {
       id: 2,
       title: "Data Science",
       icon: "/images/Vector2.png",
       description: "Dive into artificial intelligence technologies, from machine learning to AI-driven solutions",
+      link: "#", 
     },
     {
       id: 3,
       title: "Full Stack Development",
       icon: "/images/Layer 2 (1).png",
       description: "Comprehensive training in front-end and back-end for full web applications",
+      link: "/fullStackDevelopment", 
     },
   ];
 
@@ -98,10 +108,12 @@ const Navbar1: FC = () => {
             </h3>
             {internshipPackages.map((item) => (
               <div key={item.id} className="cursor-pointer mb-4">
-                <h2 className="text-[1.25rem] md:text-[1.5rem] flex items-center gap-2 hover:text-[#8C52FF]">
-                  <img className="w-6" src={item.icon} alt={item.title} />
-                  {item.title}
-                </h2>
+                <Link href={item.link}>
+                  <div className="text-[1.25rem] md:text-[1.5rem] flex items-center gap-2 hover:text-[#8C52FF]">
+                    <img className="w-6" src={item.icon} alt={item.title} />
+                    {item.title}
+                  </div>
+                </Link>
                 <p className="roboto-regular text-[10px] md:text-[11px] ps-7 pb-2 leading-4">
                   {item.description}
                 </p>
@@ -117,10 +129,12 @@ const Navbar1: FC = () => {
             <div>
               {internshipDomains.map((item) => (
                 <div key={item.id} className="cursor-pointer pb-3">
-                  <h2 className="text-[1.25rem] md:text-[1.5rem] flex items-center gap-2 hover:text-[#8C52FF]">
-                    <img className="w-6" src={item.icon} alt={item.title} />
-                    {item.title}
-                  </h2>
+                  <Link href={item.link}>
+                    <div className="text-[1.25rem] md:text-[1.5rem] flex items-center gap-2 hover:text-[#8C52FF]">
+                      <img className="w-6" src={item.icon} alt={item.title} />
+                      {item.title}
+                    </div>
+                  </Link>
                 </div>
               ))}
             </div>
@@ -134,10 +148,12 @@ const Navbar1: FC = () => {
             <div className="text-start">
               {trainingPrograms.map((item) => (
                 <div key={item.id} className="cursor-pointer mb-4">
-                  <h2 className="text-[1.25rem] md:text-[1.5rem] flex items-center gap-2 hover:text-[#8C52FF]">
-                    <img className="w-6" src={item.icon} alt={item.title} />
-                    {item.title}
-                  </h2>
+                  <Link href={item.link}>
+                    <div className="text-[1.25rem] md:text-[1.5rem] flex items-center gap-2 hover:text-[#8C52FF]">
+                      <img className="w-6" src={item.icon} alt={item.title} />
+                      {item.title}
+                    </div>
+                  </Link>
                   <p className="roboto-regular text-[10px] md:text-[11px] pb-2 ps-5">
                     {item.description}
                   </p>
