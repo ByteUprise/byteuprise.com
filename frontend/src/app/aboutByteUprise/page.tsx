@@ -97,23 +97,23 @@ const AboutByteUprise: React.FC = () => {
 
 
             {/* Features Section */}
-            <div className="bg-black-800 py-10 px-8 md:px-20 lg:px-40">
+            <div className="bg-black-800 py-10 px-10 md:px-20 lg:px-40">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
                     {/* Text Section */}
                     <div>
                         <h2 className="text-4xl font-bold text-white">
                             Empowering Growth, Igniting <br></br>Innovation
                         </h2>
-                        <p className="mt-6 text-white-400">
+                        <p className="mt-10 text-md text-white-400">
                             Welcome to ByteUprise, where we're committed to empowering individuals
                             to reach new heights and fostering innovation that drives positive
                             change. At ByteUprise, we believe that learning should be accessible,
                             engaging, and transformative for all.
                         </p>
-                        <h5 className="text-xl mt-4 font-semibold text-white">
+                        <h5 className="text-xl mt-8 font-semibold text-white">
                             Why ByteUprise?
                         </h5>
-                        <ul className="mt-3 pl-6 text-white-400 space-y-2">
+                        <ul className="mt-5 pl-6 text-white-400 space-y-2">
                             {[
                                 "MSME Certified",
                                 "Engaging Experiences",
@@ -133,61 +133,61 @@ const AboutByteUprise: React.FC = () => {
                         <img
                             src="/images/aboutusrobot.gif"
                             alt="ByteUprise Innovation"
-                            className="max-w-full rounded-lg shadow-lg"
-                        />
+                            className="w-[450px] h-[350px] rounded-[70px] overflow-hidden shadow-lg"
+                            />
                     </div>
                 </div>
             </div>
 
 
             {/* Certification Section */}
-            <div className="py-40 px-8 md:px-20 lg:px-40">
-  <h2 className="text-4xl font-bold">ByteUprise Certification</h2>
-  <div className="flex justify-center gap-36 mt-20">
-    {/* Card 1 */}
-    <div className="bg-gray-800 p-14 rounded-md">
-      <img
-        src="/images/msmeimage.png"
-        alt="MSME"
-        className="w-32 h-44 mx-auto"
-      />
-      <div className="bg-white text-black text-center py-2 mt-[-4px] rounded-b-md">
-        MSME
-      </div>
-    </div>
+            <div className="py-40 px-8 md:px-12 lg:px-40 text-center">
+    <h2 className="text-5xl font-bold">ByteUprise Certification</h2>
+    <div className="flex justify-center mt-10 md-10">
+        {/* Card 1 */}
+        <div className="p-14 rounded-md">
+            <img
+                src="/images/msmeimage.png"
+                alt="MSME"
+                className="w-64 h-88 mx-auto"
+            />
+            <div className="bg-white text-black text-center py-2 mt-[-4px] rounded-b-md">
+                MSME
+            </div>
+        </div>
 
-    {/* Card 2 */}
-    <div className="bg-gray-800 p-14 rounded-md">
-      <img
-        src="/images/msmeimage.png"
-        alt="MSME"
-        className="w-32 h-44 mx-auto"
-      />
-      <div className="bg-white text-black text-center py-2 mt-[-4px] rounded-b-md">
-        MSME
-      </div>
-    </div>
+        {/* Card 2 */}
+        <div className="p-14 rounded-md">
+            <img
+                src="/images/msmeimage.png"
+                alt="MSME"
+                className="w-64 h-88 mx-auto"
+            />
+            <div className="bg-white text-black text-center py-2 mt-[-4px] rounded-b-md">
+                MSME
+            </div>
+        </div>
 
-    {/* Card 3 */}
-    <div className="bg-gray-800 p-14 rounded-md">
-      <img
-        src="/images/msmeimage.png"
-        alt="MSME"
-        className="w-32 h-44 mx-auto"
-      />
-      <div className="bg-white text-black text-center py-2 mt-[-4px] rounded-b-md">
-        MSME
-      </div>
+        {/* Card 3 */}
+        <div className="p-14 rounded-md">
+            <img
+                src="/images/msmeimage.png"
+                alt="MSME"
+                className="w-64 h-88 mx-auto"
+            />
+            <div className="bg-white text-black text-center py-2 mt-[-4px] rounded-b-md">
+                MSME
+            </div>
+        </div>
     </div>
-  </div>
 </div>
 
 
             {/* Stats Section */}
             <div
-  className="py-10 px-8 md:px-20 lg:px-40 text-white"
-  style={{ backgroundColor: "#8C52FF" }}
->
+                className="py-10 px-8 md:px-40 lg:px-40 text-white"
+                style={{ backgroundColor: "#8C52FF" }}
+            >
                 <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-8">
                     {/* Card 1 */}
                     <div className="p-8 bg-white rounded-lg shadow-md transition duration-3000 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-gray-800">

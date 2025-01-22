@@ -1,4 +1,5 @@
 "use client"
+import { Link } from "lucide-react";
 import { useCallback, useEffect, useRef, useState, MouseEvent } from "react";
 
 export default function Hero(){
@@ -65,19 +66,21 @@ export default function Hero(){
   });
   
   return (
-    <main className="bg-black min-h-screen pl-12 pr-12">
+    <main className=" min-h-screen pl-12 pr-12">
       {/* Toggle Switch */}
       <div className="flex justify-center pt-4">
         <div className="relative inline-flex bg-zinc-900 rounded-full p-1 shadow-lg">
           <button
-            className={`px-6 py-2 rounded-full text-sm font-medium transition-all duration-200 relative z-10 ${
+            className={`px-6 py-2 rounded-full text-sm font-medium  relative z-10 ${
               isInternship ? "text-white" : "text-gray-400"
             }`}
             onClick={() => setIsInternship(true)}
           >
             INTERNSHIPS
           </button>
-          <button
+         
+          <button 
+
             className={`px-6 py-2 rounded-full text-sm font-medium transition-all duration-200 relative z-10 ${
               !isInternship ? "text-white" : "text-gray-400"
             }`}
@@ -85,6 +88,8 @@ export default function Hero(){
           >
             SERVICES
           </button>
+          
+         
           <div
             className="absolute inset-0 w-1/2 h-full bg-[#8357DA] rounded-full transition-transform duration-200"
             style={{ transform: `translateX(${isInternship ? "0%" : "100%"})` }}

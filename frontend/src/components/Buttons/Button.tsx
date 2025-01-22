@@ -27,7 +27,7 @@ const Button: React.FC = () => {
         onMouseLeave={handleMouseLeave}
         className="animated-button relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] px-5 py-2 rounded-s-full rounded-e-full m-2 transition-all duration-300 overflow-hidden"
       >
-        <span className="ripple absolute w-4 h-4 bg-white/30 rounded-full -translate-x-1/2 -translate-y-1/2"></span>
+        <span className="ripple absolute  w-3 h-3 bg-white/20 rounded-full -translate-x-1/2 -translate-y-1/2"></span>
         let&apos;s connect
       </button>
     </div>

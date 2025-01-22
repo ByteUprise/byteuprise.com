@@ -286,7 +286,7 @@ export default function WhoWeAre() {
                   >
                     {option.icon}
                   </div>
-                  <h2>{option.title}</h2>
+                  <h2 className="text-lg">{option.title}</h2>
                   {/* Content container */}
                   <div
                     className={`
@@ -302,7 +302,7 @@ export default function WhoWeAre() {
                     <div className="">
                       <p
                         className={`
-                    transition-colors duration-300 
+                    transition-colors duration-300  text-md
                   `}
                       >
                         {option.description}

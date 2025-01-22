@@ -12,13 +12,19 @@
   align-items: center; /* Vertically align items */
 }
 
+/* Default animation for right-to-left scrolling */
 .my-marquee-animate {
   display: flex;
-  animation: scroll 35s linear infinite; /* Smooth horizontal scrolling */
-
-/* Account for the doubled content for seamless looping */
+  animation: scroll-right 35s linear infinite; /* Smooth horizontal scrolling */
 }
 
+/* Left-to-right animation for the middle marquee */
+.my-marquee-animate.middle {
+  display: flex;
+  animation: scroll-left 75s linear infinite ; /* Left to right animation */
+}
+
+/* Account for the doubled content for seamless looping */
 .my-marquee-item {
   display: flex;
   align-items: center;
@@ -29,16 +35,16 @@
   border-color: gray;
   border-width: 2px;
   padding: 15px ;
-  border-radius: 5px;/* Space between each logo item */
+  border-radius: 5px; /* Space between each logo item */
 }
-.my-marquee1-item{
+
+.my-marquee1-item {
   display: flex;
   justify-items: center;
   align-items: center;
   flex-direction: row;
   padding: 30px;
   margin-right: 100px; 
-  
 }
 
 .my-marquee-item-logo {
@@ -51,7 +57,6 @@
   justify-content: center;
   align-items: center;
   margin-bottom: 10px;
-  
 }
 
 .my-marquee-item-text {
@@ -61,8 +66,8 @@
   font-family: Arial, sans-serif; /* Clean font */
 }
 
-/* Add scrolling effect using keyframes */
-@keyframes scroll {
+/* Add scrolling effect using keyframes for right-to-left */
+@keyframes scroll-right {
   0% {
     transform: translateX(0); /* Start at the initial position */
   }
@@ -70,6 +75,17 @@
     transform: translateX(-50%); /* Move halfway since content is doubled */
   }
 }
+
+/* Add scrolling effect using keyframes for left-to-right */
+@keyframes scroll-left {
+  0% {
+    transform: translateX(-100%); /* Start at the initial position */
+  }
+  100% {
+    transform: translateX(0%); /* Move halfway since content is doubled */
+  }
+}
+
 
 .my-marquee-container::after {
   content: '';

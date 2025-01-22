@@ -4,17 +4,20 @@ interface BlogPost {
   id: number;
   title: string;
   description: string;
+  link: string;  // Added link property
 }
 
 interface Resource {
   id: number;
   title: string;
   description: string;
+  link: string;  // Added link property
 }
 
 interface SuccessStory {
   id: number;
   text: string;
+  link: string;  // Added link property
 }
 
 const Navbar3: FC = () => {
@@ -24,24 +27,28 @@ const Navbar3: FC = () => {
       title: "Industry trends",
       description:
         "In-depth articles on the latest trends in web development, machine learning, digital marketing, AI, cybersecurity, and more. These articles provide forecasts on how these industries are evolving.",
+      link: "/industry-trends",  // Added link
     },
     {
       id: 2,
       title: "Coding Tutorials",
       description:
         "Practical, step-by-step coding guides covering everything from front-end web development (HTML, CSS, JavaScript) to complex machine learning algorithms and Python programming",
+      link: "/coding-tutorials",  // Added link
     },
     {
       id: 3,
       title: "Career Advice",
       description:
         "Articles offering tips on entering tech fields, acing interviews, building resumes, advancing skills, and finding internships or job opportunities",
+      link: "/career-advice",  // Added link
     },
     {
       id: 4,
       title: "Tech News",
       description:
         "Updates on new technologies, tools, and software that are shaping the industry",
+      link: "/tech-news",  // Added link
     },
   ];
 
@@ -51,32 +58,36 @@ const Navbar3: FC = () => {
       title: "Internship Tracks",
       description:
         "Detailed outlines of various internship programs, including objectives, skills developed, and outcomes.",
+      link: "/internship-tracks",  // Added link
     },
     {
       id: 2,
       title: "Roadmaps",
       description:
         "Comprehensive guides that map out the learning path for various fields, such as web development, data science, and AI, helping users navigate their career paths effectively.",
+      link: "/roadmaps",  // Added link
     },
     {
       id: 3,
       title: "Learning Materials",
       description:
         "Curated resources, such as articles, videos, and exercises, to supplement learning in specific areas.",
+      link: "/learning-materials",  // Added link
     },
     {
       id: 4,
       title: "E-Books",
       description:
         "In-depth resources on topics like web development, machine learning, and digital marketing that users can download for free.",
+      link: "/ebooks",  // Added link
     },
   ];
 
   const successStories: SuccessStory[] = [
-    { id: 1, text: "Intern Testimonials" },
-    { id: 2, text: "Client Case Studies" },
-    { id: 3, text: "Webinars & Workshops" },
-    { id: 4, text: "FAQs" },
+    { id: 1, text: "Intern Testimonials", link: "/intern-testimonials" },  // Added link
+    { id: 2, text: "Client Case Studies", link: "/client-case-studies" },  // Added link
+    { id: 3, text: "Webinars & Workshops", link: "/webinars-workshops" },  // Added link
+    { id: 4, text: "FAQs", link: "/faqs" },  // Added link
   ];
 
   return (
@@ -98,9 +109,9 @@ const Navbar3: FC = () => {
             <h3 className="uppercase text-[#8C52FF] text-lg pb-1">Blog</h3>
             {blogPosts.map((item) => (
               <div key={item.id} className="mb-4">
-                <h2 className="text-[1.25rem] md:text-2xl hover:text-[#8C52FF] cursor-pointer">
+                <a href={item.link} className="text-[1.25rem] md:text-2xl hover:text-[#8C52FF] cursor-pointer">
                   {item.title}
-                </h2>
+                </a>
                 <p className="roboto-regular text-[12px] md:text-[11px] pb-2">
                   {item.description}
                 </p>
@@ -112,9 +123,9 @@ const Navbar3: FC = () => {
             <h3 className="uppercase text-[#8C52FF] text-lg pb-1">Resources</h3>
             {resources.map((item) => (
               <div key={item.id} className="mb-4">
-                <h2 className="text-[1.25rem] md:text-2xl hover:text-[#8C52FF] cursor-pointer">
+                <a href={item.link} className="text-[1.25rem] md:text-2xl hover:text-[#8C52FF] cursor-pointer">
                   {item.title}
-                </h2>
+                </a>
                 <p className="roboto-regular text-[12px] md:text-[11px] pb-2">
                   {item.description}
                 </p>
@@ -128,11 +139,8 @@ const Navbar3: FC = () => {
             </h3>
             <ul className="space-y-2">
               {successStories.map((item) => (
-                <li
-                  key={item.id}
-                  className="text-[1.25rem] md:text-2xl hover:text-[#8C52FF] cursor-pointer"
-                >
-                  {item.text}
+                <li key={item.id} className="text-[1.25rem] md:text-2xl hover:text-[#8C52FF] cursor-pointer">
+                  <a href={item.link}>{item.text}</a>
                 </li>
               ))}
             </ul>

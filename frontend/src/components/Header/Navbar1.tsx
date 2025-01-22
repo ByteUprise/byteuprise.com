@@ -1,4 +1,5 @@
 import { FC } from 'react';
+import Link from 'next/link';  
 
 interface InternshipPackage {
   id: number;
@@ -114,7 +115,7 @@ const Navbar1: FC = () => {
             <h3 className="uppercase text-[#8C52FF] text-lg pb-1">
               Internship Domains
             </h3>
-            <div>
+            <div className="space-y-7 mt-2"> {/* Add space between items */}
               {internshipDomains.map((item) => (
                 <div key={item.id} className="cursor-pointer pb-3">
                   <h2 className="text-[1.25rem] md:text-[1.5rem] flex items-center gap-2 hover:text-[#8C52FF]">
