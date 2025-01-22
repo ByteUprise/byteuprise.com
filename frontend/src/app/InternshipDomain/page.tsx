@@ -8,6 +8,8 @@ import { BiDollar } from "react-icons/bi";
 import { SiDatabricks,SiPython, } from "react-icons/si";
 import Header from "@/components/Header/Header";
 import Footer from "@/components/footer";
+import SearchInternship from '@/components/Buttons/SearchInternship'
+import ApplyNow from '@/components/Buttons/ApplyNow'
 
 
 
@@ -161,24 +163,7 @@ const Domain: React.FC = ({ placeholder = "Search internships..." }) => {
           
           <div className=" max-w-6xl h-[700px] mx-auto bg-[url('/Intern.gif')] bg-cover bg-center ">
           
-          <button
-      className="relative border-[1.5px] border-[#8357DA] rounded-full text-[#8357DA] text-xl py-2 px-[30px] overflow-hidden group transition-all duration-300 mt-[600px] ml-[460px]"
-    >
-      {/* Animated background */}
-      <span
-        className="absolute inset-0 bg-gradient-to-r from-[#8357DA] via-[#8357DA] to-[#8357DA] transform scale-x-0 group-hover:animate-left-to-right group-hover:origin-left group-hover:scale-x-100 transition-transform duration-500"
-      ></span>
-
-      {/* Text */}
-      <span className="relative z-10 text-[#8357DA] group-hover:text-white transition-colors duration-300">
-        Search Internships
-      </span>
-
-      {/* Icon */}
-      <i
-        className="bi bi-arrow-right ml-1 transition-transform ease-in-out duration-300 transform group-hover:translate-x-0 group-hover:opacity-100 -translate-x-6 opacity-0"
-      />
-    </button>
+          <SearchInternship/>
       
     
           </div>
@@ -211,34 +196,34 @@ const Domain: React.FC = ({ placeholder = "Search internships..." }) => {
     </section>
      
 <section>
-    <div className="min-h-screen flex flex-wrap w-full items-center gap-8 p-6 ml-[100px] mt-[100px]">
+    <div className="min-h-screen flex flex-wrap w-full items-center gap-8 p-6 ml-[100px] mt-[100px] ">
       {cards.map((card, index) => (
         <div
           key={index}
-          className="border border-gray-600 text-white rounded-xl p-6 w-[400px] shadow-lg bg-gradient-to-br bg-[length:150%] hover:bg-[length:110%] from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out    "
+          className="border border-gray-600 text-white rounded-xl p-6 w-[400px] shadow-lg bg-gradient-to-br bg-[length:150%] hover:bg-[length:110%] from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out  mt-[50px] h-[350px]  "
         >
           
             
           {/* Icon and Title */}
-          <div className="flex items-center mb-4  ">
+          <div className="flex items-center mb-4 mt-[20px] ">
             <div className="bg-purple-500 p-3 rounded-full">{card.icon}</div>
             <div className="ml-4">
-              <h3 className="text-xl font-semibold">{card.title}</h3>
-              <p className="text-gray-400">{card.subtitle}</p>
+              <h3 className="text-2xl font-semibold">{card.title}</h3>
+              <p className="text-[20px] text-gray-400">{card.subtitle}</p>
             </div>
           </div>
 
           {/* Details */}
           <div className="mb-4">
-            <p className="flex items-center text-gray-400">
+            <p className="flex items-center text-gray-400 text-[18px]">
               <span className="material-icons text-white mr-2"><MdWork className="mr-2 text-lg" /></span>
               {card.positions}
             </p>
-            <p className="flex items-center text-gray-400">
+            <p className="flex items-center text-gray-400 text-[18px]">
               <span className="material-icons text-white mr-2"> <BiDollar className="mr-2 text-lg" /></span>
               {card.salary}
             </p>
-            <p className="flex items-center text-gray-400">
+            <p className="flex items-center text-gray-400 text-[18px]">
               <span className="material-icons text-white mr-2"><MdTimer className="mr-2 text-lg" /></span>
               {card.duration}
             </p>
@@ -256,25 +241,7 @@ const Domain: React.FC = ({ placeholder = "Search internships..." }) => {
             ))}
           </div>
 
-          <button
-      className="relative border-[1.5px] border-[#8357DA] rounded-full text-[#8357DA] px-5 text-2xs py-2 px-[120px] mr-6 overflow-hidden group transition-all duration-300 mt-[30px] "
-    >
-      {/* Animated background */}
-      <span
-        className="absolute inset-0 bg-gradient-to-r from-[#8357DA] via-[#8357DA] to-[#8357DA] transform scale-x-0 group-hover:animate-left-to-right group-hover:origin-left group-hover:scale-x-100 transition-transform duration-500"
-      ></span>
-
-      {/* Text */}
-      <span className="relative z-10 text-[#8357DA] group-hover:text-white transition-colors duration-300">
-       Apply Now
-      </span>
-
-      {/* Icon */}
-      <i
-        className="bi bi-arrow-right ml-1 transition-transform ease-in-out duration-300 transform group-hover:translate-x-0 group-hover:opacity-100 -translate-x-6 opacity-0"
-      />
-    </button>
-      
+          <ApplyNow/>
         
           
         </div>
