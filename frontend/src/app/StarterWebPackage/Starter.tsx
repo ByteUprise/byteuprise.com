@@ -33,24 +33,24 @@ export default function Starter() {
               limited-time offer and establish your captivating online presence
               today!
             </p>
-            <div className="main-div">
-              <div className="inside-div">
-                <div className="sub">
-                  <p className="sub-symbol">-</p>
+
+            <div className="flex gap-4 items-center">
+              <div className="flex gap-1">
+                <div className="h-8 w-8 bg-white mt-10 text-center text-gray-800">
+                  +
                 </div>
-                <div>
-                  <p className="count">1</p>
+                <div className="h-8 w-8 bg-white mt-10 text-center text-gray-800">
+                  1
                 </div>
-                <div className="add">
-                  <p className="sub-symbol">+</p>
+                <div className="h-8 w-8 bg-white mt-10 text-center text-gray-800">
+                  -
                 </div>
               </div>
-              <div className="button">
-                <button className="border-[1.5px] border-[#8357DA] border-solid rounded-2xl text-white px-6 text-xs py-6 mr-6  mt-10 hover:bg-[#8357DA] hover:px-8 hover:text-white transition-all duration-300 flex ">
-                  Add to basket
-                  <p>
-                    <FaArrowRight className="arrow" />
-                  </p>
+
+              <div className="flex justify-center mt-10">
+                <button className="flex gap-4 items-center btn relative overflow-hidden px-4 py-2 text-sm font-semibold  text-gray-700 border border-white rounded-[40px] cursor-pointer transition-all duration-500 z-10 group hover:text-white">
+                  Add To Basket
+                  <span className="absolute top-0 left-0 w-0 h-full bg-[#8C52FF] transition-all duration-500 group-hover:w-full z-[-1]"></span>
                 </button>
               </div>
             </div>

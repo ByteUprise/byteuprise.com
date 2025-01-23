@@ -11,12 +11,10 @@ export default function RelatedProduct() {
           <img src="images/card-img.png" />
           <p>Business Web Package</p>
           <p>&#8377;19,999.00</p>
-          <div className="read-btn">
-            <button className="border-[1.5px] border-[#8357DA] border-solid rounded-2xl text-white px-6 text-xs py-6 mr-6  mt-10 hover:bg-[#8357DA] hover:px-8 hover:text-white transition-all duration-300 flex  ">
-              Add to basket
-              <p className="card-arr">
-                <FaArrowRight />
-              </p>
+          <div className="flex justify-center mt-2">
+            <button className="flex gap-4 items-center btn relative overflow-hidden px-4 py-2 text-sm font-semibold  text-gray-700 border border-black rounded-[40px] cursor-pointer transition-all duration-500 z-10 group hover:text-white hover:px-10">
+              Read More
+              <span className="absolute top-0 left-0 w-0 h-full bg-[#8C52FF] transition-all duration-500 group-hover:w-full z-[-1]"></span>
             </button>
           </div>
         </div>
@@ -25,12 +23,10 @@ export default function RelatedProduct() {
           <img src="images/card-img.png" />
           <p>Business Web Package</p>
           <p>&#8377;19,999.00</p>
-          <div className="read-btn">
-            <button className="border-[1.5px] border-[#8357DA] border-solid rounded-2xl text-white px-6 text-xs py-6 mr-6  mt-10 hover:bg-[#8357DA] hover:px-8 hover:text-white transition-all duration-300 flex  ">
-              Add to basket
-              <p className="card-arr">
-                <FaArrowRight />
-              </p>
+          <div className="flex justify-center mt-2">
+            <button className="flex gap-4 items-center btn relative overflow-hidden px-4 py-2 text-sm font-semibold  text-gray-700 border border-black rounded-[40px] cursor-pointer transition-all duration-500 z-10 group hover:text-white hover:px-10">
+              Read More
+              <span className="absolute top-0 left-0 w-0 h-full bg-[#8C52FF] transition-all duration-500 group-hover:w-full z-[-1]"></span>
             </button>
           </div>
         </div>
@@ -39,12 +35,10 @@ export default function RelatedProduct() {
           <img src="images/card-img.png" />
           <p>Business Web Package</p>
           <p>&#8377;19,999.00</p>
-          <div className="read-btn">
-            <button className="border-[1.5px] border-[#8357DA] border-solid rounded-2xl text-white px-6 text-xs py-6 mr-6  mt-10 hover:bg-[#8357DA] hover:px-8 hover:text-white transition-all duration-300 flex  ">
-              Add to basket
-              <p className="card-arr">
-                <FaArrowRight />
-              </p>
+          <div className="flex justify-center mt-2">
+            <button className="flex gap-4 items-center btn relative overflow-hidden px-4 py-2 text-sm font-semibold  text-gray-700 border border-black rounded-[40px] cursor-pointer transition-all duration-500 z-10 group hover:text-white hover:px-10">
+              Read More
+              <span className="absolute top-0 left-0 w-0 h-full bg-[#8C52FF] transition-all duration-500 group-hover:w-full z-[-1]"></span>
             </button>
           </div>
         </div>

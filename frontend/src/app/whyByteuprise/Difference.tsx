@@ -15,63 +15,62 @@ const Difference = () => {
             <h1>Features</h1>
             <hr className="custom-hr" />
             <div className="diff-card">
-              <p>Learning Approach</p>
-              <FaAngleRight style={{ color: "#8C52FF" }} />
-              
-            </div>
-
-            <div className="diff-card">
-              <p>Industry Alignment</p>
-              <FaAngleRight style={{ color: "#8C52FF"}} />
-            </div>
-
-            <div className="diff-card">
-              <p>Mentorship</p>
+              <p className="pt-1">Learning Approach</p>
               <FaAngleRight style={{ color: "#8C52FF" }} />
             </div>
 
             <div className="diff-card">
-              <p>Certification</p>
+              <p className="pt-1">Industry Alignment</p>
               <FaAngleRight style={{ color: "#8C52FF" }} />
             </div>
 
             <div className="diff-card">
-              <p>Practical Experience</p>
+              <p className="pt-1">Mentorship</p>
               <FaAngleRight style={{ color: "#8C52FF" }} />
             </div>
 
             <div className="diff-card">
-              <p>Community Engagement</p>
+              <p className="pt-1">Certification</p>
               <FaAngleRight style={{ color: "#8C52FF" }} />
             </div>
 
             <div className="diff-card">
-              <p>Flexibility</p>
+              <p className="pt-1">Practical Experience</p>
               <FaAngleRight style={{ color: "#8C52FF" }} />
             </div>
 
             <div className="diff-card">
-              <p>Skill Development</p>
+              <p className="pt-1">Community Engagement</p>
               <FaAngleRight style={{ color: "#8C52FF" }} />
             </div>
 
             <div className="diff-card">
-              <p>Career Support</p>
+              <p className="pt-1">Flexibility</p>
               <FaAngleRight style={{ color: "#8C52FF" }} />
             </div>
 
             <div className="diff-card">
-              <p>Technology Integration</p>
+              <p className="pt-1">Skill Development</p>
               <FaAngleRight style={{ color: "#8C52FF" }} />
             </div>
 
             <div className="diff-card">
-              <p>Feedback Mechanism</p>
+              <p className="pt-1">Career Support</p>
               <FaAngleRight style={{ color: "#8C52FF" }} />
             </div>
 
             <div className="diff-card">
-              <p>Accessibility</p>
+              <p className="pt-1">Technology Integration</p>
+              <FaAngleRight style={{ color: "#8C52FF" }} />
+            </div>
+
+            <div className="diff-card">
+              <p className="pt-1">Feedback Mechanism</p>
+              <FaAngleRight style={{ color: "#8C52FF" }} />
+            </div>
+
+            <div className="diff-card">
+              <p className="pt-1">Accessibility</p>
               <FaAngleRight style={{ color: "#8C52FF" }} />
             </div>
           </div>
@@ -82,52 +81,52 @@ const Difference = () => {
             <h1>ByteUprise Internship</h1>
             <hr className="custom-hr" />
             <div className="diff-card">
-              <p>Real-world projects & internships</p>
+              <p className="pt-1">Real-world projects & internships</p>
               <FaCheck style={{ color: "#8C52FF" }} />
             </div>
 
             <div className="diff-card">
-              <p>Align with current industry trends</p>
+              <p className="pt-1">Align with current industry trends</p>
               <FaCheck style={{ color: "#8C52FF" }} />
             </div>
 
             <div className="diff-card">
-              <p>Experience mentors available</p>
+              <p className="pt-1">Experience mentors available</p>
               <FaCheck style={{ color: "#8C52FF" }} />
             </div>
 
             <div className="diff-card">
-              <p>Recognized certification provide</p>
+              <p className="pt-1">Recognized certification provide</p>
               <FaCheck style={{ color: "#8C52FF" }} />
             </div>
 
             <div className="diff-card">
-              <p>Emphasis on hands-on learning</p>
+              <p className="pt-1">Emphasis on hands-on learning</p>
               <FaCheck style={{ color: "#8C52FF" }} />
             </div>
 
             <div className="diff-card">
-              <p>Active community for collaboration</p>
+              <p className="pt-1">Active community for collaboration</p>
               <FaCheck style={{ color: "#8C52FF" }} />
             </div>
 
             <div className="diff-card">
-              <p>Flexible learning schedules</p>
+              <p className="pt-1">Flexible learning schedules</p>
               <FaCheck style={{ color: "#8C52FF" }} />
             </div>
 
             <div className="diff-card">
-              <p>Focus on developing practical skills</p>
+              <p className="pt-1">Focus on developing practical skills</p>
               <FaCheck style={{ color: "#8C52FF" }} />
             </div>
 
             <div className="diff-card">
-              <p>Job placement assistance</p>
+              <p className="pt-1">Job placement assistance</p>
               <FaCheck style={{ color: "#8C52FF" }} />
             </div>
 
             <div className="diff-card">
-              <p>Utilize latest learning technologies</p>
+              <p className="pt-1">Utilize latest learning technologies</p>
               <FaCheck style={{ color: "#8C52FF" }} />
             </div>
 
@@ -149,62 +148,62 @@ const Difference = () => {
             <hr className="custom-hr" />
             <div className="diff-card">
               <p>Traditional coursework & lectures</p>
-              <FaXmark style={{ color: "#8C52FF", fontSize:"1rem"}}  />
+              <FaXmark style={{ color: "#8C52FF", fontSize: "1rem" }} />
             </div>
 
             <div className="diff-card">
               <p>May lag behind in industry relevance</p>
-              <FaXmark style={{ color: "#8C52FF", fontSize:"1rem"}}  />
+              <FaXmark style={{ color: "#8C52FF", fontSize: "1rem" }} />
             </div>
 
             <div className="diff-card">
               <p>Limited or no mentorship</p>
-             <FaXmark style={{ color: "#8C52FF", fontSize:"1rem"}}  />
+              <FaXmark style={{ color: "#8C52FF", fontSize: "1rem" }} />
             </div>
 
             <div className="diff-card">
               <p>Limited certification option</p>
-             <FaXmark style={{ color: "#8C52FF", fontSize:"1rem"}}  />
+              <FaXmark style={{ color: "#8C52FF", fontSize: "1rem" }} />
             </div>
 
             <div className="diff-card">
               <p>More theoretical approach</p>
-             <FaXmark style={{ color: "#8C52FF", fontSize:"1rem"}}  />
+              <FaXmark style={{ color: "#8C52FF", fontSize: "1rem" }} />
             </div>
 
             <div className="diff-card">
               <p>Limited community interaction</p>
-             <FaXmark style={{ color: "#8C52FF", fontSize:"1rem"}}  />
+              <FaXmark style={{ color: "#8C52FF", fontSize: "1rem" }} />
             </div>
 
             <div className="diff-card">
               <p>Fixed course structures</p>
-             <FaXmark style={{ color: "#8C52FF", fontSize:"1rem"}}  />
+              <FaXmark style={{ color: "#8C52FF", fontSize: "1rem" }} />
             </div>
 
             <div className="diff-card">
               <p>Emphasis on theoretical knowledge</p>
-             <FaXmark style={{ color: "#8C52FF", fontSize:"1rem"}}  />
+              <FaXmark style={{ color: "#8C52FF", fontSize: "1rem" }} />
             </div>
 
             <div className="diff-card">
               <p>Limited career guidance</p>
-             <FaXmark style={{ color: "#8C52FF", fontSize:"1rem"}}  />
+              <FaXmark style={{ color: "#8C52FF", fontSize: "1rem" }} />
             </div>
 
             <div className="diff-card">
               <p>Relies on traditional teaching method</p>
-             <FaXmark style={{ color: "#8C52FF", fontSize:"1rem"}}  />
+              <FaXmark style={{ color: "#8C52FF", fontSize: "1rem" }} />
             </div>
 
             <div className="diff-card">
               <p>Irregular or no feedback system</p>
-             <FaXmark style={{ color: "#8C52FF", fontSize:"1rem"}}  />
+              <FaXmark style={{ color: "#8C52FF", fontSize: "1rem" }} />
             </div>
 
             <div className="diff-card">
               <p>User interface may vary in usability</p>
-             <FaXmark style={{ color: "#8C52FF", fontSize:"1rem"}}  />
+              <FaXmark style={{ color: "#8C52FF", fontSize: "1rem" }} />
             </div>
           </div>
         </div>

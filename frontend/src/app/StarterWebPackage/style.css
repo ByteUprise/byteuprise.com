@@ -37,7 +37,7 @@ body {
   }
 
   .button {
-    font-size: 10px;
+    font-size: 8px;
     margin-top: 0.5rem;
   }
 }
@@ -65,7 +65,7 @@ body {
 .image {
   width: 100%;
   max-width: 500px;
-  height: 600px;
+  height: 500px;
 }
 
 .head-1,
@@ -75,22 +75,22 @@ body {
 }
 
 .head-1 {
-  font-size: 1.3rem;
+  font-size: 0.9rem;
 }
 .head-2 {
   margin-top: 1rem;
   color: #8c52ff;
-  font-size: 1.3rem;
+  font-size: 0.9rem;
 }
 
 .head-3 {
-  font-size: 2.5rem;
+  font-size: 2rem;
   margin-top: 1rem;
 }
 
 .para {
   color: white;
-  font-size: 1.2rem;
+  font-size: 1rem;
 }
 
 .price,
@@ -116,8 +116,8 @@ body {
 
 .inside-div div {
   background-color: white;
-  height: 3rem;
-  width: 3rem;
+  height: 2rem;
+  width: 2rem;
   margin-left: 0.1rem;
   margin-top: 1.5rem;
   text-align: center;
@@ -132,14 +132,14 @@ body {
 .button button {
   color: rgba(255, 255, 255, 0.5);
   margin: 1.4rem 2rem;
-  padding: 15px;
+  padding: 10px;
   border-radius: 25px;
   border: 1px solid white;
   font-size: 1rem !important;
 }
 
 .arrow {
-  margin-left: 1rem;
+  padding-left: 1rem;
   display: none;
 }
 
@@ -168,39 +168,39 @@ body {
 .desc {
   color: white;
   margin: 1rem 0 1rem 0;
-  font-size: 2rem;
+  font-size: 1.5rem;
 }
 
 .desc-para {
   color: white;
   margin: 1rem 0 1rem 0;
-  font-size: 1.5rem;
+  font-size: 1.1rem;
 }
 
 .feature {
   color: white;
-  font-size: 2rem;
+  font-size: 1.5rem;
   margin-bottom: 0.5rem;
 }
 
 .feature-cont > h3 {
   color: white;
-  font-size: 1.5rem;
-  font-weight: 800;
+  font-size: 1.2rem;
+  font-weight: 700;
 }
 
 .feature-cont p {
   color: white;
-  font-size: 1.5rem;
+  font-size: 1.2rem;
   margin: 0.5rem;
 }
 
 /* RELATED PRODUCT */
 
 .card {
-  height: 450px;
-  width: 400px;
-  background-color: white;
+  height: 350px;
+  width:280px;
+  background-color: #D9D9D9;
   display: flex;
   flex-direction: column;
   text-align: center;
@@ -240,6 +240,14 @@ body {
   transition: 0.5 ease-in;
 }
 
+
+
+.card-arr.show {
+  transform: translateX(0);  /* Move the element to its original position */
+  opacity: 1;                /* Make the element fully visible */
+}
+
+
 .read-btn button:hover .card-arr {
   display: block;
 }
@@ -250,7 +258,7 @@ body {
 
 .card p {
   font-weight: 500;
-  font-size: 1.5rem;
+  font-size: 1.2rem;
 }
 
 .prod-head {
@@ -268,9 +276,9 @@ body {
 }
 
 .sub-symbol {
-  font-size: 2rem;
+  font-size: 1rem;
 }
 .count {
   font-size: 1rem;
-  margin-top: 0.8rem;
+  
 }
