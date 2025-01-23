@@ -33,12 +33,12 @@ const FullStackCoursePage: React.FC = () => {
             <Header />
             <div className=" flex flex-col md:flex-row items-center justify-between px-8">
                 {/* Left Side: Text Content */}
-                <div className="md:w-1/2 text-center md:text-left text-top   ">
-                    <h1 className="text-7xl font-bold mb-8">
+                <div className="md:w-1/2 text-center md:text-left text-top  mt-[-128] ">
+                    <h1 className="text-6xl font-bold mb-8">
                         Master Full Stack <span className="text-purple-600"><br />Development</span>
                     </h1>
                     <p className="mt-4 mb-4 text-xl text-gray-300">
-                        Comprehensive training that combines both front-end and back-end<br /> development. Learn to build fully functional web<br /> applications from start to finish.<br />
+                        Comprehensive training that combines both front-end<br /> and back-end development. Learn to build fully functional web<br /> applications from start to finish.<br />
                     </p>
                     <EnrollNowButton />
                 </div>
@@ -50,7 +50,7 @@ const FullStackCoursePage: React.FC = () => {
                         <img
                             src="/images/fullstackdevmaster.gif"
                             alt="Image 2"
-                            className="w-[860px] h-[860px] object-cover rounded-lg"
+                            className="w-[700px] h-[700px] object-cover rounded-lg"
                         />
                     </div>
                 </div>
@@ -60,8 +60,8 @@ const FullStackCoursePage: React.FC = () => {
 
             {/* Program Highlights Section */}
             <div className="py-16 bg-black">
-                <h2 className="text-5xl font-bold text-center text-white">Program Highlights</h2>
-                <p className="mt-12 text-center text-gray-400 text-lg">
+                <h2 className="text-4xl font-bold text-center text-white">Program Highlights</h2>
+                <p className="mt-6 text-center text-white text-lg">
                     Master both front-end and back-end development skills
                 </p>
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8 mt-32 px-8 justify-center items-center max-w-6xl mx-auto">
@@ -93,7 +93,7 @@ const FullStackCoursePage: React.FC = () => {
                     ].map((highlight, index) => (
                         <div
                             key={index}
-                            className="relative bg-gradient-to-br from-black to-black via-black hover:from-black hover:to-purple-700 hover:via-black hover:via-purple-500 transition-all duration-1000 p-8 rounded-xl shadow-lg text-white flex flex-col justify-between h-[350px] w-full max-w-full aspect-[16/9] bg-[length:150%_150%] hover:bg-[length:100%_100%] bg-gradient-to-b from-black to-purple-500 via-black via-[85%_purple-500] border border-gray-700 rounded-3xl"
+                            className="relative bg-gradient-to-br from-black to-black via-black hover:from-black hover:to-purple-700 hover:via-black transition-all duration-1000 p-8 rounded-xl shadow-lg text-white flex flex-col justify-between h-[350px] w-full max-w-full aspect-[16/9] bg-[length:150%_150%] hover:bg-[length:100%_100%] bg-gradient-to-b from-black to-purple-500 via-black via-[85%_purple-500] border border-gray-700 rounded-3xl"
                         >
 
                             {/* Icon Section */}
@@ -126,194 +126,195 @@ const FullStackCoursePage: React.FC = () => {
 
 
             <section className="p-8 md:p-16 mb-16">
-                <div className="flex flex-col items-center gap-6">
-                    <h1 className="text-white text-4xl font-bold mb-16">
-                        Hands-On Experience
-                    </h1>
+    <div className="flex flex-col items-center gap-6">
+        <h1 className="text-white text-3xl mt-40">Projects</h1>
+        <h1 className="text-white text-4xl font-bold mb-40">Hands-On Experience</h1>
+    </div>
+    <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+        {/* First Card */}
+        <div className="relative bg-gradient-to-br from-black to-black via-black hover:from-black hover:to-purple-700 hover:via-black transition-all duration-1000 rounded-xl shadow-lg text-white flex flex-col justify-between h-[390px] w-full max-w-full aspect-[16/9] bg-[length:150%_150%] hover:bg-[length:100%_100%] bg-gradient-to-b from-black to-purple-500 via-black via-[85%_purple-500] border border-gray-700 rounded-3xl">
+            <div className="absolute border-2 rounded-2xl border-[#8C52FF] inset-0 bg-gradient-to-tl from-[#8C52FF] via-black to-black opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+            <div className="relative z-10">
+                <div className="w-full overflow-hidden rounded-t-2xl">
+                    <Image
+                        src="/images/fullstackdevimg1.png"
+                        alt="E-commerce Platform"
+                        width={560}
+                        height={280}
+                        className="w-full object-cover"
+                    />
                 </div>
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-                    {/* First Card */}
-                    <div className="group relative flex flex-col gap-8 p-0 border-2 rounded-2xl border-[#8C52FF] bg-gradient-to-tl from-gray-700 via-black to-black transition-all duration-300 ease-in-out">
-                        <div className="absolute border-2 rounded-2xl border-[#8C52FF] inset-0 bg-gradient-to-tl from-[#8C52FF] via-black to-black opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                        <div className="relative z-10">
-                            <div className="w-full overflow-hidden rounded-t-2xl">
-                                <Image
-                                    src="/images/fullstackdevimg1.png"
-                                    alt="E-commerce Platform"
-                                    width={560}
-                                    height={280}  // Set a fixed height, or you can use aspect-ratio for dynamic height
-                                    className="w-full object-cover"
-                                />
-                            </div>
-                            <h1 className="text-white-400 text-[24px] font-bold p-4">
-                                E-commerce Platform
-                            </h1>
-                            <p className="text-white-300 p-4">
-                                Develop an online shopping cart and payment system.
-                            </p>
-                            {/* Stack Boxes */}
-                            <div className="flex gap-2 p-4">
-                                <div className="px-3 py-1 bg-[#8C52FF] text-white text-xs rounded-lg">React</div>
-                                <div className="px-3 py-1 bg-[#8C52FF] text-white text-xs rounded-lg">Node.js</div>
-                                <div className="px-3 py-1 bg-[#8C52FF] text-white text-xs rounded-lg">MongoDB</div>
-                            </div>
-                        </div>
-                    </div>
-                    {/* Second Card */}
-                    <div className="group relative flex flex-col gap-8 p-0 border-2 rounded-2xl border-[#8C52FF] bg-gradient-to-tl from-gray-700 via-black to-black transition-all duration-300 ease-in-out">
-                        <div className="absolute border-2 rounded-2xl border-[#8C52FF] inset-0 bg-gradient-to-tl from-[#8C52FF] via-black to-black opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                        <div className="relative z-10">
-                            <div className="w-full overflow-hidden rounded-t-2xl">
-                                <Image
-                                    src="/images/fullstackdevimg2.png"
-                                    alt="Social Media Dashboard"
-                                    width={560}
-                                    height={280}  // Fixed height or dynamic aspect ratio can be used
-                                    className="w-full object-cover"
-                                />
-                            </div>
-                            <h1 className="text-white-400 text-[24px] font-bold p-4">
-                                Social Media Dashboard
-                            </h1>
-                            <p className="text-white-300 p-4">
-                                Create an analytics dashboard with real-time updates and visualization.
-                            </p>
-                            {/* Stack Boxes */}
-                            <div className="flex gap-2 p-4">
-                                <div className="px-3 py-1 bg-[#8C52FF] text-white text-xs rounded-lg">Vue.js</div>
-                                <div className="px-3 py-1 bg-[#8C52FF] text-white text-xs rounded-lg">Express</div>
-                                <div className="px-3 py-1 bg-[#8C52FF] text-white text-xs rounded-lg">Socket.io</div>
-                            </div>
-                        </div>
-                    </div>
-                    {/* Third Card */}
-                    <div className="group relative flex flex-col gap-8 p-0 border-2 rounded-2xl border-[#8C52FF] bg-gradient-to-tl from-gray-700 via-black to-black transition-all duration-300 ease-in-out">
-                        <div className="absolute border-2 rounded-2xl border-[#8C52FF] inset-0 bg-gradient-to-tl from-[#8C52FF] via-black to-black opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                        <div className="relative z-10">
-                            <div className="w-full overflow-hidden rounded-t-2xl">
-                                <Image
-                                    src="/images/fullstackdevimg3.png"
-                                    alt="Project Management App"
-                                    width={560}
-                                    height={280}  // Fixed height or dynamic aspect ratio can be used
-                                    className="w-full object-cover"
-                                />
-                            </div>
-                            <h1 className="text-white-400 text-[24px] font-bold p-4">
-                                Project Management App
-                            </h1>
-                            <p className="text-white-300 p-4">
-                                Develop a collaborative project management solution.
-                            </p>
-                            {/* Stack Boxes */}
-                            <div className="flex gap-2 p-4">
-                                <div className="px-3 py-1 bg-[#8C52FF] text-white text-xs rounded-lg">Angular</div>
-                                <div className="px-3 py-1 bg-[#8C52FF] text-white text-xs rounded-lg">Firebase</div>
-                                <div className="px-3 py-1 bg-[#8C52FF] text-white text-xs rounded-lg">Redux</div>
-                            </div>
-                        </div>
-                    </div>
+                <h1 className="text-white-400 text-[24px] font-bold p-4">
+                    E-commerce Platform
+                </h1>
+                <p className="text-white-300 p-4">
+                    Develop an online shopping cart and payment system.
+                </p>
+                {/* Stack Boxes */}
+                <div className="flex gap-2 p-4 flex-wrap">
+                    <div className="px-3 py-1 bg-[#8C52FF] text-white text-xs font-bold rounded-md">React</div>
+                    <div className="px-3 py-1 bg-[#8C52FF] text-white text-xs font-bold rounded-md">Node.js</div>
+                    <div className="px-3 py-1 bg-[#8C52FF] text-white text-xs font-bold rounded-md">MongoDB</div>
                 </div>
-            </section>
+            </div>
+        </div>
+        {/* Second Card */}
+        <div className="relative bg-gradient-to-br from-black to-black via-black hover:from-black hover:to-purple-700 hover:via-black transition-all duration-1000 rounded-xl shadow-lg text-white flex flex-col justify-between h-[390px] w-full max-w-full aspect-[16/9] bg-[length:150%_150%] hover:bg-[length:100%_100%] bg-gradient-to-b from-black to-purple-500 via-black via-[85%_purple-500] border border-gray-700 rounded-3xl">
+            <div className="absolute border-2 rounded-2xl border-[#8C52FF] inset-0 bg-gradient-to-tl from-[#8C52FF] via-black to-black opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+            <div className="relative z-10">
+                <div className="w-full overflow-hidden rounded-t-2xl">
+                    <Image
+                        src="/images/fullstackdevimg2.png"
+                        alt="Social Media Dashboard"
+                        width={560}
+                        height={280}
+                        className="w-full object-cover"
+                    />
+                </div>
+                <h1 className="text-white-400 text-[24px] font-bold p-4">
+                    Social Media Dashboard
+                </h1>
+                <p className="text-white-300 p-4">
+                    Create an analytics dashboard with real-time updates and visualization.
+                </p>
+                {/* Stack Boxes */}
+                <div className="flex gap-2 p-4 mt-[-25] flex-wrap">
+                    <div className="px-3 py-1 bg-[#8C52FF] text-white text-xs font-bold rounded-md">Vue.js</div>
+                    <div className="px-3 py-1 bg-[#8C52FF] text-white text-xs font-bold rounded-md">Express</div>
+                    <div className="px-3 py-1 bg-[#8C52FF] text-white text-xs font-bold rounded-md">Socket.io</div>
+                </div>
+            </div>
+        </div>
+        {/* Third Card */}
+        <div className="relative bg-gradient-to-br from-black to-black via-black hover:from-black hover:to-purple-700 hover:via-black transition-all duration-1000 rounded-xl shadow-lg text-white flex flex-col justify-between h-[390px] w-full max-w-full aspect-[16/9] bg-[length:150%_150%] hover:bg-[length:100%_100%] bg-gradient-to-b from-black to-purple-500 via-black via-[85%_purple-500] border border-gray-700 rounded-3xl">
+            <div className="absolute border-2 rounded-2xl border-[#8C52FF] inset-0 bg-gradient-to-tl from-[#8C52FF] via-black to-black opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+            <div className="relative z-10">
+                <div className="w-full overflow-hidden rounded-t-2xl">
+                    <Image
+                        src="/images/fullstackdevimg3.png"
+                        alt="Project Management App"
+                        width={560}
+                        height={280}
+                        className="w-full object-cover"
+                    />
+                </div>
+                <h1 className="text-white-400 text-[24px] font-bold p-4">
+                    Project Management App
+                </h1>
+                <p className="text-white-300 p-4">
+                    Develop a collaborative project management solution.
+                </p>
+                {/* Stack Boxes */}
+                <div className="flex gap-2 p-4 flex-wrap">
+                    <div className="px-3 py-1 bg-[#8C52FF] text-white text-xs font-bold rounded-md">Angular</div>
+                    <div className="px-3 py-1 bg-[#8C52FF] text-white text-xs font-bold rounded-md">Firebase</div>
+                    <div className="px-3 py-1 bg-[#8C52FF] text-white text-xs font-bold rounded-md">Redux</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
 
 
 
             {/* Course Details Section */}
             <div className="py-16 bg-black">
-                <h2 className="text-5xl font-bold text-center text-white p-4">
+                <h2 className="text-4xl font-bold text-center text-white p-4">
                     Full Stack Web Development Course
                 </h2>
-                <p className="mt-4 text-gray-400 text-left max-w-6xl mx-auto p-6 text-xl">
+                <p className="mt-4 text-white text-left max-w-7xl mx-auto p-6 text-2xl mb-20">
                     A comprehensive program that covers both frontend and backend web development. Learn modern technologies including HTML, CSS, JavaScript, React, Node.js, Express, and MongoDB. This course is designed for aspiring web developers and includes hands-on projects, real-world applications, and industry best practices. Perfect for beginners and those looking to transition into web development careers. </p>
-                <div className="grid grid-cols-5 lg:grid-cols-2 gap-12 mt-8 px-6 text-gray-300 p-8 ml-52">
+                <div className="grid grid-cols-5 lg:grid-cols-2 gap-12 mt-8 px-6 text-gray-300 p-8 ml-36">
                     {/* Item 1 */}
                     <div className="flex items-center space-x-4">
                         <div>
-                            <img src="/images/fullstackdevicon1.png" alt="Mode Icon" className="w-10 h-10" />
+                            <img src="/images/fullstackdevicon1.png" alt="Mode Icon" className="w-20 h-20" />
                         </div>
                         <div>
-                            <h4 className="font-bold text-lg">Mode of the Course</h4>
-                            <p>LIVE + Recordings + Projects</p>
+                            <h4 className="font-bold text-xl">Mode of the Course</h4>
+                            <p className="text-white text-xl">LIVE + Recordings + Projects</p>
                         </div>
                     </div>
                     {/* Item 2 */}
                     <div className="flex items-center space-x-4">
                         <div>
-                            <img src="/images/fullstackdevicon2.png" alt="Lectures Icon" className="w-10 h-10" />
+                            <img src="/images/fullstackdevicon2.png" alt="Lectures Icon" className="w-20 h-20" />
                         </div>
                         <div>
-                            <h4 className="font-bold text-lg">No. of Lectures</h4>
-                            <p>120 LIVE lectures + Recordings [Project Solutions]</p>
+                            <h4 className="font-bold text-xl">No. of Lectures</h4>
+                            <p className="text-white text-xl">120 LIVE lectures + Recordings [Project <br/> Solutions]</p>
                         </div>
                     </div>
                     {/* Item 3 */}
                     <div className="flex items-center space-x-4">
                         <div>
-                            <img src="/images/fullstackdevicon3.png" alt="Recording Icon" className="w-10 h-10" />
+                            <img src="/images/fullstackdevicon3.png" alt="Recording Icon" className="w-20 h-20" />
                         </div>
                         <div>
-                            <h4 className="font-bold text-lg">Class Recording Provided</h4>
-                            <p>Yes [HD Quality]</p>
+                            <h4 className="font-bold text-xl">Class Recording Provided</h4>
+                            <p className="text-white text-xl">Yes [HD Quality]</p>
                         </div>
                     </div>
                     {/* Item 4 */}
                     <div className="flex items-center space-x-4">
                         <div>
-                            <img src="/images/fullstackdevicon4.png" alt="Validity Icon" className="w-10 h-10" />
+                            <img src="/images/fullstackdevicon4.png" alt="Validity Icon" className="w-20 h-20" />
                         </div>
                         <div>
-                            <h4 className="font-bold text-lg">Course Validity</h4>
-                            <p>2 Years</p>
+                        <h4 className="font-bold text-xl">Doubt Classes</h4>
+                        <p className="text-white text-xl">40 Doubt Sessions</p>
                         </div>
                     </div>
                     {/* Item 5 */}
                     <div className="flex items-center space-x-4">
                         <div>
-                            <img src="/images/fullstackdevicon5.png" alt="Doubt Classes Icon" className="w-10 h-10" />
+                            <img src="/images/fullstackdevicon5.png" alt="Doubt Classes Icon" className="w-20 h-20" />
                         </div>
                         <div>
-                            <h4 className="font-bold text-lg">Doubt Classes</h4>
-                            <p>40 Doubt Sessions</p>
+                        <h4 className="font-bold text-xl">Course Validity</h4>
+                        <p className="text-white text-xl">2 Years</p>
+
                         </div>
                     </div>
                     {/* Item 6 */}
                     <div className="flex items-center space-x-4">
                         <div>
-                            <img src="/images/fullstackdevicon6.png" alt="Technologies Icon" className="w-10 h-10" />
+                            <img src="/images/fullstackdevicon6.png" alt="Technologies Icon" className="w-20 h-20" />
                         </div>
                         <div>
-                            <h4 className="font-bold text-lg">Technologies Covered</h4>
-                            <p>HTML, CSS, JavaScript, React, Node.js</p>
+                            <h4 className="font-bold text-xl">Technologies Covered</h4>
+                            <p className="text-white text-xl">HTML, CSS, JavaScript, React, Node.js</p>
                         </div>
                     </div>
                     {/* Item 7 */}
                     <div className="flex items-center space-x-4">
                         <div>
-                            <img src="/images/fullstackdevicon7.png" alt="Start Date Icon" className="w-10 h-10" />
+                            <img src="/images/fullstackdevicon7.png" alt="Start Date Icon" className="w-20 h-20" />
                         </div>
                         <div>
-                            <h4 className="font-bold text-lg">Class Starts On</h4>
-                            <p>25th April, 2024</p>
+                            <h4 className="font-bold text-xl">Class Starts On</h4>
+                            <p className="text-white text-xl">25th April, 2024</p>
                         </div>
                     </div>
                     {/* Item 8 */}
                     <div className="flex items-center space-x-4">
                         <div>
-                            <img src="/images/fullstackdevicon8.png" alt="Timings Icon" className="w-10 h-10" />
+                            <img src="/images/fullstackdevicon8.png" alt="Timings Icon" className="w-20 h-20" />
                         </div>
                         <div>
-                            <h4 className="font-bold text-lg">Class Timings</h4>
-                            <p>7:00pm - 9:30pm</p>
+                        <h4 className="font-bold text-xl">Class Schedule</h4>
+                        <p className="text-white text-xl">LIVE [Tuesday, Thursday, Saturday, Sunday]</p>
+                                                    
                         </div>
                     </div>
                     {/* Item 9 */}
                     <div className="flex items-center space-x-4">
                         <div>
-                            <img src="/images/fullstackdevicon9.png" alt="Schedule Icon" className="w-10 h-10" />
+                            <img src="/images/fullstackdevicon9.png" alt="Schedule Icon" className="w-20 h-20" />
                         </div>
                         <div>
-                            <h4 className="font-bold text-lg">Class Schedule</h4>
-                            <p>LIVE [Tuesday, Thursday, Saturday, Sunday]</p>
+                        <h4 className="font-bold text-xl">Class Timings</h4>
+                        <p className="text-white text-xl">7:00pm - 9:30pm</p>
                         </div>
                     </div>
                     {/* Blank Item */}
@@ -335,14 +336,14 @@ const FullStackCoursePage: React.FC = () => {
                 >
                     {/* Top Section */}
                     <div className="mb-10 text-center flex flex-col items-center justify-center ml-48">
-                    <h1 className="text-5xl font-bold mb-8 mt-16">
-                        Ready To Start Your <span className="text-purple-600">Journey?</span>
-                    </h1>
-  <p className="text-gray-300 mt-4 text-center mb-16">
-    join your next cohort to transform your career in tech.
-  </p>
-  <ApplyNowButton/>
-</div>
+                        <h1 className="text-5xl font-bold mb-8 mt-44">
+                            Ready To Start Your <span className="text-purple-600">Journey?</span>
+                        </h1>
+                        <p className="text-white text-3xl mt-4 text-center mb-16">
+                            join your next cohort to transform your career in tech.
+                        </p>
+                        <ApplyNowButton />
+                    </div>
                 </div>
             </section>
             <Footer />
