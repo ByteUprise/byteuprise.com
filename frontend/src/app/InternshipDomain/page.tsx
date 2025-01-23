@@ -172,7 +172,7 @@ const Domain: React.FC = ({ placeholder = "Search internships..." }) => {
     
           <section>
           {/* Search Section */}
-          <div className="flex items-center bg-gray-800 border border-gray-500 h-[50px] px-4 py-2  max-w-7xl mt-[150px] ml-[120px] rounded-xl">
+          <div className="flex items-center bg-gray-800 border border-gray-500 h-[50px] px-4 py-2  max-w-7xl mt-[150px] ml-[200px] rounded-xl">
       <input
         type="text"
         placeholder={placeholder}
@@ -196,7 +196,7 @@ const Domain: React.FC = ({ placeholder = "Search internships..." }) => {
     </section>
      
 <section>
-    <div className="min-h-screen flex flex-wrap w-full items-center gap-8 p-6 ml-[100px] mt-[100px] ">
+    <div className="min-h-screen flex flex-wrap w-full items-center gap-8 p-6 ml-[180px] mt-[100px] ">
       {cards.map((card, index) => (
         <div
           key={index}
