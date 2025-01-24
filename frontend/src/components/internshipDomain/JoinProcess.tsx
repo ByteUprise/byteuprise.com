@@ -39,9 +39,9 @@ const JoinProcess = () => {
           {joinProcess.map((item, index) => (
             <div
               key={index}
-              className=" group relative flex flex-col gap-8 p-4 md:p-8 border-2 rounded-2xl border-[#8C52FF]  bg-gradient-to-tl from-gray-700 via-black to-black transition-all duration-300 ease-in-out"
+              className=" group relative flex flex-col gap-8 p-4 md:p-8 border-2 rounded-2xl border-[#8C52FF]  bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out"
             >
-              <div className="absolute  rounded-2xl border-[#8C52FF] inset-0 bg-gradient-to-tl from-[#8C52FF] via-black to-black opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+          
               <div className="realative z-10 flex flex-col items-center ">
                 <h1 className="text-white-400 text-center text-3xl font-bold px-4 py-2 bg-[#8C52FF] rounded-full">{item.number}</h1>
                 <h1 className="text-white-400  text-xl  mt-4">
