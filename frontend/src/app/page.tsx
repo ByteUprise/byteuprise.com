@@ -11,9 +11,9 @@ import Faq from "@/components/Internship/faq";
 import Hero from "@/components/Hero";
 import Header from "@/components/Header/Header";
 import GraduateScroll from "@/components/graduateScroll";
-import WhoWeAre from "./WhoWeAre/page";
 import EmpowerCoders from "@/components/EmpowerCoders";
 import Benefits from "@/components/services/ExperienceKeyBenefits";
+
 interface Plan {
   title: string;
   description: string;
@@ -332,7 +332,6 @@ const Internship: React.FC = () => {
       <Faq />
       <ByteupriseNews />
       <SpecificQue />
-      <WhoWeAre />
       <Footer />
     </main>
   );
