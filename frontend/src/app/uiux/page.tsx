@@ -10,124 +10,128 @@ const UIUXDesignPage: React.FC = () => {
     <div className="bg-black text-white min-h-screen">
       {/* Header Section */}
       <Header />
-      
-
-{/* Main Content Section */}
-<div className="max-w-7xl mx-auto px-4 py-16 bg-black text-white relative">
-  {/* GIF Section */}
-  <div className="relative w-full">
-    <img
-      src="/images/uiuxcube.gif"
-      alt="Design Cube"
-      className="w-full h-auto" 
-    />
-    {/* Text Section */}
-    <div className="absolute inset-0 flex flex-col items-left justify-left text-left p-4">
-      <h2 className="text-5xl font-bold mb-6">UI/UX Design</h2>
-      <p className="text-lg leading-relaxed text-gray-300 max-w-3xl">
-        Shaping your ideas and molding them to look <br/> effectively appealing
-        and easy to navigate <br/> for your users. Our UI/UX design and <br/>
-        development services strike the perfect <br/> balance between creative
-        virtualization <br/> and disciplined composition.
-      </p>
-    </div>
-  </div>
 
 
 
-  <div className="text-center mt-16 bg-black py-8">
-  <h2 className="text-2xl font-bold text-white">Streamlining the Development Journey</h2>
-  <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-8">
-    {/* Card 1 */}
-    <div className="p-4 bg-white rounded-lg shadow-md transition duration-3000 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
-      <div className="flex justify-center">
-        <img
-          src="/images/uiuximg1.png" 
-          alt="Strategy Icon"
-          className="w-12 h-12 mb-4"
-        />
-      </div>
-      <h3 className="text-lg font-bold text-black">Strategy and Research</h3>
-      <p className="text-gray-700 mt-2">
-        Evolving design elements to provide an interactive experience across
-        multiple platforms.
-      </p>
-    </div>
 
-    {/* Card 2 */}
-    <div className="p-4 bg-white rounded-lg shadow-md transition duration-3000 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
-      <div className="flex justify-center">
-        <img
-          src="/images/uiuximg2.png" 
-          alt="Product Design Icon"
-          className="w-12 h-12 mb-4"
-        />
-      </div>
-      <h3 className="text-lg font-bold text-black">Prospective Product Design</h3>
-      <p className="text-gray-700 mt-2">
-        Every critical point can save you time and keep you ahead of the curve.
-      </p>
-    </div>
+      <div className="bg-black text-white font-sans">
+        {/* Header Section */}
+        <div className=" flex flex-col md:flex-row items-center justify-between px-8">
+          {/* Left Side: Text Content */}
+          <div className="md:w-1/2 text-center md:text-left text-top  mt-[-256] p-8 ">
+            <h1 className="text-7xl font-bold mb-8">
+              UI/UX Design                    </h1>
+            <p className="mt-4 mb-4 text-2xl text-gray-300">
+              Shaping your ideas and molding them to look <br /> effectively appealing
+              and easy to navigate <br /> for your users. Our UI/UX design and <br />
+              development services strike the perfect <br /> balance between creative
+              virtualization <br /> and disciplined composition.                    </p>
+          </div>
 
-    {/* Card 3 */}
-    <div className="p-4 bg-white rounded-lg shadow-md transition duration-3000 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
-      <div className="flex justify-center">
-        <img
-          src="/images/uiuximg3.png" 
-          alt="Development Icon"
-          className="w-12 h-12 mb-4"
-        />
-      </div>
-      <h3 className="text-lg font-bold text-black">Robust and Secure Development</h3>
-      <p className="text-gray-700 mt-2">
-        Accelerate your ideas with our innovative design strategies tailored
-        for business needs.
-      </p>
-    </div>
-
-    {/* Card 4 */}
-    <div className="p-4 bg-white rounded-lg shadow-md transition duration-3000 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
-      <div className="flex justify-center">
-        <img
-          src="/images/uiuximg4.png"
-          alt="QA Icon"
-          className="w-12 h-12 mb-4"
-        />
-      </div>
-      <h3 className="text-lg font-bold text-black">Quality Assurance and Support</h3>
-      <p className="text-gray-700 mt-2">
-        Ensure top-notch performance with reliable QA testing and robust
-        support systems.
-      </p>
-    </div>
-  </div>
-</div>
+          {/* Right Side: Image Placeholder */}
+          <div className="md:w-1/2 flex justify-center mt-8 md:mt-0">
+            <div className="w-[860px] h-[860px] rounded-lg flex items-center justify-center">
+              {/* Replace the div below with your actual image */}
+              <img
+                src="/images/uiuxcube.gif"
+                alt="Image 2"
+                className="w-[700px] h-[700px] object-cover rounded-lg"
+              />
+            </div>
+          </div>
+        </div>
 
 
 
-{/* Call to Action */}
-<div className="mt-16 bg-purple-600 text-center py-8 rounded-xl flex flex-col items-center">
-  <h3 className="text-3xl font-bold py-5">Your Ideas and Our Empirical Solutions</h3>
-  <p className="text-gray-200 mt-2 py-5">
-    We offer creatively elegant and functionally articulate designs for
-    enhancing your visual presence.
-  </p>
-  <button className="dm-sans w-[160px] px-6 py-2 rounded-s-full rounded-e-full bg-[white] border-[1px] border-[#8C52FF] hover:bg-transparent hover:border-white transition-all duration-300 m-2 text-black flex justify-center items-center relative overflow-hidden">
-    <span className="relative z-10">Read More</span>
-    <svg
-      width="30"
-      height="20"
-      xmlns="http://www.w3.org/2000/svg"
-      fillRule="evenodd"
-      clipRule="evenodd"
-      className="ml-3 absolute right-0 translate-x-[0%] transition-transform duration-700 ease-in-out"
-    >
-      <path d="M21.883 12l-7.527 6.235.644.765 9-7.521-9-7.479-.645.764 7.529 6.236h-21.884v1h21.883z" />
-    </svg>
-  </button>
+        <div className="text-center mt-16 bg-black py-8">
+          <h2 className="text-5xl p-5 mb-16 font-bold text-white">Streamlining the Development Journey</h2>
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-8 p-16">
+            {/* Card 1 */}
+            <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
+              <div className="flex justify-center">
+                <img
+                  src="/images/uiuximg1.png"
+                  alt="Strategy Icon"
+                  className="w-24 h-28 mb-4 mt-8"
+                />
+              </div>
+              <h3 className="text-2xl font-bold text-black">Strategy and Research</h3>
+              <p className="text-gray-900 mt-2 text-lg">
+                Executing extensive research practices for your project idea we devise a robust strategy that synchronizes with your thought process and our agile methodology.
+              </p>
+            </div>
 
-  {/* Add this style block */}
-  <style jsx>{`
+            {/* Card 2 */}
+            <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
+              <div className="flex justify-center">
+                <img
+                  src="/images/uiuximg2.png"
+                  alt="Product Design Icon"
+                  className="w-24 h-28 mb-4 mt-8"
+                />
+              </div>
+              <h3 className="text-2xl font-bold text-black">Prospective Product Design</h3>
+              <p className="text-gray-900 mt-2 text-lg">
+                Every division of our team starts brainstorming to put forward the best possible solutions capable of providing a comprehensive and secure user experience.      </p>
+            </div>
+
+            {/* Card 3 */}
+            <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
+              <div className="flex justify-center">
+                <img
+                  src="/images/uiuximg3.png"
+                  alt="Development Icon"
+                  className="w-24 h-28 mb-4 mt-8"
+                />
+              </div>
+              <h3 className="text-2xl font-bold text-black">Robust and Secure Development</h3>
+              <p className="text-gray-900 mt-2 text-lg">
+                We have a team of skilled developers led by experienced leaders putting together their collaborative approach, developing an optimum and scalable solution.
+              </p>
+            </div>
+
+            {/* Card 4 */}
+            <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
+              <div className="flex justify-center">
+                <img
+                  src="/images/uiuximg4.png"
+                  alt="QA Icon"
+                  className="w-24 h-28 mb-4 mt-8"
+                />
+              </div>
+              <h3 className="text-2xl font-bold text-black">Quality Assurance and Support</h3>
+              <p className="text-gray-900 mt-2 text-lg mb-12">
+                We ensure a bug-free life cycle for the product/solution by using industry-standard quality testing practices and our support team is there for you 24/7.
+              </p>
+            </div>
+          </div>
+        </div>
+
+
+
+        {/* Call to Action */}
+        <div className="mt-8 bg-[#8C52FF] text-center py-4 px-6 rounded-3xl flex flex-col items-center w-11/12 ml-14">
+          <h3 className="text-5xl font-bold py-5 mb-[-4]">Your Ideas and Our Empirical Solutions</h3>
+          <p className="text-gray-200 py-5 mb-4 text-2xl">
+            We offer creatively elegant and functionally articulate designs for
+            enhancing your visual presence.
+          </p>
+          <button className="dm-sans w-[160px] px-6 py-2 rounded-s-full rounded-e-full bg-[white] border-[1px] border-[#8C52FF] :bg-transparent :border-white -all duration-300 m-2 text-black flex justify-center items-center relative overflow-hidden">
+            <span className="relative z-10 mr-6">Read More</span>
+            <svg
+              width="30"
+              height="20"
+              xmlns="http://www.w3.org/2000/svg"
+              fillRule="evenodd"
+              clipRule="evenodd"
+              className="mr-3 absolute right-0 translate-x-[0%] transition-transform duration-700 ease-in-out"
+            >
+              <path d="M21.883 12l-7.527 6.235.644.765 9-7.521-9-7.479-.645.764 7.529 6.236h-21.884v1h21.883z" />
+            </svg>
+          </button>
+
+          {/* Add this style block */}
+          <style jsx>{`
     .svg-animation {
       animation: move-svg 1.5s ease-in-out infinite;
     }
@@ -155,117 +159,107 @@ const UIUXDesignPage: React.FC = () => {
       animation: move-svg 1.5s ease-in-out infinite;
     }
   `}</style>
-</div>
+        </div>
 
 
 
 
 
         {/* Serving Every Industry */}
-        <div className="mt-16 bg-black text-white py-8">
-  <h2 className="text-center text-4xl font-bold py-4">Serving Every Industry</h2>
-  <p className="text-center text-gray-200 mt-2 py-2 text-lg">
-    We have been successfully serving every industry
-  </p>
-  <p className="text-center text-gray-300 text-md mt-1 py-2">
-    Trust our designing process and skills as they will leave a positive and healthy brand perception on your users.
-  </p>
-  <div className="mt-8 space-y-4">
-  {/* Supply Chain */}
-  <details className="group bg-white p-4 rounded-md text-black transition-all duration-300">
-    <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
-      <div className="flex items-center">
-        <img
-          src="/images/uiuxSupplyChain.png"
-          alt="Supply Chain Icon"
-          className="w-6 h-6 mr-2"
-        />
-        Supply Chain
-      </div>
-      <span className=" text-purple-600">▼</span>
-    </summary>
-    <div className="mt-4 text-gray-700 ">
-      <p>Specialized design services tailored for supply chain needs.</p>
-      <p>
-        Our expertise includes optimizing supply chain workflows, developing
-        seamless interfaces, and ensuring user-centric designs for logistics
-        and inventory management tools.
-      </p>
-    </div>
-  </details>
+        <div className="mt-16 bg-black text-white py-8 mb-16">
+          <h2 className="text-center text-5xl font-bold py-4">Serving Every Industry</h2>
+          <p className="text-center text-gray-200 mt-2 py-2 text-2xl">
+            We have been successfully serving every industry
+          </p>
+          <p className="text-center text-gray-300 text-lg mt-1 py-2">
+            Trust our designing process and skills as they will leave a positive and healthy brand perception on your users.
+          </p>
+          <div className="space-y-8 p-32 gap-8">
+            {/* Supply Chain */}
+            <details className="group bg-white p-4 rounded-xl text-black transition-all duration-300">
+              <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
+                <div className="flex items-center">
+                  <img
+                    src="/images/uiuxSupplyChain.png"
+                    alt="Supply Chain Icon"
+                    className="w-8 h-8 mr-2 ml-2"
+                  />
+                  <p className="text-center text-xl font-bold text-black text-cm mt-1 py-2 ml-4">
+                    Supply Chain
+                  </p>
+                </div>
+                <span className="text-purple-600">▼</span>
+              </summary>
+              <div className="mt-4 text-black ml-16">
+                <p>Bringing business closer to customers, educating them, and creating reliability using UI/UX enabled marketable designs.
+                </p>
+              </div>
+            </details>
 
-  {/* On-Demand */}
-  <details className="group bg-white p-4 rounded-md text-black transition-all duration-300">
-    <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
-      <div className="flex items-center">
-        <img
-          src="/images/uiuxOnDemand.png"
-          alt="On-Demand Icon"
-          className="w-6 h-6 mr-2"
-        />
-        On-Demand
-      </div>
-      <span className="text-purple-600">▼</span>
-    </summary>
-    <div className="mt-4 text-gray-700">
-      <p>Dynamic UI/UX solutions for on-demand service applications.</p>
-      <p>
-        We provide user-friendly designs for on-demand platforms, enhancing
-        customer experience and ensuring a seamless connection between service
-        providers and end users.
-      </p>
-    </div>
-  </details>
+            {/* On-Demand */}
+            <details className="group bg-white p-4 rounded-xl text-black transition-all duration-300">
+              <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
+                <div className="flex items-center">
+                  <img
+                    src="/images/uiuxOnDemand.png"
+                    alt="On-Demand Icon"
+                    className="w-8 h-8 mr-2 ml-2"
+                  />
+                  <p className="text-center text-xl font-bold text-black text-cm mt-1 py-2 ml-4">
+                    On-Demand
+                  </p>
+                </div>
+                <span className="text-purple-600">▼</span>
+              </summary>
+              <div className="mt-4 text-black ml-16">
+                <p>Our UI/UX designs will help your brand to be vocal and gain a progressive momentum in this digital world.
+                </p>
+              </div>
+            </details>
 
-  {/* Conglomerate */}
-  <details className="group bg-white p-4 rounded-md text-black transition-all duration-300">
-    <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
-      <div className="flex items-center">
-        <img
-          src="/images/uiuxConglomerate.png"
-          alt="Conglomerate Icon"
-          className="w-6 h-6 mr-2"
-        />
-        Conglomerate
-      </div>
-      <span className=" text-purple-600">▼</span>
-    </summary>
-    <div className="mt-4 text-gray-700 ">
-      <p>
-        Enterprise-grade design and development tailored for large corporations.
-      </p>
-      <p>
-        Our solutions are aimed at streamlining operations, building scalable
-        interfaces, and crafting sophisticated dashboards for business leaders
-        and executives.
-      </p>
-    </div>
-  </details>
+            {/* Conglomerate */}
+            <details className="group bg-white p-4 rounded-xl text-black transition-all duration-300">
+              <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
+                <div className="flex items-center">
+                  <img
+                    src="/images/uiuxConglomerate.png"
+                    alt="Conglomerate Icon"
+                    className="w-8 h-8 mr-2 ml-2"
+                  />
+                  <p className="text-center text-xl font-bold text-black text-cm mt-1 py-2 ml-4">
+                    Conglomerate
+                  </p>
+                </div>
+                <span className="text-purple-600">▼</span>
+              </summary>
+              <div className="mt-4 text-black ml-16">
+                <p> We care about how your users think about you. Visually exemplary, that is what you can be using our UI/UX designs.
+                </p>
+              </div>
+            </details>
 
-  {/* Other Industries */}
-  <details className="group bg-white p-4 rounded-md text-black transition-all duration-300">
-    <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
-      <div className="flex items-center">
-        <img
-          src="/images/uiuxOtherIndustries.png"
-          alt="Other Industries Icon"
-          className="w-6 h-6 mr-2"
-        />
-        Other Industries
-      </div>
-      <span className=" text-purple-600">▼</span>
-    </summary>
-    <div className="mt-4 text-gray-700 ">
-      <p>Custom design solutions to meet diverse business needs.</p>
-      <p>
-        From healthcare to education, we design platforms that cater to specific
-        industry challenges, ensuring maximum efficiency and user engagement.
-      </p>
-    </div>
-  </details>
-</div>
-
-</div>
+            {/* Other Industries */}
+            <details className="group bg-white p-4 rounded-xl text-black transition-all duration-300">
+              <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
+                <div className="flex items-center">
+                  <img
+                    src="/images/uiuxOtherIndustries.png"
+                    alt="Other Industries Icon"
+                    className="w-8 h-8 mr-2 ml-2"
+                  />
+                  <p className="text-center text-xl font-bold text-black text-cm mt-1 py-2 ml-4">
+                    Other Industries
+                  </p>
+                </div>
+                <span className="text-purple-600">▼</span>
+              </summary>
+              <div className="mt-4 text-black ml-16">
+                <p> No matter the challenge we are ready to deliver spectacular graphics and UI/UX that vibrantly expresses your message.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
       </div>
       <Footer />
 

@@ -9,20 +9,21 @@ import Image from "next/image";
 
 const FullStackCoursePage: React.FC = () => {
 
-    const [gradientPosition, setGradientPosition] = useState({ x: 0, y: 0 });
+// State to track hover state
+const [hover, setHover] = useState(false);
+const [gradientPosition, setGradientPosition] = useState({ x: 0, y: 0 });
 
-    const handleMouseMove = (e: { target: { getBoundingClientRect: () => any; }; clientX: number; clientY: number; }) => {
-        // Get mouse position relative to the div
-        const rect = e.target.getBoundingClientRect();
-        const x = e.clientX - rect.left; // x-coordinate within the div
-        const y = e.clientY - rect.top; // y-coordinate within the div
+// Handle mouse move to update the gradient position
+const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
+    const { left, top } = e.currentTarget.getBoundingClientRect();
+    const x = e.clientX - left;
+  const y = e.clientY - top;
+  setGradientPosition({ x, y });
+};
 
-        setGradientPosition({ x, y });
-    };
-
-    const [hover, setHover] = useState(false);
-
-
+// Handle mouse enter and leave events to toggle the hover state
+const handleMouseEnter = () => setHover(true);
+const handleMouseLeave = () => setHover(false);
 
 
     return (
@@ -326,21 +327,25 @@ const FullStackCoursePage: React.FC = () => {
 
             {/* Call to Action Section */}
             <section>
-                <div
-                    className="mb-48 max-w-6xl mx-auto bg-zinc-950 flex lg:flex-row sm:flex-col items-center rounded-[35px]  border-2 border-solid border-purple-800 shadow-lg p-10 relative mt-[100px] "
-                    onMouseMove={handleMouseMove}
-                    style={{
-                        background: `radial-gradient(circle at ${gradientPosition.x}px ${gradientPosition.y}px, rgba(131, 87, 218, 0.4), transparent 80%)`,
-                        transition: "background 0.1s ease",
-                    }}
-                >
+            <div
+  className="mb-48 max-w-6xl mx-auto bg-zinc-950 flex lg:flex-row sm:flex-col items-center rounded-[35px] border-2 border-solid border-purple-800 shadow-lg p-10 relative mt-[100px]"
+  onMouseMove={handleMouseMove}
+  onMouseEnter={handleMouseEnter}  // Start glow on mouse enter
+  onMouseLeave={handleMouseLeave}  // Remove glow on mouse leave
+  style={{
+    background: hover
+      ? `radial-gradient(circle at ${gradientPosition.x}px ${gradientPosition.y}px, rgba(90, 62, 148, 0.73), transparent 80%)`
+      : 'transparent',  // Apply glow only when hovered
+    transition: 'background 0.1s ease',
+  }}
+>
                     {/* Top Section */}
-                    <div className="mb-10 text-center flex flex-col items-center justify-center ml-48">
+                    <div className="mb-10 text-center flex flex-col items-center justify-center ml-52">
                         <h1 className="text-5xl font-bold mb-8 mt-44">
                             Ready To Start Your <span className="text-purple-600">Journey?</span>
                         </h1>
-                        <p className="text-white text-3xl mt-4 text-center mb-16">
-                            join your next cohort to transform your career in tech.
+                        <p className="text-white text-2xl mt-4 text-center mb-16">
+                            Join your next cohort to transform your career in tech.
                         </p>
                         <ApplyNowButton />
                     </div>
