@@ -1,6 +1,6 @@
 import React from "react";
 import "./style.css";
-import { FaArrowRight } from "react-icons/fa6";
+import { FaArrowRight } from "react-icons/fa";
 
 export default function RelatedProduct() {
   return (
@@ -11,10 +11,11 @@ export default function RelatedProduct() {
           <img src="images/card-img.png" />
           <p>Business Web Package</p>
           <p>&#8377;19,999.00</p>
-          <div className="flex justify-center mt-2">
-            <button className="flex gap-4 items-center btn relative overflow-hidden px-4 py-2 text-sm font-semibold  text-gray-700 border border-black rounded-[40px] cursor-pointer transition-all duration-500 z-10 group hover:text-white hover:px-10">
+
+          <div className="flex justify-center mt-4 items-center">
+            <button className="flex group border border-black text-center rounded-[20px] overflow-hidden p-1 transition-all duration-500 pl-4 pr-4 hover:bg-[#8C52FF] hover:text-white gap-2 hover:pr-8 hover:pl-8 text-gray-500">
               Read More
-              <span className="absolute top-0 left-0 w-0 h-full bg-[#8C52FF] transition-all duration-500 group-hover:w-full z-[-1]"></span>
+              <FaArrowRight className="opacity-0 group-hover:opacity-90 text-white transition-opacity duration-300 mt-1" />
             </button>
           </div>
         </div>
@@ -23,10 +24,10 @@ export default function RelatedProduct() {
           <img src="images/card-img.png" />
           <p>Business Web Package</p>
           <p>&#8377;19,999.00</p>
-          <div className="flex justify-center mt-2">
-            <button className="flex gap-4 items-center btn relative overflow-hidden px-4 py-2 text-sm font-semibold  text-gray-700 border border-black rounded-[40px] cursor-pointer transition-all duration-500 z-10 group hover:text-white hover:px-10">
+          <div className="flex justify-center mt-4 items-center">
+            <button className="flex group border border-black text-center rounded-[20px] overflow-hidden p-1 transition-all duration-500 pl-4 pr-4 hover:bg-[#8C52FF] hover:text-white gap-2 hover:pr-8 hover:pl-8 text-gray-500">
               Read More
-              <span className="absolute top-0 left-0 w-0 h-full bg-[#8C52FF] transition-all duration-500 group-hover:w-full z-[-1]"></span>
+              <FaArrowRight className="opacity-0 group-hover:opacity-90 text-white transition-opacity duration-300 mt-1" />
             </button>
           </div>
         </div>
@@ -35,10 +36,10 @@ export default function RelatedProduct() {
           <img src="images/card-img.png" />
           <p>Business Web Package</p>
           <p>&#8377;19,999.00</p>
-          <div className="flex justify-center mt-2">
-            <button className="flex gap-4 items-center btn relative overflow-hidden px-4 py-2 text-sm font-semibold  text-gray-700 border border-black rounded-[40px] cursor-pointer transition-all duration-500 z-10 group hover:text-white hover:px-10">
+          <div className="flex justify-center mt-4 items-center">
+            <button className="flex group border border-black text-center rounded-[20px] overflow-hidden p-1 transition-all duration-500 pl-4 pr-4 hover:bg-[#8C52FF] hover:text-white gap-2 hover:pr-8 hover:pl-8 text-gray-500">
               Read More
-              <span className="absolute top-0 left-0 w-0 h-full bg-[#8C52FF] transition-all duration-500 group-hover:w-full z-[-1]"></span>
+              <FaArrowRight className="opacity-0 group-hover:opacity-90 text-white transition-opacity duration-300 mt-1" />
             </button>
           </div>
         </div>

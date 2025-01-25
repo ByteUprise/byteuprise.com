@@ -7,7 +7,7 @@ interface NavbarItem {
 
 const aboutUsItems: NavbarItem[] = [
   { label: "About ByteUprise", link: "/about" },
-  { label: "Why ByteUprise Internship", link: "/why-byteuprise-internship" },
+  { label: "Why ByteUprise Internship", link: "/whyByteUpriseInternship" }, //Link Added
   { label: "Our Team", link: "/our-team" },
   { label: "Our Stats", link: "/our-stats" }
 ];
