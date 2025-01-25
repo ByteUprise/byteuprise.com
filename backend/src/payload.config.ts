@@ -13,7 +13,7 @@ import { Media } from './collections/Media';
 
 // Define the Internship collection
 const Internships: CollectionConfig = {
-  slug: 'internships',  
+  slug: 'internships',
   labels: {
     singular: 'Internship',
     plural: 'Internships',
@@ -51,13 +51,69 @@ const Internships: CollectionConfig = {
       name: 'applyLink',
       type: 'text',
       required: true,
-      validate: (value: string) => {
+      validate: (value: string | string[] | null | undefined) => {
+        if (Array.isArray(value)) {
+          return value.every((v) => typeof v === 'string' && /^(http|https):\/\/[^ "]+$/.test(v))
+            || 'Please enter valid URLs for all values.';
+        }
         if (typeof value !== 'string') {
           return 'Value must be a string.';
         }
         const urlPattern = /^(http|https):\/\/[^ "]+$/;
         return urlPattern.test(value) || 'Please enter a valid URL.';
       },
+    },
+  ],
+};
+
+// Define the Blogs collection
+const Blogs: CollectionConfig = {
+  slug: 'blogs',
+  labels: {
+    singular: 'Blog',
+    plural: 'Blogs',
+  },
+  admin: {
+    useAsTitle: 'title',
+  },
+  fields: [
+    {
+      name: 'title',
+      type: 'text',
+      required: true,
+    },
+    {
+      name: 'content',
+      type: 'richText', // or 'textarea' if you prefer plain text
+      required: true,
+    },
+    {
+      name: 'author',
+      type: 'relationship',
+      relationTo: 'users', // Assuming you have a users collection
+      required: true,
+    },
+    {
+      name: 'publishedDate',
+      type: 'date',
+      defaultValue: () => new Date().toISOString(),
+    },
+    {
+      name: 'slug',
+      type: 'text',
+      required: true,
+      unique: true, // Make the slug unique for each blog
+    },
+    {
+      name: 'tags',
+      type: 'array',
+      // Corrected here: Define the array field type correctly
+      fields: [
+        {
+          name: 'tag',
+          type: 'text',
+        },
+      ],
     },
   ],
 };
@@ -103,7 +159,14 @@ const Resources: CollectionConfig = {
       name: 'url',
       type: 'text',
       required: true,
-      validate: (value: string) => {
+      validate: (value: string | string[] | null | undefined) => {
+        if (Array.isArray(value)) {
+          return value.every((v) => typeof v === 'string' && /^(http|https):\/\/[^ "]+$/.test(v))
+            || 'Please enter valid URLs for all values.';
+        }
+        if (typeof value !== 'string') {
+          return 'Value must be a string.';
+        }
         const urlPattern = /^(http|https):\/\/[^ "]+$/;
         return urlPattern.test(value) || 'Please enter a valid URL.';
       },
@@ -115,6 +178,55 @@ const Resources: CollectionConfig = {
         position: 'sidebar',
       },
       defaultValue: () => new Date().toISOString(),
+    },
+  ],
+};
+
+// Define the SEO collection
+const SEO: CollectionConfig = {
+  slug: 'seo', // API endpoint will be `/api/seo`
+  labels: {
+    singular: 'SEO',
+    plural: 'SEO',
+  },
+  admin: {
+    useAsTitle: 'pageTitle',
+  },
+  fields: [
+    {
+      name: 'pageTitle',
+      type: 'text',
+      required: true,
+    },
+    {
+      name: 'metaDescription',
+      type: 'textarea',
+      required: true,
+    },
+    {
+      name: 'metaKeywords',
+      type: 'text',
+    },
+    {
+      name: 'ogTitle',
+      type: 'text',
+    },
+    {
+      name: 'ogDescription',
+      type: 'textarea',
+    },
+    {
+      name: 'ogImage',
+      type: 'upload',
+      relationTo: 'media', // Assuming you have a media collection for images
+    },
+    {
+      name: 'robots',
+      type: 'text',
+    },
+    {
+      name: 'canonicalUrl',
+      type: 'text',
     },
   ],
 };
@@ -133,8 +245,10 @@ export default buildConfig({
   collections: [
     Users,
     Media,
-    Internships, 
-    Resources, // Add the Resources collection here
+    Internships,
+    Resources,
+    SEO, // Add SEO collection here
+    Blogs, // Add Blogs collection here
   ],
   editor: lexicalEditor(),
   secret: process.env.PAYLOAD_SECRET || '',
