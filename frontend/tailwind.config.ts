@@ -48,6 +48,13 @@ export default {
     },
     backgroundImage: {
       'custom-gradient': 'linear-gradient(148deg, black 65%, #8C52FF 98%)',
+      'custom-gradient-2': 'linear-gradient(127.46deg, #000000 2.36%, #000000 74.42%, rgba(140, 82, 255, 0.5) 104.87%)',
+    },
+    fontFamily: {
+      sans: [
+        '"Inter var", sans-serif',
+      
+      ],
     },
        
   },

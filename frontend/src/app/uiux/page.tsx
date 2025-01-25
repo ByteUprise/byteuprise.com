@@ -1,11 +1,19 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
 import Image from "next/image";
 import Footer from "@/components/footer";
 import Header from "@/components/Header/Header";
 
 const UIUXDesignPage: React.FC = () => {
+  // State to keep track of the currently open dropdown
+  const [openDropdown, setOpenDropdown] = useState<string | null>(null);
+
+  const handleDropdownToggle = (id: string) => {
+    // Toggle the dropdown by setting it to open if it's not already open
+    // Otherwise, close it
+    setOpenDropdown(openDropdown === id ? null : id);
+    };
   return (
     <div className="bg-black text-white min-h-screen">
       {/* Header Section */}
@@ -165,10 +173,10 @@ const UIUXDesignPage: React.FC = () => {
 
 
 
-        {/* Serving Every Industry */}
-        <div className="mt-16 bg-black text-white py-8 mb-16">
+          {/* Serving Every Industry */}
+          <div className="mt-16 bg-black text-white py-8 mb-16">
           <h2 className="text-center text-5xl font-bold py-4">Serving Every Industry</h2>
-          <p className="text-center text-gray-200 mt-2 py-2 text-2xl">
+          <p className="text-center text-gray-200 mt-2 py-2 text-3xl">
             We have been successfully serving every industry
           </p>
           <p className="text-center text-gray-300 text-lg mt-1 py-2">
@@ -176,8 +184,15 @@ const UIUXDesignPage: React.FC = () => {
           </p>
           <div className="space-y-8 p-32 gap-8">
             {/* Supply Chain */}
-            <details className="group bg-white p-4 rounded-xl text-black transition-all duration-300">
-              <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
+            <div
+              className={`group bg-white p-4 rounded-xl text-black transition-all duration-300 ${
+                openDropdown === "supply-chain" ? "bg-gray-100" : ""
+              }`}
+            >
+              <summary
+                className="cursor-pointer text-lg font-semibold flex items-center justify-between"
+                onClick={() => handleDropdownToggle("supply-chain")}
+              >
                 <div className="flex items-center">
                   <img
                     src="/images/uiuxSupplyChain.png"
@@ -190,15 +205,27 @@ const UIUXDesignPage: React.FC = () => {
                 </div>
                 <span className="text-purple-600">▼</span>
               </summary>
-              <div className="mt-4 text-black ml-16">
-                <p>Bringing business closer to customers, educating them, and creating reliability using UI/UX enabled marketable designs.
+              <div
+                className={`mt-4 text-black ml-16 ${
+                  openDropdown === "supply-chain" ? "block" : "hidden"
+                }`}
+              >
+                <p>
+                  Bringing business closer to customers, educating them, and creating reliability using UI/UX enabled marketable designs.
                 </p>
               </div>
-            </details>
+            </div>
 
             {/* On-Demand */}
-            <details className="group bg-white p-4 rounded-xl text-black transition-all duration-300">
-              <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
+            <div
+              className={`group bg-white p-4 rounded-xl text-black transition-all duration-300 ${
+                openDropdown === "on-demand" ? "bg-gray-100" : ""
+              }`}
+            >
+              <summary
+                className="cursor-pointer text-lg font-semibold flex items-center justify-between"
+                onClick={() => handleDropdownToggle("on-demand")}
+              >
                 <div className="flex items-center">
                   <img
                     src="/images/uiuxOnDemand.png"
@@ -211,15 +238,27 @@ const UIUXDesignPage: React.FC = () => {
                 </div>
                 <span className="text-purple-600">▼</span>
               </summary>
-              <div className="mt-4 text-black ml-16">
-                <p>Our UI/UX designs will help your brand to be vocal and gain a progressive momentum in this digital world.
+              <div
+                className={`mt-4 text-black ml-16 ${
+                  openDropdown === "on-demand" ? "block" : "hidden"
+                }`}
+              >
+                <p>
+                  Our UI/UX designs will help your brand to be vocal and gain a progressive momentum in this digital world.
                 </p>
               </div>
-            </details>
+            </div>
 
             {/* Conglomerate */}
-            <details className="group bg-white p-4 rounded-xl text-black transition-all duration-300">
-              <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
+            <div
+              className={`group bg-white p-4 rounded-xl text-black transition-all duration-300 ${
+                openDropdown === "conglomerate" ? "bg-gray-100" : ""
+              }`}
+            >
+              <summary
+                className="cursor-pointer text-lg font-semibold flex items-center justify-between"
+                onClick={() => handleDropdownToggle("conglomerate")}
+              >
                 <div className="flex items-center">
                   <img
                     src="/images/uiuxConglomerate.png"
@@ -232,15 +271,27 @@ const UIUXDesignPage: React.FC = () => {
                 </div>
                 <span className="text-purple-600">▼</span>
               </summary>
-              <div className="mt-4 text-black ml-16">
-                <p> We care about how your users think about you. Visually exemplary, that is what you can be using our UI/UX designs.
+              <div
+                className={`mt-4 text-black ml-16 ${
+                  openDropdown === "conglomerate" ? "block" : "hidden"
+                }`}
+              >
+                <p>
+                  We care about how your users think about you. Visually exemplary, that is what you can be using our UI/UX designs.
                 </p>
               </div>
-            </details>
+            </div>
 
             {/* Other Industries */}
-            <details className="group bg-white p-4 rounded-xl text-black transition-all duration-300">
-              <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
+            <div
+              className={`group bg-white p-4 rounded-xl text-black transition-all duration-300 ${
+                openDropdown === "other-industries" ? "bg-gray-100" : ""
+              }`}
+            >
+              <summary
+                className="cursor-pointer text-lg font-semibold flex items-center justify-between"
+                onClick={() => handleDropdownToggle("other-industries")}
+              >
                 <div className="flex items-center">
                   <img
                     src="/images/uiuxOtherIndustries.png"
@@ -253,15 +304,20 @@ const UIUXDesignPage: React.FC = () => {
                 </div>
                 <span className="text-purple-600">▼</span>
               </summary>
-              <div className="mt-4 text-black ml-16">
-                <p> No matter the challenge we are ready to deliver spectacular graphics and UI/UX that vibrantly expresses your message.
+              <div
+                className={`mt-4 text-black ml-16 ${
+                  openDropdown === "other-industries" ? "block" : "hidden"
+                }`}
+              >
+                <p>
+                  No matter the challenge we are ready to deliver spectacular graphics and UI/UX that vibrantly expresses your message.
                 </p>
               </div>
-            </details>
+            </div>
           </div>
         </div>
       </div>
-      <Footer />
+                <Footer />
 
     </div>
   );

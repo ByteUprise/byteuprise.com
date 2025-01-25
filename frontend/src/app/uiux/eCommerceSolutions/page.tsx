@@ -1,11 +1,21 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
 import Image from "next/image";
 import Footer from "@/components/footer";
 import Header from "@/components/Header/Header";
 
 const EcommerceSolutionsPage: React.FC = () => {
+
+  // State to keep track of the currently open dropdown
+  const [openDropdown, setOpenDropdown] = useState<string | null>(null);
+
+  const handleDropdownToggle = (id: string) => {
+    // Toggle the dropdown by setting it to open if it's not already open
+    // Otherwise, close it
+    setOpenDropdown(openDropdown === id ? null : id);
+    };
+
   return (
     <div className="bg-black text-white min-h-screen">
       {/* Header Section */}
@@ -156,19 +166,28 @@ const EcommerceSolutionsPage: React.FC = () => {
   `}</style>
         </div>
 
-        {/* Serving Every Industry */}
-        <div className="mt-16 bg-black text-white py-8 mb-16">
-          <h2 className="text-center text-5xl font-bold py-4">Ecommerce Solutions for Every Industry</h2>
-          <p className="text-center text-gray-200 mt-2 py-2 text-2xl">
-            We provide industry-specific ecommerce solutions that meet the unique needs of every business sector.
-          </p>
+          {/* Serving Every Industry */}
+          <div className="mt-16 bg-black text-white py-8 mb-16">
+          <h2 className="text-center text-5xl font-bold py-4">Serving Every Industry</h2>
+          <p className="text-center text-gray-200 mt-2 py-2 text-4xl">
+          We provide industry-specific ecommerce solutions that meet the unique needs of every business sector.
+
+</p>
           <p className="text-center text-gray-300 text-lg mt-1 py-2">
-            Rely on our expertise to deliver high-impact ecommerce designs and platforms that create a lasting impression on your users.
-          </p>
+          Rely on our expertise to deliver high-impact ecommerce designs and platforms that create a lasting impression on your users.
+
+</p>
           <div className="space-y-8 p-32 gap-8">
             {/* Supply Chain */}
-            <details className="group bg-white p-4 rounded-xl text-black transition-all duration-300">
-              <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
+            <div
+              className={`group bg-white p-4 rounded-xl text-black transition-all duration-300 ${
+                openDropdown === "supply-chain" ? "bg-gray-100" : ""
+              }`}
+            >
+              <summary
+                className="cursor-pointer text-lg font-semibold flex items-center justify-between"
+                onClick={() => handleDropdownToggle("supply-chain")}
+              >
                 <div className="flex items-center">
                   <img
                     src="/images/uiuxSupplyChain.png"
@@ -181,14 +200,28 @@ const EcommerceSolutionsPage: React.FC = () => {
                 </div>
                 <span className="text-purple-600">▼</span>
               </summary>
-              <div className="mt-4 text-black ml-16">
-                <p>Enhancing the flow of products and services with streamlined ecommerce platforms that connect vendors, clients, and customers efficiently.</p>
+              <div
+                className={`mt-4 text-black ml-16 ${
+                  openDropdown === "supply-chain" ? "block" : "hidden"
+                }`}
+              >
+                <p>
+                Enhancing the flow of products and services with streamlined ecommerce platforms that connect vendors, clients, and customers efficiently.
+
+</p>
               </div>
-            </details>
+            </div>
 
             {/* On-Demand */}
-            <details className="group bg-white p-4 rounded-xl text-black transition-all duration-300">
-              <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
+            <div
+              className={`group bg-white p-4 rounded-xl text-black transition-all duration-300 ${
+                openDropdown === "on-demand" ? "bg-gray-100" : ""
+              }`}
+            >
+              <summary
+                className="cursor-pointer text-lg font-semibold flex items-center justify-between"
+                onClick={() => handleDropdownToggle("on-demand")}
+              >
                 <div className="flex items-center">
                   <img
                     src="/images/uiuxOnDemand.png"
@@ -201,14 +234,28 @@ const EcommerceSolutionsPage: React.FC = () => {
                 </div>
                 <span className="text-purple-600">▼</span>
               </summary>
-              <div className="mt-4 text-black ml-16">
-                <p>Optimize your ecommerce business with a flexible, scalable, and user-centered design that adapts to the demands of your customers.</p>
+              <div
+                className={`mt-4 text-black ml-16 ${
+                  openDropdown === "on-demand" ? "block" : "hidden"
+                }`}
+              >
+                <p>
+                Optimize your ecommerce business with a flexible, scalable, and user-centered design that adapts to the demands of your customers.
+
+</p>
               </div>
-            </details>
+            </div>
 
             {/* Conglomerate */}
-            <details className="group bg-white p-4 rounded-xl text-black transition-all duration-300">
-              <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
+            <div
+              className={`group bg-white p-4 rounded-xl text-black transition-all duration-300 ${
+                openDropdown === "conglomerate" ? "bg-gray-100" : ""
+              }`}
+            >
+              <summary
+                className="cursor-pointer text-lg font-semibold flex items-center justify-between"
+                onClick={() => handleDropdownToggle("conglomerate")}
+              >
                 <div className="flex items-center">
                   <img
                     src="/images/uiuxConglomerate.png"
@@ -221,14 +268,28 @@ const EcommerceSolutionsPage: React.FC = () => {
                 </div>
                 <span className="text-purple-600">▼</span>
               </summary>
-              <div className="mt-4 text-black ml-16">
-                <p>Building unified, integrated ecommerce solutions that help large businesses manage and optimize multiple product lines and services.</p>
+              <div
+                className={`mt-4 text-black ml-16 ${
+                  openDropdown === "conglomerate" ? "block" : "hidden"
+                }`}
+              >
+                <p>
+                Building unified, integrated ecommerce solutions that help large businesses manage and optimize multiple product lines and services.
+
+</p>
               </div>
-            </details>
+            </div>
 
             {/* Other Industries */}
-            <details className="group bg-white p-4 rounded-xl text-black transition-all duration-300">
-              <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
+            <div
+              className={`group bg-white p-4 rounded-xl text-black transition-all duration-300 ${
+                openDropdown === "other-industries" ? "bg-gray-100" : ""
+              }`}
+            >
+              <summary
+                className="cursor-pointer text-lg font-semibold flex items-center justify-between"
+                onClick={() => handleDropdownToggle("other-industries")}
+              >
                 <div className="flex items-center">
                   <img
                     src="/images/uiuxOtherIndustries.png"
@@ -241,10 +302,17 @@ const EcommerceSolutionsPage: React.FC = () => {
                 </div>
                 <span className="text-purple-600">▼</span>
               </summary>
-              <div className="mt-4 text-black ml-16">
-                <p>Whatever the industry, our ecommerce solutions can be tailored to match your business needs and scale with your success.</p>
+              <div
+                className={`mt-4 text-black ml-16 ${
+                  openDropdown === "other-industries" ? "block" : "hidden"
+                }`}
+              >
+                <p>
+                Whatever the industry, our ecommerce solutions can be tailored to match your business needs and scale with your success.
+
+</p>
               </div>
-            </details>
+            </div>
           </div>
         </div>
       </div>

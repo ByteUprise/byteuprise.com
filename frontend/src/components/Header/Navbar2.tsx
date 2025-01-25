@@ -22,7 +22,7 @@ const Navbar2: FC = () => {
       title: "Starter Web Package",
       icon: "/images/Group 18.png",
       description: "Ideal for small businesses with custom homepages, SEO, and mobile design.",
-      link: "/starter-web-package", // Link added
+      link: "/StarterWebPackage", // Link added
     },
     {
       id: 2,

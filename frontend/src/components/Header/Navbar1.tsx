@@ -31,7 +31,7 @@ const Navbar1: FC = () => {
       title: "Essential Plan",
       icon: "/images/Group.png",
       description: "A short-term program ideal for gaining basic exposure and hands-on experience in specific domains",
-      link: "#", 
+      link: "/Plans/EssentialPlan", 
     },
     {
       id: 2,
@@ -45,7 +45,7 @@ const Navbar1: FC = () => {
       title: "Mastery Plan",
       icon: "/images/Vector1.png",
       description: "A comprehensive program designed for those who want to develop significant expertise through long-term projects and mentorship",
-      link: "#",
+      link: "/Plans/MasteryPlan",
     },
   ];
 

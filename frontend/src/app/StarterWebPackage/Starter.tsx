@@ -48,9 +48,8 @@ export default function Starter() {
               </div>
 
               <div className="flex justify-center mt-10">
-                <button className="flex gap-4 items-center btn relative overflow-hidden px-4 py-2 text-sm font-semibold  text-gray-700 border border-white rounded-[40px] cursor-pointer transition-all duration-500 z-10 group hover:text-white">
+                <button className="border border-white px-3 py-1 rounded-[20px] text-gray-500 hover:pr-7 hover:bg-[#8C52FF] hover:text-white transition-all duration-500 ease-in-out">
                   Add To Basket
-                  <span className="absolute top-0 left-0 w-0 h-full bg-[#8C52FF] transition-all duration-500 group-hover:w-full z-[-1]"></span>
                 </button>
               </div>
             </div>

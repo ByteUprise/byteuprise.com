@@ -1,11 +1,21 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
 import Image from "next/image";
 import Footer from "@/components/footer";
 import Header from "@/components/Header/Header";
 
 const MobileAppDevPage: React.FC = () => {
+
+  // State to keep track of the currently open dropdown
+  const [openDropdown, setOpenDropdown] = useState<string | null>(null);
+
+  const handleDropdownToggle = (id: string) => {
+    // Toggle the dropdown by setting it to open if it's not already open
+    // Otherwise, close it
+    setOpenDropdown(openDropdown === id ? null : id);
+    };
+
   return (
     <div className="bg-black text-white min-h-screen">
       {/* Header Section */}
@@ -155,19 +165,27 @@ const MobileAppDevPage: React.FC = () => {
           `}</style>
         </div>
 
-        {/* Serving Every Industry */}
-        <div className="mt-16 bg-black text-white py-8 mb-16">
+          {/* Serving Every Industry */}
+          <div className="mt-16 bg-black text-white py-8 mb-16">
           <h2 className="text-center text-5xl font-bold py-4">Serving Every Industry</h2>
-          <p className="text-center text-gray-200 mt-2 py-2 text-2xl">
-            We have successfully built mobile applications for various industries.
+          <p className="text-center text-gray-200 mt-2 py-2 text-4xl">
+            We have been successfully serving every industry
           </p>
           <p className="text-center text-gray-300 text-lg mt-1 py-2">
-            Trust our development process and expertise to craft mobile solutions that bring your business vision to life.
-          </p>
+          Trust our development process and expertise to craft mobile solutions that bring your business vision to life.
+
+</p>
           <div className="space-y-8 p-32 gap-8">
             {/* Supply Chain */}
-            <details className="group bg-white p-4 rounded-xl text-black transition-all duration-300">
-              <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
+            <div
+              className={`group bg-white p-4 rounded-xl text-black transition-all duration-300 ${
+                openDropdown === "supply-chain" ? "bg-gray-100" : ""
+              }`}
+            >
+              <summary
+                className="cursor-pointer text-lg font-semibold flex items-center justify-between"
+                onClick={() => handleDropdownToggle("supply-chain")}
+              >
                 <div className="flex items-center">
                   <img
                     src="/images/uiuxSupplyChain.png"
@@ -180,14 +198,28 @@ const MobileAppDevPage: React.FC = () => {
                 </div>
                 <span className="text-purple-600">▼</span>
               </summary>
-              <div className="mt-4 text-black ml-16">
-                <p>Creating mobile applications that streamline processes, enhance real-time data flow, and improve communication within supply chain management.</p>
+              <div
+                className={`mt-4 text-black ml-16 ${
+                  openDropdown === "supply-chain" ? "block" : "hidden"
+                }`}
+              >
+                <p>
+                Creating mobile applications that streamline processes, enhance real-time data flow, and improve communication within supply chain management.
+
+</p>
               </div>
-            </details>
+            </div>
 
             {/* On-Demand */}
-            <details className="group bg-white p-4 rounded-xl text-black transition-all duration-300">
-              <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
+            <div
+              className={`group bg-white p-4 rounded-xl text-black transition-all duration-300 ${
+                openDropdown === "on-demand" ? "bg-gray-100" : ""
+              }`}
+            >
+              <summary
+                className="cursor-pointer text-lg font-semibold flex items-center justify-between"
+                onClick={() => handleDropdownToggle("on-demand")}
+              >
                 <div className="flex items-center">
                   <img
                     src="/images/uiuxOnDemand.png"
@@ -200,14 +232,28 @@ const MobileAppDevPage: React.FC = () => {
                 </div>
                 <span className="text-purple-600">▼</span>
               </summary>
-              <div className="mt-4 text-black ml-16">
-                <p>Delivering mobile apps that enable real-time services and products on demand, enhancing customer experiences across industries.</p>
+              <div
+                className={`mt-4 text-black ml-16 ${
+                  openDropdown === "on-demand" ? "block" : "hidden"
+                }`}
+              >
+                <p>
+                Delivering mobile apps that enable real-time services and products on demand, enhancing customer experiences across industries.
+
+</p>
               </div>
-            </details>
+            </div>
 
             {/* Conglomerate */}
-            <details className="group bg-white p-4 rounded-xl text-black transition-all duration-300">
-              <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
+            <div
+              className={`group bg-white p-4 rounded-xl text-black transition-all duration-300 ${
+                openDropdown === "conglomerate" ? "bg-gray-100" : ""
+              }`}
+            >
+              <summary
+                className="cursor-pointer text-lg font-semibold flex items-center justify-between"
+                onClick={() => handleDropdownToggle("conglomerate")}
+              >
                 <div className="flex items-center">
                   <img
                     src="/images/uiuxConglomerate.png"
@@ -220,14 +266,28 @@ const MobileAppDevPage: React.FC = () => {
                 </div>
                 <span className="text-purple-600">▼</span>
               </summary>
-              <div className="mt-4 text-black ml-16">
-                <p>Building mobile apps that integrate with multiple business segments to improve operational efficiency and brand visibility.</p>
+              <div
+                className={`mt-4 text-black ml-16 ${
+                  openDropdown === "conglomerate" ? "block" : "hidden"
+                }`}
+              >
+                <p>
+                Building mobile apps that integrate with multiple business segments to improve operational efficiency and brand visibility.
+
+</p>
               </div>
-            </details>
+            </div>
 
             {/* Other Industries */}
-            <details className="group bg-white p-4 rounded-xl text-black transition-all duration-300">
-              <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
+            <div
+              className={`group bg-white p-4 rounded-xl text-black transition-all duration-300 ${
+                openDropdown === "other-industries" ? "bg-gray-100" : ""
+              }`}
+            >
+              <summary
+                className="cursor-pointer text-lg font-semibold flex items-center justify-between"
+                onClick={() => handleDropdownToggle("other-industries")}
+              >
                 <div className="flex items-center">
                   <img
                     src="/images/uiuxOtherIndustries.png"
@@ -240,10 +300,17 @@ const MobileAppDevPage: React.FC = () => {
                 </div>
                 <span className="text-purple-600">▼</span>
               </summary>
-              <div className="mt-4 text-black ml-16">
-                <p>We develop custom mobile applications for various industries, delivering outstanding user experiences and impactful solutions.</p>
+              <div
+                className={`mt-4 text-black ml-16 ${
+                  openDropdown === "other-industries" ? "block" : "hidden"
+                }`}
+              >
+                <p>
+                We develop custom mobile applications for various industries, delivering outstanding user experiences and impactful solutions.
+
+</p>
               </div>
-            </details>
+            </div>
           </div>
         </div>
       </div>

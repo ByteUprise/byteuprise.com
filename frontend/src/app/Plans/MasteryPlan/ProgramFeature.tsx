@@ -14,7 +14,7 @@ export default function ProgramFeature() {
         <div className="w-[350px] h-[250px]    rounded-lg mt-[2.5rem] border bg-custom-gradient-2 hover:bg-custom-gradient border-[#8C52FF80]">
           <div className="flex justify-center pt-10">
             <img
-              src="images/letter.png"
+              src="/images/letter.png"
               alt="letter-icon"
               className="h-[60px] w-[60px]"
             />
@@ -31,7 +31,7 @@ export default function ProgramFeature() {
         <div className="w-[350px] h-[250px]    rounded-lg mt-[2.5rem] border bg-custom-gradient-2 hover:bg-custom-gradient border-[#8C52FF80]">
           <div className="flex justify-center pt-10">
             <img
-              src="images/certificate.png"
+              src="/images/certificate.png"
               alt="certificate-icon"
               className="h-[60px] w-[60px]"
             />
@@ -48,7 +48,7 @@ export default function ProgramFeature() {
         <div className="w-[350px] h-[250px]    rounded-lg mt-[2.5rem] border  bg-custom-gradient-2 hover:bg-custom-gradient  border-[#8C52FF80]">
           <div className="flex justify-center pt-10">
             <img
-              src="images/badge.png"
+              src="/images/badge.png"
               alt="badge-icon"
               className="h-[60px] w-[60px]"
             />
@@ -65,7 +65,7 @@ export default function ProgramFeature() {
         <div className="w-[350px] h-[250px]    rounded-lg mt-[2.5rem] border  bg-custom-gradient-2 hover:bg-custom-gradient  border-[#8C52FF80]">
           <div className="flex justify-center pt-10">
             <img
-              src="images/linkedin.png"
+              src="/images/linkedin.png"
               alt="linkedIn-icon"
               className="h-[60px] w-[60px]"
             />
@@ -82,7 +82,7 @@ export default function ProgramFeature() {
         <div className="w-[350px] h-[250px]    rounded-lg mt-[2.5rem] border  bg-custom-gradient-2 hover:bg-custom-gradient border-[#8C52FF80]">
           <div className="flex justify-center pt-10">
             <img
-              src="images/weeklySession.png"
+              src="/images/weeklySession.png"
               alt="calender-icon"
               className="h-[60px] w-[60px]"
             />
@@ -99,7 +99,7 @@ export default function ProgramFeature() {
         <div className="w-[350px] h-[250px]    rounded-lg mt-[2.5rem] border  bg-custom-gradient-2 hover:bg-custom-gradient border-[#8C52FF80]">
           <div className="flex justify-center pt-10">
             <img
-              src="images/finalProject.png"
+              src="/images/finalProject.png"
               alt="project-icon"
               className="h-[60px] w-[60px]"
             />
@@ -116,7 +116,7 @@ export default function ProgramFeature() {
         <div className="w-[350px] h-[250px]    rounded-lg mt-[2.5rem] border  bg-custom-gradient-2 hover:bg-custom-gradient border-[#8C52FF80]">
           <div className="flex justify-center pt-10">
             <img
-              src="images/task.png"
+              src="/images/task.png"
               alt="task-list-icon"
               className="h-[60px] w-[60px]"
             />
@@ -133,7 +133,7 @@ export default function ProgramFeature() {
         <div className="w-[350px] h-[250px]    rounded-lg mt-[2.5rem] border  bg-custom-gradient-2 hover:bg-custom-gradient border-[#8C52FF80]">
           <div className="flex justify-center pt-10">
             <img
-              src="images/resources.png"
+              src="/images/resources.png"
               alt="resources-icon"
               className="h-[60px] w-[60px]"
             />
@@ -150,7 +150,7 @@ export default function ProgramFeature() {
         <div className="w-[350px] h-[250px]    rounded-lg mt-[2.5rem] border  bg-custom-gradient-2 hover:bg-custom-gradient border-[#8C52FF80]">
           <div className="flex justify-center pt-10">
             <img
-              src="images/techTraining.png"
+              src="/images/techTraining.png"
               alt="setting-icon"
               className="h-[60px] w-[60px]"
             />

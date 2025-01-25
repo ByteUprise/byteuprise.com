@@ -66,8 +66,8 @@ const webDevelopment = () => {
             <p className='text-white text-2xl'>Join our internship program and work on real projects with experienced designers.Learn modern tools and methodologies while building your portfilio.</p>
             <Startapplicationbutton/>
           </div>
-          <div className='p-4'>
-         <Image src={'/uiuxlogo.gif'} alt='logo' width={810} height={698}></Image>
+          <div className='p-4 mt-20'>
+         <Image src={'/web.gif'} alt='logo' width={810} height={698} className='rounded-2xl'></Image>
         </div> 
         </section>
         <section className="max-w-7xl mx-auto my-24 text-center mb-12 px-2">

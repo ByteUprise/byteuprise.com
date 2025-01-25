@@ -5,14 +5,19 @@ import ProgramTimeline from "./ProgramTimeline";
 import Skills from "./Skills";
 import Journey from "./Journey";
 
+import Header from "@/components/Header/Header";
+import Footer from "@/components/footer";
+
 export default function () {
   return (
     <div>
+      <Header/>
       <Plan />
       <ProgramFeature />
       <ProgramTimeline />
       <Skills />
       <Journey />
+      <Footer/>
     </div>
   );
 }

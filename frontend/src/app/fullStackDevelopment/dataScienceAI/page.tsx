@@ -31,7 +31,7 @@ const handleMouseLeave = () => setHover(false);
             <Header />
             <div className="flex flex-col md:flex-row items-center justify-between px-8">
                 {/* Left Side: Text Content */}
-                <div className="md:w-1/2 text-center md:text-left text-top mt-[-128]">
+                <div className="md:w-1/2 text-center md:text-left text-top  mt-[-128] ml-12">
                     <h1 className="text-6xl font-bold mb-8">
                         Become a Data Scientist <span className="text-purple-600"><br />& AI Expert</span>
                     </h1>
@@ -60,7 +60,7 @@ const handleMouseLeave = () => setHover(false);
                 <p className="mt-6 text-center text-white text-lg">
                     Master Data Science and AI to build intelligent systems and analyze complex datasets.
                 </p>
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8 mt-32 px-8 justify-center items-center max-w-6xl mx-auto">
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-28 mt-32 px-8 justify-center items-center max-w-7xl mx-auto">
                     {[{
                         title: "Data Analysis & Visualization",
                         description: "Learn to analyze complex datasets using Python and tools like Pandas and Matplotlib, and create visualizations to present insights.",
@@ -95,11 +95,11 @@ const handleMouseLeave = () => setHover(false);
                                             className="w-16 h-16"
                                         />
                                     </div>
-                                    <h3 className="text-2xl font-semibold">{highlight.title}</h3>
+                                    <h3 className="text-3xl font-semibold">{highlight.title}</h3>
                                 </div>
 
                                 {/* Description */}
-                                <p className="text-gray-400 text-2xl leading-relaxed mt-24">
+                                <p className="text-white text-2xl leading-relaxed mt-24">
                                     {highlight.description}
                                 </p>
                             </div>
