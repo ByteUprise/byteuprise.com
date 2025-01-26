@@ -10,6 +10,7 @@ interface Logo {
     { name: 'Google', color: '#4285F4', image: "/google.jpeg" },
     { name: 'Logoism', color: '#7D00FF', image: "/ipsum1.jpeg"},
     { name: 'Twitter', color: '#4285F4', image: "/twitter.jpeg" },
+
     { name: 'Google', color: '#4285F4', image: "/google.jpeg" },
     { name: 'Logoism', color: '#7D00FF', image: "/ipsum1.jpeg"},
     { name: 'Twitter', color: '#4285F4', image: "/twitter.jpeg" },

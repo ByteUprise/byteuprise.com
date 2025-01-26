@@ -81,7 +81,7 @@ const Future: React.FC = () => {
             }}
           />
         </div>
-        <div className="absolute h-[350px] w-[600px] left-[760px] top-[1080px] pl-8 pt-2 bg-black border-t-2 mr-12 border-[#8C52FF]">
+        <div className="absolute h-[350px] w-[600px] left-[760px] top-[1020px] pl-8 pt-2 bg-black border-t-2 mr-12 border-[#8C52FF]">
           <h2 className="text-[#8D8D8D] mb-2 font-montserrat text-xl">Stories</h2>
           <h3 className="text-white text-4xl mb-4 font-neue">Empowering Businesses with ByteUprise Innovation</h3>
           <p className="mb-6 text-lg font-roboto">

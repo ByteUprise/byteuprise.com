@@ -21,7 +21,7 @@ const Header: React.FC = () => {
                     ByteUprise
                 </h2>
             </div>
-            <nav className="w-full sm:w-auto flex justify-center ">
+            <nav className="w-full sm:w-auto  flex justify-center ">
                 {/* Hamburger Icon */}
                 <button
                     className="sm:hidden flex flex-col justify-center items-center space-y-2"
@@ -42,7 +42,7 @@ const Header: React.FC = () => {
                 </button>
                 <ul className={`
                     ${isMenuOpen ? 'flex' : 'hidden'} 
-                    sm:flex flex-col sm:flex-row text-sm font-light items-center montserrat-400 space-y-2 sm:space-y-0
+                    sm:flex flex-col sm:flex-row text-m font-light items-center montserrat-400 space-y-2 sm:space-y-0
                 `}>
                     <li className="px-2">
                         <Navbar1 />

@@ -26,12 +26,12 @@ const Benefits = () => {
                 <Image
                   src="/images/FindUserMale.png"
                   alt="Icon"
-                  width={24}
-                  height={24}
+                  width={34}
+                  height={4}
                 />
               </div>
-              <h2 className="text-lg md:text-xl font-semibold">Real - Time Update</h2>
-              <p className="text-sm md:text-base">
+              <h2 className="text-xl md:text-2xl font-semibold">Real - Time Update</h2>
+              <p className="text-m md:text-base">
                 With framer template, you can easily get more user data from your
                 website and app.
               </p>

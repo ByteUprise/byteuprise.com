@@ -1,13 +1,13 @@
-"use client"
-import { Link } from "lucide-react";
+"use client";
 import { useCallback, useEffect, useRef, useState, MouseEvent } from "react";
 import { useRouter } from "next/navigation";
-import '../styles/floating.css'
+import '../styles/floating.css';
+
 export default function Hero() {
   const [hover, setHover] = useState(false);
   const [isInternship, setIsInternship] = useState(true);
   const [currentTech, setCurrentTech] = useState(0);
-  const router = useRouter();
+  const router = useRouter(); 
   const buttonRefs = useRef<{ [key: string]: HTMLButtonElement | null }>({});
 
   const technologies: string[] = [
@@ -30,92 +30,71 @@ export default function Hero() {
     const buttons = Object.values(buttonRefs.current);
     buttons.forEach((button) => {
       if (button) {
-        const x = (e.clientX / window.innerWidth) * 100 / 6;
-        const y = (e.clientY / window.innerHeight) * 100 / 6;
+        const x = (e.clientX / window.innerWidth) * 100 / 2;
+        const y = (e.clientY / window.innerHeight) * 100 / 2;
         button.style.transform = `translate3d(${x}px, ${y}px, 0)`;
       }
     });
   }, []);
 
   const internshipButtons = [
-    { name: "Python", angle: 640, class: 'float1' },
-    { name: "Data Science", angle: 14, class: 'float2' },
-    { name: "AI Development", angle: 100, class: 'float3' },
-    { name: "Cyber Security", angle: 355, class: 'float4' },
-    { name: "Software Development", angle: 175, class: 'float5' },
-    { name: "Web Development", angle: 205, class: 'float6' },
-    { name: "Graphics Designer", angle: 400, class: 'float7' },
-    { name: "Machine Learning", angle: 505, class: 'float8' },
-    { name: "UI/UX Designer", angle: 330, class: 'float9' },
+    { name: "Python", angle: 600 ,class:'float1'},
+    { name: "Data Science", angle: 14,class:'float2' },
+    { name: "AI Development", angle: 100,class:'float3' },
+    { name: "Cyber Security", angle: 335,class:'float4' },
+    { name: "Software Development", angle: 175,class:'float5' },
+    { name: "Web Development", angle: 205,class:'float6' },
+    { name: "Graphics Designer", angle: 400 ,class:'float7'},
+    { name: "Machine Learning", angle: 505,class:'float8' },
+    { name: "UI/UX Designer", angle: 310,class:'float9' },
   ];
 
   const serviceButtons = [
-    { name: "UI/UX Designer", angle: 670, class: 'float1' },
-    { name: "UI/UX Designer", angle: 40, class: 'float2' },
-    { name: "UI/UX Designer", angle: 150, class: 'float3' },
-    { name: "UI/UX Designer", angle: 340, class: 'float4' },
-    { name: "UI/UX Designer", angle: 225, class: 'float5' },
-    { name: "UI/UX Designer", angle: 260, class: 'float6' },
-    { name: "UI/UX Designer", angle: 460, class: 'float7' },
-    { name: "UI/UX Designer", angle: 550, class: 'float8' },
-    { name: "UI/UX Designer", angle: 370, class: 'float9' },
+    { name: "UI/UX Designer", angle: 670 ,class:'float1'},
+    { name: "UI/UX Designer", angle: 40 ,class:'float2'},
+    { name: "UI/UX Designer", angle: 150,class:'float3' },
+    { name: "UI/UX Designer", angle: 340,class:'float4' },
+    { name: "UI/UX Designer", angle: 225,class:'float5' },
+    { name: "UI/UX Designer", angle: 260,class:'float6' },
+    { name: "UI/UX Designer", angle: 460,class:'float7' },
+    { name: "UI/UX Designer", angle: 550,class:'float8' },
+    { name: "UI/UX Designer", angle: 370,class:'float9' },
   ];
 
-  const calculatePosition = (angle: number, radius = 210) => ({
+  const calculatePosition = (angle: number,  radius = 230) => ({
     left: `calc(45% + ${Math.cos((angle * Math.PI) / 180) * radius}px)`,
-
     top: `calc(50% + ${Math.sin((angle * Math.PI) / 180) * radius}px)`,
     transform: "translate(-50%, -50%)",
   });
+
   const handleNavigation = (page: string) => {
     setIsInternship(page === '');
     router.push(`/${page}`);
   };
+
   return (
-    <main className=" min-h-screen pl-12 pr-12"
-      style={{
-        backgroundImage: "url('/images/Property 1=Variant2.png')",
-        backgroundSize: "cover",
-        backgroundPosition: "center",
-        backgroundRepeat: "no-repeat",
-      }}>
-      {/* Toggle Switch */}
+
+  <div>
+    <main className="min-h-screen pl-12 pr-12"
+    style={{
+      backgroundImage: "url('/images/Property 1=Variant2.png')",
+      
+    }}>
       <div className="flex justify-center pt-4">
         <div className="relative inline-flex bg-zinc-900 rounded-full p-1 shadow-lg">
-          {/* <Link href="/">
           <button
-            className={`px-6 py-2 rounded-full text-sm font-medium  relative z-10 ${
+            className={`px-6 py-2 rounded-full text-sm font-medium relative z-10 ${
               isInternship ? "text-white" : "text-gray-400"
             }`}
-            onClick={() => setIsInternship(true)}
-          >
-            INTERNSHIPS
-          </button>
-          </Link>
-          <Link href="/HomeServices">
-          <button 
-
-            className={`px-6 py-2 rounded-full text-sm font-medium transition-all duration-200 relative z-10 ${
-              !isInternship ? "text-white" : "text-gray-400"
-            }`}
-            onClick={() => setIsInternship(false)}
-          >
-            SERVICES
-          </button>
-          </Link> */}
-          <button
-            className={`px-6 py-2 rounded-full text-sm font-medium relative z-10 ${isInternship ? "text-white" : "text-gray-400"
-              }`}
             onClick={() => handleNavigation('')}
           >
             INTERNSHIPS
           </button>
-
-          {/* SERVICES button */}
           <button
-            className={`px-6 py-2 rounded-full text-sm font-medium transition-all duration-200 relative z-10 ${!isInternship ? "text-white" : "text-gray-400"
-              }`}
-            onClick={() => handleNavigation('HomeServices')}
+            className={`px-6 py-2 rounded-full text-sm font-medium transition-all duration-200 relative z-10 ${
+              !isInternship ? "text-white" : "text-gray-400"
+            }`}
+            onClick={() => handleNavigation('Service')}
           >
             SERVICES
           </button>
@@ -128,10 +107,10 @@ export default function Hero() {
       </div>
 
       {/* Hero Section */}
-      <div className="container mx-auto px-2 ">
+      <div className="container mx-auto px-2">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 items-center">
-          {/* Left Column */}
-          <section className="pt-2 pl-6 lg:pt-0 pb-14 w-[1000px]">
+        {/* Left Column */}
+        <section className="pt-2 pl-6 lg:pt-0 pb-14 w-[1000px]">
             <h1 className="uppercase text-5xl lg:text-5xl font-bold inter-800 text-white italic pt-2">
               CONNECTING YOU TO THE {" "}
               <span className="inter-100-italic text-white font-normal">WORLD</span>,<br />
@@ -147,13 +126,14 @@ export default function Hero() {
             </p>
             <div className="flex py-8">
               <button className="border-[1.5px] border-[#8357DA] border-solid rounded-2xl text-[#8357DA] px-5 text-xs py-2 mr-6 hover:bg-[#8357DA] hover:text-white transition-all duration-300"
-                onMouseEnter={() => setHover(true)}
-                onMouseLeave={() => setHover(false)}
-              >
+               onMouseEnter={() => setHover(true)}
+               onMouseLeave={() => setHover(false)}
+               >
                 Read More
                 <i
-                  className={`bi bi-arrow-right ml-1 transition-all ease-in-out duration-300 transform ${hover ? "translate-x-0 inline-block" : "-translate-x-2 hidden"
-                    }`}
+                  className={`bi bi-arrow-right ml-1 transition-all ease-in-out duration-300 transform ${
+                    hover ? "translate-x-0 inline-block" : "-translate-x-2 hidden"
+                  }`}
                 />
               </button>
               <button
@@ -163,12 +143,13 @@ export default function Hero() {
               >
                 Contact Us
                 <i
-                  className={`bi bi-arrow-right ml-1 transition-all ease-in-out duration-300 transform ${hover ? "translate-x-0 inline-block" : "-translate-x-2 hidden"
-                    }`}
+                  className={`bi bi-arrow-right ml-1 transition-all ease-in-out duration-300 transform ${
+                    hover ? "translate-x-0 inline-block" : "-translate-x-2 hidden"
+                  }`}
                 />
               </button>
             </div>
-            <div className="flex items-center  border-[1.5px] border-[#8357DA] rounded-s-full rounded-e-full md:w-[28rem] h-[55px] py-3 mt-6">
+            <div className="flex items-center  border-[1.5px] border-[#8357DA] rounded-s-full rounded-e-full md:w-[26rem] h-[60px] py-3 mt-6">
               <section className="relative w-36 ms-3">
                 <div className="rounded-full w-8 h-8 border-[1px] content-center bg-[url('/stud1.jpeg')] bg-cover bg-center absolute left-0 top-[-16px]"></div>
                 <div className="rounded-full w-8 h-8 border-[1px] content-center bg-[url('/stud2.jpeg')] bg-cover bg-center absolute left-4 top-[-16px]"></div>
@@ -187,6 +168,7 @@ export default function Hero() {
           <section className="relative h-[500px] hidden lg:block pb-6 mb-[100px] mr-[100px]">
             <button
               onClick={() => setIsInternship(!isInternship)}
+              className="absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2 text-4xl py-4 px-10 border-solid border-2 rounded-s-[40px] rounded-e-[40px] border-dashed text-white border-white font-bold cursor-pointer mt-6"
             >
               {isInternship ? "Internships" : "Services"}
             </button>
@@ -199,7 +181,7 @@ export default function Hero() {
                     buttonRefs.current[button.name.toLowerCase()] = ref;
                   }
                 }}
-                className={` ${button.class} floating animated-button absolute border-[1.2px] w-[220px] text-m border-gray-600 text-white hover:text-xl hover:bg-purple-400  hover:w-[300px] hover:h-[50px] hover:border[#8357DA]   hover:border-[#8357DA] hover:border-[3px] shadow-md hover:shadow-lg hover:shadow-purple-500/30 hover:px-8 px-6 py-3 rounded-s-3xl rounded-e-3xl mr-4 transition-all duration-500 overflow-hidden mt-12`}
+                className={` ${button.class} floating animated-button absolute border-[1.2px] w-[220px] text-m border-gray-600 text-white hover:text-xl hover:bg-purple-400 hover:w-[300px] hover:h-[50px] hover:border-[#8357DA] hover:border-[3px] shadow-md hover:shadow-lg hover:shadow-purple-500/30 hover:px-8 px-6 py-3 rounded-s-3xl rounded-e-3xl mr-4 transition-all duration-500 overflow-hidden mt-12`}
                 style={calculatePosition(button.angle)}
               >
                 {button.name}
@@ -209,6 +191,6 @@ export default function Hero() {
         </div>
       </div>
     </main>
+    </div>
   );
 };
-
