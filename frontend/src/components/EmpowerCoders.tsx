@@ -16,9 +16,9 @@ const EmpowerCoders = () => {
         });
       };
   return (
-    <section className='mb-16 px-2'>
+    <section className='mb-16 px-2 m-10'>
     <div
-      className="max-w-6xl mx-auto bg-zinc-950 flex lg:flex-row sm:flex-col items-center rounded-[35px]  border-2 border-solid border-purple-800 shadow-lg p-6 md:p-16 relative mt-[100px] "
+      className="max-w-8xl  h-[600px] text-2xl bg-zinc-950 flex lg:flex-row sm:flex-col items-center rounded-[35px]  border-2 border-solid border-purple-800 shadow-lg  md:p-16 relative mt-[100px] "
       style={{
         ...glowStyle,
         border: '1px solid #8c52FF',
@@ -28,19 +28,19 @@ const EmpowerCoders = () => {
     >
       {/* Top Section */}
       <div className="mb-10">
-        <h3 className="text-purple-400 text-2xl uppercase font-bold">
+        <h3 className="text-purple-400 text-2xl mb-6 uppercase font-bold">
           Who are We
         </h3>
-        <h1 className="text-white text-4xl md:text-5xl font-bold mt-2">
+        <h1 className="text-white text-4xl md:text-5xl mb-10 font-bold mt-2">
           Empowering Coders, <br /> Enabling Dreams
         </h1>
-        <p className="text-gray-300 md:text-lg mt-4">
+        <p className="text-gray-300 md:text-lg mt-4 mb-2">
           Unveil the essence of ByteUprise: a community-driven platform
           <br></br> dedicated to empowering coders of all levels. Discover
           who we are and how we’re shaping the future of coding education.
         </p>
         <button
-          className="border-[1.5px] border-[#8357DA] border-solid rounded-full text-white px-5 md:text-xl font-bold py-2 mr-6  mt-10 hover:bg-[#8357DA] hover:text-white transition-all duration-300  bg-[#8357DA]"
+          className="border-[1.5px] border-[#8357DA] border-solid  rounded-full text-white px-5 md:text-xl font-bold py-2 mr-6  mt-12 hover:bg-[#8357DA] hover:text-white transition-all duration-300  bg-[#8357DA]"
           onMouseEnter={() => setHover(true)}
           onMouseLeave={() => setHover(false)}
         >

@@ -15,7 +15,7 @@ const Header: React.FC = () => {
     };
 
     return (
-        <header className="flex flex-col sm:flex-row relative justify-between items-center px-4 sm:px-8 w-full z-10">
+        <header className="flex flex-col sm:flex-row relative justify-between items-center px-4 sm:px-8 w-full z-20 border-b-[1px] pb-2 border-[#9161f1] ">
             <div className="mb-2 sm:mb-0">
                 <h2 className="tracking-[-1.3px] text-[#9161f1] bricolage-grotesque text-2xl sm:text-3xl cursor-pointer">
                     ByteUprise

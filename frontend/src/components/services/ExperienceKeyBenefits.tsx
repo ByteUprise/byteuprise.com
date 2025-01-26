@@ -21,10 +21,10 @@ const Benefits = () => {
             key={item}
             className="flex flex-col justify-center items-center p-6 md:p-10 gap-6 w-full bg-gradient-to-br from-black via-black to-purple-950  hover:bg-gradient-to-br hover:from-black hover:via-black hover:to-purple-800  rounded-3xl border border-gray-600 transition-all duration-300"
           >
-            <div className="flex flex-col items-start gap-12 w-full">
-              <div className="w-10 h-10 bg-white text-black p-2 rounded-full flex items-center justify-center">
+            <div className="flex flex-col  items-start gap-12 w-full">
+              <div className=" w-10 h-10 border-2 border-zinc-800 text-black p-2 rounded-full flex items-center justify-center">
                 <Image
-                  src="/images/.png"
+                  src="/images/FindUserMale.png"
                   alt="Icon"
                   width={24}
                   height={24}

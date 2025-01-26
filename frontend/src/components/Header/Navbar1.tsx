@@ -113,7 +113,23 @@ const Navbar1: FC = () => {
                 <Link href={item.link}>
                   <div className="text-[1.25rem] md:text-[1.5rem] flex items-center gap-2 hover:text-[#8C52FF]">
                     <img className="w-6" src={item.icon} alt={item.title} />
+                  
                     {item.title}
+                    <div
+                  className={`rounded-2xl text-black text-[14px] m-2 mb-2 text-center font-s h-[20px] flex items-center justify-center w-[80px] mt-2 ${
+                    item.id === 1
+                      ? 'bg-yellow-400'
+                      : item.id === 2
+                      ? 'bg-pink-400'
+                      : 'bg-green-400'
+                  }`}
+                >
+                  {item.id === 1
+                    ? '1 Month'
+                    : item.id === 2
+                    ? '3 Months'
+                    : '6 Months'}
+                </div>
                   </div>
                 </Link>
                 <p className="roboto-regular text-[10px] md:text-[11px] ps-7 pb-2 leading-4">

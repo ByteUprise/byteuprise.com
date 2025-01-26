@@ -68,19 +68,19 @@ const GraduateScroll = () => {
   const graduates1 = [...Graduates1, ...Graduates1]; // Duplicate the list of logos for seamless looping.
 
   return (
-    <div className='flex flex-col gap-6'>
+    <div className='flex flex-col gap-6 '>
       <div className="relative overflow-hidden">
         <div className="my-marquee-content">
-          <div className="my-marquee-animate gap-2 md:gap-6">
+          <div className="my-marquee-animate gap-2 md:gap-6 ">
             {graduates.map((item, idx) => (
-              <div key={idx} className="flex flex-row gap-2 bg-indigo-900 rounded-2xl h-[100px]">
+              <div key={idx} className="flex flex-row gap-2 bg-indigo-900 rounded-2xl h-[120px] ">
                 <Image
                   src={item.image}
                   alt={item.name}
                   width={100}
                   height={70}
                 ></Image>
-                <div className='flex flex-col md:px-4'>
+                <div className='flex flex-col md:px-4 pt-4'>
                   <h1 className='text-white font-bold'>{item.name}</h1>
                   <p className='text-white'>{item.profession}</p>
                   <p className='text-white pr-20'>{item.description}</p>
@@ -96,14 +96,14 @@ const GraduateScroll = () => {
         <div className="my-marquee-content">
           <div className="my-marquee-animate middle gap-2 md:gap-6"> {/* Middle marquee scrolling left to right */}
             {graduates1.map((item, idx) => (
-              <div key={idx} className="flex flex-row gap-2 bg-indigo-900 rounded-2xl h-[100px]">
+              <div key={idx} className="flex flex-row gap-2 bg-indigo-900 rounded-2xl h-[120px]">
                 <Image
                   src={item.image}
                   alt={item.name}
                   width={100}
                   height={70}
                 ></Image>
-                <div className='flex flex-col md:px-4'>
+                <div className='flex flex-col md:px-4 pt-4'>
                   <h1 className='text-white font-bold'>{item.name}</h1>
                   <p className='text-white'>{item.profession}</p>
                   <p className='text-white pr-20'>{item.description}</p>
@@ -119,14 +119,14 @@ const GraduateScroll = () => {
         <div className="my-marquee-content">
           <div className="my-marquee-animate gap-2 md:gap-4">
             {graduates.map((item, idx) => (
-              <div key={idx} className="flex flex-row gap-2 bg-indigo-900 rounded-2xl h-[100px]">
+              <div key={idx} className="flex flex-row gap-2 bg-indigo-900 rounded-2xl h-[120px]">
                 <Image
                   src={item.image}
                   alt={item.name}
                   width={100}
                   height={70}
                 ></Image>
-                <div className='flex flex-col md:px-4'>
+                <div className='flex flex-col md:px-4 pt-4'>
                   <h1 className='text-white font-bold'>{item.name}</h1>
                   <p className='text-white'>{item.profession}</p>
                   <p className='text-white pr-20'>{item.description}</p>
