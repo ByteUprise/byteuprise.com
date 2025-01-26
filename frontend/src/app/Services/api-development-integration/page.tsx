@@ -1,11 +1,11 @@
 "use client";
 
 import React from "react";
-import Image from "next/image";
+// import Image from "next/image";
 import Footer from "@/components/footer";
 import Header from "@/components/Header/Header";
 
-const DevOpsServicesPage: React.FC = () => {
+const ApiDevelopmentIntegrationPage: React.FC = () => {
   return (
     <div className="bg-black text-white min-h-screen">
       {/* Header Section */}
@@ -16,79 +16,79 @@ const DevOpsServicesPage: React.FC = () => {
         {/* GIF Section */}
         <div className="relative w-full">
           <img
-            src="images/devops.png"
-            alt="DevOps GIF"
+            src="/images/api-removebg-preview.png"
+            alt="API Development GIF"
             className="w-full"
           />
           {/* Text Section */}
           <div className="absolute inset-0 flex flex-col items-left justify-left text-left p-4">
-            <h2 className="text-5xl font-bold mb-6">DevOps Services</h2>
+            <h2 className="text-5xl font-bold mb-6">API Development & Integration</h2>
             <p className="text-lg leading-relaxed text-gray-300 max-w-3xl">
-              Transform your IT operations with our comprehensive DevOps solutions. <br /> Enhance collaboration, automate processes, <br /> and accelerate your software delivery pipeline.
+              Unlock the potential of your business with our comprehensive API development and integration services. <br /> Seamlessly connect your applications and enhance functionality <br /> with our tailored API solutions.
             </p>
           </div>
         </div>
 
         <div className="text-center mt-16 bg-black py-8">
-          <h2 className="text-2xl font-bold text-white">Optimizing Your DevOps Strategy</h2>
+          <h2 className="text-2xl font-bold text-white">Enhancing Your API Strategy</h2>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-8">
             {/* Card 1 */}
-            <div className="p-4 bg-white rounded-lg shadow-md transition duration-3000 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
+            <div className="p-4 bg-white rounded-lg shadow-md transition duration-300 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
                 <img
-                  src="images/marketing-automation.gif"
-                  alt="Automation Icon"
+                  src="/images/creativity.png"
+                  alt="API Design Icon"
                   className="w-12 h-12 mb-4"
                 />
               </div>
-              <h3 className="text-lg font-bold text-black">Automation</h3>
+              <h3 className="text-lg font-bold text-black">Custom API Design</h3>
               <p className="text-gray-700 mt-2">
-                Streamline your workflows with automation to increase efficiency and reduce errors.
+                Develop custom APIs to streamline operations. For example, create a RESTful API to automate order processing in e-commerce.
               </p>
             </div>
 
             {/* Card 2 */}
-            <div className="p-4 bg-white rounded-lg shadow-md transition duration-3000 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
+            <div className="p-4 bg-white rounded-lg shadow-md transition duration-300 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
                 <img
-                  src="images/web.png"
-                  alt="CI/CD Icon"
+                  src="/images/integration.png"
+                  alt="API Integration Icon"
                   className="w-12 h-12 mb-4"
                 />
               </div>
-              <h3 className="text-lg font-bold text-black">CI/CD Pipelines</h3>
+              <h3 className="text-lg font-bold text-black">Seamless Integration</h3>
               <p className="text-gray-700 mt-2">
-                Implement continuous integration and delivery for faster and more reliable releases.
+                Integrate third-party APIs like payment gateways or social media logins to enhance user experience and functionality.
               </p>
             </div>
 
             {/* Card 3 */}
-            <div className="p-4 bg-white rounded-lg shadow-md transition duration-3000 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
+            <div className="p-4 bg-white rounded-lg shadow-md transition duration-300 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
                 <img
-                  src="images/cloud-service.png"
-                  alt="Cloud Services Icon"
+                  src="/images/robustness.png"
+                  alt="API Security Icon"
                   className="w-12 h-12 mb-4"
                 />
               </div>
-              <h3 className="text-lg font-bold text-black">Cloud Services</h3>
+              <h3 className="text-lg font-bold text-black">Robust Security</h3>
               <p className="text-gray-700 mt-2">
-                Leverage cloud platforms for scalable, flexible, and cost-effective infrastructure.
+                Implement OAuth2.0 and JWT for secure API authentication, ensuring data protection and compliance.
               </p>
             </div>
 
             {/* Card 4 */}
-            <div className="p-4 bg-white rounded-lg shadow-md transition duration-3000 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
+            <div className="p-4 bg-white rounded-lg shadow-md transition duration-300 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
                 <img
-                  src="images\monitoring.png"
-                  alt="Monitoring Icon"
+                  src="images/24-hours.png"
+                  alt="API Support Icon"
                   className="w-12 h-12 mb-4"
                 />
               </div>
-              <h3 className="text-lg font-bold text-black">Monitoring & Logging</h3>
+              <h3 className="text-lg font-bold text-black">24/7 API Support</h3>
               <p className="text-gray-700 mt-2">
-                Gain insights into your systems with comprehensive monitoring and logging solutions.
+                Get round-the-clock support for API maintenance and troubleshooting to ensure uninterrupted service.
               </p>
             </div>
           </div>
@@ -96,9 +96,9 @@ const DevOpsServicesPage: React.FC = () => {
 
         {/* Call to Action */}
         <div className="mt-16 bg-purple-600 text-center py-8 rounded-xl flex flex-col items-center">
-          <h3 className="text-3xl font-bold py-5">Transform Your IT Operations</h3>
+          <h3 className="text-3xl font-bold py-5">Transform Your Digital Ecosystem</h3>
           <p className="text-gray-200 mt-2 py-5">
-            Partner with us for innovative DevOps solutions that enhance efficiency and collaboration.
+            Partner with us for innovative API solutions that drive business growth and efficiency.
           </p>
           <button className="dm-sans w-[160px] px-6 py-2 rounded-s-full rounded-e-full bg-[white] border-[1px] border-[#8C52FF] hover:bg-transparent hover:border-white transition-all duration-300 m-2 text-black flex justify-center items-center relative overflow-hidden">
             <span className="relative z-10">Read More</span>
@@ -149,10 +149,10 @@ const DevOpsServicesPage: React.FC = () => {
         <div className="mt-16 bg-black text-white py-8">
           <h2 className="text-center text-4xl font-bold py-4">Serving Every Industry</h2>
           <p className="text-center text-gray-200 mt-2 py-2 text-lg">
-            Our DevOps expertise spans across various industries.
+            Our API solutions cater to a wide range of industries.
           </p>
           <p className="text-center text-gray-300 text-md mt-1 py-2">
-            Trust our strategies to enhance your IT operations and delivery capabilities.
+            Trust our expertise to enhance your digital infrastructure and business operations.
           </p>
           <div className="mt-8 space-y-4">
             {/* E-commerce */}
@@ -160,7 +160,7 @@ const DevOpsServicesPage: React.FC = () => {
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
                   <img
-                    src="images/cart-shopping-fast.png"
+                    src="/images/cart-shopping-fast.png"
                     alt="E-commerce Icon"
                     className="w-6 h-6 mr-2"
                   />
@@ -169,9 +169,9 @@ const DevOpsServicesPage: React.FC = () => {
                 <span className=" text-purple-600">▼</span>
               </summary>
               <div className="mt-4 text-gray-700 ">
-                <p>Enhance your e-commerce platform's reliability and scalability with DevOps practices.</p>
+                <p>Enhance your online store's capabilities with custom API integrations.</p>
                 <p>
-                  Our services include cloud integration, automation, and performance monitoring.
+                  For example, integrate APIs for real-time inventory updates and personalized customer experiences.
                 </p>
               </div>
             </details>
@@ -181,7 +181,7 @@ const DevOpsServicesPage: React.FC = () => {
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
                   <img
-                    src="images/doctor.png"
+                    src="/images/doctor.png"
                     alt="Healthcare Icon"
                     className="w-6 h-6 mr-2"
                   />
@@ -190,9 +190,9 @@ const DevOpsServicesPage: React.FC = () => {
                 <span className="text-purple-600">▼</span>
               </summary>
               <div className="mt-4 text-gray-700">
-                <p>Improve patient data management and application deployment in healthcare.</p>
+                <p>Improve patient care with integrated healthcare APIs.</p>
                 <p>
-                  We offer specialized DevOps solutions tailored for healthcare IT systems.
+                  Implement APIs for electronic health records (EHR) integration and telemedicine services.
                 </p>
               </div>
             </details>
@@ -202,7 +202,7 @@ const DevOpsServicesPage: React.FC = () => {
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
                   <img
-                    src="images/graduation-cap.png"
+                    src="/images/graduation-cap.png"
                     alt="Education Icon"
                     className="w-6 h-6 mr-2"
                   />
@@ -212,10 +212,10 @@ const DevOpsServicesPage: React.FC = () => {
               </summary>
               <div className="mt-4 text-gray-700 ">
                 <p>
-                  Enhance educational platforms with robust DevOps strategies.
+                  Empower educational institutions with API-driven learning platforms.
                 </p>
                 <p>
-                  Our expertise includes cloud services, automation, and continuous delivery for educational institutions.
+                  Use APIs to integrate learning management systems (LMS) and enhance student engagement.
                 </p>
               </div>
             </details>
@@ -225,7 +225,7 @@ const DevOpsServicesPage: React.FC = () => {
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
                   <img
-                    src="images/menu-dots.png"
+                    src="/images/menu-dots.png"
                     alt="Other Industries Icon"
                     className="w-6 h-6 mr-2"
                   />
@@ -234,9 +234,9 @@ const DevOpsServicesPage: React.FC = () => {
                 <span className=" text-purple-600">▼</span>
               </summary>
               <div className="mt-4 text-gray-700 ">
-                <p>Custom DevOps solutions to meet diverse business needs.</p>
+                <p>Custom API solutions to meet diverse business needs.</p>
                 <p>
-                  From finance to hospitality, we design strategies that cater to specific industry challenges, ensuring maximum efficiency and collaboration.
+                  From finance to hospitality, we design strategies that cater to specific industry challenges, ensuring maximum efficiency and security.
                 </p>
               </div>
             </details>
@@ -248,4 +248,4 @@ const DevOpsServicesPage: React.FC = () => {
   );
 };
 
-export default DevOpsServicesPage;
+export default ApiDevelopmentIntegrationPage;

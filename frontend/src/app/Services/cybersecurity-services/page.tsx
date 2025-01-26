@@ -1,11 +1,11 @@
 "use client";
 
 import React from "react";
-import Image from "next/image";
+// import Image from "next/image";
 import Footer from "@/components/footer";
 import Header from "@/components/Header/Header";
 
-const CloudSolutionHostingPage: React.FC = () => {
+const CybersecurityServicesPage: React.FC = () => {
   return (
     <div className="bg-black text-white min-h-screen">
       {/* Header Section */}
@@ -16,34 +16,34 @@ const CloudSolutionHostingPage: React.FC = () => {
         {/* GIF Section */}
         <div className="relative w-full">
           <img
-            src="images/cloudhost.png"
-            alt="Cloud Solutions GIF"
+            src="/images/pixelcut-export.jpeg"
+            alt="Cybersecurity GIF"
             className="w-full"
           />
           {/* Text Section */}
           <div className="absolute inset-0 flex flex-col items-left justify-left text-left p-4">
-            <h2 className="text-5xl font-bold mb-6">Cloud Solutions & Hosting</h2>
+            <h2 className="text-5xl font-bold mb-6">Cybersecurity Services</h2>
             <p className="text-lg leading-relaxed text-gray-300 max-w-3xl">
-              Elevate your business with our cutting-edge cloud solutions and hosting services. <br /> Achieve unparalleled scalability, flexibility, and security <br /> with our state-of-the-art cloud infrastructure.
+              Protect your business with our comprehensive cybersecurity services. <br /> Safeguard your digital assets and ensure data integrity <br /> with our advanced security solutions.
             </p>
           </div>
         </div>
 
         <div className="text-center mt-16 bg-black py-8">
-          <h2 className="text-2xl font-bold text-white">Empowering Your Cloud Strategy</h2>
+          <h2 className="text-2xl font-bold text-white">Strengthening Your Security Posture</h2>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-8">
             {/* Card 1 */}
             <div className="p-4 bg-white rounded-lg shadow-md transition duration-300 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
                 <img
-                  src="images/cloud-database.png"
-                  alt="Cloud Computing Icon"
+                  src="/images/threat-detection.png"
+                  alt="Threat Detection Icon"
                   className="w-12 h-12 mb-4"
                 />
               </div>
-              <h3 className="text-lg font-bold text-black">Cloud Infrastructure</h3>
+              <h3 className="text-lg font-bold text-black">Threat Detection</h3>
               <p className="text-gray-700 mt-2">
-                Leverage robust cloud infrastructure for seamless scalability and performance.
+                Utilize AI-driven threat detection systems to proactively identify and neutralize cyber threats.
               </p>
             </div>
 
@@ -51,14 +51,14 @@ const CloudSolutionHostingPage: React.FC = () => {
             <div className="p-4 bg-white rounded-lg shadow-md transition duration-300 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
                 <img
-                  src="images/technical-service.png"
-                  alt="Hosting Icon"
+                  src="/images/firewall.png"
+                  alt="Firewall Protection Icon"
                   className="w-12 h-12 mb-4"
                 />
               </div>
-              <h3 className="text-lg font-bold text-black">Managed Hosting</h3>
+              <h3 className="text-lg font-bold text-black">Firewall Protection</h3>
               <p className="text-gray-700 mt-2">
-                Experience reliable and secure hosting solutions tailored to your business needs.
+                Implement next-gen firewall solutions to protect your network from unauthorized access and cyber attacks.
               </p>
             </div>
 
@@ -66,14 +66,14 @@ const CloudSolutionHostingPage: React.FC = () => {
             <div className="p-4 bg-white rounded-lg shadow-md transition duration-300 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
                 <img
-                  src="images/security.png"
-                  alt="Security Icon"
+                  src="/images/encryption.png"
+                  alt="Data Encryption Icon"
                   className="w-12 h-12 mb-4"
                 />
               </div>
-              <h3 className="text-lg font-bold text-black">Security & Compliance</h3>
+              <h3 className="text-lg font-bold text-black">Data Encryption</h3>
               <p className="text-gray-700 mt-2">
-                Protect your data with top-tier security measures and compliance standards.
+                Secure sensitive information with advanced encryption protocols for data at rest and in transit.
               </p>
             </div>
 
@@ -81,14 +81,14 @@ const CloudSolutionHostingPage: React.FC = () => {
             <div className="p-4 bg-white rounded-lg shadow-md transition duration-300 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
                 <img
-                  src="images/customer-service.png"
-                  alt="Support Icon"
+                  src="/images/monitor.png"
+                  alt="Security Support Icon"
                   className="w-12 h-12 mb-4"
                 />
               </div>
-              <h3 className="text-lg font-bold text-black">24/7 Support</h3>
+              <h3 className="text-lg font-bold text-black">24/7 Security Monitoring</h3>
               <p className="text-gray-700 mt-2">
-                Access round-the-clock support to ensure your cloud services run smoothly.
+                Benefit from continuous security monitoring and rapid incident response to maintain business continuity.
               </p>
             </div>
           </div>
@@ -96,12 +96,12 @@ const CloudSolutionHostingPage: React.FC = () => {
 
         {/* Call to Action */}
         <div className="mt-16 bg-purple-600 text-center py-8 rounded-xl flex flex-col items-center">
-          <h3 className="text-3xl font-bold py-5">Transform Your IT Infrastructure</h3>
+          <h3 className="text-3xl font-bold py-5">Secure Your Digital Future</h3>
           <p className="text-gray-200 mt-2 py-5">
-            Partner with us for innovative cloud solutions that drive business growth and efficiency.
+            Partner with us for cutting-edge cybersecurity solutions that protect your business and data.
           </p>
           <button className="dm-sans w-[160px] px-6 py-2 rounded-s-full rounded-e-full bg-[white] border-[1px] border-[#8C52FF] hover:bg-transparent hover:border-white transition-all duration-300 m-2 text-black flex justify-center items-center relative overflow-hidden">
-            <span className="relative z-10">Read More</span>
+            <span className="relative z-10">Learn More</span>
             <svg
               width="30"
               height="20"
@@ -149,10 +149,10 @@ const CloudSolutionHostingPage: React.FC = () => {
         <div className="mt-16 bg-black text-white py-8">
           <h2 className="text-center text-4xl font-bold py-4">Serving Every Industry</h2>
           <p className="text-center text-gray-200 mt-2 py-2 text-lg">
-            Our cloud solutions cater to a wide range of industries.
+            Our cybersecurity solutions are designed to meet the unique challenges of various industries.
           </p>
           <p className="text-center text-gray-300 text-md mt-1 py-2">
-            Trust our expertise to enhance your IT infrastructure and business operations.
+            Leverage our expertise to protect your digital assets and ensure compliance with industry standards.
           </p>
           <div className="mt-8 space-y-4">
             {/* E-commerce */}
@@ -160,7 +160,7 @@ const CloudSolutionHostingPage: React.FC = () => {
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
                   <img
-                    src="images/cart-shopping-fast.png"
+                    src="/images/cart-shopping-fast.png"
                     alt="E-commerce Icon"
                     className="w-6 h-6 mr-2"
                   />
@@ -169,9 +169,9 @@ const CloudSolutionHostingPage: React.FC = () => {
                 <span className=" text-purple-600">▼</span>
               </summary>
               <div className="mt-4 text-gray-700 ">
-                <p>Boost your online store's performance with scalable cloud hosting solutions.</p>
+                <p>Secure your online transactions and customer data with our advanced cybersecurity solutions.</p>
                 <p>
-                  Our services include secure hosting, data management, and performance optimization.
+                  Implement fraud detection systems and secure payment gateways to protect against cyber threats.
                 </p>
               </div>
             </details>
@@ -181,7 +181,7 @@ const CloudSolutionHostingPage: React.FC = () => {
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
                   <img
-                    src="images/doctor.png"
+                    src="/images/doctor.png"
                     alt="Healthcare Icon"
                     className="w-6 h-6 mr-2"
                   />
@@ -190,9 +190,30 @@ const CloudSolutionHostingPage: React.FC = () => {
                 <span className="text-purple-600">▼</span>
               </summary>
               <div className="mt-4 text-gray-700">
-                <p>Enhance patient care with reliable and secure cloud solutions.</p>
+                <p>Protect sensitive patient information and ensure compliance with healthcare regulations.</p>
                 <p>
-                  We offer specialized cloud services tailored for healthcare providers.
+                  Our solutions include secure EHR systems and data encryption to safeguard patient data.
+                </p>
+              </div>
+            </details>
+
+            {/* Financial Services */}
+            <details className="group bg-white p-4 rounded-md text-black transition-all duration-300">
+              <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
+                <div className="flex items-center">
+                  <img
+                    src="/images/accounting.png"
+                    alt="Financial Services Icon"
+                    className="w-6 h-6 mr-2"
+                  />
+                  Financial Services
+                </div>
+                <span className=" text-purple-600">▼</span>
+              </summary>
+              <div className="mt-4 text-gray-700 ">
+                <p>Ensure the security of financial transactions and protect against data breaches.</p>
+                <p>
+                  Implement multi-factor authentication and real-time monitoring to prevent unauthorized access.
                 </p>
               </div>
             </details>
@@ -202,7 +223,7 @@ const CloudSolutionHostingPage: React.FC = () => {
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
                   <img
-                    src="images/graduation-cap.png"
+                    src="/images/graduation-cap.png"
                     alt="Education Icon"
                     className="w-6 h-6 mr-2"
                   />
@@ -212,10 +233,10 @@ const CloudSolutionHostingPage: React.FC = () => {
               </summary>
               <div className="mt-4 text-gray-700 ">
                 <p>
-                  Empower educational institutions with cloud-based learning platforms.
+                  Secure educational institutions with comprehensive cybersecurity strategies.
                 </p>
                 <p>
-                  Our expertise includes cloud hosting, data security, and collaboration tools.
+                  Protect student data and ensure safe online learning environments.
                 </p>
               </div>
             </details>
@@ -225,7 +246,7 @@ const CloudSolutionHostingPage: React.FC = () => {
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
                   <img
-                    src="images/menu-dots.png"
+                    src="/images/menu-dots.png"
                     alt="Other Industries Icon"
                     className="w-6 h-6 mr-2"
                   />
@@ -234,9 +255,9 @@ const CloudSolutionHostingPage: React.FC = () => {
                 <span className=" text-purple-600">▼</span>
               </summary>
               <div className="mt-4 text-gray-700 ">
-                <p>Custom cloud solutions to meet diverse business needs.</p>
+                <p>Custom cybersecurity solutions to meet diverse business needs.</p>
                 <p>
-                  From finance to hospitality, we design strategies that cater to specific industry challenges, ensuring maximum efficiency and security.
+                  From manufacturing to hospitality, we design strategies that cater to specific industry challenges, ensuring maximum protection and compliance.
                 </p>
               </div>
             </details>
@@ -248,4 +269,4 @@ const CloudSolutionHostingPage: React.FC = () => {
   );
 };
 
-export default CloudSolutionHostingPage;
+export default CybersecurityServicesPage;

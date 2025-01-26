@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { FC } from 'react';
 
 interface BlogPost {
@@ -134,9 +135,12 @@ const Navbar3: FC = () => {
           </div>
 
           <div className="w-full md:w-1/3 pe-4 md:pe-16">
-            <h3 className="uppercase text-[#8C52FF] text-lg pb-1">
-              Success Stories
-            </h3>
+            <Link href={"/SuccessStories"}>
+              <h3 className="uppercase text-[#8C52FF] text-lg pb-1">
+                Success Stories
+              </h3>
+            </Link>
+
             <ul className="space-y-2">
               {successStories.map((item) => (
                 <li key={item.id} className="text-[1.25rem] md:text-2xl hover:text-[#8C52FF] cursor-pointer">

@@ -1,11 +1,11 @@
 "use client";
 
 import React from "react";
-// import Image from "next/image";
+import Image from "next/image";
 import Footer from "@/components/footer";
 import Header from "@/components/Header/Header";
 
-const CybersecurityServicesPage: React.FC = () => {
+const DevOpsServicesPage: React.FC = () => {
   return (
     <div className="bg-black text-white min-h-screen">
       {/* Header Section */}
@@ -16,79 +16,79 @@ const CybersecurityServicesPage: React.FC = () => {
         {/* GIF Section */}
         <div className="relative w-full">
           <img
-            src="images/pixelcut-export.jpeg"
-            alt="Cybersecurity GIF"
+            src="/images/devops.png"
+            alt="DevOps GIF"
             className="w-full"
           />
           {/* Text Section */}
           <div className="absolute inset-0 flex flex-col items-left justify-left text-left p-4">
-            <h2 className="text-5xl font-bold mb-6">Cybersecurity Services</h2>
+            <h2 className="text-5xl font-bold mb-6">DevOps Services</h2>
             <p className="text-lg leading-relaxed text-gray-300 max-w-3xl">
-              Protect your business with our comprehensive cybersecurity services. <br /> Safeguard your digital assets and ensure data integrity <br /> with our advanced security solutions.
+              Transform your IT operations with our comprehensive DevOps solutions. <br /> Enhance collaboration, automate processes, <br /> and accelerate your software delivery pipeline.
             </p>
           </div>
         </div>
 
         <div className="text-center mt-16 bg-black py-8">
-          <h2 className="text-2xl font-bold text-white">Strengthening Your Security Posture</h2>
+          <h2 className="text-2xl font-bold text-white">Optimizing Your DevOps Strategy</h2>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-8">
             {/* Card 1 */}
-            <div className="p-4 bg-white rounded-lg shadow-md transition duration-300 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
+            <div className="p-4 bg-white rounded-lg shadow-md transition duration-3000 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
                 <img
-                  src="images/threat-detection.png"
-                  alt="Threat Detection Icon"
+                  src="/images/marketing-automation.gif"
+                  alt="Automation Icon"
                   className="w-12 h-12 mb-4"
                 />
               </div>
-              <h3 className="text-lg font-bold text-black">Threat Detection</h3>
+              <h3 className="text-lg font-bold text-black">Automation</h3>
               <p className="text-gray-700 mt-2">
-                Utilize AI-driven threat detection systems to proactively identify and neutralize cyber threats.
+                Streamline your workflows with automation to increase efficiency and reduce errors.
               </p>
             </div>
 
             {/* Card 2 */}
-            <div className="p-4 bg-white rounded-lg shadow-md transition duration-300 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
+            <div className="p-4 bg-white rounded-lg shadow-md transition duration-3000 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
                 <img
-                  src="images/firewall.png"
-                  alt="Firewall Protection Icon"
+                  src="/images/web.png"
+                  alt="CI/CD Icon"
                   className="w-12 h-12 mb-4"
                 />
               </div>
-              <h3 className="text-lg font-bold text-black">Firewall Protection</h3>
+              <h3 className="text-lg font-bold text-black">CI/CD Pipelines</h3>
               <p className="text-gray-700 mt-2">
-                Implement next-gen firewall solutions to protect your network from unauthorized access and cyber attacks.
+                Implement continuous integration and delivery for faster and more reliable releases.
               </p>
             </div>
 
             {/* Card 3 */}
-            <div className="p-4 bg-white rounded-lg shadow-md transition duration-300 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
+            <div className="p-4 bg-white rounded-lg shadow-md transition duration-3000 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
                 <img
-                  src="images/encryption.png"
-                  alt="Data Encryption Icon"
+                  src="/images/cloud-service.png"
+                  alt="Cloud Services Icon"
                   className="w-12 h-12 mb-4"
                 />
               </div>
-              <h3 className="text-lg font-bold text-black">Data Encryption</h3>
+              <h3 className="text-lg font-bold text-black">Cloud Services</h3>
               <p className="text-gray-700 mt-2">
-                Secure sensitive information with advanced encryption protocols for data at rest and in transit.
+                Leverage cloud platforms for scalable, flexible, and cost-effective infrastructure.
               </p>
             </div>
 
             {/* Card 4 */}
-            <div className="p-4 bg-white rounded-lg shadow-md transition duration-300 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
+            <div className="p-4 bg-white rounded-lg shadow-md transition duration-3000 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
                 <img
-                  src="images/monitor.png"
-                  alt="Security Support Icon"
+                  src="/images\monitoring.png"
+                  alt="Monitoring Icon"
                   className="w-12 h-12 mb-4"
                 />
               </div>
-              <h3 className="text-lg font-bold text-black">24/7 Security Monitoring</h3>
+              <h3 className="text-lg font-bold text-black">Monitoring & Logging</h3>
               <p className="text-gray-700 mt-2">
-                Benefit from continuous security monitoring and rapid incident response to maintain business continuity.
+                Gain insights into your systems with comprehensive monitoring and logging solutions.
               </p>
             </div>
           </div>
@@ -96,12 +96,12 @@ const CybersecurityServicesPage: React.FC = () => {
 
         {/* Call to Action */}
         <div className="mt-16 bg-purple-600 text-center py-8 rounded-xl flex flex-col items-center">
-          <h3 className="text-3xl font-bold py-5">Secure Your Digital Future</h3>
+          <h3 className="text-3xl font-bold py-5">Transform Your IT Operations</h3>
           <p className="text-gray-200 mt-2 py-5">
-            Partner with us for cutting-edge cybersecurity solutions that protect your business and data.
+            Partner with us for innovative DevOps solutions that enhance efficiency and collaboration.
           </p>
           <button className="dm-sans w-[160px] px-6 py-2 rounded-s-full rounded-e-full bg-[white] border-[1px] border-[#8C52FF] hover:bg-transparent hover:border-white transition-all duration-300 m-2 text-black flex justify-center items-center relative overflow-hidden">
-            <span className="relative z-10">Learn More</span>
+            <span className="relative z-10">Read More</span>
             <svg
               width="30"
               height="20"
@@ -149,10 +149,10 @@ const CybersecurityServicesPage: React.FC = () => {
         <div className="mt-16 bg-black text-white py-8">
           <h2 className="text-center text-4xl font-bold py-4">Serving Every Industry</h2>
           <p className="text-center text-gray-200 mt-2 py-2 text-lg">
-            Our cybersecurity solutions are designed to meet the unique challenges of various industries.
+            Our DevOps expertise spans across various industries.
           </p>
           <p className="text-center text-gray-300 text-md mt-1 py-2">
-            Leverage our expertise to protect your digital assets and ensure compliance with industry standards.
+            Trust our strategies to enhance your IT operations and delivery capabilities.
           </p>
           <div className="mt-8 space-y-4">
             {/* E-commerce */}
@@ -160,7 +160,7 @@ const CybersecurityServicesPage: React.FC = () => {
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
                   <img
-                    src="images/cart-shopping-fast.png"
+                    src="/images/cart-shopping-fast.png"
                     alt="E-commerce Icon"
                     className="w-6 h-6 mr-2"
                   />
@@ -169,9 +169,9 @@ const CybersecurityServicesPage: React.FC = () => {
                 <span className=" text-purple-600">▼</span>
               </summary>
               <div className="mt-4 text-gray-700 ">
-                <p>Secure your online transactions and customer data with our advanced cybersecurity solutions.</p>
+                <p>Enhance your e-commerce platform's reliability and scalability with DevOps practices.</p>
                 <p>
-                  Implement fraud detection systems and secure payment gateways to protect against cyber threats.
+                  Our services include cloud integration, automation, and performance monitoring.
                 </p>
               </div>
             </details>
@@ -181,7 +181,7 @@ const CybersecurityServicesPage: React.FC = () => {
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
                   <img
-                    src="images/doctor.png"
+                    src="/images/doctor.png"
                     alt="Healthcare Icon"
                     className="w-6 h-6 mr-2"
                   />
@@ -190,30 +190,9 @@ const CybersecurityServicesPage: React.FC = () => {
                 <span className="text-purple-600">▼</span>
               </summary>
               <div className="mt-4 text-gray-700">
-                <p>Protect sensitive patient information and ensure compliance with healthcare regulations.</p>
+                <p>Improve patient data management and application deployment in healthcare.</p>
                 <p>
-                  Our solutions include secure EHR systems and data encryption to safeguard patient data.
-                </p>
-              </div>
-            </details>
-
-            {/* Financial Services */}
-            <details className="group bg-white p-4 rounded-md text-black transition-all duration-300">
-              <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
-                <div className="flex items-center">
-                  <img
-                    src="images/accounting.png"
-                    alt="Financial Services Icon"
-                    className="w-6 h-6 mr-2"
-                  />
-                  Financial Services
-                </div>
-                <span className=" text-purple-600">▼</span>
-              </summary>
-              <div className="mt-4 text-gray-700 ">
-                <p>Ensure the security of financial transactions and protect against data breaches.</p>
-                <p>
-                  Implement multi-factor authentication and real-time monitoring to prevent unauthorized access.
+                  We offer specialized DevOps solutions tailored for healthcare IT systems.
                 </p>
               </div>
             </details>
@@ -223,7 +202,7 @@ const CybersecurityServicesPage: React.FC = () => {
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
                   <img
-                    src="images/graduation-cap.png"
+                    src="/images/graduation-cap.png"
                     alt="Education Icon"
                     className="w-6 h-6 mr-2"
                   />
@@ -233,10 +212,10 @@ const CybersecurityServicesPage: React.FC = () => {
               </summary>
               <div className="mt-4 text-gray-700 ">
                 <p>
-                  Secure educational institutions with comprehensive cybersecurity strategies.
+                  Enhance educational platforms with robust DevOps strategies.
                 </p>
                 <p>
-                  Protect student data and ensure safe online learning environments.
+                  Our expertise includes cloud services, automation, and continuous delivery for educational institutions.
                 </p>
               </div>
             </details>
@@ -246,7 +225,7 @@ const CybersecurityServicesPage: React.FC = () => {
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
                   <img
-                    src="images/menu-dots.png"
+                    src="/images/menu-dots.png"
                     alt="Other Industries Icon"
                     className="w-6 h-6 mr-2"
                   />
@@ -255,9 +234,9 @@ const CybersecurityServicesPage: React.FC = () => {
                 <span className=" text-purple-600">▼</span>
               </summary>
               <div className="mt-4 text-gray-700 ">
-                <p>Custom cybersecurity solutions to meet diverse business needs.</p>
+                <p>Custom DevOps solutions to meet diverse business needs.</p>
                 <p>
-                  From manufacturing to hospitality, we design strategies that cater to specific industry challenges, ensuring maximum protection and compliance.
+                  From finance to hospitality, we design strategies that cater to specific industry challenges, ensuring maximum efficiency and collaboration.
                 </p>
               </div>
             </details>
@@ -269,4 +248,4 @@ const CybersecurityServicesPage: React.FC = () => {
   );
 };
 
-export default CybersecurityServicesPage;
+export default DevOpsServicesPage;

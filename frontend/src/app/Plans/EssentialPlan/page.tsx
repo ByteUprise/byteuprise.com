@@ -10,7 +10,7 @@ import Footer from "@/components/footer";
 import Header from "@/components/Header/Header";
 export default function () {
   return (
-    <div>
+    <div className="bg-black text-white">
       <Header/>
       <Plan />
       <ProgramFeature />

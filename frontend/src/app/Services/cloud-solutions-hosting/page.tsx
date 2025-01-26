@@ -5,7 +5,7 @@ import Image from "next/image";
 import Footer from "@/components/footer";
 import Header from "@/components/Header/Header";
 
-const DigitalMarketingSEOPage: React.FC = () => {
+const CloudSolutionHostingPage: React.FC = () => {
   return (
     <div className="bg-black text-white min-h-screen">
       {/* Header Section */}
@@ -16,79 +16,79 @@ const DigitalMarketingSEOPage: React.FC = () => {
         {/* GIF Section */}
         <div className="relative w-full">
           <img
-            src="images/cube-14564.gif"
-            alt="Digital Marketing GIF"
-            className="w-full "
+            src="/images/cloudhost.png"
+            alt="Cloud Solutions GIF"
+            className="w-full"
           />
           {/* Text Section */}
           <div className="absolute inset-0 flex flex-col items-left justify-left text-left p-4">
-            <h2 className="text-5xl font-bold mb-6">Digital Marketing & SEO</h2>
+            <h2 className="text-5xl font-bold mb-6">Cloud Solutions & Hosting</h2>
             <p className="text-lg leading-relaxed text-gray-300 max-w-3xl">
-              Elevate your brand's online presence with <br /> strategic digital marketing and SEO <br /> solutions. Our services ensure <br /> maximum visibility and engagement <br /> across all digital platforms.
+              Elevate your business with our cutting-edge cloud solutions and hosting services. <br /> Achieve unparalleled scalability, flexibility, and security <br /> with our state-of-the-art cloud infrastructure.
             </p>
           </div>
         </div>
 
         <div className="text-center mt-16 bg-black py-8">
-          <h2 className="text-2xl font-bold text-white">Optimizing Your Digital Strategy</h2>
+          <h2 className="text-2xl font-bold text-white">Empowering Your Cloud Strategy</h2>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-8">
             {/* Card 1 */}
-            <div className="p-4 bg-white rounded-lg shadow-md transition duration-3000 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
+            <div className="p-4 bg-white rounded-lg shadow-md transition duration-300 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
                 <img
-                  src="images/master-plan.png"
-                  alt="Strategy Icon"
+                  src="/images/cloud-database.png"
+                  alt="Cloud Computing Icon"
                   className="w-12 h-12 mb-4"
                 />
               </div>
-              <h3 className="text-lg font-bold text-black">Strategic Planning</h3>
+              <h3 className="text-lg font-bold text-black">Cloud Infrastructure</h3>
               <p className="text-gray-700 mt-2">
-                Crafting tailored strategies to enhance your brand's digital footprint.
+                Leverage robust cloud infrastructure for seamless scalability and performance.
               </p>
             </div>
 
             {/* Card 2 */}
-            <div className="p-4 bg-white rounded-lg shadow-md transition duration-3000 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
+            <div className="p-4 bg-white rounded-lg shadow-md transition duration-300 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
                 <img
-                  src="images/browser.png"
-                  alt="SEO Icon"
+                  src="/images/technical-service.png"
+                  alt="Hosting Icon"
                   className="w-12 h-12 mb-4"
                 />
               </div>
-              <h3 className="text-lg font-bold text-black">SEO Optimization</h3>
+              <h3 className="text-lg font-bold text-black">Managed Hosting</h3>
               <p className="text-gray-700 mt-2">
-                Boosting your search engine rankings with proven SEO techniques.
+                Experience reliable and secure hosting solutions tailored to your business needs.
               </p>
             </div>
 
             {/* Card 3 */}
-            <div className="p-4 bg-white rounded-lg shadow-md transition duration-3000 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
+            <div className="p-4 bg-white rounded-lg shadow-md transition duration-300 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
                 <img
-                  src="images/photo-video.png"
-                  alt="Content Icon"
+                  src="/images/security.png"
+                  alt="Security Icon"
                   className="w-12 h-12 mb-4"
                 />
               </div>
-              <h3 className="text-lg font-bold text-black">Content Marketing</h3>
+              <h3 className="text-lg font-bold text-black">Security & Compliance</h3>
               <p className="text-gray-700 mt-2">
-                Engaging content that resonates with your audience and drives conversions.
+                Protect your data with top-tier security measures and compliance standards.
               </p>
             </div>
 
             {/* Card 4 */}
-            <div className="p-4 bg-white rounded-lg shadow-md transition duration-3000 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
+            <div className="p-4 bg-white rounded-lg shadow-md transition duration-300 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
                 <img
-                  src="images/analyse.png"
-                  alt="Analytics Icon"
+                  src="/images/customer-service.png"
+                  alt="Support Icon"
                   className="w-12 h-12 mb-4"
                 />
               </div>
-              <h3 className="text-lg font-bold text-black">Analytics & Reporting</h3>
+              <h3 className="text-lg font-bold text-black">24/7 Support</h3>
               <p className="text-gray-700 mt-2">
-                Data-driven insights to measure success and refine strategies.
+                Access round-the-clock support to ensure your cloud services run smoothly.
               </p>
             </div>
           </div>
@@ -96,9 +96,9 @@ const DigitalMarketingSEOPage: React.FC = () => {
 
         {/* Call to Action */}
         <div className="mt-16 bg-purple-600 text-center py-8 rounded-xl flex flex-col items-center">
-          <h3 className="text-3xl font-bold py-5">Transform Your Digital Presence</h3>
+          <h3 className="text-3xl font-bold py-5">Transform Your IT Infrastructure</h3>
           <p className="text-gray-200 mt-2 py-5">
-            Partner with us for innovative digital marketing solutions that deliver results.
+            Partner with us for innovative cloud solutions that drive business growth and efficiency.
           </p>
           <button className="dm-sans w-[160px] px-6 py-2 rounded-s-full rounded-e-full bg-[white] border-[1px] border-[#8C52FF] hover:bg-transparent hover:border-white transition-all duration-300 m-2 text-black flex justify-center items-center relative overflow-hidden">
             <span className="relative z-10">Read More</span>
@@ -149,10 +149,10 @@ const DigitalMarketingSEOPage: React.FC = () => {
         <div className="mt-16 bg-black text-white py-8">
           <h2 className="text-center text-4xl font-bold py-4">Serving Every Industry</h2>
           <p className="text-center text-gray-200 mt-2 py-2 text-lg">
-            Our digital marketing expertise spans across various industries.
+            Our cloud solutions cater to a wide range of industries.
           </p>
           <p className="text-center text-gray-300 text-md mt-1 py-2">
-            Trust our strategies to enhance your brand's digital impact and reach.
+            Trust our expertise to enhance your IT infrastructure and business operations.
           </p>
           <div className="mt-8 space-y-4">
             {/* E-commerce */}
@@ -160,7 +160,7 @@ const DigitalMarketingSEOPage: React.FC = () => {
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
                   <img
-                    src="images/cart-shopping-fast.png"
+                    src="/images/cart-shopping-fast.png"
                     alt="E-commerce Icon"
                     className="w-6 h-6 mr-2"
                   />
@@ -169,9 +169,9 @@ const DigitalMarketingSEOPage: React.FC = () => {
                 <span className=" text-purple-600">▼</span>
               </summary>
               <div className="mt-4 text-gray-700 ">
-                <p>Boost your online store's visibility and sales with targeted marketing strategies.</p>
+                <p>Boost your online store's performance with scalable cloud hosting solutions.</p>
                 <p>
-                  Our services include SEO, PPC, and social media marketing to drive traffic and conversions.
+                  Our services include secure hosting, data management, and performance optimization.
                 </p>
               </div>
             </details>
@@ -181,7 +181,7 @@ const DigitalMarketingSEOPage: React.FC = () => {
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
                   <img
-                    src="images/doctor.png"
+                    src="/images/doctor.png"
                     alt="Healthcare Icon"
                     className="w-6 h-6 mr-2"
                   />
@@ -190,9 +190,9 @@ const DigitalMarketingSEOPage: React.FC = () => {
                 <span className="text-purple-600">▼</span>
               </summary>
               <div className="mt-4 text-gray-700">
-                <p>Enhance patient engagement and brand awareness in the healthcare sector.</p>
+                <p>Enhance patient care with reliable and secure cloud solutions.</p>
                 <p>
-                  We offer specialized digital marketing solutions tailored for healthcare providers.
+                  We offer specialized cloud services tailored for healthcare providers.
                 </p>
               </div>
             </details>
@@ -202,7 +202,7 @@ const DigitalMarketingSEOPage: React.FC = () => {
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
                   <img
-                    src="images/graduation-cap.png"
+                    src="/images/graduation-cap.png"
                     alt="Education Icon"
                     className="w-6 h-6 mr-2"
                   />
@@ -212,10 +212,10 @@ const DigitalMarketingSEOPage: React.FC = () => {
               </summary>
               <div className="mt-4 text-gray-700 ">
                 <p>
-                  Drive enrollment and engagement with our education-focused marketing strategies.
+                  Empower educational institutions with cloud-based learning platforms.
                 </p>
                 <p>
-                  Our expertise includes SEO, content marketing, and social media campaigns for educational institutions.
+                  Our expertise includes cloud hosting, data security, and collaboration tools.
                 </p>
               </div>
             </details>
@@ -225,7 +225,7 @@ const DigitalMarketingSEOPage: React.FC = () => {
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
                   <img
-                    src="images/menu-dots.png"
+                    src="/images/menu-dots.png"
                     alt="Other Industries Icon"
                     className="w-6 h-6 mr-2"
                   />
@@ -234,9 +234,9 @@ const DigitalMarketingSEOPage: React.FC = () => {
                 <span className=" text-purple-600">▼</span>
               </summary>
               <div className="mt-4 text-gray-700 ">
-                <p>Custom digital marketing solutions to meet diverse business needs.</p>
+                <p>Custom cloud solutions to meet diverse business needs.</p>
                 <p>
-                  From finance to hospitality, we design strategies that cater to specific industry challenges, ensuring maximum efficiency and user engagement.
+                  From finance to hospitality, we design strategies that cater to specific industry challenges, ensuring maximum efficiency and security.
                 </p>
               </div>
             </details>
@@ -248,4 +248,4 @@ const DigitalMarketingSEOPage: React.FC = () => {
   );
 };
 
-export default DigitalMarketingSEOPage;
+export default CloudSolutionHostingPage;

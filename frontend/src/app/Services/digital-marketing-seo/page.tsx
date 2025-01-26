@@ -1,11 +1,11 @@
 "use client";
 
 import React from "react";
-// import Image from "next/image";
+import Image from "next/image";
 import Footer from "@/components/footer";
 import Header from "@/components/Header/Header";
 
-const ApiDevelopmentIntegrationPage: React.FC = () => {
+const DigitalMarketingSEOPage: React.FC = () => {
   return (
     <div className="bg-black text-white min-h-screen">
       {/* Header Section */}
@@ -16,79 +16,79 @@ const ApiDevelopmentIntegrationPage: React.FC = () => {
         {/* GIF Section */}
         <div className="relative w-full">
           <img
-            src="images/api-removebg-preview.png"
-            alt="API Development GIF"
-            className="w-full"
+            src="/images/cube-14564.gif"
+            alt="Digital Marketing GIF"
+            className="w-full "
           />
           {/* Text Section */}
           <div className="absolute inset-0 flex flex-col items-left justify-left text-left p-4">
-            <h2 className="text-5xl font-bold mb-6">API Development & Integration</h2>
+            <h2 className="text-5xl font-bold mb-6">Digital Marketing & SEO</h2>
             <p className="text-lg leading-relaxed text-gray-300 max-w-3xl">
-              Unlock the potential of your business with our comprehensive API development and integration services. <br /> Seamlessly connect your applications and enhance functionality <br /> with our tailored API solutions.
+              Elevate your brand's online presence with <br /> strategic digital marketing and SEO <br /> solutions. Our services ensure <br /> maximum visibility and engagement <br /> across all digital platforms.
             </p>
           </div>
         </div>
 
         <div className="text-center mt-16 bg-black py-8">
-          <h2 className="text-2xl font-bold text-white">Enhancing Your API Strategy</h2>
+          <h2 className="text-2xl font-bold text-white">Optimizing Your Digital Strategy</h2>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-8">
             {/* Card 1 */}
-            <div className="p-4 bg-white rounded-lg shadow-md transition duration-300 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
+            <div className="p-4 bg-white rounded-lg shadow-md transition duration-3000 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
                 <img
-                  src="images/creativity.png"
-                  alt="API Design Icon"
+                  src="/images/master-plan.png"
+                  alt="Strategy Icon"
                   className="w-12 h-12 mb-4"
                 />
               </div>
-              <h3 className="text-lg font-bold text-black">Custom API Design</h3>
+              <h3 className="text-lg font-bold text-black">Strategic Planning</h3>
               <p className="text-gray-700 mt-2">
-                Develop custom APIs to streamline operations. For example, create a RESTful API to automate order processing in e-commerce.
+                Crafting tailored strategies to enhance your brand's digital footprint.
               </p>
             </div>
 
             {/* Card 2 */}
-            <div className="p-4 bg-white rounded-lg shadow-md transition duration-300 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
+            <div className="p-4 bg-white rounded-lg shadow-md transition duration-3000 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
                 <img
-                  src="images/integration.png"
-                  alt="API Integration Icon"
+                  src="/images/browser.png"
+                  alt="SEO Icon"
                   className="w-12 h-12 mb-4"
                 />
               </div>
-              <h3 className="text-lg font-bold text-black">Seamless Integration</h3>
+              <h3 className="text-lg font-bold text-black">SEO Optimization</h3>
               <p className="text-gray-700 mt-2">
-                Integrate third-party APIs like payment gateways or social media logins to enhance user experience and functionality.
+                Boosting your search engine rankings with proven SEO techniques.
               </p>
             </div>
 
             {/* Card 3 */}
-            <div className="p-4 bg-white rounded-lg shadow-md transition duration-300 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
+            <div className="p-4 bg-white rounded-lg shadow-md transition duration-3000 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
                 <img
-                  src="images/robustness.png"
-                  alt="API Security Icon"
+                  src="/images/photo-video.png"
+                  alt="Content Icon"
                   className="w-12 h-12 mb-4"
                 />
               </div>
-              <h3 className="text-lg font-bold text-black">Robust Security</h3>
+              <h3 className="text-lg font-bold text-black">Content Marketing</h3>
               <p className="text-gray-700 mt-2">
-                Implement OAuth2.0 and JWT for secure API authentication, ensuring data protection and compliance.
+                Engaging content that resonates with your audience and drives conversions.
               </p>
             </div>
 
             {/* Card 4 */}
-            <div className="p-4 bg-white rounded-lg shadow-md transition duration-300 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
+            <div className="p-4 bg-white rounded-lg shadow-md transition duration-3000 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
                 <img
-                  src="images/24-hours.png"
-                  alt="API Support Icon"
+                  src="/images/analyse.png"
+                  alt="Analytics Icon"
                   className="w-12 h-12 mb-4"
                 />
               </div>
-              <h3 className="text-lg font-bold text-black">24/7 API Support</h3>
+              <h3 className="text-lg font-bold text-black">Analytics & Reporting</h3>
               <p className="text-gray-700 mt-2">
-                Get round-the-clock support for API maintenance and troubleshooting to ensure uninterrupted service.
+                Data-driven insights to measure success and refine strategies.
               </p>
             </div>
           </div>
@@ -96,9 +96,9 @@ const ApiDevelopmentIntegrationPage: React.FC = () => {
 
         {/* Call to Action */}
         <div className="mt-16 bg-purple-600 text-center py-8 rounded-xl flex flex-col items-center">
-          <h3 className="text-3xl font-bold py-5">Transform Your Digital Ecosystem</h3>
+          <h3 className="text-3xl font-bold py-5">Transform Your Digital Presence</h3>
           <p className="text-gray-200 mt-2 py-5">
-            Partner with us for innovative API solutions that drive business growth and efficiency.
+            Partner with us for innovative digital marketing solutions that deliver results.
           </p>
           <button className="dm-sans w-[160px] px-6 py-2 rounded-s-full rounded-e-full bg-[white] border-[1px] border-[#8C52FF] hover:bg-transparent hover:border-white transition-all duration-300 m-2 text-black flex justify-center items-center relative overflow-hidden">
             <span className="relative z-10">Read More</span>
@@ -149,10 +149,10 @@ const ApiDevelopmentIntegrationPage: React.FC = () => {
         <div className="mt-16 bg-black text-white py-8">
           <h2 className="text-center text-4xl font-bold py-4">Serving Every Industry</h2>
           <p className="text-center text-gray-200 mt-2 py-2 text-lg">
-            Our API solutions cater to a wide range of industries.
+            Our digital marketing expertise spans across various industries.
           </p>
           <p className="text-center text-gray-300 text-md mt-1 py-2">
-            Trust our expertise to enhance your digital infrastructure and business operations.
+            Trust our strategies to enhance your brand's digital impact and reach.
           </p>
           <div className="mt-8 space-y-4">
             {/* E-commerce */}
@@ -160,7 +160,7 @@ const ApiDevelopmentIntegrationPage: React.FC = () => {
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
                   <img
-                    src="images/cart-shopping-fast.png"
+                    src="/images/cart-shopping-fast.png"
                     alt="E-commerce Icon"
                     className="w-6 h-6 mr-2"
                   />
@@ -169,9 +169,9 @@ const ApiDevelopmentIntegrationPage: React.FC = () => {
                 <span className=" text-purple-600">▼</span>
               </summary>
               <div className="mt-4 text-gray-700 ">
-                <p>Enhance your online store's capabilities with custom API integrations.</p>
+                <p>Boost your online store's visibility and sales with targeted marketing strategies.</p>
                 <p>
-                  For example, integrate APIs for real-time inventory updates and personalized customer experiences.
+                  Our services include SEO, PPC, and social media marketing to drive traffic and conversions.
                 </p>
               </div>
             </details>
@@ -181,7 +181,7 @@ const ApiDevelopmentIntegrationPage: React.FC = () => {
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
                   <img
-                    src="images/doctor.png"
+                    src="/images/doctor.png"
                     alt="Healthcare Icon"
                     className="w-6 h-6 mr-2"
                   />
@@ -190,9 +190,9 @@ const ApiDevelopmentIntegrationPage: React.FC = () => {
                 <span className="text-purple-600">▼</span>
               </summary>
               <div className="mt-4 text-gray-700">
-                <p>Improve patient care with integrated healthcare APIs.</p>
+                <p>Enhance patient engagement and brand awareness in the healthcare sector.</p>
                 <p>
-                  Implement APIs for electronic health records (EHR) integration and telemedicine services.
+                  We offer specialized digital marketing solutions tailored for healthcare providers.
                 </p>
               </div>
             </details>
@@ -202,7 +202,7 @@ const ApiDevelopmentIntegrationPage: React.FC = () => {
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
                   <img
-                    src="images/graduation-cap.png"
+                    src="/images/graduation-cap.png"
                     alt="Education Icon"
                     className="w-6 h-6 mr-2"
                   />
@@ -212,10 +212,10 @@ const ApiDevelopmentIntegrationPage: React.FC = () => {
               </summary>
               <div className="mt-4 text-gray-700 ">
                 <p>
-                  Empower educational institutions with API-driven learning platforms.
+                  Drive enrollment and engagement with our education-focused marketing strategies.
                 </p>
                 <p>
-                  Use APIs to integrate learning management systems (LMS) and enhance student engagement.
+                  Our expertise includes SEO, content marketing, and social media campaigns for educational institutions.
                 </p>
               </div>
             </details>
@@ -225,7 +225,7 @@ const ApiDevelopmentIntegrationPage: React.FC = () => {
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
                   <img
-                    src="images/menu-dots.png"
+                    src="/images/menu-dots.png"
                     alt="Other Industries Icon"
                     className="w-6 h-6 mr-2"
                   />
@@ -234,9 +234,9 @@ const ApiDevelopmentIntegrationPage: React.FC = () => {
                 <span className=" text-purple-600">▼</span>
               </summary>
               <div className="mt-4 text-gray-700 ">
-                <p>Custom API solutions to meet diverse business needs.</p>
+                <p>Custom digital marketing solutions to meet diverse business needs.</p>
                 <p>
-                  From finance to hospitality, we design strategies that cater to specific industry challenges, ensuring maximum efficiency and security.
+                  From finance to hospitality, we design strategies that cater to specific industry challenges, ensuring maximum efficiency and user engagement.
                 </p>
               </div>
             </details>
@@ -248,4 +248,4 @@ const ApiDevelopmentIntegrationPage: React.FC = () => {
   );
 };
 
-export default ApiDevelopmentIntegrationPage;
+export default DigitalMarketingSEOPage;
