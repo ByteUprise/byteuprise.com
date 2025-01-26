@@ -3,6 +3,10 @@ import Footer from '@/components/footer'
 import Header from '@/components/Header/Header';
 import { ArrowRight, } from 'lucide-react';
 import GetStartedSection from '@/components/train/start';
+import ViewCurriculumButton from "@/components/Buttons/ViewCurriculumbutton";
+import LearnMoreButton from "@/components/Buttons/LearnMorebutton";
+
+
 const Training = () => {
   return (
 
@@ -22,17 +26,15 @@ const Training = () => {
       projects.
     </p>
     <div className="flex flex-col md:flex-row gap-6">
-      <button className="bg-purple-600 hover:bg-purple-700 text-white px-6 md:px-10 py-4 rounded-full font-semibold">
-        Explore Programs
+    <button className="dm-sans px-5 py-2 rounded-s-full rounded-e-full bg-[#8C52FF] border-[1px] border-[#8C52FF] hover:bg-transparent hover:border-white transition-all duration-300 m-2">
+    Explore Programs
       </button>
-      <button className="border border-gray-600 text-white hover:bg-[#8C52FF] hover:border-[#8C52FF] px-6 md:px-10 py-4 rounded-full font-semibold flex items-center gap-3">
-        View Curriculum <ArrowRight size={24} />
-      </button>
+      <ViewCurriculumButton/>
     </div>
   </div>
   <div className="w-full md:w-1/2">
     <img 
-      src="images/cute-computer-follow-cursor 1.png" 
+      src="images/desktop.gif" 
       alt="Tech workspace" 
       className="rounded-lg w-full h-80 md:h-[500px] object-cover"
     />
@@ -74,7 +76,7 @@ const Training = () => {
               image: 'images/image 15 (3).png'
             }
           ].map((program, index) => (
-            <div key={index} className="relative flex flex-col justify-between bg-black rounded-2xl border border-gray-800 transition-all overflow-hidden bg-gradient-to-br from-transparent to-[#8C52FF]/30 hover:to-[#8C52FF]">
+            <div key={index} className="relative bg-gradient-to-br from-black to-black via-black hover:from-black hover:to-purple-700 hover:via-black transition-all duration-1000 rounded-xl shadow-lg text-white flex flex-col justify-between h-[480px] w-full max-w-full aspect-[16/9] bg-[length:150%_150%] hover:bg-[length:100%_100%] bg-gradient-to-b from-black to-purple-500 via-black via-[85%_purple-500] border border-gray-700 rounded-3xl">
               <img src={program.image} alt={program.title} className="w-full h-48 object-cover" />
               <div className="p-6">
                 <h4 className="text-lg md:text-xl font-bold mb-2">{program.title}</h4>
@@ -82,9 +84,7 @@ const Training = () => {
                 <div className="text-purple-500 mb-4 flex items-center">
                   <span className="mr-2">⏱️</span> {program.duration}
                 </div>
-                <button className="w-full text-purple-500 hover:text-gray-800 border border-purple-500 rounded-full py-2 hover:bg-gray-200 active:bg-[#8C52FF]">
-                  Learn More
-                </button>
+                <LearnMoreButton/>
               </div>
             </div>
           ))}
@@ -122,28 +122,31 @@ const Training = () => {
           }
         ].map((feature, index) => (
           <div
-            key={index}
-            className="flex flex-col items-center justify-center rounded-lg border border-gray-800 transition-all overflow-hidden p-12 md:p-16 mx-auto w-full md:w-[30rem] h-auto md:h-[30rem] hover:shadow-lg"
-            style={{
-              background: 'linear-gradient(127.46deg, #000000 2.36%, #000000 74.42%, rgba(140, 82, 255, 0.6) 104.87%)',
-              borderRadius: '28.88px',
-              boxShadow: '0px 3px 3px rgba(0, 0, 0, 0.25)',
-              position: 'relative',
-            }}
-          >
-            <div
-              className="absolute inset-0 transition-opacity duration-300 opacity-0 hover:opacity-100"
-              style={{
-                background: 'radial-gradient(circle at bottom right, rgba(140, 82, 255, 0.5), transparent 70%)',
-                borderRadius: 'inherit',
-                zIndex: 0,
-              }}
-            ></div>
-            <div className="relative z-10 bg-purple-600 p-6 rounded-lg mb-6">
-              <img src={feature.image} alt={feature.title} className="w-16 h-16 mx-auto" /> {/* Adjust size as needed */}
-            </div>
-            <h4 className="relative z-10 text-xl md:text-2xl font-bold mb-4 text-white text-center">{feature.title}</h4>
-            <p className="relative z-10 text-gray-400 text-center text-base md:text-lg">{feature.description}</p>
+  key={index}
+  className="relative bg-gradient-to-br from-black to-black via-black hover:from-black hover:to-purple-700 hover:via-black transition-all duration-1000 p-12 md:p-16 mx-auto w-full md:w-[30rem] h-auto md:h-[25rem] hover:shadow-lg text-white flex flex-col justify-between bg-[length:150%_150%] hover:bg-[length:100%_100%] bg-gradient-to-b from-black to-purple-500 via-black via-[85%_purple-500] border border-gray-700 rounded-3xl"
+  style={{
+    borderRadius: '28.88px',
+    position: 'relative',
+  }}
+>
+  <div
+    className="absolute inset-0 transition-opacity duration-300 opacity-0 hover:opacity-100"
+    style={{
+      background: 'radial-gradient(circle at bottom right, rgba(140, 82, 255, 0.5), transparent 70%)',
+      borderRadius: 'inherit',
+      zIndex: 0,
+    }}
+  />
+           <div className="relative z-10 bg-purple-600 p-6 rounded-lg w-24 h-24 flex items-center justify-center ml-32">
+  <img 
+    src={feature.image} 
+    alt={feature.title} 
+    className="w-16 h-16 rounded-lg" 
+  />
+</div>
+
+            <h4 className="relative z-19 text-xl md:text-2xl font-bold text-white text-center mb-[40] mt-6">{feature.title}</h4>
+            <p className="relative z-10 text-white text-center text-base md:text-lg mb-[112]">{feature.description}</p>
           </div>
         ))}
       </div>

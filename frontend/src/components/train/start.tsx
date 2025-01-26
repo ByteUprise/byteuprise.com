@@ -1,5 +1,5 @@
 "use client";
-
+import DownloadSyllabusButton from "@/components/Buttons/DownloadSyllabusbutton";
 import React, { useState } from "react";
 
 const GetStartedSection: React.FC = () => {
@@ -35,12 +35,10 @@ const GetStartedSection: React.FC = () => {
           Take the first step towards your tech career. Our next cohort starts soon!
         </p>
         <div className="flex flex-col md:flex-row justify-center gap-6">
-          <button className="bg-purple-600 hover:bg-purple-700 text-white px-10 py-4 rounded-full font-semibold transition-colors text-lg">
-            Enroll Now
+        <button className="dm-sans px-10 py-4 rounded-s-full rounded-e-full bg-[#8C52FF] border-[1px] border-[#8C52FF] hover:bg-transparent hover:border-white transition-all duration-300 m-2">
+        Enroll Now
           </button>
-          <button className="border border-gray-600 hover:border-purple-500 text-white px-10 py-4 rounded-full font-semibold transition-colors text-lg">
-            Download Syllabus
-          </button>
+          <DownloadSyllabusButton/>
         </div>
       </div>
     </section>
