@@ -53,7 +53,7 @@ const UiUxDesign = () => {
       const x = e.clientX - left;
       const y = e.clientY - top;
       setGlowStyle({
-        background: `radial-gradient(circle at ${x}px ${y}px, rgba(140, 82, 255, 0.7), transparent 60%)`,
+        background: `radial-gradient(circle at ${x}px ${y}px, rgba(140, 82, 255, 0.7), transparent 40%)`,
         transition: 'background 0.1s ease-out',
         transform: 'scale(1.0)',
       });
