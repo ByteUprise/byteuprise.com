@@ -32,7 +32,7 @@ const EmpowerCoders = () => {
           Who are We
         </h3>
         <h1 className="text-white text-4xl lg:text-5xl mb-10 font-bold mt-2">
-          Empowering Coders, <br /> Enabling Dreams
+        Inspiring Innovation, <br /> Transforming Futures
         </h1>
         <p className="text-gray-300 lg:text-lg mt-4 mb-2">
           Unveil the essence of ByteUprise: a community-driven platform
@@ -59,15 +59,15 @@ const EmpowerCoders = () => {
           <div className="w-12 h-12 border-white-500 text-black flex items-center justify-center rounded-full ml-2">
             <span className="text-2xl">🚀</span>
           </div>
-          <div className="ml-4 mt-4">
-            <h3 className="text-white font-semibold text-lg">
-              Grow: Elevate Your Career
-            </h3>
-            <p className="text-gray-300 mt-2">
-              Climb with ByteUprise Grow. Upskill through ByteUprise and
-              achieve career success.
-            </p>
-          </div>
+                    <div className="ml-4 mt-4">
+                      <h3 className="text-white font-semibold text-lg">
+                        Achieve: Reach New Heights
+                      </h3>
+                      <p className="text-gray-300 mt-2">
+                        Advance with ByteUprise Achieve. Enhance your skills and
+                        unlock new career opportunities.
+                      </p>
+                    </div>
         </div>
 
         {/* Feature 2 */}
@@ -76,13 +76,13 @@ const EmpowerCoders = () => {
             <span className="text-2xl">📚</span>
           </div>
           <div className="ml-4 md:mt-4">
-            <h3 className="text-white font-semibold text-lg">
-              Grow: Elevate Your Career
-            </h3>
-            <p className="text-gray-300 mt-2">
-              Climb with ByteUprise Grow. Upskill through ByteUprise and
-              achieve career success.
-            </p>
+                                                <h3 className="text-white font-semibold text-lg">
+                          Grow: Elevate Your Career
+                        </h3>
+                        <p className="text-gray-300 mt-2">
+                          Climb with ByteUprise Grow. Upskill through ByteUprise and
+                          achieve career success.
+                        </p>
           </div>
         </div>
       </div>

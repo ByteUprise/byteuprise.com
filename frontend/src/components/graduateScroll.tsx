@@ -15,53 +15,56 @@ interface Graduate1 {
 }
 
 const Graduates: Graduate[] = [
-  {
-    name: 'kiran kumar',
-    profession: 'Founder of folcunX',
-    description: 'Lorem ipsum dolor, sit amet consectetur adipisicing elit. ',
-    image: '/images/graduate.png'
-  }, {
-    name: 'kiran kumar',
-    profession: 'Founder of folcunX',
-    description: 'Lorem ipsum dolor, sit amet consectetur adipisicing elit. ',
-    image: '/images/graduate.png'
-  },
-  {
-    name: 'kiran kumar',
-    profession: 'Founder of folcunX',
-    description: 'Lorem ipsum dolor, sit amet consectetur adipisicing elit.',
-    image: '/images/graduate.png'
-  }, {
-    name: 'kiran kumar',
-    profession: 'Founder of folcunX',
-    description: 'Lorem ipsum dolor, sit amet consectetur adipisicing elit. ',
-    image: '/images/graduate.png'
-  }
+   {
+      name: 'Ravi Kumar',
+      profession: 'AI Specialist',
+      description: 'Ravi is an AI specialist with extensive experience in machine learning and neural networks.',
+      image: '/images/graduate.png'
+    },
+    {
+      name: 'Anjali Mehta',
+      profession: 'Cloud Architect',
+      description: 'Anjali is a cloud architect who designs scalable and secure cloud infrastructure solutions.',
+      image: '/images/graduate.png'
+    },
+    {
+      name: 'Vikram Singh',
+      profession: 'Cybersecurity Expert',
+      description: 'Vikram is a cybersecurity expert dedicated to protecting systems and data from cyber threats.',
+      image: '/images/graduate.png'
+    },
+    {
+      name: 'Neha Gupta',
+      profession: 'DevOps Engineer',
+      description: 'Neha is a DevOps engineer who streamlines development and operations processes for efficiency.',
+      image: '/images/graduate.png'
+    }
 ];
 const Graduates1: Graduate1[] = [
-  {
-    name: 'kiran kumar',
-    profession: 'Founder of folcunX',
-    description: 'Lorem ipsum dolor, sit amet consectetur adipisicing elit. .',
-    image: '/images/graduate.png'
-  },
-  {
-    name: 'kiran kumar',
-    profession: 'Founder of folcunX',
-    description: 'Lorem ipsum dolor, sit amet consectetur adipisicing elit. ',
-    image: '/images/graduate.png'
-  },
-  {
-    name: 'kiran kumar',
-    profession: 'Founder of folcunX',
-    description: 'Lorem ipsum dolor, sit amet consectetur adipisicing elit.',
-    image: '/images/graduate.png'
-  }, {
-    name: 'kiran kumar',
-    profession: 'Founder of folcunX',
-    description: 'Lorem ipsum dolor, sit amet consectetur adipisicing elit. ',
-    image: '/images/graduate.png'
-  }
+    {
+      name: 'Amit Sharma',
+      profession: 'Web Developer',
+      description: 'Amit is a skilled web developer with a passion for creating dynamic and responsive websites.',
+      image: '/images/graduate.png'
+    },
+    {
+      name: 'Priya Singh',
+      profession: 'Software Engineer',
+      description: 'Priya is a talented software engineer with experience in developing scalable applications.',
+      image: '/images/graduate.png'
+    },
+    {
+      name: 'Rahul Verma',
+      profession: 'Data Scientist',
+      description: 'Rahul is a data scientist who excels in analyzing complex data sets and deriving insights.',
+      image: '/images/graduate.png'
+    },
+    {
+      name: 'Sneha Patel',
+      profession: 'UI/UX Designer',
+      description: 'Sneha is a creative UI/UX designer with a knack for designing user-friendly interfaces.',
+      image: '/images/graduate.png'
+    }
 ];
 const GraduateScroll = () => {
   const graduates = [...Graduates, ...Graduates];
@@ -73,7 +76,7 @@ const GraduateScroll = () => {
         <div className="my-marquee-content">
           <div className="my-marquee-animate gap-2 md:gap-6 ">
             {graduates.map((item, idx) => (
-              <div key={idx} className="flex flex-row gap-2 bg-indigo-900 rounded-2xl h-[120px] ">
+              <div key={idx} className="flex flex-row gap-2 bg-[rgb(140,82,255)] rounded-2xl h-[120px] ">
                 <Image
                   src={item.image}
                   alt={item.name}
@@ -96,7 +99,7 @@ const GraduateScroll = () => {
         <div className="my-marquee-content">
           <div className="my-marquee-animate middle gap-2 md:gap-6"> {/* Middle marquee scrolling left to right */}
             {graduates1.map((item, idx) => (
-              <div key={idx} className="flex flex-row gap-2 bg-indigo-900 rounded-2xl h-[120px]">
+              <div key={idx} className="flex flex-row gap-2 bg-[rgb(140,82,255)] rounded-2xl h-[120px]">
                 <Image
                   src={item.image}
                   alt={item.name}
@@ -119,7 +122,7 @@ const GraduateScroll = () => {
         <div className="my-marquee-content">
           <div className="my-marquee-animate gap-2 md:gap-4">
             {graduates.map((item, idx) => (
-              <div key={idx} className="flex flex-row gap-2 bg-indigo-900 rounded-2xl h-[120px]">
+              <div key={idx} className="flex flex-row gap-2 bg-[rgb(140,82,255)] rounded-2xl h-[120px]">
                 <Image
                   src={item.image}
                   alt={item.name}

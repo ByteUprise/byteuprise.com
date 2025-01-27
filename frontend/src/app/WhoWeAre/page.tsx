@@ -166,8 +166,8 @@ export default function WhoWeAre() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.2 }}
             >
-              <span className="block from-neutral-50 ">Empowering Coders,</span>
-              <span className="block from-neutral-50">Enabling Dreams</span>
+                <span className="block from-neutral-50">Inspiring Innovation,</span>
+                <span className="block from-neutral-50">Transforming Futures</span>
             </motion.h1>
             <br />
             <br />
