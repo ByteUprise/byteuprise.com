@@ -15,13 +15,13 @@ const Header: React.FC = () => {
     };
 
     return (
-        <header className="flex flex-col sm:flex-row relative justify-between items-center px-4 sm:px-8 w-full z-20 border-b-[1px] pb-2 border-[#9161f1] ">
+        <header className="flex flex-row relative justify-between md:items-center px-4 sm:px-8 w-full z-20 border-b-[1px] pb-2 border-[#9161f1] ">
             <div className="mb-2 sm:mb-0">
                 <h2 className="tracking-[-1.3px] text-[#9161f1] bricolage-grotesque text-2xl sm:text-3xl cursor-pointer">
                     ByteUprise
                 </h2>
             </div>
-            <nav className="w-full sm:w-auto  flex justify-center ">
+            <nav className="w-full sm:w-auto  flex justify-center relative sm:static left-[100px]">
                 {/* Hamburger Icon */}
                 <button
                     className="sm:hidden flex flex-col justify-center items-center space-y-2"
@@ -59,20 +59,23 @@ const Header: React.FC = () => {
                     <li className="px-2">
                         <Navbar5 />
                     </li>
+                    <li className='px-2'>
+                    <div className="flex flex-col md:flex-row space-x-4 md:pl-16">
+                    
+                    <Button />
+              
+                <button className="dm-sans px-5 py-2 rounded-s-full rounded-e-full bg-[#8C52FF] border-[1px] border-[#8C52FF] hover:bg-transparent hover:border-white transition-all duration-300 m-2">
+                    LogIn
+                </button>
+
+            </div>
+                    </li>
 
                 </ul>
             </nav>
 
         
-                <div className="flex space-x-4 ">
-                    
-                        <Button />
-                  
-                    <button className="dm-sans px-5 py-2 rounded-s-full rounded-e-full bg-[#8C52FF] border-[1px] border-[#8C52FF] hover:bg-transparent hover:border-white transition-all duration-300 m-2">
-                        LogIn
-                    </button>
-
-                </div>
+              
          
         </header>
     );
