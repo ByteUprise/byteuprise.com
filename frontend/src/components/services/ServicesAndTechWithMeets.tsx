@@ -214,7 +214,7 @@ export default function Page() {
         </h2>
         
         <div
-          className="bg-black h-[500px] rounded-[30px] p-8 md:p-12 "
+          className="bg-black lg:h-[500px] rounded-[30px] p-8 md:p-12 "
           style={{
             ...glowStyle,
             border: '1px solid #8c52FF',
@@ -222,13 +222,13 @@ export default function Page() {
           onMouseMove={handleMouseMove}
           onMouseLeave={() => setGlowStyle({ transform: 'scale(1)' })}
         >
-          <div className="grid lg:grid-cols-2 gap-12 mt-12">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 md:mt-12">
             <div className="space-y-6">
               <h3 className="text-3xl lg:text-4xl font-bold text-left">
                 Stay connected with
                 Our <br></br>cloud software
               </h3>
-              <p className="text-gray-400 text-[18px]  pb-16 text-left">
+              <p className="text-gray-400 text-[18px]  md:pb-16 text-left">
                 Streamline and manage your department's service delivery end-to-end, and
                 enable digital transformation in a matter of days, not years.
               </p>

@@ -15,7 +15,7 @@ const Benefits = () => {
         Experience the key benefits
       </h1>
 
-      <div className="flex flex-col h-[355px] md:flex-row space-y-2 md:space-y-0 m-4 md:space-x-6">
+      <div className="flex flex-col md:h-[355px] md:flex-row space-y-2 md:space-y-0 m-4 md:space-x-6">
         {[1, 2, 3].map((item) => (
           <div
             key={item}

@@ -75,7 +75,7 @@ export default function Hero() {
   return (
 
   <div>
-    <main className="min-h-screen pl-12 pr-12"
+    <main className="min-h-screen md:pl-12 md:pr-12"
     style={{
       backgroundImage: "url('/images/Property 1=Variant2.png')",
       
@@ -110,7 +110,7 @@ export default function Hero() {
       <div className="container mx-auto px-2">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 items-center">
         {/* Left Column */}
-        <section className="pt-2 pl-6 lg:pt-0 pb-14 w-[1000px]">
+        <section className="pt-2 pl-2 md:pl-6 lg:pt-0 pb-14 md:w-[1000px]">
             <h1 className="uppercase text-5xl lg:text-5xl font-bold inter-800 text-white italic pt-2">
               CONNECTING YOU TO THE {" "}
               <span className="inter-100-italic text-white font-normal">WORLD</span>,<br />

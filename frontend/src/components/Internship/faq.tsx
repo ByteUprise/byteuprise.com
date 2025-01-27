@@ -40,7 +40,7 @@ const Faq = () => {
     setRotations(newRotations);
   };
   return (
-    <section className="px-16 py-20">
+    <section className="px-4 md:px-16 py-20">
     <p className="text-white  text-center text-4xl">
       Any Questions? Answered.
     </p>

@@ -270,7 +270,7 @@ const Internship: React.FC = () => {
         {/* Tech Enthusiast */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 mt-12">
           <div className="grid grid-cols-1 gap-2">
-            <div className="flex h-[203px]">
+            <div className="flex md:h-[203px]">
               <div className="relative p-4">
                 <h1 className="bg-transparent text-white font-bold text-3xl border-2  border-[#717171] rounded-2xl p-8 mb-auto">
                   Tech enthusiast with a passion for development
