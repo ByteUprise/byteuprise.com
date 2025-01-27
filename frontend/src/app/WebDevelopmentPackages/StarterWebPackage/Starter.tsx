@@ -10,7 +10,7 @@ export default function Starter() {
       <div>
         <section className="container">
           <div className="flex-item test">
-            <img src="images/starter.png" alt="starter-img" className="image" />
+            <img src="/images/starter.png" alt="starter-img" className="image" />
           </div>
           <div className="flex-item test1">
             <h1 className="head-1">
