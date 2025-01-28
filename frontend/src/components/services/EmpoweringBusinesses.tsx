@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from 'react';
+import Image from 'next/image';
 
 const Empowering: React.FC = () => {
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
@@ -62,7 +63,7 @@ const Empowering: React.FC = () => {
           <div className="w-full md:w-1/2 md:pl-8 flex items-center">
             <div className="relative w-full h-full overflow-hidden">
               {images.map((image, index) => (
-                <img
+                <Image
                   key={index}
                   src={image}
                   alt={`Slide ${index + 1}`}

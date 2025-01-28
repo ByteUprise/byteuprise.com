@@ -229,7 +229,7 @@ export default function Page() {
                 Our <br></br>cloud software
               </h3>
               <p className="text-gray-400 text-[18px]  pb-16 text-left">
-                Streamline and manage your department's service delivery end-to-end, and
+                Streamline and manage your department&apos;s service delivery end-to-end, and
                 enable digital transformation in a matter of days, not years.
               </p>
               <StatsSection />

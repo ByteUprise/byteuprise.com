@@ -266,7 +266,7 @@ const SpecificQue=()=>{
  const [rotations, setRotations] = useState([false, false, false,false]);
  
   
-   const handleClick = (index) => {
+   const handleClick = (index:number) => {
      const newRotations = [...rotations];
      newRotations[index] = !newRotations[index]; 
      setRotations(newRotations);

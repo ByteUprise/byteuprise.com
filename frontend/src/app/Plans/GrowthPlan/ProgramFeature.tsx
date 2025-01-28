@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 
 export default function ProgramFeature() {
   return (
@@ -13,8 +14,8 @@ export default function ProgramFeature() {
       <div className="flex flex-wrap justify-between gap-4 p-[5rem]">
         <div className="w-[350px] h-[250px]    rounded-lg mt-[2.5rem] border bg-custom-gradient-2 hover:bg-custom-gradient border-[#8C52FF80]">
           <div className="flex justify-center pt-10">
-            <img
-              src="images/letter.png"
+            <Image
+              src="/images/letter.png"
               alt="letter-icon"
               className="h-[60px] w-[60px]"
             />
@@ -30,8 +31,8 @@ export default function ProgramFeature() {
 
         <div className="w-[350px] h-[250px]    rounded-lg mt-[2.5rem] border bg-custom-gradient-2 hover:bg-custom-gradient border-[#8C52FF80]">
           <div className="flex justify-center pt-10">
-            <img
-              src="images/certificate.png"
+            <Image
+              src="/images/certificate.png"
               alt="certificate-icon"
               className="h-[60px] w-[60px]"
             />
@@ -47,8 +48,8 @@ export default function ProgramFeature() {
 
         <div className="w-[350px] h-[250px]    rounded-lg mt-[2.5rem] border  bg-custom-gradient-2 hover:bg-custom-gradient  border-[#8C52FF80]">
           <div className="flex justify-center pt-10">
-            <img
-              src="images/badge.png"
+            <Image
+              src="/images/badge.png"
               alt="badge-icon"
               className="h-[60px] w-[60px]"
             />
@@ -64,8 +65,8 @@ export default function ProgramFeature() {
 
         <div className="w-[350px] h-[250px]    rounded-lg mt-[2.5rem] border  bg-custom-gradient-2 hover:bg-custom-gradient  border-[#8C52FF80]">
           <div className="flex justify-center pt-10">
-            <img
-              src="images/linkedin.png"
+            <Image
+              src="/images/linkedin.png"
               alt="linkedIn-icon"
               className="h-[60px] w-[60px]"
             />
@@ -81,8 +82,8 @@ export default function ProgramFeature() {
 
         <div className="w-[350px] h-[250px]    rounded-lg mt-[2.5rem] border  bg-custom-gradient-2 hover:bg-custom-gradient border-[#8C52FF80]">
           <div className="flex justify-center pt-10">
-            <img
-              src="images/weeklySession.png"
+            <Image
+              src="/images/weeklySession.png"
               alt="calender-icon"
               className="h-[60px] w-[60px]"
             />
@@ -98,8 +99,8 @@ export default function ProgramFeature() {
 
         <div className="w-[350px] h-[250px]    rounded-lg mt-[2.5rem] border  bg-custom-gradient-2 hover:bg-custom-gradient border-[#8C52FF80]">
           <div className="flex justify-center pt-10">
-            <img
-              src="images/finalProject.png"
+            <Image
+              src="/images/finalProject.png"
               alt="project-icon"
               className="h-[60px] w-[60px]"
             />
@@ -115,8 +116,8 @@ export default function ProgramFeature() {
 
         <div className="w-[350px] h-[250px]    rounded-lg mt-[2.5rem] border  bg-custom-gradient-2 hover:bg-custom-gradient border-[#8C52FF80]">
           <div className="flex justify-center pt-10">
-            <img
-              src="images/task.png"
+            <Image
+              src="/images/task.png"
               alt="task-list-icon"
               className="h-[60px] w-[60px]"
             />
@@ -132,8 +133,8 @@ export default function ProgramFeature() {
 
         <div className="w-[350px] h-[250px]    rounded-lg mt-[2.5rem] border  bg-custom-gradient-2 hover:bg-custom-gradient border-[#8C52FF80]">
           <div className="flex justify-center pt-10">
-            <img
-              src="images/resources.png"
+            <Image
+              src="/images/resources.png"
               alt="resources-icon"
               className="h-[60px] w-[60px]"
             />
@@ -149,8 +150,8 @@ export default function ProgramFeature() {
 
         <div className="w-[350px] h-[250px]    rounded-lg mt-[2.5rem] border  bg-custom-gradient-2 hover:bg-custom-gradient border-[#8C52FF80]">
           <div className="flex justify-center pt-10">
-            <img
-              src="images/techTraining.png"
+            <Image
+              src="/images/techTraining.png"
               alt="setting-icon"
               className="h-[60px] w-[60px]"
             />

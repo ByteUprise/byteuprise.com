@@ -1,8 +1,6 @@
 "use client";
 import React from "react";
-import Image from "next/image";
-import { useRef, useState } from "react";
-import { FaLaptopCode,FaAndroid,FaRobot,FaShieldAlt,FaGlobe,FaJava,FaBrain } from "react-icons/fa";
+import { FaLaptopCode,FaAndroid,FaRobot,FaShieldAlt,FaJava,FaBrain } from "react-icons/fa";
 import { MdWork, MdTimer,MdDesignServices,} from "react-icons/md";
 import { BiDollar } from "react-icons/bi";
 import { SiDatabricks,SiPython, } from "react-icons/si";
@@ -13,14 +11,12 @@ import ApplyNow from '@/components/Buttons/ApplyNow'
 
 
 
-interface SearchBarProps {
-    placeholder?: string;
-  }
+
 
  
 
-const Domain: React.FC = ({ placeholder = "Search internships..." }) => {
-    const [hover, setHover] = useState(false);
+const Domain: React.FC = () => {
+    
 
 
     const tagColors: Record<
@@ -175,7 +171,7 @@ const Domain: React.FC = ({ placeholder = "Search internships..." }) => {
           <div className="flex items-center bg-gray-800 border border-gray-500 h-[50px] px-4 py-2  max-w-7xl mt-[150px] ml-[200px] rounded-xl">
       <input
         type="text"
-        placeholder={placeholder}
+        
         className="bg-transparent text-gray-400 placeholder-gray-500 outline-none flex-grow"
       />
       <button className="text-gray-500 hover:text-gray-300">

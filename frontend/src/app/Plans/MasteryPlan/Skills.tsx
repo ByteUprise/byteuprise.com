@@ -2,6 +2,7 @@
 
 import React, { useState } from "react"; // Import useState here.
 import { FaCheck } from "react-icons/fa6";
+import Image from "next/image";
 
 export default function Skills() {
   const [glowStyle, setGlowStyle] = useState({});
@@ -12,8 +13,8 @@ export default function Skills() {
     const y = e.clientY - top;
     setGlowStyle({
       background: `radial-gradient(circle at ${x}px ${y}px, rgba(140, 82, 255, 0.7), transparent 60%)`,
-      transition: "background 0.1s ease-out",
-      transform: "scale(1.0)",
+      transition: 'background 0.1s ease-out',
+      transform: 'scale(1.0)',
     });
   };
 
@@ -23,14 +24,12 @@ export default function Skills() {
         className="min-h-[550px] border-2 sm:border md:border-2 border-[#8C52FF] rounded-3xl pl-5 pr-5 overflow-hidden"
         style={{
           ...glowStyle,
-          border: "1px solid #8c52FF",
+          border: '1px solid #8c52FF',
         }}
         onMouseMove={handleMouseMove} // Add the event handler here.
-        onMouseLeave={() => setGlowStyle({ transform: "scale(1)" })} // Reset effect when mouse leaves.
+        onMouseLeave={() => setGlowStyle({ transform: 'scale(1)' })} // Reset effect when mouse leaves.
       >
-        <h1 className="text-center pt-4 font-medium text-3xl">
-          Skills Development
-        </h1>
+        <h1 className="text-center pt-4 font-medium text-3xl">Skills Development</h1>
         <p className="text-center pt-4 pb-4">
           Enhance your professional journey with our comprehensive skills
           development program <br />
@@ -41,17 +40,11 @@ export default function Skills() {
           {/* 1st div */}
           <div className="w-full sm:w-full md:w-[45%] lg:w-[30%] h-[400px] sm:mt-[2rem]">
             <div className="flex justify-center items-center">
-              <img
-                src="images/img-2.png"
-                alt="coding-symbol"
-                className="pt-4"
-              />
+              <Image src="/images/img-2.png" alt="coding-symbol" className="pt-4" />
             </div>
 
             <div>
-              <h1 className="font-medium mt-5 text-xl text-center">
-                Technical Skills
-              </h1>
+              <h1 className="font-medium mt-5 text-xl text-center">Technical Skills</h1>
               <p className="text-sm pt-4 pb-4 text-center">
                 Master cutting-edge technologies and tools
                 <br /> essential for modern software development. From <br />
@@ -82,16 +75,14 @@ export default function Skills() {
           {/* 2nd Div */}
           <div className="w-full sm:w-full md:w-[45%] lg:w-[30%] h-[400px] sm:mt-[2rem]">
             <div className="flex justify-center items-center">
-              <img
-                src="images/E13.png"
+              <Image
+                src="/images/E13.png"
                 alt="coding-symbol"
                 className="pt-4 h-[100px] w-[90px]"
               />
             </div>
 
-            <h1 className="font-medium mt-5 text-xl text-center">
-              Problem Solving
-            </h1>
+            <h1 className="font-medium mt-5 text-xl text-center">Problem Solving</h1>
             <p className="text-sm pt-4 pb-4 text-center">
               Develop critical thinking and analytical skills to <br /> tackle
               complex challenges. Learn structured
@@ -119,16 +110,14 @@ export default function Skills() {
           {/* 3rd Div */}
           <div className="w-full sm:w-full md:w-[45%] lg:w-[30%] h-[400px] sm:mt-[2rem]">
             <div className="flex justify-center items-center">
-              <img
-                src="images/E14.png"
+              <Image
+                src="/images/E14.png"
                 alt="coding-symbol"
                 className="pt-4 h-[100px] w-[90px]"
               />
             </div>
 
-            <h1 className="font-medium mt-5 text-xl text-center">
-              Professional Development
-            </h1>
+            <h1 className="font-medium mt-5 text-xl text-center">Professional Development</h1>
             <p className="text-sm pt-4 pb-4 text-center">
               Enhance your career prospects with essential <br />
               workplace skills. Focus on leadership, <br />

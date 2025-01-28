@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import { motion, useAnimationControls } from "framer-motion";
+import { motion } from "framer-motion";
 import { Monitor, Paintbrush, Shield, Smartphone, Layout } from "lucide-react";
 import { LineChart, Volume2, Settings } from "lucide-react";
 import MarqueeSection from "@/components/marquee-section";
@@ -20,7 +20,7 @@ const roles = [
     icon: LineChart,
     description:
       "Perfect for entrepreneurs and business leaders looking to grow their online presence and manage their digital operations effectively.",
-      heading: "Business Owner",
+    heading: "Business Owner",
     popupContent:
       "We love Entrepreneurs and small bussiness owners.We understand that the primary purpose of a website is not to look good but to attract new leads and customer",
   },
@@ -29,7 +29,7 @@ const roles = [
     icon: Volume2,
     description:
       "Ideal for marketing professionals who need powerful tools to create and manage successful digital marketing campaigns.",
-      heading: "In Charge of Marketing",
+    heading: "In Charge of Marketing",
     popupContent:
       "We love marketing seriously.Our sites are not designed to be just another pretty face but to deliver new leads and customers to our clients.Check out our design approach to learn more ",
   },
@@ -38,7 +38,7 @@ const roles = [
     icon: Settings,
     description:
       "Built for technical professionals who manage website infrastructure, security, and performance optimization.",
-      heading: "Website Administrator",
+    heading: "Website Administrator",
     popupContent:
       "Does your current site drive you crazy? We can help. We Specialize in dessigning and developing custom website which are super easy to update and edit your own without having to konw code.",
   },
@@ -98,49 +98,6 @@ const features = [
       "We have over 50 five star reviews. Our reputation is our most valuable asset. We believe trust is something you must earn which is why we have our free mockup offer. Give us a try and we promise not to let you down.",
   },
 ];
-
-const Marquee: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  const controls = useAnimationControls();
-  const [isHovered, setIsHovered] = useState(false);
-
-  const handleMouseEnter = () => {
-    setIsHovered(true);
-    controls.stop();
-  };
-
-  const handleMouseLeave = () => {
-    setIsHovered(false);
-    controls.start({
-      x: "-50%",
-      transition: {
-        duration: 20,
-        repeat: Infinity,
-        ease: "linear",
-      },
-    });
-  };
-  return (
-    <div
-      className="relative flex overflow-hidden"
-      onMouseEnter={handleMouseEnter}
-      onMouseLeave={handleMouseLeave}
-    >
-      <motion.div
-        className="flex gap-8 py-4"
-        animate={controls}
-        initial={{ x: "0%" }}
-        transition={{
-          duration: 10,
-          repeat: Infinity,
-          ease: "linear",
-        }}
-      >
-        {children}
-        {children}
-      </motion.div>
-    </div>
-  );
-};
 
 export default function WhoWeAre() {
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
@@ -239,8 +196,10 @@ export default function WhoWeAre() {
                           transition={{ duration: 0.2 }}
                           className="space-y-2"
                         >
-                           <h2 className="text-lg font-semibold">{role.heading}</h2>
-                    
+                          <h2 className="text-lg font-semibold">
+                            {role.heading}
+                          </h2>
+
                           {role.popupContent}
                         </motion.div>
                       </PopoverContent>

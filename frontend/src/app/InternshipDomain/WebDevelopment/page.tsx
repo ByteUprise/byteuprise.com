@@ -45,7 +45,7 @@ const workProcess=[
     }
   ]
 
-const webDevelopment = () => {
+  const WebDevelopment = () => {
    const [glowStyle, setGlowStyle] = useState({})
     const handleMouseMove = (e: MouseEvent<HTMLDivElement>) => {
       const { left, top } = e.currentTarget.getBoundingClientRect();
@@ -81,8 +81,8 @@ const webDevelopment = () => {
           onMouseLeave={() => setGlowStyle({ transform: 'scale(1)' })}
         >
           <p className='text-[#8c52FF] text-xl text-center mb-4'>Program details</p>
-          <h1 className='text-white text-center text-4xl font-bold mb-16' >What You'll Learn</h1>
-          <div className="grid grid grid-cols-1 md:grid-cols-3 gap-8">
+          <h1 className='text-white text-center text-4xl font-bold mb-16' >What You&apos;ll Learn</h1>
+          <div className=" grid grid-cols-1 md:grid-cols-3 gap-8">
            {
             programsLearn.map((item,index)=>(
               <div key={index} className='flex flex-col items-center gap-4 md:p-12'>
@@ -138,4 +138,4 @@ const webDevelopment = () => {
   )
 }
 
-export default webDevelopment
+export default WebDevelopment

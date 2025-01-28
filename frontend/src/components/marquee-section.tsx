@@ -1,5 +1,6 @@
 import React from 'react'
 import '../styles/marquee.css';
+import Image from 'next/image';
 interface Logo {
     name: string;
     color: string;
@@ -24,7 +25,7 @@ const MarqueeSection = () => {
         <div className="my-marquee-animate">
           {logos.map((logo, idx) => (
             <div key={idx} className="my-marquee1-item flex flex-col">
-              <img
+              <Image
                 src={logo.image}
                 alt={logo.name}
                 className="w-34"

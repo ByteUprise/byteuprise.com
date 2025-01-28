@@ -34,7 +34,7 @@ const Faq = () => {
   const [rotations, setRotations] = useState([false, false, false,false,false,false]);
 
   // Function to handle rotation toggle for an item
-  const handleClick = (index) => {
+  const handleClick = (index:number) => {
     const newRotations = [...rotations];
     newRotations[index] = !newRotations[index]; // Toggle the rotation for the clicked item
     setRotations(newRotations);

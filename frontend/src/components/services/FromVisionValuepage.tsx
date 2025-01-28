@@ -44,7 +44,7 @@ const ValuePage: React.FC = () => {
           </h1>
           <p className="text-lg md:text-xl text-gray-300 md:mb-12 leading-relaxed max-w-4xl">
             At ByteUprise, we bridge the gap between innovative startups and customers
-            looking for cutting-edge solutions. Whether you're a startup ready to showcase
+            looking for cutting-edge solutions. Whether you&apos;re a startup ready to showcase
             your ideas or a customer seeking tailored products and services, we provide the
             perfect platform to connect, grow, and succeed together.
           </p>
