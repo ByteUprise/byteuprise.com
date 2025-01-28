@@ -123,7 +123,7 @@ const Card: React.FC = () => {
           {duplicatedCards.map((card, index) => (
             <div
               key={index}
-              className="flex-shrink-0 w-[350px] flex flex-row justify-between lg:w-[1000px] lg:h-[350px] rounded-[40px] mx-auto overflow-hidden bg-zinc-950 shadow-lg border border-purple-700 relative "
+              className="flex-shrink-0 w-[350px] flex flex-row justify-between lg:w-[1000px] lg:h-[350px] rounded-xl mx-auto overflow-hidden bg-zinc-950 shadow-lg border border-purple-700 relative "
             >
               {/* Left Content */}
               <div className="p-8 text-left w-[960px]">

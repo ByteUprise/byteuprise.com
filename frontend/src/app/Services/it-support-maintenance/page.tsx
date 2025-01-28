@@ -28,7 +28,7 @@ const EcommerceSolutionsPage: React.FC = () => {
           <div className="md:w-1/2 flex justify-center mt-8 md:mt-0">
             <div className="w-[860px] h-[860px] rounded-lg flex items-center justify-center">
               {/* Replace the div below with your actual image */}
-              <img
+              <Image
                 src="/IT support.png"
                 alt="Ecommerce Illustration"
                 className="w-[700px] h-[700px] object-cover rounded-lg"
@@ -43,7 +43,7 @@ const EcommerceSolutionsPage: React.FC = () => {
             {/* Card 1 */}
             <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
               <div className="flex justify-center">
-                <img
+                <Image
                   src="/images/uiuximg1.png"
                   alt="Strategy Icon"
                   className="w-24 h-28 mb-4 mt-8"
@@ -58,7 +58,7 @@ const EcommerceSolutionsPage: React.FC = () => {
             {/* Card 2 */}
             <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
               <div className="flex justify-center">
-                <img
+                <Image
                   src="/images/uiuximg2.png"
                   alt="Product Design Icon"
                   className="w-24 h-28 mb-4 mt-8"
@@ -73,7 +73,7 @@ const EcommerceSolutionsPage: React.FC = () => {
             {/* Card 3 */}
             <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
               <div className="flex justify-center">
-                <img
+                <Image
                   src="/images/uiuximg3.png"
                   alt="Development Icon"
                   className="w-24 h-28 mb-4 mt-8"
@@ -88,7 +88,7 @@ const EcommerceSolutionsPage: React.FC = () => {
             {/* Card 4 */}
             <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
               <div className="flex justify-center">
-                <img
+                <Image
                   src="/images/uiuximg4.png"
                   alt="QA Icon"
                   className="w-24 h-28 mb-4 mt-8"
@@ -155,7 +155,7 @@ const EcommerceSolutionsPage: React.FC = () => {
 
         {/* Serving Every Industry */}
         <div className="mt-16 bg-black text-white py-8 mb-16">
-          <h2 className="text-center text-5xl font-bold py-4">Tailored IT Solutions for Every Business"</h2>
+          <h2 className="text-center text-5xl font-bold py-4">Tailored IT Solutions for Every Business&quot;</h2>
           <p className="text-center text-gray-200 mt-2 py-2 text-2xl">
           Network Support & Management Ensure your network infrastructure is secure, reliable, and optimized.
           </p>
@@ -167,7 +167,7 @@ const EcommerceSolutionsPage: React.FC = () => {
             <details className="group bg-white p-4 rounded-xl text-black transition-all duration-300">
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
-                  <img
+                  <Image
                     src="/images/uiuxSupplyChain.png"
                     alt="Supply Chain Icon"
                     className="w-8 h-8 mr-2 ml-2"
@@ -187,7 +187,7 @@ const EcommerceSolutionsPage: React.FC = () => {
             <details className="group bg-white p-4 rounded-xl text-black transition-all duration-300">
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
-                  <img
+                  <Image
                     src="/images/uiuxOnDemand.png"
                     alt="On-Demand Icon"
                     className="w-8 h-8 mr-2 ml-2"
@@ -207,7 +207,7 @@ const EcommerceSolutionsPage: React.FC = () => {
             <details className="group bg-white p-4 rounded-xl text-black transition-all duration-300">
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
-                  <img
+                  <Image
                     src="/images/uiuxConglomerate.png"
                     alt="Conglomerate Icon"
                     className="w-8 h-8 mr-2 ml-2"
@@ -227,7 +227,7 @@ const EcommerceSolutionsPage: React.FC = () => {
             <details className="group bg-white p-4 rounded-xl text-black transition-all duration-300">
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
-                  <img
+                  <Image
                     src="/images/uiuxOtherIndustries.png"
                     alt="Other Industries Icon"
                     className="w-8 h-8 mr-2 ml-2"
@@ -239,7 +239,7 @@ const EcommerceSolutionsPage: React.FC = () => {
                 <span className="text-purple-600">▼</span>
               </summary>
               <div className="mt-4 text-black ml-16">
-                <p>No matter your industry, our blockchain and IT solutions are tailored to meet the specific needs of your business. Whether it's healthcare, retail, finance, or any other sector, we offer customized solutions that drive efficiency, reduce risk, and improve transparency. Empower your organization with cutting-edge technology to stay ahead in the digital age.</p>
+                <p>No matter your industry, our blockchain and IT solutions are tailored to meet the specific needs of your business. Whether it&apos;s healthcare, retail, finance, or any other sector, we offer customized solutions that drive efficiency, reduce risk, and improve transparency. Empower your organization with cutting-edge technology to stay ahead in the digital age.</p>
               </div>
             </details>
           </div>

@@ -71,29 +71,9 @@ const Internship: React.FC = () => {
     },
   ];
 
-  const ExperienceBenifits = [
-    {
-      logo: "/images/experience.png",
-      title: "Real -  Time Update",
-      description:
-        "With framer template,you can easily get more user data from your website and app.",
-    },
-    {
-      logo: "/images/experience.png",
-      title: "Real -  Time Update",
-      description:
-        "With framer template,you can easily get more user data from your website and app.",
-    },
-    {
-      logo: "/images/experience.png",
-      title: "Real -  Time Update",
-      description:
-        "With framer template,you can easily get more user data from your website and app.",
-    },
-  ];
 
   return (
-    <main className="bg-black text-white  min-h-screen overflow-hidden">
+    <main className="bg-black text-white  min-h-screen">
       <Header />
       {/* Toggle Switch */}
       <Hero />
@@ -174,7 +154,7 @@ const Internship: React.FC = () => {
                     <span className="text-white-400 ml-2">Internship</span>
                   </div>
                   <div className="space-y-2">
-                    <p className="text-white font-medium">What's included</p>
+                    <p className="text-white font-medium">What&apos;s included</p>
                     <ul className="space-y-2">
                       {plan.features.map((feature, i) => (
                         <li
@@ -194,7 +174,7 @@ const Internship: React.FC = () => {
                         : "border border-solid border-purple-600 text-purple-400 flex flex-row justify-center items-center px-6 py-4 gap-2 isolate w-[300px] h-[40px] rounded-[40px] flex-none order-1 self-stretch flex-grow-0"
                     }`}
                   >
-                    Let's Connect
+                    Let&apos;s Connect
                   </button>
                 </div>
               </div>
@@ -221,7 +201,7 @@ const Internship: React.FC = () => {
           <div className="flex flex-col gap-6">
             <div className=" flex flex-col justify-center md:justify-between border-2  border-gray-600 rounded-[30px]  px-4">
               <h1 className="text-white font-bold text-2xl p-2 md:p-8">
-                I'm very flexible with time zone communications
+                I&apos;m very flexible with time zone communications
               </h1>
               <Image
                 src={"/images/studentpart1.png"}
@@ -270,7 +250,7 @@ const Internship: React.FC = () => {
         {/* Tech Enthusiast */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 mt-12">
           <div className="grid grid-cols-1 gap-2">
-            <div className="flex md:h-[203px]">
+            <div className="flex h-[203px]">
               <div className="relative p-4">
                 <h1 className="bg-transparent text-white font-bold text-3xl border-2  border-[#717171] rounded-2xl p-8 mb-auto">
                   Tech enthusiast with a passion for development
@@ -314,24 +294,15 @@ const Internship: React.FC = () => {
         <GraduateScroll />
         <div className="md:px-8 flex flex-col gap-4">
           <p className="text-[#8C52FF] text-[22px] font-bold">Achievements</p>
-            <h1 className="text-white text-5xl font-bold">
-            ByteUprise graduates Powering Top Tech Giants
-            </h1>
-            <h2 className="text-gray-400 text-2xl">
-            Empowering the next generation of tech leaders
-            </h2>
-            <p className="text-white text-white-300">
+          <h1 className="text-white text-5xl font-bold">
+            CodeHelp graduates Powering Top Tech Gaints
+          </h1>
+          <p className="text-white text-white-300">
             At ByteUprise, we’re a dedicated team with a passion for innovation,
             providing expert solutions in [core areas/services, e.g., UX/UI
             design, software development]. We work closely with clients to bring
-            their visions to life. Our graduates have gone on to work at some of
-            the top tech companies in the world, making significant contributions
-            to the industry. We are committed to empowering the next generation
-            of tech leaders through our comprehensive internship programs and
-            hands-on learning experiences. Our mission is to bridge the gap between
-            academic knowledge and real-world skills. Join us to transform your
-            career and make a lasting impact in the tech world.
-            </p>
+            their visions to life
+          </p>
         </div>
       </div>
 

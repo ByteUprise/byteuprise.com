@@ -2,6 +2,7 @@
 
 import React, { useState } from "react"; // Import useState here.
 import { FaCheck } from "react-icons/fa6";
+import Image from "next/image";
 
 export default function Skills() {
   const [glowStyle, setGlowStyle] = useState({});
@@ -39,7 +40,7 @@ export default function Skills() {
           {/* 1st div */}
           <div className="w-full sm:w-full md:w-[45%] lg:w-[30%] h-[400px] sm:mt-[2rem]">
             <div className="flex justify-center items-center">
-              <img src="/images/img-2.png" alt="coding-symbol" className="pt-4" />
+              <Image src="/images/img-2.png" alt="coding-symbol" className="pt-4" />
             </div>
 
             <div>
@@ -74,7 +75,7 @@ export default function Skills() {
           {/* 2nd Div */}
           <div className="w-full sm:w-full md:w-[45%] lg:w-[30%] h-[400px] sm:mt-[2rem]">
             <div className="flex justify-center items-center">
-              <img
+              <Image
                 src="/images/E13.png"
                 alt="coding-symbol"
                 className="pt-4 h-[100px] w-[90px]"
@@ -109,7 +110,7 @@ export default function Skills() {
           {/* 3rd Div */}
           <div className="w-full sm:w-full md:w-[45%] lg:w-[30%] h-[400px] sm:mt-[2rem]">
             <div className="flex justify-center items-center">
-              <img
+              <Image
                 src="/images/E14.png"
                 alt="coding-symbol"
                 className="pt-4 h-[100px] w-[90px]"

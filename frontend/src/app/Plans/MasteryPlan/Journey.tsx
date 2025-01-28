@@ -1,5 +1,5 @@
 import React from "react";
-
+import Image from "next/image";
 export default function Journey() {
   return (
     <div className="bg-black text-white  pb-5  pl-[3rem] pr-[3rem] pt-[10rem]  md:pl-[5rem] md:pr-[5rem] lg:pl-[5rem] lg:pr-[5rem]">
@@ -20,7 +20,7 @@ export default function Journey() {
         </p>
         <div className="flex justify-center mt-[2rem]  ">
           <button className="flex gap-[1rem] bg-[#8C52FF] p-4 rounded-[40px]">
-            <img src="/images/cap.png" alt="cap-icon" className="block" /> 1
+            <Image src="/images/cap.png" alt="cap-icon" className="block" /> 1
             Month Program
           </button>
         </div>
@@ -46,7 +46,7 @@ export default function Journey() {
         <div className="flex flex-wrap justify-center gap-[1rem] mt-[2rem]">
           <div className="h-[5rem] w-[15rem] ">
             <div className="flex justify-center">
-              <img src="/images/grp-1.png" className="block h-8 w-8 mt-4" />
+              <Image src="/images/grp-1.png" className="block h-8 w-8 mt-4" alt="grp1" />
             </div>
             <p className="text-center pt-2 ">
               Master Web Development in 1 month
@@ -54,13 +54,13 @@ export default function Journey() {
           </div>
           <div className="h-[5rem] w-[15rem] ">
             <div className="flex justify-center">
-              <img src="/images/grp-2.png" className="block h-8 w-8 mt-4" />
+              <Image src="/images/grp-2.png" className="block h-8 w-8 mt-4" alt="grp1" />
             </div>
             <p className="text-center pt-2 ">Join 100+ Happy Learners</p>
           </div>
           <div className="h-[5rem] w-[15rem] ">
             <div className="flex justify-center">
-              <img src="/images/grp-3.png" className="block h-8 w-8 mt-4" />
+              <Image src="/images/grp-3.png" className="block h-8 w-8 mt-4" alt="grp1"/>
             </div>
             <p className="text-center pt-2 ">Career support included</p>
           </div>

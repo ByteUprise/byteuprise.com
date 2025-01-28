@@ -4,6 +4,7 @@ import React from "react";
 // import Image from "next/image";
 import Footer from "@/components/footer";
 import Header from "@/components/Header/Header";
+import Image from "next/image";
 
 const CybersecurityServicesPage: React.FC = () => {
   return (
@@ -15,7 +16,7 @@ const CybersecurityServicesPage: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 py-16 bg-black text-white relative">
         {/* GIF Section */}
         <div className="relative w-full">
-          <img
+          <Image
             src="/images/pixelcut-export.jpeg"
             alt="Cybersecurity GIF"
             className="w-full"
@@ -35,7 +36,7 @@ const CybersecurityServicesPage: React.FC = () => {
             {/* Card 1 */}
             <div className="p-4 bg-white rounded-lg shadow-md transition duration-300 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
-                <img
+                <Image
                   src="/images/threat-detection.png"
                   alt="Threat Detection Icon"
                   className="w-12 h-12 mb-4"
@@ -50,7 +51,7 @@ const CybersecurityServicesPage: React.FC = () => {
             {/* Card 2 */}
             <div className="p-4 bg-white rounded-lg shadow-md transition duration-300 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
-                <img
+                <Image
                   src="/images/firewall.png"
                   alt="Firewall Protection Icon"
                   className="w-12 h-12 mb-4"
@@ -65,7 +66,7 @@ const CybersecurityServicesPage: React.FC = () => {
             {/* Card 3 */}
             <div className="p-4 bg-white rounded-lg shadow-md transition duration-300 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
-                <img
+                <Image
                   src="/images/encryption.png"
                   alt="Data Encryption Icon"
                   className="w-12 h-12 mb-4"
@@ -80,7 +81,7 @@ const CybersecurityServicesPage: React.FC = () => {
             {/* Card 4 */}
             <div className="p-4 bg-white rounded-lg shadow-md transition duration-300 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
-                <img
+                <Image
                   src="/images/monitor.png"
                   alt="Security Support Icon"
                   className="w-12 h-12 mb-4"
@@ -159,7 +160,7 @@ const CybersecurityServicesPage: React.FC = () => {
             <details className="group bg-white p-4 rounded-md text-black transition-all duration-300">
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
-                  <img
+                  <Image
                     src="/images/cart-shopping-fast.png"
                     alt="E-commerce Icon"
                     className="w-6 h-6 mr-2"
@@ -180,7 +181,7 @@ const CybersecurityServicesPage: React.FC = () => {
             <details className="group bg-white p-4 rounded-md text-black transition-all duration-300">
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
-                  <img
+                  <Image
                     src="/images/doctor.png"
                     alt="Healthcare Icon"
                     className="w-6 h-6 mr-2"
@@ -201,7 +202,7 @@ const CybersecurityServicesPage: React.FC = () => {
             <details className="group bg-white p-4 rounded-md text-black transition-all duration-300">
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
-                  <img
+                  <Image
                     src="/images/accounting.png"
                     alt="Financial Services Icon"
                     className="w-6 h-6 mr-2"
@@ -222,7 +223,7 @@ const CybersecurityServicesPage: React.FC = () => {
             <details className="group bg-white p-4 rounded-md text-black transition-all duration-300">
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
-                  <img
+                  <Image
                     src="/images/graduation-cap.png"
                     alt="Education Icon"
                     className="w-6 h-6 mr-2"
@@ -245,7 +246,7 @@ const CybersecurityServicesPage: React.FC = () => {
             <details className="group bg-white p-4 rounded-md text-black transition-all duration-300">
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
-                  <img
+                  <Image
                     src="/images/menu-dots.png"
                     alt="Other Industries Icon"
                     className="w-6 h-6 mr-2"

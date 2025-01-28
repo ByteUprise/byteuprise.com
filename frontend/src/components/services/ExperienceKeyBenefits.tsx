@@ -15,23 +15,23 @@ const Benefits = () => {
         Experience the key benefits
       </h1>
 
-      <div className="flex flex-col md:h-[355px] md:flex-row space-y-2 md:space-y-0 m-4 md:space-x-6">
+      <div className="flex flex-col h-[355px] md:flex-row space-y-2 md:space-y-0 m-4 md:space-x-6">
         {[1, 2, 3].map((item) => (
           <div
             key={item}
             className="flex flex-col justify-center items-center p-6 md:p-10 gap-6 w-full bg-gradient-to-br from-black via-black to-purple-950  hover:bg-gradient-to-br hover:from-black hover:via-black hover:to-purple-800  rounded-3xl border border-gray-600 transition-all duration-300"
           >
-            <div className="flex flex-col  items-start gap-12 w-full">
-              <div className=" w-10 h-10 border-2 border-zinc-800 text-black p-2 rounded-full flex items-center justify-center">
+            <div className="flex flex-col items-start gap-12 w-full">
+              <div className="w-10 h-10 bg-white text-black p-2 rounded-full flex items-center justify-center">
                 <Image
-                  src="/images/FindUserMale.png"
+                  src="/images/.png"
                   alt="Icon"
-                  width={34}
-                  height={4}
+                  width={24}
+                  height={24}
                 />
               </div>
-              <h2 className="text-xl md:text-2xl font-semibold">Real - Time Update</h2>
-              <p className="text-m md:text-base">
+              <h2 className="text-lg md:text-xl font-semibold">Real - Time Update</h2>
+              <p className="text-sm md:text-base">
                 With framer template, you can easily get more user data from your
                 website and app.
               </p>

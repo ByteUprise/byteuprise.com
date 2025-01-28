@@ -1,5 +1,6 @@
 import React from 'react'
 import '../styles/marquee.css';
+import Image from 'next/image';
 interface Logo {
     name: string;
     color: string;
@@ -10,7 +11,6 @@ interface Logo {
     { name: 'Google', color: '#4285F4', image: "/google.jpeg" },
     { name: 'Logoism', color: '#7D00FF', image: "/ipsum1.jpeg"},
     { name: 'Twitter', color: '#4285F4', image: "/twitter.jpeg" },
-
     { name: 'Google', color: '#4285F4', image: "/google.jpeg" },
     { name: 'Logoism', color: '#7D00FF', image: "/ipsum1.jpeg"},
     { name: 'Twitter', color: '#4285F4', image: "/twitter.jpeg" },
@@ -25,7 +25,7 @@ const Morquee1 = () => {
         <div className="my-marquee-animate">
           {logos.map((logo, idx) => (
             <div key={idx} className="my-marquee1-item flex flex-col">
-              <img
+              <Image
                 src={logo.image}
                 alt={logo.name}
                 className="w-34"

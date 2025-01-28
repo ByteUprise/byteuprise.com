@@ -5,19 +5,21 @@ import ProgramTimeline from "./ProgramTimeline";
 import Skills from "./Skills";
 import Journey from "./Journey";
 
-
 import Footer from "@/components/footer";
 import Header from "@/components/Header/Header";
-export default function () {
+
+const YourComponentName: React.FC = () => {
   return (
     <div className="bg-black text-white">
-      <Header/>
+      <Header />
       <Plan />
       <ProgramFeature />
       <ProgramTimeline />
       <Skills />
       <Journey />
-      <Footer/>
+      <Footer />
     </div>
   );
-}
+};
+
+export default YourComponentName;

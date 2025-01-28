@@ -95,7 +95,7 @@ const Plan = () => {
                   <span className="text-white-400 ml-2">Internship</span>
                 </div>
                 <div className="space-y-2">
-                  <p className="text-white font-medium">What's included</p>
+                  <p className="text-white font-medium">What&apos;s included</p>
                   <ul className="space-y-2">
                     {plan.features.map((feature, i) => (
                       <li key={i} className="flex items-center text-white-400">
@@ -112,7 +112,7 @@ const Plan = () => {
                     }`}
                 >
                   
-                  Let's Connect
+                  Let&apos;s Connect
                 </button>
                 
               </div>

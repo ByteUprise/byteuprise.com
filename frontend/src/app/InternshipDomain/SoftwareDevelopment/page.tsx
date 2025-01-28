@@ -52,7 +52,7 @@ const SoftwareDevelopment = () => {
       const x = e.clientX - left;
       const y = e.clientY - top;
       setGlowStyle({
-        background: `radial-gradient(circle at ${x}px ${y}px, rgba(140, 82, 255, 0.7), transparent 40%)`,
+        background: `radial-gradient(circle at ${x}px ${y}px, rgba(140, 82, 255, 0.7), transparent 60%)`,
         transition: 'background 0.1s ease-out',
         transform: 'scale(1.0)',
       });
@@ -81,8 +81,8 @@ const SoftwareDevelopment = () => {
           onMouseLeave={() => setGlowStyle({ transform: 'scale(1)' })}
         >
           <p className='text-[#8c52FF] text-xl text-center mb-4'>Program details</p>
-          <h1 className='text-white text-center text-4xl font-bold mb-16' >What You'll Learn</h1>
-          <div className="grid grid grid-cols-1 md:grid-cols-3 gap-8">
+          <h1 className='text-white text-center text-4xl font-bold mb-16' >What You&apos;ll Learn</h1>
+          <div className="grid  grid-cols-1 md:grid-cols-3 gap-8">
            {
             programsLearn.map((item,index)=>(
               <div key={index} className='flex flex-col items-center gap-4 md:p-12'>

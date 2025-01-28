@@ -15,7 +15,7 @@ const DevOpsServicesPage: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 py-16 bg-black text-white relative">
         {/* GIF Section */}
         <div className="relative w-full">
-          <img
+          <Image
             src="/images/devops.png"
             alt="DevOps GIF"
             className="w-full"
@@ -35,7 +35,7 @@ const DevOpsServicesPage: React.FC = () => {
             {/* Card 1 */}
             <div className="p-4 bg-white rounded-lg shadow-md transition duration-3000 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
-                <img
+                <Image
                   src="/images/marketing-automation.gif"
                   alt="Automation Icon"
                   className="w-12 h-12 mb-4"
@@ -50,7 +50,7 @@ const DevOpsServicesPage: React.FC = () => {
             {/* Card 2 */}
             <div className="p-4 bg-white rounded-lg shadow-md transition duration-3000 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
-                <img
+                <Image
                   src="/images/web.png"
                   alt="CI/CD Icon"
                   className="w-12 h-12 mb-4"
@@ -65,7 +65,7 @@ const DevOpsServicesPage: React.FC = () => {
             {/* Card 3 */}
             <div className="p-4 bg-white rounded-lg shadow-md transition duration-3000 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
-                <img
+                <Image
                   src="/images/cloud-service.png"
                   alt="Cloud Services Icon"
                   className="w-12 h-12 mb-4"
@@ -80,7 +80,7 @@ const DevOpsServicesPage: React.FC = () => {
             {/* Card 4 */}
             <div className="p-4 bg-white rounded-lg shadow-md transition duration-3000 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
-                <img
+                <Image
                   src="/images\monitoring.png"
                   alt="Monitoring Icon"
                   className="w-12 h-12 mb-4"
@@ -159,7 +159,7 @@ const DevOpsServicesPage: React.FC = () => {
             <details className="group bg-white p-4 rounded-md text-black transition-all duration-300">
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
-                  <img
+                  <Image
                     src="/images/cart-shopping-fast.png"
                     alt="E-commerce Icon"
                     className="w-6 h-6 mr-2"
@@ -169,7 +169,7 @@ const DevOpsServicesPage: React.FC = () => {
                 <span className=" text-purple-600">▼</span>
               </summary>
               <div className="mt-4 text-gray-700 ">
-                <p>Enhance your e-commerce platform's reliability and scalability with DevOps practices.</p>
+                <p>Enhance your e-commerce platform&apos;s reliability and scalability with DevOps practices.</p>
                 <p>
                   Our services include cloud integration, automation, and performance monitoring.
                 </p>
@@ -180,7 +180,7 @@ const DevOpsServicesPage: React.FC = () => {
             <details className="group bg-white p-4 rounded-md text-black transition-all duration-300">
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
-                  <img
+                  <Image
                     src="/images/doctor.png"
                     alt="Healthcare Icon"
                     className="w-6 h-6 mr-2"
@@ -201,7 +201,7 @@ const DevOpsServicesPage: React.FC = () => {
             <details className="group bg-white p-4 rounded-md text-black transition-all duration-300">
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
-                  <img
+                  <Image
                     src="/images/graduation-cap.png"
                     alt="Education Icon"
                     className="w-6 h-6 mr-2"
@@ -224,7 +224,7 @@ const DevOpsServicesPage: React.FC = () => {
             <details className="group bg-white p-4 rounded-md text-black transition-all duration-300">
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
-                  <img
+                  <Image
                     src="/images/menu-dots.png"
                     alt="Other Industries Icon"
                     className="w-6 h-6 mr-2"

@@ -8,16 +8,18 @@ import Journey from "./Journey";
 import Header from "@/components/Header/Header";
 import Footer from "@/components/footer";
 
-export default function () {
+const YourComponentName: React.FC = () => {
   return (
     <div className="bg-black text-white">
-      <Header/>
+      <Header />
       <Plan />
       <ProgramFeature />
       <ProgramTimeline />
       <Skills />
       <Journey />
-      <Footer/>
+      <Footer />
     </div>
   );
-}
+};
+
+export default YourComponentName;

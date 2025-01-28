@@ -34,13 +34,13 @@ const Faq = () => {
   const [rotations, setRotations] = useState([false, false, false,false,false,false]);
 
   // Function to handle rotation toggle for an item
-  const handleClick = (index) => {
+  const handleClick = (index:number) => {
     const newRotations = [...rotations];
     newRotations[index] = !newRotations[index]; // Toggle the rotation for the clicked item
     setRotations(newRotations);
   };
   return (
-    <section className="px-4 md:px-16 py-20">
+    <section className="px-16 py-20">
     <p className="text-white  text-center text-4xl">
       Any Questions? Answered.
     </p>

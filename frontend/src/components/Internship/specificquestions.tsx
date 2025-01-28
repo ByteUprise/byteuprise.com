@@ -266,13 +266,13 @@ const SpecificQue=()=>{
  const [rotations, setRotations] = useState([false, false, false,false]);
  
   
-   const handleClick = (index) => {
+   const handleClick = (index:number) => {
      const newRotations = [...rotations];
      newRotations[index] = !newRotations[index]; 
      setRotations(newRotations);
    };
     return(
-      <section className="px-4 md:px-16 py-20">
+      <section className="px-16 py-20">
       <h1 className="text-white text-center text-4xl  font-bold mb-16">
         For specific questions, get in touch below
       </h1>

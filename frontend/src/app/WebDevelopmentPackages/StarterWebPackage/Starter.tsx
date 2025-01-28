@@ -1,7 +1,7 @@
 import React from "react";
 import "./style.css";
 import Header from "@/components/Header/Header";
-import { FaArrowRight } from "react-icons/fa6";
+import Image from "next/image";
 
 export default function Starter() {
   return (
@@ -10,7 +10,7 @@ export default function Starter() {
       <div>
         <section className="container">
           <div className="flex-item test">
-            <img src="/images/starter.png" alt="starter-img" className="image" />
+            <Image src="images/starter.png" alt="starter-img" className="image" />
           </div>
           <div className="flex-item test1">
             <h1 className="head-1">

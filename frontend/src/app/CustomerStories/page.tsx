@@ -5,6 +5,7 @@ import { useState, useRef } from "react";
 import Header from "@/components/Header/Header";
 import { ArrowLeft, Play, Pause } from "lucide-react";
 import Link from "next/link";
+import Image from "next/image";
 
 export default function Home() {
   const [isPlaying, setIsPlaying] = useState(false);
@@ -65,7 +66,7 @@ export default function Home() {
                   Founded in 2017, Nietzsche is a creative agency specializing in website design, branding and marketing
                   solutions for businesses and personal brands seeking to elevate their online presence.
                   We spoke with their co-founders, Bobby Barrett and Jillian McTigue, about why they chose
-                  Bonsai's all-in-one platform to manage clients and projects from onboarding
+                  Bonsai&apos;s all-in-one platform to manage clients and projects from onboarding
                   all the way through to billing.
                 </p>
               </div>
@@ -85,7 +86,7 @@ export default function Home() {
             <div className="absolute inset-0 flex items-center justify-center bg-black/30">
               <div className="flex flex-col items-center gap-4">
                 <div className="w-48">
-                  <img 
+                  <Image
                     src="/Video Element Logo.png"
                     alt="Nietzsche Logo"
                     className="w-full"
@@ -111,7 +112,7 @@ export default function Home() {
               <h2>From Asana and Harvest To Nietzsche</h2>
             </div>
             <p className="text-[#969696] leading-relaxed">
-              Before adopting Nietzsche, Mason's team was overwhelmed by the number of tools they used to manage their operations.
+              Before adopting Nietzsche, Mason&apos;s team was overwhelmed by the number of tools they used to manage their operations.
               They relied on Asana for project management, Harvest for time tracking, Stripe for recurring client billing,
               and other tools like Adobe Sign and Calendly.
             </p>
@@ -126,7 +127,7 @@ export default function Home() {
             </div>
 
             <p className="text-[#969696] leading-relaxed">
-              Mason's team looked for a more streamlined approach and chose Nietzsche for its ability to consolidate multiple functions
+              Mason&apos;s team looked for a more streamlined approach and chose Nietzsche for its ability to consolidate multiple functions
               under one roof. Nietzsche allowed them to manage client onboarding, create proposals, track projects,
               and handle billing seamlessly.
             </p>
@@ -140,7 +141,7 @@ export default function Home() {
             </div>
 
             <p className="text-[#969696] leading-relaxed">
-              With Nietzsche, Mason's team can templatize tasks, making project setup faster and more consistent. They track project
+              With Nietzsche, Mason&apos;s team can templatize tasks, making project setup faster and more consistent. They track project
               progress against budgets for managing both fixed-price and time-and-materials projects. For ongoing clients,
               Nietzsche facilitates tracking retained hours and automates the billing process.
             </p>
@@ -150,7 +151,7 @@ export default function Home() {
             </div>
 
             <p className="text-[#969696] leading-relaxed">
-              Nietzsche's integrated features allows Mason's team to manage client interactions and internal operations more
+              Nietzsche&apos;s integrated features allows Mason&apos;s team to manage client interactions and internal operations more
               effectively. With the CRM capabilities they can easily track client details, project status, and financial information.
             </p>
 

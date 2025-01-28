@@ -1,6 +1,6 @@
 import React from 'react';
 import '../styles/marquee.css';
-
+import Image from 'next/image';
 interface Logo {
   name: string;
   color: string;
@@ -28,7 +28,7 @@ const MarqueeScroll = () => {
         <div className="my-marquee-animate">
           {logos.map((logo, idx) => (
             <div key={idx} className="my-marquee-item flex flex-col w-[100px] h-[100px] text-center p-4">
-              <img
+              <Image
                 src={logo.image}
                 alt={logo.name}
                 className="my-marquee-item-logo font-sm"

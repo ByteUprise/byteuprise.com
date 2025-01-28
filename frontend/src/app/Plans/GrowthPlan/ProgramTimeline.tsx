@@ -1,5 +1,5 @@
 import React from "react";
-
+import Image from "next/image";
 export default function ProgramTimeline() {
   return (
     <div className="bg-black text-white pb-[8rem]">
@@ -8,7 +8,7 @@ export default function ProgramTimeline() {
       <div className="flex flex-wrap justify-between gap-4 p-[5rem]">
         <div className="w-[350px] h-[250px]    rounded-lg mt-[2.5rem] border  bg-custom-gradient-2 hover:bg-custom-gradient border-[#8C52FF80]">
           <div className="flex justify-center pt-10">
-            <img
+            <Image
               src="/images/resources.png"
               alt="resources-icon"
               className="h-[60px] w-[60px]"
@@ -23,7 +23,7 @@ export default function ProgramTimeline() {
 
         <div className="w-[350px] h-[250px]    rounded-lg mt-[2.5rem] border  bg-custom-gradient-2 hover:bg-custom-gradient border-[#8C52FF80]">
           <div className="flex justify-center pt-10">
-            <img
+            <Image
               src="/images/img-1.png"
               alt="coding-icon"
               className="h-[60px] w-[60px]"
@@ -38,7 +38,7 @@ export default function ProgramTimeline() {
 
         <div className="w-[350px] h-[250px]    rounded-lg mt-[2.5rem] border  bg-custom-gradient-2 hover:bg-custom-gradient border-[#8C52FF80]">
           <div className="flex justify-center pt-10">
-            <img
+            <Image
               src="/images/img-2.png"
               alt="coding-icon-2"
               className="h-[60px] w-[60px]"

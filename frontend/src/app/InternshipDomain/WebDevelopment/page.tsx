@@ -45,14 +45,14 @@ const workProcess=[
     }
   ]
 
-const webDevelopment = () => {
+  const WebDevelopment = () => {
    const [glowStyle, setGlowStyle] = useState({})
     const handleMouseMove = (e: MouseEvent<HTMLDivElement>) => {
       const { left, top } = e.currentTarget.getBoundingClientRect();
       const x = e.clientX - left;
       const y = e.clientY - top;
       setGlowStyle({
-        background: `radial-gradient(circle at ${x}px ${y}px, rgba(140, 82, 255, 0.7), transparent 40%)`,
+        background: `radial-gradient(circle at ${x}px ${y}px, rgba(140, 82, 255, 0.7), transparent 60%)`,
         transition: 'background 0.1s ease-out',
         transform: 'scale(1.02)',
       });
@@ -81,8 +81,8 @@ const webDevelopment = () => {
           onMouseLeave={() => setGlowStyle({ transform: 'scale(1)' })}
         >
           <p className='text-[#8c52FF] text-xl text-center mb-4'>Program details</p>
-          <h1 className='text-white text-center text-4xl font-bold mb-16' >What You'll Learn</h1>
-          <div className="grid grid grid-cols-1 md:grid-cols-3 gap-8">
+          <h1 className='text-white text-center text-4xl font-bold mb-16' >What You&apos;ll Learn</h1>
+          <div className=" grid grid-cols-1 md:grid-cols-3 gap-8">
            {
             programsLearn.map((item,index)=>(
               <div key={index} className='flex flex-col items-center gap-4 md:p-12'>
@@ -105,8 +105,9 @@ const webDevelopment = () => {
           {workProcess.map((item, index) => (
             <div
               key={index}
-              className=" group relative flex flex-col gap-8  border-2 rounded-b-2xl border-gray-600  bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out"
+              className=" group relative flex flex-col gap-8  border-2 rounded-b-2xl border-gray-600  bg-gradient-to-tl from-gray-700 via-black to-black transition-all duration-300 ease-in-out"
             >
+              <div className="absolute border-2 rounded-2xl border-[#8C52FF] inset-0 bg-gradient-to-tl from-[#8C52FF] via-black to-black opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <div className="realative z-10 ">
                 <Image src={item.img} alt='work' width={470} height={50}></Image>
                 <div className='p-6'>
@@ -137,4 +138,4 @@ const webDevelopment = () => {
   )
 }
 
-export default webDevelopment
+export default WebDevelopment

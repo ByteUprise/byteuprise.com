@@ -37,7 +37,7 @@ const WebAppDevelopmentPage: React.FC = () => {
           <div className="md:w-1/2 flex justify-center mt-8 md:mt-0">
             <div className="w-[860px] h-[860px] rounded-lg flex items-center justify-center">
               {/* Replace the div below with your actual image */}
-              <img
+              <Image
                 src="/images/aboutusimg2.gif"
                 alt="Web App Development"
                 className="w-[700px] h-[700px] object-cover rounded-lg"
@@ -54,7 +54,7 @@ const WebAppDevelopmentPage: React.FC = () => {
             {/* Card 1 */}
             <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
               <div className="flex justify-center">
-                <img
+                <Image
                   src="/images/uiuximg1.png"
                   alt="Planning and Research Icon"
                   className="w-24 h-28 mb-4 mt-8"
@@ -69,7 +69,7 @@ const WebAppDevelopmentPage: React.FC = () => {
             {/* Card 2 */}
             <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
               <div className="flex justify-center">
-                <img
+                <Image
                   src="/images/uiuximg2.png"
                   alt="App Design Icon"
                   className="w-24 h-28 mb-4 mt-8"
@@ -84,7 +84,7 @@ const WebAppDevelopmentPage: React.FC = () => {
             {/* Card 3 */}
             <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
               <div className="flex justify-center">
-                <img
+                <Image
                   src="/images/uiuximg3.png"
                   alt="Development Icon"
                   className="w-24 h-28 mb-4 mt-8"
@@ -99,7 +99,7 @@ const WebAppDevelopmentPage: React.FC = () => {
             {/* Card 4 */}
             <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
               <div className="flex justify-center">
-                <img
+                <Image
                   src="/images/uiuximg4.png"
                   alt="Testing and Support Icon"
                   className="w-24 h-28 mb-4 mt-8"
@@ -186,7 +186,7 @@ const WebAppDevelopmentPage: React.FC = () => {
                 onClick={() => handleDropdownToggle("supply-chain")}
               >
                 <div className="flex items-center">
-                  <img
+                  <Image
                     src="/images/uiuxSupplyChain.png"
                     alt="Supply Chain Icon"
                     className="w-8 h-8 mr-2 ml-2"
@@ -220,7 +220,7 @@ const WebAppDevelopmentPage: React.FC = () => {
                 onClick={() => handleDropdownToggle("on-demand")}
               >
                 <div className="flex items-center">
-                  <img
+                  <Image
                     src="/images/uiuxOnDemand.png"
                     alt="On-Demand Icon"
                     className="w-8 h-8 mr-2 ml-2"
@@ -254,7 +254,7 @@ const WebAppDevelopmentPage: React.FC = () => {
                 onClick={() => handleDropdownToggle("conglomerate")}
               >
                 <div className="flex items-center">
-                  <img
+                  <Image
                     src="/images/uiuxConglomerate.png"
                     alt="Conglomerate Icon"
                     className="w-8 h-8 mr-2 ml-2"
@@ -288,7 +288,7 @@ const WebAppDevelopmentPage: React.FC = () => {
                 onClick={() => handleDropdownToggle("other-industries")}
               >
                 <div className="flex items-center">
-                  <img
+                  <Image
                     src="/images/uiuxOtherIndustries.png"
                     alt="Other Industries Icon"
                     className="w-8 h-8 mr-2 ml-2"

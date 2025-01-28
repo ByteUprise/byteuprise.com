@@ -128,7 +128,7 @@ const Footer = () => {
       </div>
 
       {/* Logo */}
-      <div className="container mx-auto mt-10 ml-4 mb-0 ">
+      <div className="container mx-auto mt-10 overflow-hidden ml-2 mb-0 ">
         <h2 className="text-[#8B5CF6] text-[18vw] font-bold leading-none whitespace-nowrap">
           ByteUprise
         </h2>
@@ -138,3 +138,4 @@ const Footer = () => {
 }
 
 export default Footer
+

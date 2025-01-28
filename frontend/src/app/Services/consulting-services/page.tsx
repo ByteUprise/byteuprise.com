@@ -20,7 +20,7 @@ const EcommerceSolutionsPage: React.FC = () => {
               Consulting
             </h1>
             <p className="mt-4 mb-4 text-2xl text-gray-300">
-            Our consulting services are designed to provide you with the strategic guidance needed to navigate challenges, optimize operations, and accelerate growth. Whether you're seeking to improve efficiency, implement new technologies, or expand into new markets, we offer expert advice and customized solutions to meet your business needs.
+            Our consulting services are designed to provide you with the strategic guidance needed to navigate challenges, optimize operations, and accelerate growth. Whether you&apos;re seeking to improve efficiency, implement new technologies, or expand into new markets, we offer expert advice and customized solutions to meet your business needs.
             </p>
           </div>
 
@@ -28,7 +28,7 @@ const EcommerceSolutionsPage: React.FC = () => {
           <div className="md:w-1/2 flex justify-center mt-8 md:mt-0">
             <div className="w-[860px] h-[860px] rounded-lg flex items-center justify-center">
               {/* Replace the div below with your actual image */}
-              <img
+              <Image
                 src="/consulting.png"
                 alt="Ecommerce Illustration"
                 className="w-[700px] h-[700px] object-cover rounded-lg"
@@ -43,7 +43,7 @@ const EcommerceSolutionsPage: React.FC = () => {
             {/* Card 1 */}
             <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
               <div className="flex justify-center">
-                <img
+                <Image
                   src="/images/uiuximg1.png"
                   alt="Strategy Icon"
                   className="w-24 h-28 mb-4 mt-8"
@@ -58,7 +58,7 @@ const EcommerceSolutionsPage: React.FC = () => {
             {/* Card 2 */}
             <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
               <div className="flex justify-center">
-                <img
+                <Image
                   src="/images/uiuximg2.png"
                   alt="Product Design Icon"
                   className="w-24 h-28 mb-4 mt-8"
@@ -73,7 +73,7 @@ const EcommerceSolutionsPage: React.FC = () => {
             {/* Card 3 */}
             <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
               <div className="flex justify-center">
-                <img
+                <Image
                   src="/images/uiuximg3.png"
                   alt="Development Icon"
                   className="w-24 h-28 mb-4 mt-8"
@@ -88,7 +88,7 @@ const EcommerceSolutionsPage: React.FC = () => {
             {/* Card 4 */}
             <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
               <div className="flex justify-center">
-                <img
+                <Image
                   src="/images/uiuximg4.png"
                   alt="QA Icon"
                   className="w-24 h-28 mb-4 mt-8"
@@ -106,7 +106,7 @@ const EcommerceSolutionsPage: React.FC = () => {
         <div className="mt-8 bg-[#8C52FF] text-center py-4 px-6 rounded-3xl flex flex-col items-center w-11/12 ml-14">
           <h3 className="text-5xl font-bold py-5 mb-[-4]">Expert Consulting Services to Drive Business Growth</h3>
           <p className="text-gray-200 py-5 mb-4 text-2xl">
-          Strategic insights and actionable solutions to help your business thrive in today’s competitive landscape."
+          Strategic insights and actionable solutions to help your business thrive in todays competitive landscape.&quot;
           </p>
           <button className="dm-sans w-[160px] px-6 py-2 rounded-s-full rounded-e-full bg-[white] border-[1px] border-[#8C52FF] :bg-transparent :border-white -all duration-300 m-2 text-black flex justify-center items-center relative overflow-hidden">
             <span className="relative z-10 mr-6">Read More</span>
@@ -160,14 +160,14 @@ const EcommerceSolutionsPage: React.FC = () => {
           Our consulting services are designed to provide you with the strategic guidance needed to navigate challenges, optimize operations, and accelerate growth.
           </p>
           <p className="text-center text-gray-300 text-lg mt-1 py-2">
-          Whether you're seeking to improve efficiency, implement new technologies, or expand into new markets, we offer expert advice and customized solutions to meet your business needs.
+          Whether you&apos;re seeking to improve efficiency, implement new technologies, or expand into new markets, we offer expert advice and customized solutions to meet your business needs.
           </p>
           <div className="space-y-8 p-32 gap-8">
             {/* Supply Chain */}
             <details className="group bg-white p-4 rounded-xl text-black transition-all duration-300">
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
-                  <img
+                  <Image
                     src="/images/uiuxSupplyChain.png"
                     alt="Supply Chain Icon"
                     className="w-8 h-8 mr-2 ml-2"
@@ -187,7 +187,7 @@ const EcommerceSolutionsPage: React.FC = () => {
             <details className="group bg-white p-4 rounded-xl text-black transition-all duration-300">
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
-                  <img
+                  <Image
                     src="/images/uiuxOnDemand.png"
                     alt="On-Demand Icon"
                     className="w-8 h-8 mr-2 ml-2"
@@ -207,7 +207,7 @@ const EcommerceSolutionsPage: React.FC = () => {
             <details className="group bg-white p-4 rounded-xl text-black transition-all duration-300">
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
-                  <img
+                  <Image
                     src="/images/uiuxConglomerate.png"
                     alt="Conglomerate Icon"
                     className="w-8 h-8 mr-2 ml-2"
@@ -227,7 +227,7 @@ const EcommerceSolutionsPage: React.FC = () => {
             <details className="group bg-white p-4 rounded-xl text-black transition-all duration-300">
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
-                  <img
+                  <Image
                     src="/images/uiuxOtherIndustries.png"
                     alt="Other Industries Icon"
                     className="w-8 h-8 mr-2 ml-2"

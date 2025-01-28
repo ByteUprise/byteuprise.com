@@ -1,4 +1,5 @@
 import React from 'react';
+import Image from 'next/image';
 
 interface NavSection {
   title: string;
@@ -38,10 +39,12 @@ const Navbar5: React.FC = () => {
       <span className="group-hover:text-[#8C52FF] tracking-[-0.23px] cursor-pointer">
         Careers
       </span>{" "}
-      <img
+      <Image
         src="/images/Expand Arrow.png"
         className="inline-block w-4 group-hover:-rotate-180 duration-300"
         alt=""
+        width={24}
+        height={24}
       />
       <div className="absolute w-full left-0 top-[100%] min-h-[70vh] border-b-[1px] border-t-[1px] border-[#8C52FF] roboto-regular bg-[#202020] hidden group-hover:block hover:block text-[#bbbb] px-4 md:px-12">
         <h2 className="py-5 font-bold text-2xl md:text-3xl text-white">

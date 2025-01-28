@@ -50,7 +50,7 @@ const ByteupriseNews = () => {
   }, [])
 
   return (
-    <section className="md:px-16 py-20 bg-black">
+    <section className="px-16 py-20 bg-black">
       <h1 className="text-white text-center text-4xl font-bold mb-16">ByteUprise News</h1>
       <div className="relative overflow-hidden">
         <div className="flex gap-6 overflow-x-hidden" ref={scrollContainerRef}>

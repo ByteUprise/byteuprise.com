@@ -15,7 +15,7 @@ const CloudSolutionHostingPage: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 py-16 bg-black text-white relative">
         {/* GIF Section */}
         <div className="relative w-full">
-          <img
+          <Image
             src="/images/cloudhost.png"
             alt="Cloud Solutions GIF"
             className="w-full"
@@ -35,7 +35,7 @@ const CloudSolutionHostingPage: React.FC = () => {
             {/* Card 1 */}
             <div className="p-4 bg-white rounded-lg shadow-md transition duration-300 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
-                <img
+                <Image
                   src="/images/cloud-database.png"
                   alt="Cloud Computing Icon"
                   className="w-12 h-12 mb-4"
@@ -50,7 +50,7 @@ const CloudSolutionHostingPage: React.FC = () => {
             {/* Card 2 */}
             <div className="p-4 bg-white rounded-lg shadow-md transition duration-300 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
-                <img
+                <Image
                   src="/images/technical-service.png"
                   alt="Hosting Icon"
                   className="w-12 h-12 mb-4"
@@ -65,7 +65,7 @@ const CloudSolutionHostingPage: React.FC = () => {
             {/* Card 3 */}
             <div className="p-4 bg-white rounded-lg shadow-md transition duration-300 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
-                <img
+                <Image
                   src="/images/security.png"
                   alt="Security Icon"
                   className="w-12 h-12 mb-4"
@@ -80,7 +80,7 @@ const CloudSolutionHostingPage: React.FC = () => {
             {/* Card 4 */}
             <div className="p-4 bg-white rounded-lg shadow-md transition duration-300 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
-                <img
+                <Image
                   src="/images/customer-service.png"
                   alt="Support Icon"
                   className="w-12 h-12 mb-4"
@@ -159,7 +159,7 @@ const CloudSolutionHostingPage: React.FC = () => {
             <details className="group bg-white p-4 rounded-md text-black transition-all duration-300">
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
-                  <img
+                  <Image
                     src="/images/cart-shopping-fast.png"
                     alt="E-commerce Icon"
                     className="w-6 h-6 mr-2"
@@ -169,7 +169,7 @@ const CloudSolutionHostingPage: React.FC = () => {
                 <span className=" text-purple-600">▼</span>
               </summary>
               <div className="mt-4 text-gray-700 ">
-                <p>Boost your online store's performance with scalable cloud hosting solutions.</p>
+                <p>Boost your online store&apos;s performance with scalable cloud hosting solutions.</p>
                 <p>
                   Our services include secure hosting, data management, and performance optimization.
                 </p>
@@ -180,7 +180,7 @@ const CloudSolutionHostingPage: React.FC = () => {
             <details className="group bg-white p-4 rounded-md text-black transition-all duration-300">
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
-                  <img
+                  <Image
                     src="/images/doctor.png"
                     alt="Healthcare Icon"
                     className="w-6 h-6 mr-2"
@@ -201,7 +201,7 @@ const CloudSolutionHostingPage: React.FC = () => {
             <details className="group bg-white p-4 rounded-md text-black transition-all duration-300">
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
-                  <img
+                  <Image
                     src="/images/graduation-cap.png"
                     alt="Education Icon"
                     className="w-6 h-6 mr-2"
@@ -224,7 +224,7 @@ const CloudSolutionHostingPage: React.FC = () => {
             <details className="group bg-white p-4 rounded-md text-black transition-all duration-300">
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
-                  <img
+                  <Image
                     src="/images/menu-dots.png"
                     alt="Other Industries Icon"
                     className="w-6 h-6 mr-2"

@@ -1,5 +1,6 @@
 import React from "react";
 import { FaArrowRight } from "react-icons/fa";
+import Image from "next/image";
 
 export default function plan() {
   return (
@@ -20,7 +21,7 @@ export default function plan() {
       </div>
 
       <div className="overflow-hidden">
-        <img
+        <Image
           src="/images/NN.gif"
           className=" object-contain h-screen w-screen"
           alt="Animated GIF"

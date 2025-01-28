@@ -1,5 +1,6 @@
 import "./style.css";
 import { FaCheck } from "react-icons/fa";
+import Image from "next/image";
 const Internship = () => {
   return (
     <>
@@ -67,7 +68,7 @@ const Internship = () => {
         </div>
         <div className="item">
           <div className="image">
-            <img src="/images/computer.png" alt="computer-img" />
+            <Image src="images/computer.png" alt="computer-img" />
           </div>
         </div>
       </section>

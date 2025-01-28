@@ -4,6 +4,7 @@ import React from "react";
 // import Image from "next/image";
 import Footer from "@/components/footer";
 import Header from "@/components/Header/Header";
+import Image from "next/image";
 
 const ApiDevelopmentIntegrationPage: React.FC = () => {
   return (
@@ -15,7 +16,7 @@ const ApiDevelopmentIntegrationPage: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 py-16 bg-black text-white relative">
         {/* GIF Section */}
         <div className="relative w-full">
-          <img
+          <Image
             src="/images/api-removebg-preview.png"
             alt="API Development GIF"
             className="w-full"
@@ -35,7 +36,7 @@ const ApiDevelopmentIntegrationPage: React.FC = () => {
             {/* Card 1 */}
             <div className="p-4 bg-white rounded-lg shadow-md transition duration-300 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
-                <img
+                <Image
                   src="/images/creativity.png"
                   alt="API Design Icon"
                   className="w-12 h-12 mb-4"
@@ -50,7 +51,7 @@ const ApiDevelopmentIntegrationPage: React.FC = () => {
             {/* Card 2 */}
             <div className="p-4 bg-white rounded-lg shadow-md transition duration-300 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
-                <img
+                <Image
                   src="/images/integration.png"
                   alt="API Integration Icon"
                   className="w-12 h-12 mb-4"
@@ -65,7 +66,7 @@ const ApiDevelopmentIntegrationPage: React.FC = () => {
             {/* Card 3 */}
             <div className="p-4 bg-white rounded-lg shadow-md transition duration-300 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
-                <img
+                <Image
                   src="/images/robustness.png"
                   alt="API Security Icon"
                   className="w-12 h-12 mb-4"
@@ -80,7 +81,7 @@ const ApiDevelopmentIntegrationPage: React.FC = () => {
             {/* Card 4 */}
             <div className="p-4 bg-white rounded-lg shadow-md transition duration-300 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
-                <img
+                <Image
                   src="images/24-hours.png"
                   alt="API Support Icon"
                   className="w-12 h-12 mb-4"
@@ -159,7 +160,7 @@ const ApiDevelopmentIntegrationPage: React.FC = () => {
             <details className="group bg-white p-4 rounded-md text-black transition-all duration-300">
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
-                  <img
+                  <Image
                     src="/images/cart-shopping-fast.png"
                     alt="E-commerce Icon"
                     className="w-6 h-6 mr-2"
@@ -169,7 +170,7 @@ const ApiDevelopmentIntegrationPage: React.FC = () => {
                 <span className=" text-purple-600">▼</span>
               </summary>
               <div className="mt-4 text-gray-700 ">
-                <p>Enhance your online store's capabilities with custom API integrations.</p>
+                <p>Enhance your online store&apos;s capabilities with custom API integrations.</p>
                 <p>
                   For example, integrate APIs for real-time inventory updates and personalized customer experiences.
                 </p>
@@ -180,7 +181,7 @@ const ApiDevelopmentIntegrationPage: React.FC = () => {
             <details className="group bg-white p-4 rounded-md text-black transition-all duration-300">
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
-                  <img
+                  <Image
                     src="/images/doctor.png"
                     alt="Healthcare Icon"
                     className="w-6 h-6 mr-2"
@@ -201,7 +202,7 @@ const ApiDevelopmentIntegrationPage: React.FC = () => {
             <details className="group bg-white p-4 rounded-md text-black transition-all duration-300">
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
-                  <img
+                  <Image
                     src="/images/graduation-cap.png"
                     alt="Education Icon"
                     className="w-6 h-6 mr-2"
@@ -224,7 +225,7 @@ const ApiDevelopmentIntegrationPage: React.FC = () => {
             <details className="group bg-white p-4 rounded-md text-black transition-all duration-300">
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
-                  <img
+                  <Image
                     src="/images/menu-dots.png"
                     alt="Other Industries Icon"
                     className="w-6 h-6 mr-2"

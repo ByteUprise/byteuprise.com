@@ -45,7 +45,7 @@ const handleMouseLeave = () => setHover(false);
                 <div className="md:w-1/2 flex justify-center mt-8 md:mt-0">
                     <div className="w-[860px] h-[860px] rounded-lg flex items-center justify-center">
                         {/* Replace the div below with your actual image */}
-                        <img
+                        <Image
                             src="/images/dsai.gif"
                             alt="Data Science & AI"
                             className="w-[700px] h-[700px] object-cover rounded-lg"
@@ -83,13 +83,13 @@ const handleMouseLeave = () => setHover(false);
                     }].map((highlight, index) => (
                         <div
                             key={index}
-                            className="relative bg-gradient-to-br from-black to-black via-black hover:from-black hover:to-purple-700 hover:via-black transition-all duration-1000 p-8 rounded-xl shadow-lg text-white flex flex-col justify-between h-[350px] w-full max-w-full aspect-[16/9] bg-[length:150%_150%] hover:bg-[length:100%_100%] bg-gradient-to-b from-black to-purple-500 via-black via-[85%_purple-500] border border-gray-700 rounded-3xl"
+                            className="relative hover:from-black hover:to-purple-700 hover:via-black transition-all duration-1000 p-8 rounded-xl shadow-lg text-white flex flex-col justify-between h-[350px] w-full max-w-full aspect-[16/9] bg-[length:150%_150%] hover:bg-[length:100%_100%] bg-gradient-to-b from-black to-purple-500 via-[85%_purple-500] border border-gray-700"
                         >
                             {/* Icon Section */}
                             <div className="space-y-14">
                                 <div className="flex items-center space-x-4">
                                     <div className="w-20 h-20 bg-opacity-10 rounded-full flex items-center justify-center">
-                                        <img
+                                        <Image
                                             src={highlight.icon}
                                             alt={`${highlight.title} Icon`}
                                             className="w-16 h-16"
@@ -136,7 +136,7 @@ const handleMouseLeave = () => setHover(false);
                     }].map((project, index) => (
                         <div
                             key={index}
-                            className="relative bg-gradient-to-br from-black to-black via-black hover:from-black hover:to-purple-700 hover:via-black transition-all duration-1000 rounded-xl shadow-lg text-white flex flex-col justify-between h-[430px] w-full max-w-full aspect-[16/9] bg-[length:150%_150%] hover:bg-[length:100%_100%] bg-gradient-to-b from-black to-purple-500 via-black via-[85%_purple-500] border border-gray-700 rounded-3xl"
+                            className="relative hover:from-black hover:to-purple-700 hover:via-black transition-all duration-1000 shadow-lg text-white flex flex-col justify-between h-[430px] w-full max-w-full aspect-[16/9] bg-[length:150%_150%] hover:bg-[length:100%_100%] bg-gradient-to-b from-black to-purple-500 via-black border border-gray-700 rounded-3xl"
                         >
                             <div className="relative z-10">
                                 <div className="w-full overflow-hidden rounded-t-2xl">
@@ -174,13 +174,13 @@ const handleMouseLeave = () => setHover(false);
                     Data Science & AI Course Details
                 </h2>
                 <p className="mt-4 text-white text-left max-w-7xl mx-auto p-6 text-2xl mb-20">
-                    This course covers everything you need to become a proficient data scientist and AI expert. You'll learn data preprocessing, machine learning algorithms, deep learning, big data technologies, and how to apply AI models in real-world scenarios.
+                    This course covers everything you need to become a proficient data scientist and AI expert. You&apos;ll learn data preprocessing, machine learning algorithms, deep learning, big data technologies, and how to apply AI models in real-world scenarios.
                 </p>
                 <div className="grid grid-cols-5 lg:grid-cols-2 gap-12 mt-8 px-6 text-gray-300 p-8 ml-36">
                     {/* Item 1 */}
                     <div className="flex items-center space-x-4">
                         <div>
-                            <img src="/images/fullstackdevicon1.png" alt="Mode Icon" className="w-20 h-20" />
+                            <Image src="/images/fullstackdevicon1.png" alt="Mode Icon" className="w-20 h-20" />
                         </div>
                         <div>
                             <h4 className="font-bold text-xl">Mode of the Course</h4>
@@ -190,7 +190,7 @@ const handleMouseLeave = () => setHover(false);
                     {/* Item 2 */}
                     <div className="flex items-center space-x-4">
                         <div>
-                            <img src="/images/fullstackdevicon2.png" alt="Lectures Icon" className="w-20 h-20" />
+                            <Image src="/images/fullstackdevicon2.png" alt="Lectures Icon" className="w-20 h-20" />
                         </div>
                         <div>
                             <h4 className="font-bold text-xl">No. of Lectures</h4>
@@ -200,7 +200,7 @@ const handleMouseLeave = () => setHover(false);
                     {/* Item 3 */}
                     <div className="flex items-center space-x-4">
                         <div>
-                            <img src="/images/fullstackdevicon3.png" alt="Recording Icon" className="w-20 h-20" />
+                            <Image src="/images/fullstackdevicon3.png" alt="Recording Icon" className="w-20 h-20" />
                         </div>
                         <div>
                             <h4 className="font-bold text-xl">Class Recording Provided</h4>
@@ -210,7 +210,7 @@ const handleMouseLeave = () => setHover(false);
                     {/* Item 4 */}
                     <div className="flex items-center space-x-4">
                         <div>
-                            <img src="/images/fullstackdevicon4.png" alt="Validity Icon" className="w-20 h-20" />
+                            <Image src="/images/fullstackdevicon4.png" alt="Validity Icon" className="w-20 h-20" />
                         </div>
                         <div>
                         <h4 className="font-bold text-xl">Doubt Classes</h4>
@@ -220,7 +220,7 @@ const handleMouseLeave = () => setHover(false);
                     {/* Item 5 */}
                     <div className="flex items-center space-x-4">
                         <div>
-                            <img src="/images/fullstackdevicon5.png" alt="Doubt Classes Icon" className="w-20 h-20" />
+                            <Image src="/images/fullstackdevicon5.png" alt="Doubt Classes Icon" className="w-20 h-20" />
                         </div>
                         <div>
                         <h4 className="font-bold text-xl">Course Validity</h4>
@@ -231,7 +231,7 @@ const handleMouseLeave = () => setHover(false);
                     {/* Item 6 */}
                     <div className="flex items-center space-x-4">
                         <div>
-                            <img src="/images/fullstackdevicon6.png" alt="Technologies Icon" className="w-20 h-20" />
+                            <Image src="/images/fullstackdevicon6.png" alt="Technologies Icon" className="w-20 h-20" />
                         </div>
                         <div>
                             <h4 className="font-bold text-xl">Technologies Covered</h4>
@@ -241,7 +241,7 @@ const handleMouseLeave = () => setHover(false);
                     {/* Item 7 */}
                     <div className="flex items-center space-x-4">
                         <div>
-                            <img src="/images/fullstackdevicon7.png" alt="Start Date Icon" className="w-20 h-20" />
+                            <Image src="/images/fullstackdevicon7.png" alt="Start Date Icon" className="w-20 h-20" />
                         </div>
                         <div>
                             <h4 className="font-bold text-xl">Class Starts On</h4>
@@ -251,7 +251,7 @@ const handleMouseLeave = () => setHover(false);
                     {/* Item 8 */}
                     <div className="flex items-center space-x-4">
                         <div>
-                            <img src="/images/fullstackdevicon8.png" alt="Timings Icon" className="w-20 h-20" />
+                            <Image src="/images/fullstackdevicon8.png" alt="Timings Icon" className="w-20 h-20" />
                         </div>
                         <div>
                         <h4 className="font-bold text-xl">Class Schedule</h4>
@@ -262,7 +262,7 @@ const handleMouseLeave = () => setHover(false);
                     {/* Item 9 */}
                     <div className="flex items-center space-x-4">
                         <div>
-                            <img src="/images/fullstackdevicon9.png" alt="Schedule Icon" className="w-20 h-20" />
+                            <Image src="/images/fullstackdevicon9.png" alt="Schedule Icon" className="w-20 h-20" />
                         </div>
                         <div>
                         <h4 className="font-bold text-xl">Class Timings</h4>

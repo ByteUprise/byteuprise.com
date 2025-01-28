@@ -22,7 +22,7 @@ const EcommerceSolutionsPage: React.FC = () => {
             <p className="mt-4 mb-4 text-2xl text-gray-300">
               In the digital age, data is the new oil. With our Data Analytics
               expertise and Power BI solutions, we help businesses turn complex
-              datasets into powerful insights. Whether it's improving
+              datasets into powerful insights. Whether it&apos;s improving
               operational efficiency, forecasting trends, or driving smarter
               decisions, our services are designed to fuel your growth.
             </p>
@@ -32,7 +32,7 @@ const EcommerceSolutionsPage: React.FC = () => {
           <div className="md:w-1/2 flex justify-center mt-8 md:mt-0">
             <div className="w-[860px] h-[860px] rounded-lg flex items-center justify-center">
               {/* Replace the div below with your actual image */}
-              <img
+              <Image
                 src="/data Anyalytcis.jpg"
                 alt="Ecommerce Illustration"
                 className="w-[700px] h-[700px] object-cover rounded-lg"
@@ -49,7 +49,7 @@ const EcommerceSolutionsPage: React.FC = () => {
             {/* Card 1 */}
             <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
               <div className="flex justify-center">
-                <img
+                <Image
                   src="/images/uiuximg1.png"
                   alt="Strategy Icon"
                   className="w-24 h-28 mb-4 mt-8"
@@ -68,7 +68,7 @@ const EcommerceSolutionsPage: React.FC = () => {
             {/* Card 2 */}
             <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
               <div className="flex justify-center">
-                <img
+                <Image
                   src="/images/uiuximg2.png"
                   alt="Product Design Icon"
                   className="w-24 h-28 mb-4 mt-8"
@@ -87,7 +87,7 @@ const EcommerceSolutionsPage: React.FC = () => {
             {/* Card 3 */}
             <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
               <div className="flex justify-center">
-                <img
+                <Image
                   src="/images/uiuximg3.png"
                   alt="Development Icon"
                   className="w-24 h-28 mb-4 mt-8"
@@ -106,7 +106,7 @@ const EcommerceSolutionsPage: React.FC = () => {
             {/* Card 4 */}
             <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
               <div className="flex justify-center">
-                <img
+                <Image
                   src="/images/uiuximg4.png"
                   alt="QA Icon"
                   className="w-24 h-28 mb-4 mt-8"
@@ -199,7 +199,7 @@ const EcommerceSolutionsPage: React.FC = () => {
             <details className="group bg-white p-4 rounded-xl text-black transition-all duration-300">
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
-                  <img
+                  <Image
                     src="/images/uiuxSupplyChain.png"
                     alt="Supply Chain Icon"
                     className="w-8 h-8 mr-2 ml-2"
@@ -227,7 +227,7 @@ const EcommerceSolutionsPage: React.FC = () => {
             <details className="group bg-white p-4 rounded-xl text-black transition-all duration-300">
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
-                  <img
+                  <Image
                     src="/images/uiuxOnDemand.png"
                     alt="On-Demand Icon"
                     className="w-8 h-8 mr-2 ml-2"
@@ -243,7 +243,7 @@ const EcommerceSolutionsPage: React.FC = () => {
                   In the fast-paced business world, on-demand analytics is
                   essential for quick decision-making. Power BI empowers your
                   team to access key metrics and insights on-demand. Whether
-                  it's sales, financial data, or customer behavior, view
+                  it&apos;s sales, financial data, or customer behavior, view
                   interactive dashboards on any device, ensuring your team is
                   always informed and ready to act at a moment’s notice.
                 </p>
@@ -254,7 +254,7 @@ const EcommerceSolutionsPage: React.FC = () => {
             <details className="group bg-white p-4 rounded-xl text-black transition-all duration-300">
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
-                  <img
+                  <Image
                     src="/images/uiuxConglomerate.png"
                     alt="Conglomerate Icon"
                     className="w-8 h-8 mr-2 ml-2"
@@ -282,7 +282,7 @@ const EcommerceSolutionsPage: React.FC = () => {
             <details className="group bg-white p-4 rounded-xl text-black transition-all duration-300">
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
-                  <img
+                  <Image
                     src="/images/uiuxOtherIndustries.png"
                     alt="Other Industries Icon"
                     className="w-8 h-8 mr-2 ml-2"

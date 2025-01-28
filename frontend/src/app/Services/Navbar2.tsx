@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { FC } from 'react';
+import Image from 'next/image';
 
 interface WebPackage {
   id: number;
@@ -67,10 +68,12 @@ const Navbar2: FC = () => {
       <span className="group-hover:text-[#8C52FF] tracking-[-0.23px] cursor-pointer">
         Services We Provide
       </span>{" "}
-      <img
+      <Image
         src="/images/Expand Arrow.png"
         className="inline-block w-4 group-hover:-rotate-180 duration-300"
         alt="expand"
+        width={24}
+        height={24}
       />
       <div className="absolute w-full left-0 top-[100%] min-h-[90vh] border-b-[1px] border-t-[1px] border-[#8C52FF] roboto-regular bg-[#202020] hidden group-hover:block hover:block text-[#bbbb] px-4 md:px-12">
         <h2 className="py-5 font-bold text-2xl md:text-3xl text-white">
@@ -88,7 +91,7 @@ const Navbar2: FC = () => {
             {webPackages.map((item) => (
               <a key={item.id} href={item.link} className="cursor-pointer mb-4">
                 <h2 className="text-[1.25rem] mt-4 md:text-[1.5rem] hover:text-[#8C52FF] flex items-center">
-                  <img className="w-6 mr-2" src={item.icon} alt={item.title} />
+                  <Image className="w-6 mr-2" src={item.icon} alt={item.title} />
                   {item.title}
                 </h2>
                 <p className="roboto-regular text-[10px] md:text-[11px] ps-7 pb-2 leading-4">
@@ -106,7 +109,7 @@ const Navbar2: FC = () => {
               {services1.map((item) => (
                 <a key={item.id} href={item.link} className="cursor-pointer pb-3">
                   <h2 className="text-[1.25rem] mt-4 md:text-[1.5rem] hover:text-[#8C52FF] flex items-center">
-                    <img className="w-6 mr-2" src={item.icon} alt={item.title} />
+                    <Image className="w-6 mr-2" src={item.icon} alt={item.title} />
                     {item.title}
                   </h2>
                 </a>
@@ -123,7 +126,7 @@ const Navbar2: FC = () => {
               {services2.map((item) => (
                 <a key={item.id} href={item.link} className="cursor-pointer pb-3">
                   <h2 className="text-[1.25rem] mt-4 md:text-[1.5rem] hover:text-[#8C52FF] flex items-center">
-                    <img className="w-6 mr-2" src={item.icon} alt={item.title} />
+                    <Image className="w-6 mr-2" src={item.icon} alt={item.title} />
                     {item.title}
                   </h2>
                 </a>

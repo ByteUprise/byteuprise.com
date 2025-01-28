@@ -15,7 +15,7 @@ const DigitalMarketingSEOPage: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 py-16 bg-black text-white relative">
         {/* GIF Section */}
         <div className="relative w-full">
-          <img
+          <Image
             src="/images/cube-14564.gif"
             alt="Digital Marketing GIF"
             className="w-full "
@@ -24,7 +24,7 @@ const DigitalMarketingSEOPage: React.FC = () => {
           <div className="absolute inset-0 flex flex-col items-left justify-left text-left p-4">
             <h2 className="text-5xl font-bold mb-6">Digital Marketing & SEO</h2>
             <p className="text-lg leading-relaxed text-gray-300 max-w-3xl">
-              Elevate your brand's online presence with <br /> strategic digital marketing and SEO <br /> solutions. Our services ensure <br /> maximum visibility and engagement <br /> across all digital platforms.
+              Elevate your brand&apos;s online presence with <br /> strategic digital marketing and SEO <br /> solutions. Our services ensure <br /> maximum visibility and engagement <br /> across all digital platforms.
             </p>
           </div>
         </div>
@@ -35,7 +35,7 @@ const DigitalMarketingSEOPage: React.FC = () => {
             {/* Card 1 */}
             <div className="p-4 bg-white rounded-lg shadow-md transition duration-3000 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
-                <img
+                <Image
                   src="/images/master-plan.png"
                   alt="Strategy Icon"
                   className="w-12 h-12 mb-4"
@@ -43,14 +43,14 @@ const DigitalMarketingSEOPage: React.FC = () => {
               </div>
               <h3 className="text-lg font-bold text-black">Strategic Planning</h3>
               <p className="text-gray-700 mt-2">
-                Crafting tailored strategies to enhance your brand's digital footprint.
+                Crafting tailored strategies to enhance your brand&apos;s digital footprint.
               </p>
             </div>
 
             {/* Card 2 */}
             <div className="p-4 bg-white rounded-lg shadow-md transition duration-3000 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
-                <img
+                <Image
                   src="/images/browser.png"
                   alt="SEO Icon"
                   className="w-12 h-12 mb-4"
@@ -65,7 +65,7 @@ const DigitalMarketingSEOPage: React.FC = () => {
             {/* Card 3 */}
             <div className="p-4 bg-white rounded-lg shadow-md transition duration-3000 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
-                <img
+                <Image
                   src="/images/photo-video.png"
                   alt="Content Icon"
                   className="w-12 h-12 mb-4"
@@ -80,7 +80,7 @@ const DigitalMarketingSEOPage: React.FC = () => {
             {/* Card 4 */}
             <div className="p-4 bg-white rounded-lg shadow-md transition duration-3000 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
-                <img
+                <Image
                   src="/images/analyse.png"
                   alt="Analytics Icon"
                   className="w-12 h-12 mb-4"
@@ -152,14 +152,14 @@ const DigitalMarketingSEOPage: React.FC = () => {
             Our digital marketing expertise spans across various industries.
           </p>
           <p className="text-center text-gray-300 text-md mt-1 py-2">
-            Trust our strategies to enhance your brand's digital impact and reach.
+            Trust our strategies to enhance your brand&apos;s digital impact and reach.
           </p>
           <div className="mt-8 space-y-4">
             {/* E-commerce */}
             <details className="group bg-white p-4 rounded-md text-black transition-all duration-300">
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
-                  <img
+                  <Image
                     src="/images/cart-shopping-fast.png"
                     alt="E-commerce Icon"
                     className="w-6 h-6 mr-2"
@@ -169,7 +169,7 @@ const DigitalMarketingSEOPage: React.FC = () => {
                 <span className=" text-purple-600">▼</span>
               </summary>
               <div className="mt-4 text-gray-700 ">
-                <p>Boost your online store's visibility and sales with targeted marketing strategies.</p>
+                <p>Boost your online store&apos;s visibility and sales with targeted marketing strategies.</p>
                 <p>
                   Our services include SEO, PPC, and social media marketing to drive traffic and conversions.
                 </p>
@@ -180,7 +180,7 @@ const DigitalMarketingSEOPage: React.FC = () => {
             <details className="group bg-white p-4 rounded-md text-black transition-all duration-300">
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
-                  <img
+                  <Image
                     src="/images/doctor.png"
                     alt="Healthcare Icon"
                     className="w-6 h-6 mr-2"
@@ -201,7 +201,7 @@ const DigitalMarketingSEOPage: React.FC = () => {
             <details className="group bg-white p-4 rounded-md text-black transition-all duration-300">
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
-                  <img
+                  <Image
                     src="/images/graduation-cap.png"
                     alt="Education Icon"
                     className="w-6 h-6 mr-2"
@@ -224,7 +224,7 @@ const DigitalMarketingSEOPage: React.FC = () => {
             <details className="group bg-white p-4 rounded-md text-black transition-all duration-300">
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
                 <div className="flex items-center">
-                  <img
+                  <Image
                     src="/images/menu-dots.png"
                     alt="Other Industries Icon"
                     className="w-6 h-6 mr-2"
