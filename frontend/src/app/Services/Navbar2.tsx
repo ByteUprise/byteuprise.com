@@ -91,7 +91,7 @@ const Navbar2: FC = () => {
             {webPackages.map((item) => (
               <a key={item.id} href={item.link} className="cursor-pointer mb-4">
                 <h2 className="text-[1.25rem] mt-4 md:text-[1.5rem] hover:text-[#8C52FF] flex items-center">
-                  <Image className="w-6 mr-2" src={item.icon} alt={item.title} />
+                  <Image width={23} height={23} src={item.icon} alt={item.title} />
                   {item.title}
                 </h2>
                 <p className="roboto-regular text-[10px] md:text-[11px] ps-7 pb-2 leading-4">
@@ -109,7 +109,7 @@ const Navbar2: FC = () => {
               {services1.map((item) => (
                 <a key={item.id} href={item.link} className="cursor-pointer pb-3">
                   <h2 className="text-[1.25rem] mt-4 md:text-[1.5rem] hover:text-[#8C52FF] flex items-center">
-                    <Image className="w-6 mr-2" src={item.icon} alt={item.title} />
+                    <Image width={23} height={23} src={item.icon} alt={item.title} />
                     {item.title}
                   </h2>
                 </a>
@@ -126,7 +126,7 @@ const Navbar2: FC = () => {
               {services2.map((item) => (
                 <a key={item.id} href={item.link} className="cursor-pointer pb-3">
                   <h2 className="text-[1.25rem] mt-4 md:text-[1.5rem] hover:text-[#8C52FF] flex items-center">
-                    <Image className="w-6 mr-2" src={item.icon} alt={item.title} />
+                    <Image width={23} height={23} src={item.icon} alt={item.title} />
                     {item.title}
                   </h2>
                 </a>

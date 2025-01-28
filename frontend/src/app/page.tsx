@@ -73,7 +73,7 @@ const Internship: React.FC = () => {
 
 
   return (
-    <main className="bg-black text-white  min-h-screen">
+    <main className="bg-black text-white  min-h-screen overflow-hidden">
       <Header />
       {/* Toggle Switch */}
       <Hero />
@@ -250,7 +250,7 @@ const Internship: React.FC = () => {
         {/* Tech Enthusiast */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 mt-12">
           <div className="grid grid-cols-1 gap-2">
-            <div className="flex h-[203px]">
+            <div className="flex md:h-[203px]">
               <div className="relative p-4">
                 <h1 className="bg-transparent text-white font-bold text-3xl border-2  border-[#717171] rounded-2xl p-8 mb-auto">
                   Tech enthusiast with a passion for development
@@ -294,15 +294,24 @@ const Internship: React.FC = () => {
         <GraduateScroll />
         <div className="md:px-8 flex flex-col gap-4">
           <p className="text-[#8C52FF] text-[22px] font-bold">Achievements</p>
-          <h1 className="text-white text-5xl font-bold">
-            CodeHelp graduates Powering Top Tech Gaints
-          </h1>
-          <p className="text-white text-white-300">
+            <h1 className="text-white text-5xl font-bold">
+            ByteUprise graduates Powering Top Tech Giants
+            </h1>
+            <h2 className="text-gray-400 text-2xl">
+            Empowering the next generation of tech leaders
+            </h2>
+            <p className="text-white text-white-300">
             At ByteUprise, we’re a dedicated team with a passion for innovation,
             providing expert solutions in [core areas/services, e.g., UX/UI
             design, software development]. We work closely with clients to bring
-            their visions to life
-          </p>
+            their visions to life. Our graduates have gone on to work at some of
+            the top tech companies in the world, making significant contributions
+            to the industry. We are committed to empowering the next generation
+            of tech leaders through our comprehensive internship programs and
+            hands-on learning experiences. Our mission is to bridge the gap between
+            academic knowledge and real-world skills. Join us to transform your
+            career and make a lasting impact in the tech world.
+            </p>
         </div>
       </div>
 

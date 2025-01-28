@@ -172,7 +172,7 @@ const Navbar1: FC = () => {
               <div key={item.id} className="cursor-pointer mb-4">
                 <Link href={item.link}>
                   <div className="text-[1.25rem] md:text-[1.5rem] flex items-center gap-2 hover:text-[#8C52FF]">
-                    <Image className="w-6" src={item.icon} alt={item.title} />
+                    <Image width={23} height={23} src={item.icon} alt={item.title} />
                     {item.title}
                   </div>
                 </Link>
@@ -195,7 +195,7 @@ const Navbar1: FC = () => {
                 <div key={item.id} className="cursor-pointer pb-3">
                   <Link href={item.link}>
                     <div className="text-[1.25rem] md:text-[1.5rem] flex items-center gap-2 hover:text-[#8C52FF]">
-                      <Image className="w-6" src={item.icon} alt={item.title} />
+                    <Image width={23} height={23} src={item.icon} alt={item.title} />
                       {item.title}
                     </div>
                   </Link>
@@ -216,7 +216,7 @@ const Navbar1: FC = () => {
                 <div key={item.id} className="cursor-pointer mb-4">
                   <Link href={item.link}>
                     <div className="text-[1.25rem] md:text-[1.5rem] flex items-center gap-2 hover:text-[#8C52FF]">
-                      <Image className="w-6" src={item.icon} alt={item.title} />
+                    <Image width={23} height={23} src={item.icon} alt={item.title} />
                       {item.title}
                     </div>
                   </Link>

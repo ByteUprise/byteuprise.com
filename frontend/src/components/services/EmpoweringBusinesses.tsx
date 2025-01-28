@@ -68,7 +68,10 @@ const Empowering: React.FC = () => {
                   src={image}
                   alt={`Slide ${index + 1}`}
                   className={`absolute w-full h-full object-contain transition-opacity duration-1000 ${currentSlide === index ? 'opacity-100' : 'opacity-0'}`}
+                  width={24}
+                  height={24}
                 />
+
               ))}
             </div>
           </div>
