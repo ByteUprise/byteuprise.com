@@ -7,7 +7,7 @@ import Footer from "@/components/footer";
 
 
 export default function page() {
-  return <div >
+  return <div  className="overflow-x-hidden">
   
     <Starter/>
     <Description/>

@@ -1,32 +1,57 @@
+'use client'
 import React from "react";
-import { FaArrowRight } from "react-icons/fa";
-import Image from "next/image";
+import { FaArrowRightLong } from "react-icons/fa6";
+// import Image from "next/image";
+
+
+
+import { MouseEvent } from 'react';
+import '../../../components/Buttons/Button.css';
 
 export default function plan() {
+
+    const handleMouseEnter = (e: MouseEvent<HTMLButtonElement>) => {
+      const button = e.currentTarget;
+      const ripple = button.querySelector('.ripple') as HTMLElement;
+      
+      // Center the ripple effect on the button
+      ripple.style.left = '-5%';
+      ripple.style.top = '50%';
+      ripple.classList.add('animate-ripple');
+    };
+  
+    const handleMouseLeave = (e: MouseEvent<HTMLButtonElement>) => {
+      const button = e.currentTarget;
+      const ripple = button.querySelector('.ripple') as HTMLElement;
+      ripple.classList.remove('animate-ripple');
+    };
+  
   return (
-    <div className="bg-black text-white h-[1000px]">
-      <h1 className="font-medium text-center pt-[8rem] text-6xl">
+    <div className="bg-black text-white h-[800px] w-auto">
+      <h1 className="font-medium text-center pt-[8rem] text-6xl pl-[5rem] pr-[5rem]">
         Growth Plan
       </h1>
-      <p className="text-center text-xl pt-5">
+      <p className="text-center text-xl pt-5 pl-5 pr-5">
         Master web development fundamentals in just 1 month with our intensive,
         <br /> hands-on program designed for beginners
       </p>
-      <div className="flex justify-center mt-8">
-        <button className="flex gap-4 items-center btn relative overflow-hidden px-4 py-2 text-xl font-semibold text-[#8C52FF] border border-white rounded-[40px] cursor-pointer transition-all duration-500 z-10 group hover:text-white">
-          Enroll Now
-          <FaArrowRight className="text-[#8C52FF] block group-hover:text-white transition-all duration-500" />
-          <span className="absolute top-0 left-0 w-0 h-full bg-[#8C52FF] transition-all duration-500 group-hover:w-full z-[-1]"></span>
-        </button>
-      </div>
 
-      <div className="overflow-hidden">
-        <Image
-          src="/images/NN.gif"
-          className=" object-contain h-screen w-screen"
-          alt="Animated GIF"
-        />
-      </div>
+      <div className="main flex justify-center pt-6">
+  <button
+    onMouseEnter={handleMouseEnter}
+    onMouseLeave={handleMouseLeave}
+    className="group relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] px-8 py-3 rounded-s-full rounded-e-full m-2 transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white"
+  >
+    <span className="ripple absolute w-3 h-3 bg-white/20 rounded-full -translate-x-1/2 -translate-y-1/2 "></span>
+    Enroll now 
+    <FaArrowRightLong className="inline-block pl-1 text-[#8C52FF] group-hover:text-white transition-colors duration-200" />
+  </button>
+</div>
+
+<div className="h-[500px] w-[100%]  flex justify-center">
+  <img src="/images/NN.gif" height={100} width={1200} className="block"/>
+</div>
+
     </div>
   );
 }

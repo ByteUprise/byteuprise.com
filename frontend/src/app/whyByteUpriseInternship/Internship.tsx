@@ -68,7 +68,7 @@ const Internship = () => {
         </div>
         <div className="item">
           <div className="image">
-            <Image src="images/computer.png" alt="computer-img" />
+            <Image src="/images/computer.png" alt="computer-img" height={400} width={400} />
           </div>
         </div>
       </section>

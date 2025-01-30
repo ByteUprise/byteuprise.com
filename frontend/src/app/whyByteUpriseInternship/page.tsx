@@ -7,7 +7,7 @@ import Card from "./Card";
 
 const page = () => {
   return (
-    <div>
+    <div className="overflow-x-hidden">
       <Header />
       <Internship />
       <Difference />

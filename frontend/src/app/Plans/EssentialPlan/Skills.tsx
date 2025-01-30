@@ -45,7 +45,8 @@ export default function Skills() {
               <Image
                 src="/images/img-2.png"
                 alt="coding-symbol"
-                className="pt-4"
+                height={60}
+                width={60}
               />
             </div>
 
@@ -86,7 +87,8 @@ export default function Skills() {
               <Image
                 src="/images/E13.png"
                 alt="coding-symbol"
-                className="pt-4 h-[100px] w-[90px]"
+                height={100}
+                width={90}
               />
             </div>
 
@@ -123,7 +125,8 @@ export default function Skills() {
               <Image
                 src="/images/E14.png"
                 alt="coding-symbol"
-                className="pt-4 h-[100px] w-[90px]"
+                height={100}
+                width={90}
               />
             </div>
 

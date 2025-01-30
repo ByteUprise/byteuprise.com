@@ -10,7 +10,7 @@ import Header from "@/components/Header/Header";
 
 const YourComponentName: React.FC = () => {
   return (
-    <div className="bg-black text-white">
+    <div className="bg-black text-white overflow-x-hidden">
       <Header />
       <Plan />
       <ProgramFeature />

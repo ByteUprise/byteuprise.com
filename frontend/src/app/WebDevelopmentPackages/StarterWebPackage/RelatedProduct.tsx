@@ -9,7 +9,7 @@ export default function RelatedProduct() {
       <h2 className="prod-head">Related Product</h2>
       <section className="product">
         <div className="card">
-          <Image src="images/card-img.png" alt="card " />
+          <Image src="/images/card-img.png" alt="card "height={200} width={400} />
           <p>Business Web Package</p>
           <p>&#8377;19,999.00</p>
 
@@ -22,7 +22,7 @@ export default function RelatedProduct() {
         </div>
 
         <div className="card">
-          <Image src="images/card-img.png" alt="card " />
+          <Image src="/images/card-img.png" alt="card " height={200} width={400}/>
           <p>Business Web Package</p>
           <p>&#8377;19,999.00</p>
           <div className="flex justify-center mt-4 items-center">
@@ -34,7 +34,7 @@ export default function RelatedProduct() {
         </div>
 
         <div className="card">
-          <Image src="images/card-img.png" alt="card " />
+          <Image src="/images/card-img.png" alt="card " height={200} width={400} />
           <p>Business Web Package</p>
           <p>&#8377;19,999.00</p>
           <div className="flex justify-center mt-4 items-center">
