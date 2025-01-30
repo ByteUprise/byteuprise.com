@@ -21,10 +21,10 @@ const Header: React.FC = () => {
           ByteUprise
         </h2>
       </div>
-      <nav className="w-full sm:w-auto  flex justify-center relative sm:static left-[100px]">
+      <nav className="w-full sm:w-auto  flex justify-center ">
         {/* Hamburger Icon */}
         <button
-          className="sm:hidden flex flex-col justify-center items-center space-y-2"
+          className="sm:hidden flex flex-col items-center my-auto  space-y-2 relative sm:static left-[100px]"
           onClick={toggleMenu}
         >
           <div

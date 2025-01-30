@@ -18,7 +18,7 @@ const EmpowerCoders = () => {
   return (
     <section className='mb-16 px-2'>
     <div
-      className="max-w-6xl mx-auto bg-zinc-950 flex lg:flex-row sm:flex-col items-center rounded-[35px]  border-2 border-solid border-purple-800 shadow-lg p-6 md:p-16 relative mt-[100px] "
+      className="max-w-6xl mx-auto bg-zinc-950 flex lg:flex-row flex-col items-center rounded-[35px]  border-2 border-solid border-purple-800 shadow-lg p-6 md:p-16 relative mt-[100px] "
       style={{
         ...glowStyle,
         border: '1px solid #8c52FF',

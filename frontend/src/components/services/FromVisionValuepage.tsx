@@ -15,7 +15,7 @@ const ValuePage: React.FC = () => {
   };
 
   return (
-    <div className="flex items-center justify-center min-h-screen bg-black md:px-6 md:py-8">
+    <div className="flex items-center justify-center min-h-screen bg-black px-2 md:px-6 py-4 md:py-8">
       <div
         className="relative w-[90vw] h-[75vh] bg-black  md:p-28 rounded-[30px] shadow-xl text-center border border-purple-500 overflow-hidden"
         onMouseMove={handleMouseMove}
@@ -48,11 +48,11 @@ const ValuePage: React.FC = () => {
             your ideas or a customer seeking tailored products and services, we provide the
             perfect platform to connect, grow, and succeed together.
           </p>
-          <div className="flex justify-center space-x-6">
-            <button className="bg-purple-600 text-white text-lg font-medium md:py-4 md:px-8 rounded-full hover:bg-purple-800 hover:scale-105 transition duration-300">
+          <div className="flex justify-center space-x-6 ">
+            <button className="bg-purple-600 text-white text-md md:text-lg font-medium py-1 md:py-4 px-1 md:px-8 rounded-full hover:bg-purple-800 hover:scale-105 transition duration-300">
               Join The Platform
             </button>
-            <button className="border border-purple-600 text-purple-400 text-lg font-medium md:py-4 md:px-8 rounded-full hover:bg-purple-800 hover:text-white hover:scale-105 transition duration-300">
+            <button className="border border-purple-600 text-purple-400 text-md md:text-lg font-medium py-1 md:py-4 px-1 md:px-8 rounded-full hover:bg-purple-800 hover:text-white hover:scale-105 transition duration-300">
               Find Your Solution
             </button>
           </div>

@@ -184,7 +184,7 @@ const Internship: React.FC = () => {
       </section>
 
       {/* student testimonals */}
-      <section className="p-[70px] mt-16">
+      <section className="p-4 md:p-[70px] mt-16">
         <h1 className="text-white text-center text-4xl font-montreal font-bold pb-16">
           Students Testimonials
         </h1>

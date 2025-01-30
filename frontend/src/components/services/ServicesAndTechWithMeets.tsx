@@ -214,7 +214,7 @@ export default function Page() {
         </h2>
         
         <div
-          className="bg-black h-[500px] rounded-[30px] p-8 md:p-12 "
+          className="bg-black md:h-[500px] rounded-[30px] p-8 md:p-12 "
           style={{
             ...glowStyle,
             border: '1px solid #8c52FF',
@@ -222,7 +222,7 @@ export default function Page() {
           onMouseMove={handleMouseMove}
           onMouseLeave={() => setGlowStyle({ transform: 'scale(1)' })}
         >
-          <div className="grid lg:grid-cols-2 gap-12 mt-12">
+          <div className="grid lg:grid-cols-2 gap-12 md:mt-12">
             <div className="space-y-6">
               <h3 className="text-3xl lg:text-4xl font-bold text-left">
                 Stay connected with
