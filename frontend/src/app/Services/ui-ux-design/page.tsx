@@ -43,7 +43,9 @@ const UIUXDesignPage: React.FC = () => {
               <Image
                 src="/images/uiuxcube.gif"
                 alt="Image 2"
-                className="w-[700px] h-[700px] object-cover rounded-lg"
+                width={700}
+                height={700}
+                className=" object-cover rounded-lg"
               />
             </div>
           </div>
