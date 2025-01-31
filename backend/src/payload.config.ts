@@ -10,6 +10,7 @@ import sharp from 'sharp';
 // Import your collections
 import { Users } from './collections/Users';
 import { Media } from './collections/Media';
+import Feedback from './collections/Feedback';
 
 // Define the Internship collection
 const Internships: CollectionConfig = {
@@ -53,13 +54,13 @@ const Internships: CollectionConfig = {
       required: true,
       validate: (value: string | string[] | null | undefined) => {
         if (Array.isArray(value)) {
-          return value.every((v) => typeof v === 'string' && /^(http|https):\/\/[^ "]+$/.test(v))
+          return value.every((v) => typeof v === 'string' && /^(http|https):\/\/[^ "\n]+$/.test(v))
             || 'Please enter valid URLs for all values.';
         }
         if (typeof value !== 'string') {
           return 'Value must be a string.';
         }
-        const urlPattern = /^(http|https):\/\/[^ "]+$/;
+        const urlPattern = /^(http|https):\/\/[^ "\n]+$/;
         return urlPattern.test(value) || 'Please enter a valid URL.';
       },
     },
@@ -161,13 +162,13 @@ const Resources: CollectionConfig = {
       required: true,
       validate: (value: string | string[] | null | undefined) => {
         if (Array.isArray(value)) {
-          return value.every((v) => typeof v === 'string' && /^(http|https):\/\/[^ "]+$/.test(v))
+          return value.every((v) => typeof v === 'string' && /^(http|https):\/\/[^ "\n]+$/.test(v))
             || 'Please enter valid URLs for all values.';
         }
         if (typeof value !== 'string') {
           return 'Value must be a string.';
         }
-        const urlPattern = /^(http|https):\/\/[^ "]+$/;
+        const urlPattern = /^(http|https):\/\/[^ "\n]+$/;
         return urlPattern.test(value) || 'Please enter a valid URL.';
       },
     },
@@ -249,6 +250,7 @@ export default buildConfig({
     Resources,
     SEO, // Add SEO collection here
     Blogs, // Add Blogs collection here
+    Feedback, // Add Feedback collection here
   ],
   editor: lexicalEditor(),
   secret: process.env.PAYLOAD_SECRET || '',
