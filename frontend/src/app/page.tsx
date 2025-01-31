@@ -279,10 +279,11 @@ const Internship: React.FC = () => {
               </button>
             </div>
           </div>
-          <div>
-           <div className="border-2 border-solid border-gray-700 rounded-2xl p-8 flex flex-col gap-16">
-            <p className="text-gray-400">The Inside Scoop</p>
-            <h1 className="text-white font-bold text-2xl">Currently working on a Delfi protocol</h1>
+          <div className="relative bg-[url('/bgstudent.png')] md:h-[500px] lg:w-[600px] lg:h-[800px] lg:mr-24">
+           <div className=" flex border-2 lg:w-[600px] md:h-[300px] lg:h-[400px] border-solid border-gray-700 rounded-2xl pl-8 md:py-2 flex flex-col gap-8 md:gap-12 lg:gap-20">
+            <p className="text-gray-400 mt-8 md:mt-16 lg:mt-32">The Inside Scoop</p>
+            <h1 className="text-white font-bold text-2xl mt-2 md:mt-4 lg:mt-8 pr-6">Currently working on a <br/> Delfi protocol</h1>
+            <Image src={'/frame2.png'} alt='frame' width={280} height={280} className="relative ml-auto top-[30px] md:top-[-150px] lg:top-[-210px]"></Image>
            </div>
           </div>
         </div>

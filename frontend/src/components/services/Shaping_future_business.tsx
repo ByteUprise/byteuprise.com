@@ -61,10 +61,10 @@ const Future: React.FC = () => {
   }, [isScrolling]); // Effect depends on the `isScrolling` state
 
   return (
-    <div className="pl-12 bg-black max-w-[2000px] m-4 md:m-[80px] my-20 p-10 bg-black text-white rounded-3xl border-[1.5px] border-[#8C52FF]">
+    <div className="pl-12 bg-black max-w-[2000px] m-4 md:m-[80px] my-20 p-6 md:p-10 bg-black text-white rounded-3xl border-[1.5px] border-[#8C52FF]">
       <h1 className="text-center text-4xl mb-10 font-bold">Shaping the Future of Business</h1>
 
-      <div className="flex items-center bg-[#111] bg-black rounded-2xl overflow-hidden mb-10">
+      <div className="flex flex-col lg:flex-row lg:items-center bg-[#111] bg-black rounded-2xl overflow-hidden mb-10">
         <div
           className="relative"
           onMouseEnter={() => setHovered(true)}
@@ -81,10 +81,10 @@ const Future: React.FC = () => {
             }}
           />
         </div>
-        <div className="absolute h-[350px] w-[600px] left-[760px] top-[1080px] pl-8 pt-2 bg-black border-t-2 mr-12 border-[#8C52FF]">
+        <div className="lg:absolute w-full md:h-[350px] md:w-[600px] lg:left-[760px] lg:top-[1080px] md:pl-8 pt-2 bg-black border-t-2 md:mr-12 border-[#8C52FF]">
           <h2 className="text-[#8D8D8D] mb-2 font-montserrat text-xl">Stories</h2>
-          <h3 className="text-white text-4xl mb-4 font-neue">Empowering Businesses with ByteUprise Innovation</h3>
-          <p className="mb-6 text-lg font-roboto">
+          <h3 className="text-white text-xl md:text-4xl mb-4 font-neue">Empowering Businesses with ByteUprise Innovation</h3>
+          <p className="mb-6 text-sm md:text-lg font-roboto">
             Welcome to ByteUprise, your ultimate destination for innovative tech education. At ByteUprise, we’re dedicated to reshaping the learning experience by seamlessly integrating cutting-edge e-learning with practical internships, creating a dynamic environment
           </p>
           <a href="#" className="text-[#8C52FF] font-bold text-lg">Read more →</a>

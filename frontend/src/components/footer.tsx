@@ -3,7 +3,7 @@ import Link from 'next/link'
 const Footer = () => {
   return (
     <footer className="bg-black text-white py-4 px-2 sm:px-2 lg:px-2">
-      <div className="max-w-8xl mx-12 grid grid-cols-1 md:grid-cols-1 lg:grid-cols-5 gap-2">
+      <div className="max-w-8xl md mx-4 lg:mx-12 grid grid-cols-2 md:grid-cols-5 lg:grid-cols-5 gap-2">
         {/* Quick Links */}
         <div>
           <h3 className="text-purple-500 font-semibold mb-4">Quick Links</h3>
@@ -114,16 +114,18 @@ const Footer = () => {
       {/* Newsletter */}
       <div className="mt-8">
         
-        <form className="flex mt-12 mb-0">
-        <h2 className="text-3xl font-bold mb-4 pl-8">ByteUprise Newsletter</h2>
+        <form className="flex flex-col md:flex-row  mt-12 mb-0">
+        <h2 className="text-3xl font-bold mb-4 pl-4 md:pl-8">ByteUprise Newsletter</h2>
+        <div className='flex'>
           <input
             type="email"
             placeholder="Email"
-            className="w-[400px] ml-12 bg-transparent border-b border-purple-500 focus:outline-none focus:border-purple-300 mr-4 pb-2"
+            className="w-full md:w-[400px] ml-12 bg-transparent border-b border-purple-500 focus:outline-none focus:border-purple-300 mr-4 pb-2"
           />
           <button type="submit" className="text-purple-500">
             →
           </button>
+          </div>
         </form>
       </div>
 
