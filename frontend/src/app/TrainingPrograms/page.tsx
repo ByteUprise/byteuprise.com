@@ -34,6 +34,8 @@ const Training = () => {
           <Image
             src="images/desktop.gif"
             alt="Tech workspace"
+            width={1024}
+            height={500}
             className="rounded-lg w-full h-80 md:h-[500px] object-cover"
           />
         </div>

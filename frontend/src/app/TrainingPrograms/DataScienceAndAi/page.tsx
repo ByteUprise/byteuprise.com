@@ -48,7 +48,9 @@ const handleMouseLeave = () => setHover(false);
                         <Image
                             src="/images/dsai.gif"
                             alt="Data Science & AI"
-                            className="w-[700px] h-[700px] object-cover rounded-lg"
+                            width={700}
+                            height={700}
+                            className=" object-cover rounded-lg"
                         />
                     </div>
                 </div>
@@ -92,6 +94,7 @@ const handleMouseLeave = () => setHover(false);
                                         <Image
                                             src={highlight.icon}
                                             alt={`${highlight.title} Icon`}
+                                            width={80} height={80}
                                             className="w-16 h-16"
                                         />
                                     </div>
@@ -180,7 +183,7 @@ const handleMouseLeave = () => setHover(false);
                     {/* Item 1 */}
                     <div className="flex items-center space-x-4">
                         <div>
-                            <Image src="/images/fullstackdevicon1.png" alt="Mode Icon" className="w-20 h-20" />
+                            <Image src="/images/fullstackdevicon1.png" alt="Mode Icon"  width={80} height={80} className="w-20 h-20" />
                         </div>
                         <div>
                             <h4 className="font-bold text-xl">Mode of the Course</h4>
@@ -190,7 +193,7 @@ const handleMouseLeave = () => setHover(false);
                     {/* Item 2 */}
                     <div className="flex items-center space-x-4">
                         <div>
-                            <Image src="/images/fullstackdevicon2.png" alt="Lectures Icon" className="w-20 h-20" />
+                            <Image src="/images/fullstackdevicon2.png" alt="Lectures Icon" width={80} height={80} className="w-20 h-20" />
                         </div>
                         <div>
                             <h4 className="font-bold text-xl">No. of Lectures</h4>
@@ -200,7 +203,7 @@ const handleMouseLeave = () => setHover(false);
                     {/* Item 3 */}
                     <div className="flex items-center space-x-4">
                         <div>
-                            <Image src="/images/fullstackdevicon3.png" alt="Recording Icon" className="w-20 h-20" />
+                            <Image src="/images/fullstackdevicon3.png" alt="Recording Icon" width={80} height={80} className="w-20 h-20" />
                         </div>
                         <div>
                             <h4 className="font-bold text-xl">Class Recording Provided</h4>
@@ -210,7 +213,7 @@ const handleMouseLeave = () => setHover(false);
                     {/* Item 4 */}
                     <div className="flex items-center space-x-4">
                         <div>
-                            <Image src="/images/fullstackdevicon4.png" alt="Validity Icon" className="w-20 h-20" />
+                            <Image src="/images/fullstackdevicon4.png" alt="Validity Icon" width={80} height={80} className="w-20 h-20" />
                         </div>
                         <div>
                         <h4 className="font-bold text-xl">Doubt Classes</h4>
@@ -220,7 +223,7 @@ const handleMouseLeave = () => setHover(false);
                     {/* Item 5 */}
                     <div className="flex items-center space-x-4">
                         <div>
-                            <Image src="/images/fullstackdevicon5.png" alt="Doubt Classes Icon" className="w-20 h-20" />
+                            <Image src="/images/fullstackdevicon5.png" alt="Doubt Classes Icon" width={80} height={80} className="w-20 h-20" />
                         </div>
                         <div>
                         <h4 className="font-bold text-xl">Course Validity</h4>
@@ -231,7 +234,7 @@ const handleMouseLeave = () => setHover(false);
                     {/* Item 6 */}
                     <div className="flex items-center space-x-4">
                         <div>
-                            <Image src="/images/fullstackdevicon6.png" alt="Technologies Icon" className="w-20 h-20" />
+                            <Image src="/images/fullstackdevicon6.png" alt="Technologies Icon" width={80} height={80} className="w-20 h-20" />
                         </div>
                         <div>
                             <h4 className="font-bold text-xl">Technologies Covered</h4>
@@ -241,7 +244,7 @@ const handleMouseLeave = () => setHover(false);
                     {/* Item 7 */}
                     <div className="flex items-center space-x-4">
                         <div>
-                            <Image src="/images/fullstackdevicon7.png" alt="Start Date Icon" className="w-20 h-20" />
+                            <Image src="/images/fullstackdevicon7.png" alt="Start Date Icon" width={80} height={80} className="w-20 h-20" />
                         </div>
                         <div>
                             <h4 className="font-bold text-xl">Class Starts On</h4>
@@ -251,7 +254,7 @@ const handleMouseLeave = () => setHover(false);
                     {/* Item 8 */}
                     <div className="flex items-center space-x-4">
                         <div>
-                            <Image src="/images/fullstackdevicon8.png" alt="Timings Icon" className="w-20 h-20" />
+                            <Image src="/images/fullstackdevicon8.png" alt="Timings Icon" width={80} height={80} className="w-20 h-20" />
                         </div>
                         <div>
                         <h4 className="font-bold text-xl">Class Schedule</h4>
@@ -262,7 +265,7 @@ const handleMouseLeave = () => setHover(false);
                     {/* Item 9 */}
                     <div className="flex items-center space-x-4">
                         <div>
-                            <Image src="/images/fullstackdevicon9.png" alt="Schedule Icon" className="w-20 h-20" />
+                            <Image src="/images/fullstackdevicon9.png" alt="Schedule Icon" width={80} height={80} className="w-20 h-20" />
                         </div>
                         <div>
                         <h4 className="font-bold text-xl">Class Timings</h4>

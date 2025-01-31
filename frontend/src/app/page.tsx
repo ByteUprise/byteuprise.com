@@ -280,12 +280,10 @@ const Internship: React.FC = () => {
             </div>
           </div>
           <div>
-            <Image
-              src={"/images/studentpart2.png"}
-              alt="student"
-              width={961}
-              height={915}
-            ></Image>
+           <div className="border-2 border-solid border-gray-700 rounded-2xl p-8 flex flex-col gap-16">
+            <p className="text-gray-400">The Inside Scoop</p>
+            <h1 className="text-white font-bold text-2xl">Currently working on a Delfi protocol</h1>
+           </div>
           </div>
         </div>
       </section>

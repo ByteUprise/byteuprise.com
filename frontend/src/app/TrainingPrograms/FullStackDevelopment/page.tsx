@@ -54,7 +54,9 @@ const FullStackCoursePage: React.FC = () => {
             <Image
               src="/images/fullstackdevmaster.gif"
               alt="Image 2"
-              className="w-[700px] h-[700px] object-cover rounded-lg"
+              width={700}
+              height={700}
+              className=" object-cover rounded-lg"
             />
           </div>
         </div>
@@ -106,6 +108,7 @@ const FullStackCoursePage: React.FC = () => {
                     <Image
                       src={highlight.icon}
                       alt={`${highlight.title} Icon`}
+                      width={80} height={80}
                       className="w-16 h-16"
                     />
                   </div>
@@ -256,6 +259,7 @@ const FullStackCoursePage: React.FC = () => {
               <Image
                 src="/images/fullstackdevicon1.png"
                 alt="Mode Icon"
+                width={80} height={80}
                 className="w-20 h-20"
               />
             </div>
@@ -270,6 +274,7 @@ const FullStackCoursePage: React.FC = () => {
               <Image
                 src="/images/fullstackdevicon2.png"
                 alt="Lectures Icon"
+                width={80} height={80}
                 className="w-20 h-20"
               />
             </div>
@@ -286,6 +291,7 @@ const FullStackCoursePage: React.FC = () => {
               <Image
                 src="/images/fullstackdevicon3.png"
                 alt="Recording Icon"
+                width={80} height={80}
                 className="w-20 h-20"
               />
             </div>
@@ -300,6 +306,7 @@ const FullStackCoursePage: React.FC = () => {
               <Image
                 src="/images/fullstackdevicon4.png"
                 alt="Validity Icon"
+                width={80} height={80}
                 className="w-20 h-20"
               />
             </div>
@@ -314,6 +321,7 @@ const FullStackCoursePage: React.FC = () => {
               <Image
                 src="/images/fullstackdevicon5.png"
                 alt="Doubt Classes Icon"
+                width={80} height={80}
                 className="w-20 h-20"
               />
             </div>
@@ -328,6 +336,7 @@ const FullStackCoursePage: React.FC = () => {
               <Image
                 src="/images/fullstackdevicon6.png"
                 alt="Technologies Icon"
+                width={80} height={80}
                 className="w-20 h-20"
               />
             </div>
@@ -344,6 +353,7 @@ const FullStackCoursePage: React.FC = () => {
               <Image
                 src="/images/fullstackdevicon7.png"
                 alt="Start Date Icon"
+                width={80} height={80}
                 className="w-20 h-20"
               />
             </div>
@@ -358,6 +368,7 @@ const FullStackCoursePage: React.FC = () => {
               <Image
                 src="/images/fullstackdevicon8.png"
                 alt="Timings Icon"
+                width={80} height={80}
                 className="w-20 h-20"
               />
             </div>
@@ -374,6 +385,7 @@ const FullStackCoursePage: React.FC = () => {
               <Image
                 src="/images/fullstackdevicon9.png"
                 alt="Schedule Icon"
+                width={80} height={80}
                 className="w-20 h-20"
               />
             </div>
