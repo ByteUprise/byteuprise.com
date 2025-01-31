@@ -14,10 +14,13 @@ export interface Config {
     users: User;
     media: Media;
     internships: Internship;
+    blogs: Blog;
     resources: Resource;
     seo: Seo;
     blogs: Blog;
     feedback: Feedback;
+    activeinternships: Activeinternship;
+    userstats: Userstat;
     'payload-locked-documents': PayloadLockedDocument;
     'payload-preferences': PayloadPreference;
     'payload-migrations': PayloadMigration;
@@ -27,10 +30,13 @@ export interface Config {
     users: UsersSelect<false> | UsersSelect<true>;
     media: MediaSelect<false> | MediaSelect<true>;
     internships: InternshipsSelect<false> | InternshipsSelect<true>;
+    blogs: BlogsSelect<false> | BlogsSelect<true>;
     resources: ResourcesSelect<false> | ResourcesSelect<true>;
     seo: SeoSelect<false> | SeoSelect<true>;
     blogs: BlogsSelect<false> | BlogsSelect<true>;
     feedback: FeedbackSelect<false> | FeedbackSelect<true>;
+    activeinternships: ActiveinternshipsSelect<false> | ActiveinternshipsSelect<true>;
+    userstats: UserstatsSelect<false> | UserstatsSelect<true>;
     'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
     'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
     'payload-migrations': PayloadMigrationsSelect<false> | PayloadMigrationsSelect<true>;
@@ -125,36 +131,6 @@ export interface Internship {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "resources".
- */
-export interface Resource {
-  id: string;
-  title: string;
-  description: string;
-  category: 'roadmaps' | 'learning-materials' | 'guides';
-  url: string;
-  createdAt: string;
-  updatedAt: string;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "seo".
- */
-export interface Seo {
-  id: string;
-  pageTitle: string;
-  metaDescription: string;
-  metaKeywords?: string | null;
-  ogTitle?: string | null;
-  ogDescription?: string | null;
-  ogImage?: (string | null) | Media;
-  robots?: string | null;
-  canonicalUrl?: string | null;
-  updatedAt: string;
-  createdAt: string;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "blogs".
  */
 export interface Blog {
@@ -202,6 +178,66 @@ export interface Feedback {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "resources".
+ */
+export interface Resource {
+  id: string;
+  title: string;
+  description: string;
+  category: 'roadmaps' | 'learning-materials' | 'guides';
+  url: string;
+  createdAt: string;
+  updatedAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "seo".
+ */
+export interface Seo {
+  id: string;
+  pageTitle: string;
+  metaDescription: string;
+  metaKeywords?: string | null;
+  ogTitle?: string | null;
+  ogDescription?: string | null;
+  ogImage?: (string | null) | Media;
+  robots?: string | null;
+  canonicalUrl?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "activeinternships".
+ */
+export interface Activeinternship {
+  id: string;
+  title: string;
+  description: string;
+  duration: number;
+  location?: string | null;
+  stipend?: number | null;
+  company: string;
+  applyLink: string;
+  active?: boolean | null;
+  Inactive?: boolean | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "userstats".
+ */
+export interface Userstat {
+  id: string;
+  date: string;
+  activeUsers: number;
+  newSignups: number;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "payload-locked-documents".
  */
 export interface PayloadLockedDocument {
@@ -220,6 +256,10 @@ export interface PayloadLockedDocument {
         value: string | Internship;
       } | null)
     | ({
+        relationTo: 'blogs';
+        value: string | Blog;
+      } | null)
+    | ({
         relationTo: 'resources';
         value: string | Resource;
       } | null)
@@ -234,6 +274,12 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'feedback';
         value: string | Feedback;
+        relationTo: 'activeinternships';
+        value: string | Activeinternship;
+      } | null)
+    | ({
+        relationTo: 'userstats';
+        value: string | Userstat;
       } | null);
   globalSlug?: string | null;
   user: {
@@ -331,6 +377,25 @@ export interface InternshipsSelect<T extends boolean = true> {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "blogs_select".
+ */
+export interface BlogsSelect<T extends boolean = true> {
+  title?: T;
+  content?: T;
+  author?: T;
+  publishedDate?: T;
+  slug?: T;
+  tags?:
+    | T
+    | {
+        tag?: T;
+        id?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "resources_select".
  */
 export interface ResourcesSelect<T extends boolean = true> {
@@ -359,20 +424,29 @@ export interface SeoSelect<T extends boolean = true> {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "blogs_select".
+ * via the `definition` "activeinternships_select".
  */
-export interface BlogsSelect<T extends boolean = true> {
+export interface ActiveinternshipsSelect<T extends boolean = true> {
   title?: T;
-  content?: T;
-  author?: T;
-  publishedDate?: T;
-  slug?: T;
-  tags?:
-    | T
-    | {
-        tag?: T;
-        id?: T;
-      };
+  description?: T;
+  duration?: T;
+  location?: T;
+  stipend?: T;
+  company?: T;
+  applyLink?: T;
+  active?: T;
+  Inactive?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "userstats_select".
+ */
+export interface UserstatsSelect<T extends boolean = true> {
+  date?: T;
+  activeUsers?: T;
+  newSignups?: T;
   updatedAt?: T;
   createdAt?: T;
 }
