@@ -17,10 +17,9 @@ export interface Config {
     blogs: Blog;
     resources: Resource;
     seo: Seo;
-    blogs: Blog;
-    feedback: Feedback;
     activeinternships: Activeinternship;
     userstats: Userstat;
+    feedback: Feedback;
     'payload-locked-documents': PayloadLockedDocument;
     'payload-preferences': PayloadPreference;
     'payload-migrations': PayloadMigration;
@@ -33,10 +32,9 @@ export interface Config {
     blogs: BlogsSelect<false> | BlogsSelect<true>;
     resources: ResourcesSelect<false> | ResourcesSelect<true>;
     seo: SeoSelect<false> | SeoSelect<true>;
-    blogs: BlogsSelect<false> | BlogsSelect<true>;
-    feedback: FeedbackSelect<false> | FeedbackSelect<true>;
     activeinternships: ActiveinternshipsSelect<false> | ActiveinternshipsSelect<true>;
     userstats: UserstatsSelect<false> | UserstatsSelect<true>;
+    feedback: FeedbackSelect<false> | FeedbackSelect<true>;
     'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
     'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
     'payload-migrations': PayloadMigrationsSelect<false> | PayloadMigrationsSelect<true>;
@@ -165,19 +163,6 @@ export interface Blog {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "feedback".
- */
-export interface Feedback {
-  id: string;
-  user: string;
-  email: string;
-  rating: number;
-  comments?: string | null;
-  createdAt: string;
-  updatedAt: string;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "resources".
  */
 export interface Resource {
@@ -238,6 +223,19 @@ export interface Userstat {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "feedback".
+ */
+export interface Feedback {
+  id: string;
+  user: string;
+  email: string;
+  rating: number;
+  comments?: string | null;
+  createdAt: string;
+  updatedAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "payload-locked-documents".
  */
 export interface PayloadLockedDocument {
@@ -268,18 +266,16 @@ export interface PayloadLockedDocument {
         value: string | Seo;
       } | null)
     | ({
-        relationTo: 'blogs';
-        value: string | Blog;
-      } | null)
-    | ({
-        relationTo: 'feedback';
-        value: string | Feedback;
         relationTo: 'activeinternships';
         value: string | Activeinternship;
       } | null)
     | ({
         relationTo: 'userstats';
         value: string | Userstat;
+      } | null)
+    | ({
+        relationTo: 'feedback';
+        value: string | Feedback;
       } | null);
   globalSlug?: string | null;
   user: {
