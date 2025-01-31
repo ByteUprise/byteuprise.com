@@ -1,7 +1,7 @@
 'use client'
 import React from "react";
 import { FaArrowRightLong } from "react-icons/fa6";
-// import Image from "next/image";
+import Image from "next/image";
 
 
 
@@ -49,7 +49,7 @@ export default function plan() {
 </div>
 
 <div className="h-[500px] w-[100%]  flex justify-center">
-  <img src="/images/NN.gif" height={100} width={1200} className="block"/>
+  <Image src="/images/NN.gif" alt="NN-Image" height={100} width={1200} className="block"/>
 </div>
 
     </div>

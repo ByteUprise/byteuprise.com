@@ -71,26 +71,6 @@ const Internship: React.FC = () => {
     },
   ];
 
-  const ExperienceBenifits = [
-    {
-      logo: "/images/experience.png",
-      title: "Real -  Time Update",
-      description:
-        "With framer template,you can easily get more user data from your website and app.",
-    },
-    {
-      logo: "/images/experience.png",
-      title: "Real -  Time Update",
-      description:
-        "With framer template,you can easily get more user data from your website and app.",
-    },
-    {
-      logo: "/images/experience.png",
-      title: "Real -  Time Update",
-      description:
-        "With framer template,you can easily get more user data from your website and app.",
-    },
-  ];
 
   return (
     <main className="bg-black text-white  min-h-screen overflow-hidden">
@@ -174,7 +154,7 @@ const Internship: React.FC = () => {
                     <span className="text-white-400 ml-2">Internship</span>
                   </div>
                   <div className="space-y-2">
-                    <p className="text-white font-medium">What's included</p>
+                    <p className="text-white font-medium">What&apos;s included</p>
                     <ul className="space-y-2">
                       {plan.features.map((feature, i) => (
                         <li
@@ -194,7 +174,7 @@ const Internship: React.FC = () => {
                         : "border border-solid border-purple-600 text-purple-400 flex flex-row justify-center items-center px-6 py-4 gap-2 isolate w-[300px] h-[40px] rounded-[40px] flex-none order-1 self-stretch flex-grow-0"
                     }`}
                   >
-                    Let's Connect
+                    Let&apos;s Connect
                   </button>
                 </div>
               </div>
@@ -221,7 +201,7 @@ const Internship: React.FC = () => {
           <div className="flex flex-col gap-6">
             <div className=" flex flex-col justify-center md:justify-between border-2  border-gray-600 rounded-[30px]  px-4">
               <h1 className="text-white font-bold text-2xl p-2 md:p-8">
-                I'm very flexible with time zone communications
+                I&apos;m very flexible with time zone communications
               </h1>
               <Image
                 src={"/images/studentpart1.png"}

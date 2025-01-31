@@ -28,8 +28,8 @@ const Morquee1 = () => {
               <Image
                 src={logo.image}
                 alt={logo.name}
-                width={23}
-                height={23}
+                width={55}
+                height={55}
               />
               <span className="text-gray-300  text-xl font-bold">{logo.name}</span>
             </div>

@@ -2,7 +2,6 @@
 import React from "react";
 import Image from "next/image";
 
-import { FaArrowRightLong } from "react-icons/fa6";
 
 import { MouseEvent } from 'react';
 import '../../../components/Buttons/Button.css';

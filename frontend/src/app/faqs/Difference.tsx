@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 
 export default function Difference() {
   return (
@@ -8,9 +9,9 @@ export default function Difference() {
       </h1>
 
       <div className="flex flex-wrap gap-10 justify-center sm:pl-18 sm:pr-18 sm:pt-20 sm:pb-8 pl-8 pr-8 pt-20">
-        <div className="hover:bg-custom-gradient bg-custom-gradient-2 h-[135px] w-screen sm:w-[45%] md:w-[45%] lg:w-[45%] border  shadow-[3px_3px_0_0_white]">
+        <div className="hover:bg-c<imgustom-gradient bg-custom-gradient-2 h-[135px] w-screen sm:w-[45%] md:w-[45%] lg:w-[45%] border  shadow-[3px_3px_0_0_white]">
           <div className="pl-4 pt-4">
-            <img
+            <Image
               src="/images/img_1.png"
               height={30}
               width={30}
@@ -25,7 +26,7 @@ export default function Difference() {
 
         <div className=" hover:bg-custom-gradient bg-custom-gradient-2 h-[135px] w-screen sm:w-[45%] md:w-[45%] lg:w-[45%] border shadow-[3px_3px_0_0_white]">
           <div className="pl-4 pt-4">
-            <img
+            <Image
               src="/images/img_2.png"
               height={30}
               width={30}
@@ -41,7 +42,7 @@ export default function Difference() {
 
         <div className=" hover:bg-custom-gradient bg-custom-gradient-2 h-[135px] w-screen sm:w-[45%] md:w-[45%] lg:w-[45%] border shadow-[3px_3px_0_0_white]">
           <div className="pl-4 pt-4">
-            <img
+            <Image
               src="/images/img_3.png"
               height={30}
               width={30}
@@ -56,7 +57,7 @@ export default function Difference() {
 
         <div className=" hover:bg-custom-gradient bg-custom-gradient-2 h-[135px] w-screen sm:w-[45%] md:w-[45%] lg:w-[45%] border shadow-[3px_3px_0_0_white]">
           <div className="pl-4 pt-4">
-            <img
+            <Image
               src="/images/img_4.png"
               height={30}
               width={30}

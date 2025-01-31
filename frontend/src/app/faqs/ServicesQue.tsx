@@ -133,7 +133,7 @@ export default function ServiceQue() {
             <hr  className="border border-black"/>
             <p className="text-lg text-gray-600">
               ByteUprise has clean record with the BBB , one that is completely
-              absent of even a single complaint. We are focused on our client's
+              absent of even a single complaint. We are focused on our client&apos;s
               total satisfaction and will do whatever it takes to exceed your
               expectations.
             </p>

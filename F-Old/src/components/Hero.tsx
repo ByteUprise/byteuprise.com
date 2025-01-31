@@ -26,7 +26,7 @@ export default function Hero() {
     return () => clearInterval(interval);
   }, [technologies.length]);
 
-  const parallax = useCallback((e: MouseEvent) => {
+   useCallback((e: MouseEvent) => {
     const buttons = Object.values(buttonRefs.current);
     buttons.forEach((button) => {
       if (button) {
@@ -168,7 +168,7 @@ export default function Hero() {
           <section className="relative h-[500px] hidden lg:block pb-6 mb-[100px] mr-[100px]">
             <button
               onClick={() => setIsInternship(!isInternship)}
-              className="absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2 text-4xl py-4 px-10 border-solid border-2 rounded-s-[40px] rounded-e-[40px] border-dashed text-white border-white font-bold cursor-pointer mt-6"
+              className="absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2 text-4xl py-4 px-10  border-2 rounded-s-[40px] rounded-e-[40px] border-dashed text-white border-white font-bold cursor-pointer mt-6"
             >
               {isInternship ? "Internships" : "Services"}
             </button>

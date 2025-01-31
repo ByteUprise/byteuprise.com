@@ -1,29 +1,26 @@
-'use client'
+"use client";
 import React from "react";
 import Image from "next/image";
 
-import { FaArrowRightLong } from "react-icons/fa6";
-
-import { MouseEvent } from 'react';
-import '../../../components/Buttons/Button.css';
+import { MouseEvent } from "react";
+import "../../../components/Buttons/Button.css";
 
 export default function Journey() {
+  const handleMouseEnter = (e: MouseEvent<HTMLButtonElement>) => {
+    const button = e.currentTarget;
+    const ripple = button.querySelector(".ripple") as HTMLElement;
 
-      const handleMouseEnter = (e: MouseEvent<HTMLButtonElement>) => {
-        const button = e.currentTarget;
-        const ripple = button.querySelector('.ripple') as HTMLElement;
-        
-        // Center the ripple effect on the button
-        ripple.style.left = '-5%';
-        ripple.style.top = '50%';
-        ripple.classList.add('animate-ripple');
-      };
-    
-      const handleMouseLeave = (e: MouseEvent<HTMLButtonElement>) => {
-        const button = e.currentTarget;
-        const ripple = button.querySelector('.ripple') as HTMLElement;
-        ripple.classList.remove('animate-ripple');
-      };
+    // Center the ripple effect on the button
+    ripple.style.left = "-5%";
+    ripple.style.top = "50%";
+    ripple.classList.add("animate-ripple");
+  };
+
+  const handleMouseLeave = (e: MouseEvent<HTMLButtonElement>) => {
+    const button = e.currentTarget;
+    const ripple = button.querySelector(".ripple") as HTMLElement;
+    ripple.classList.remove("animate-ripple");
+  };
 
   return (
     <div className="bg-black text-white  pb-5  pl-[3rem] pr-[3rem] pt-[10rem]  md:pl-[5rem] md:pr-[5rem] lg:pl-[5rem] lg:pr-[5rem]">
@@ -44,17 +41,22 @@ export default function Journey() {
         </p>
 
         <div className="main flex justify-center pt-6">
-  <button
-    onMouseEnter={handleMouseEnter}
-    onMouseLeave={handleMouseLeave}
-    className="group relative inline-block border-[1px] border-[#8C52FF] bg-[#8C52FF] px-5 py-1 rounded-s-full rounded-e-full m-2 transition-all duration-300 overflow-hidden text-white"
-  >
-    <span className="ripple absolute w-3 h-3 bg-white/20 rounded-full -translate-x-1/2 -translate-y-1/2 "></span>
-    <Image src="/images/cap.png" alt="cap-icon" className="inline-block mr-2 pb-1" height={30} width={30} /> 
-    1 Month Program
-    
-  </button>
-</div>
+          <button
+            onMouseEnter={handleMouseEnter}
+            onMouseLeave={handleMouseLeave}
+            className="group relative inline-block border-[1px] border-[#8C52FF] bg-[#8C52FF] px-5 py-1 rounded-s-full rounded-e-full m-2 transition-all duration-300 overflow-hidden text-white"
+          >
+            <span className="ripple absolute w-3 h-3 bg-white/20 rounded-full -translate-x-1/2 -translate-y-1/2 "></span>
+            <Image
+              src="/images/cap.png"
+              alt="cap-icon"
+              className="inline-block mr-2 pb-1"
+              height={30}
+              width={30}
+            />
+            1 Month Program
+          </button>
+        </div>
 
         <p className="text-center text-lg font-medium pt-10">
           {" "}
@@ -78,7 +80,13 @@ export default function Journey() {
         <div className="flex flex-wrap justify-center gap-[1rem] mt-[2rem]">
           <div className="h-[5rem] w-[15rem] ">
             <div className="flex justify-center">
-              <Image src="/images/grp-1.png" className="block  mt-4" alt="grp"height={30} width={30} />
+              <Image
+                src="/images/grp-1.png"
+                className="block  mt-4"
+                alt="grp"
+                height={30}
+                width={30}
+              />
             </div>
             <p className="text-center pt-2 ">
               Master Web Development in 1 month
@@ -86,28 +94,39 @@ export default function Journey() {
           </div>
           <div className="h-[5rem] w-[15rem] ">
             <div className="flex justify-center">
-              <Image src="/images/grp-2.png" className="block  mt-4"alt="grp" height={30} width={30} />
+              <Image
+                src="/images/grp-2.png"
+                className="block  mt-4"
+                alt="grp"
+                height={30}
+                width={30}
+              />
             </div>
             <p className="text-center pt-2 ">Join 100+ Happy Learners</p>
           </div>
           <div className="h-[5rem] w-[15rem] ">
             <div className="flex justify-center">
-              <Image src="/images/grp-3.png" className="block  mt-4"alt="grp" height={30} width={30} />
+              <Image
+                src="/images/grp-3.png"
+                className="block  mt-4"
+                alt="grp"
+                height={30}
+                width={30}
+              />
             </div>
             <p className="text-center pt-2 ">Career support included</p>
           </div>
         </div>
-      <div className="main flex justify-center pt-6 pb-6">
-  <button
-    onMouseEnter={handleMouseEnter}
-    onMouseLeave={handleMouseLeave}
-    className="group relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] px-10 py-4 rounded-s-full rounded-e-full m-2 transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white font-bold"
-  >
-    <span className="ripple absolute w-3 h-3 bg-white/20 rounded-full -translate-x-1/2 -translate-y-1/2 "></span>
-    Enroll now 
-    
-  </button>
-</div>
+        <div className="main flex justify-center pt-6 pb-6">
+          <button
+            onMouseEnter={handleMouseEnter}
+            onMouseLeave={handleMouseLeave}
+            className="group relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] px-10 py-4 rounded-s-full rounded-e-full m-2 transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white font-bold"
+          >
+            <span className="ripple absolute w-3 h-3 bg-white/20 rounded-full -translate-x-1/2 -translate-y-1/2 "></span>
+            Enroll now
+          </button>
+        </div>
       </div>
     </div>
   );
