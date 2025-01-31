@@ -27,6 +27,8 @@ const AboutByteUprise: React.FC = () => {
               src="/images/aboutusimg2.gif"
               alt="Image 2"
               className="w-48 h-48 object-cover rounded-lg"
+              width={192} // Added width
+              height={192} // Added height
             />
           </div>
 
@@ -36,6 +38,8 @@ const AboutByteUprise: React.FC = () => {
               src="/images/aboutusimg1.jpg"
               alt="Image 1"
               className="w-32 h-48 object-cover rounded-lg"
+              width={128} // Added width
+              height={192} // Added height
             />
           </div>
 
@@ -45,6 +49,8 @@ const AboutByteUprise: React.FC = () => {
               src="/images/aboutusimg3.gif"
               alt="people 3"
               className="w-28 h-28 object-cover rounded-lg"
+              width={112} // Added width
+              height={112} // Added height
             />
           </div>
 
@@ -54,6 +60,8 @@ const AboutByteUprise: React.FC = () => {
               src="/images/aboutusimg5.gif"
               alt="blue 5"
               className="w-60 h-32 object-cover rounded-lg"
+              width={240} // Added width
+              height={128} // Added height
             />
           </div>
 
@@ -63,6 +71,8 @@ const AboutByteUprise: React.FC = () => {
               src="/images/aboutusimg4.gif"
               alt="webimage 4"
               className="w-72 h-40 object-cover rounded-lg"
+              width={288} // Added width
+              height={160} // Added height
             />
           </div>
 
@@ -72,6 +82,8 @@ const AboutByteUprise: React.FC = () => {
               src="/images/aboutusimg6.gif"
               alt="eye 6"
               className="w-64 h-40 object-cover rounded-lg"
+              width={256} // Added width
+              height={160} // Added height
             />
           </div>
         </div>
@@ -140,6 +152,8 @@ const AboutByteUprise: React.FC = () => {
               src="/images/aboutusrobot.gif"
               alt="ByteUprise Innovation"
               className="w-[450px] h-[350px] rounded-[70px] overflow-hidden shadow-lg"
+              width={450} // Added width
+              height={350} // Added height
             />
           </div>
         </div>
@@ -155,6 +169,8 @@ const AboutByteUprise: React.FC = () => {
               src="/images/msmeimage.png"
               alt="MSME"
               className="w-64 h-88 mx-auto"
+              width={256} // Added width
+              height={352} // Added height
             />
             <div className="bg-white text-black text-center py-2 mt-[-4px] rounded-b-md">
               MSME
@@ -167,6 +183,8 @@ const AboutByteUprise: React.FC = () => {
               src="/images/msmeimage.png"
               alt="MSME"
               className="w-64 h-88 mx-auto"
+              width={256} // Added width
+              height={352} // Added height
             />
             <div className="bg-white text-black text-center py-2 mt-[-4px] rounded-b-md">
               MSME
@@ -179,6 +197,8 @@ const AboutByteUprise: React.FC = () => {
               src="/images/msmeimage.png"
               alt="MSME"
               className="w-64 h-88 mx-auto"
+              width={256} // Added width
+              height={352} // Added height
             />
             <div className="bg-white text-black text-center py-2 mt-[-4px] rounded-b-md">
               MSME
