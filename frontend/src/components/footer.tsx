@@ -2,8 +2,8 @@ import Link from 'next/link'
 
 const Footer = () => {
   return (
-    <footer className="bg-black text-white py-4 px-2 sm:px-2 lg:px-2">
-      <div className="max-w-8xl md mx-4 lg:mx-12 grid grid-cols-2 md:grid-cols-5 lg:grid-cols-5 gap-2">
+    <footer className="bg-black text-white py-4 px-2 sm:px-2 lg:px-2 mt-8">
+      <div className="relative max-w-8xl mx-2 lg:mx-12 grid grid-cols-2 md:grid-cols-5 lg:grid-cols-5 gap-2">
         {/* Quick Links */}
         <div>
           <h3 className="text-purple-500 font-semibold mb-4">Quick Links</h3>
@@ -49,7 +49,7 @@ const Footer = () => {
 </div>
 
 
-<div>
+<div className='relative top-[-550px] md:top-[0px]'>
   <h3 className="text-purple-500 font-semibold mb-4">Company</h3>
   <ul className="space-y-2">
     {[
@@ -71,7 +71,7 @@ const Footer = () => {
 
 
         {/* Legal */}
-        <div className=''>
+        <div className='relative left-[-170px] md:left-[0px] top-[-270px] md:top-[0px]'>
           <h3 className="text-purple-500 font-semibold mb-4">Legal</h3>
           <ul className="space-y-2">
             {['Privacy policy', 'Terms & Condition', 'Refund', 'Cancelation Policy', 'Support'].map((item) => (
@@ -86,7 +86,7 @@ const Footer = () => {
 
         
       {/* Address and Contact */}
-      <div className="text-right">
+      <div className="md:text-right relative top-[-250px] md:top-[0px]">
         <h3 className="text-purple-500 font-semibold mb-2">Address</h3>
         <p>Nagpur, Maharashtra, India</p>
         <Link href="#" className="text-purple-500 hover:underline">
@@ -97,7 +97,7 @@ const Footer = () => {
 
 
           {/* Social Media Links */}
-      <div className="mt-8 text-right space-y-2">
+      <div className="mt-8 md:text-right space-y-2">
         {['Twitter', 'Facebook', 'Instagram', 'LinkedIn'].map((social) => (
           <p key={social}>
             <Link href="#" className="hover:text-purple-500 transition-colors">
@@ -112,7 +112,7 @@ const Footer = () => {
 
 
       {/* Newsletter */}
-      <div className="mt-8">
+      <div className="mt-[-150px] md:mt-8">
         
         <form className="flex flex-col md:flex-row  mt-12 mb-0">
         <h2 className="text-3xl font-bold mb-4 pl-4 md:pl-8">ByteUprise Newsletter</h2>
