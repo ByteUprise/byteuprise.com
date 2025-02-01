@@ -1,6 +1,7 @@
 import { FC } from "react";
 import Link from "next/link";
 import Image from "next/image";
+
 interface InternshipPackage {
   id: number;
   title: string;
@@ -33,8 +34,6 @@ const Navbar1: FC = () => {
       description:
         "A short-term program ideal for gaining basic exposure and hands-on experience in specific domains",
       link: "/Plans/EssentialPlan",
-      
-    
     },
     {
       id: 2,
@@ -151,10 +150,10 @@ const Navbar1: FC = () => {
       </span>{" "}
       <Image
         src="/images/Expand Arrow.png"
-        className="inline-block w-4 group-hover:-rotate-180 duration-300"
+        width={16}
+        height={16}
+        className="inline-block group-hover:-rotate-180 duration-300"
         alt="Expand"
-        width={24}
-        height={24}
       />
       <div className="absolute w-full left-0 top-[100%] min-h-[90vh] border-b-[1px] border-t-[1px] border-[#8C52FF] roboto-regular bg-[#202020] hidden group-hover:block hover:block text-[#bbbb] px-4 md:px-12">
         <h2 className="py-5 font-bold text-2xl md:text-3xl text-white">
@@ -163,16 +162,14 @@ const Navbar1: FC = () => {
         <div className="flex flex-col md:flex-row justify-start w-full gap-4 md:gap-8">
           {/* Internship Packages */}
           <div className="w-full md:w-1/3 pe-4 md:pe-16">
-            <Link href="">
-              <h3 className="uppercase text-[#8C52FF] text-lg pb-1">
-                Internship Packages
-              </h3>
-            </Link>
+            <h3 className="uppercase text-[#8C52FF] text-lg pb-1">
+              Internship Packages
+            </h3>
             {internshipPackages.map((item) => (
               <div key={item.id} className="cursor-pointer mb-4">
                 <Link href={item.link}>
                   <div className="text-[1.25rem] md:text-[1.5rem] flex items-center gap-2 hover:text-[#8C52FF]">
-                    <Image width={23} height={23} src={item.icon} alt={item.title} />
+                    <Image width={24} height={24} src={item.icon} alt={item.title} />
                     {item.title}
                   </div>
                 </Link>
@@ -185,47 +182,39 @@ const Navbar1: FC = () => {
 
           {/* Internship Domains */}
           <div className="w-full md:w-fit pe-4 md:pe-16">
-            <Link href="/InternshipDomain">
-              <h3 className="uppercase text-[#8C52FF] text-lg pb-1">
-                Internship Domains
-              </h3>
-            </Link>
-            <div>
-              {internshipDomains.map((item) => (
-                <div key={item.id} className="cursor-pointer pb-3">
-                  <Link href={item.link}>
-                    <div className="text-[1.25rem] md:text-[1.5rem] flex items-center gap-2 hover:text-[#8C52FF]">
-                    <Image width={23} height={23} src={item.icon} alt={item.title} />
-                      {item.title}
-                    </div>
-                  </Link>
-                </div>
-              ))}
-            </div>
+            <h3 className="uppercase text-[#8C52FF] text-lg pb-1">
+              Internship Domains
+            </h3>
+            {internshipDomains.map((item) => (
+              <div key={item.id} className="cursor-pointer pb-3">
+                <Link href={item.link}>
+                  <div className="text-[1.25rem] md:text-[1.5rem] flex items-center gap-2 hover:text-[#8C52FF]">
+                    <Image width={24} height={24} src={item.icon} alt={item.title} />
+                    {item.title}
+                  </div>
+                </Link>
+              </div>
+            ))}
           </div>
 
           {/* Training Programs */}
           <div className="w-full md:w-1/3 pe-4 md:pe-16">
-            <Link href="/TrainingPrograms">
-              <h3 className="uppercase text-[#8C52FF] text-lg pb-1">
-                Trainings & Learning Programs
-              </h3>
-            </Link>
-            <div className="text-start">
-              {trainingPrograms.map((item) => (
-                <div key={item.id} className="cursor-pointer mb-4">
-                  <Link href={item.link}>
-                    <div className="text-[1.25rem] md:text-[1.5rem] flex items-center gap-2 hover:text-[#8C52FF]">
-                    <Image width={23} height={23} src={item.icon} alt={item.title} />
-                      {item.title}
-                    </div>
-                  </Link>
-                  <p className="roboto-regular text-[10px] md:text-[11px] pb-2 ps-5">
-                    {item.description}
-                  </p>
-                </div>
-              ))}
-            </div>
+            <h3 className="uppercase text-[#8C52FF] text-lg pb-1">
+              Trainings & Learning Programs
+            </h3>
+            {trainingPrograms.map((item) => (
+              <div key={item.id} className="cursor-pointer mb-4">
+                <Link href={item.link}>
+                  <div className="text-[1.25rem] md:text-[1.5rem] flex items-center gap-2 hover:text-[#8C52FF]">
+                    <Image width={24} height={24} src={item.icon} alt={item.title} />
+                    {item.title}
+                  </div>
+                </Link>
+                <p className="roboto-regular text-[10px] md:text-[11px] pb-2 ps-5">
+                  {item.description}
+                </p>
+              </div>
+            ))}
           </div>
         </div>
       </div>

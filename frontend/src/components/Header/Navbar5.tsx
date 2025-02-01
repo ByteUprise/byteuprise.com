@@ -1,17 +1,21 @@
-import React from 'react';
-import Image from 'next/image';
+import React from "react";
+import Link from "next/link";
+import Image from "next/image";
+
+interface NavItem {
+  label: string;
+  link: string;
+}
 
 interface NavSection {
   title: string;
-  items: { label: string; link: string }[]; // Update items to include both label and link
+  items: NavItem[];
 }
 
 const navSections: NavSection[] = [
   {
     title: "Search for jobs",
-    items: [
-      { label: "Search Jobs", link: "/search-jobs" } // Example link
-    ]
+    items: [{ label: "Search Jobs", link: "/search-jobs" }],
   },
   {
     title: "Life at ByteUprise",
@@ -20,33 +24,33 @@ const navSections: NavSection[] = [
       { label: "Perks & Benefits", link: "/perks-benefits" },
       { label: "Our Community", link: "/community" },
       { label: "Work Culture", link: "/work-culture" },
-      { label: "Careers Insights", link: "/careers-insights" }
-    ]
+      { label: "Careers Insights", link: "/careers-insights" },
+    ],
   },
   {
     title: "Jobs and Internships",
     items: [
       { label: "Paid Internship", link: "/paid-internship" },
       { label: "Stipend Internship", link: "/stipend-internship" },
-      { label: "Free Internship", link: "/free-internship" }
-    ]
-  }
+      { label: "Free Internship", link: "/free-internship" },
+    ],
+  },
 ];
 
 const Navbar5: React.FC = () => {
   return (
-    <div className="inline-block group py-5">
+    <div className="inline-block group py-5 relative">
       <span className="group-hover:text-[#8C52FF] tracking-[-0.23px] cursor-pointer">
         Careers
-      </span>{" "}
+      </span>
       <Image
         src="/images/Expand Arrow.png"
         className="inline-block w-4 group-hover:-rotate-180 duration-300"
-        alt=""
+        alt="Expand Arrow"
         width={24}
         height={24}
       />
-      <div className="absolute w-full left-0 top-[100%] min-h-[70vh] border-b-[1px] border-t-[1px] border-[#8C52FF] roboto-regular bg-[#202020] hidden group-hover:block hover:block text-[#bbbb] px-4 md:px-12">
+      <div className="absolute w-full left-0 top-[100%] min-h-[70vh] border-b border-t border-[#8C52FF] roboto-regular bg-[#202020] hidden group-hover:block text-[#bbbb] px-4 md:px-12">
         <h2 className="py-5 font-bold text-2xl md:text-3xl text-white">
           Who We Are
         </h2>
@@ -58,12 +62,11 @@ const Navbar5: React.FC = () => {
               </h3>
               {section.items.map((item, index) => (
                 <div key={`${sectionIndex}-${index}`} className="mb-2">
-                  <a
-                    href={item.link}
-                    className="text-[1.25rem] md:text-2xl hover:text-[#8C52FF] cursor-pointer"
-                  >
-                    {item.label}
-                  </a>
+                  <Link href={item.link}>
+                    <span className="text-[1.25rem] md:text-2xl hover:text-[#8C52FF] cursor-pointer">
+                      {item.label}
+                    </span>
+                  </Link>
                 </div>
               ))}
             </div>

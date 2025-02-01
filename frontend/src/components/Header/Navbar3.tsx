@@ -99,7 +99,7 @@ const Navbar3: FC = () => {
       </span>{" "}
       <Image
         src="/images/Expand Arrow.png"
-        className="inline-block w-4 group-hover:-rotate-180 duration-300"
+        className="inline-block  group-hover:-rotate-180 duration-300"
         alt=""
         width={24}
         height={24}
