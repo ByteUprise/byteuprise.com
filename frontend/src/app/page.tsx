@@ -14,6 +14,7 @@ import GraduateScroll from "@/components/graduateScroll";
 import EmpowerCoders from "@/components/EmpowerCoders";
 import Benefits from "@/components/services/ExperienceKeyBenefits";
 
+
 interface Plan {
   title: string;
   description: string;
@@ -70,7 +71,6 @@ const Internship: React.FC = () => {
       ],
     },
   ];
-
 
   return (
     <main className="bg-black text-white  min-h-screen overflow-hidden">
@@ -154,7 +154,9 @@ const Internship: React.FC = () => {
                     <span className="text-white-400 ml-2">Internship</span>
                   </div>
                   <div className="space-y-2">
-                    <p className="text-white font-medium">What&apos;s included</p>
+                    <p className="text-white font-medium">
+                      What&apos;s included
+                    </p>
                     <ul className="space-y-2">
                       {plan.features.map((feature, i) => (
                         <li
@@ -280,11 +282,21 @@ const Internship: React.FC = () => {
             </div>
           </div>
           <div className="relative bg-[url('/bgstudent.png')] md:h-[500px] lg:w-[600px] lg:h-[800px] lg:mr-24">
-           <div className=" flex border-2 lg:w-[600px] md:h-[300px] lg:h-[400px] border-solid border-gray-700 rounded-2xl pl-8 md:py-2  flex-col gap-8 md:gap-12 lg:gap-20">
-            <p className="text-gray-400 mt-8 md:mt-16 lg:mt-32">The Inside Scoop</p>
-            <h1 className="text-white font-bold text-2xl mt-2 md:mt-4 lg:mt-8 pr-6">Currently working on a <br/> Delfi protocol</h1>
-            <Image src={'/frame2.png'} alt='frame' width={280} height={280} className="relative ml-auto top-[30px] md:top-[-150px] lg:top-[-210px]"></Image>
-           </div>
+            <div className=" flex border-2 lg:w-[600px] md:h-[300px] lg:h-[400px] border-solid border-gray-700 rounded-2xl pl-8 md:py-2  flex-col gap-8 md:gap-12 lg:gap-20">
+              <p className="text-gray-400 mt-8 md:mt-16 lg:mt-32">
+                The Inside Scoop
+              </p>
+              <h1 className="text-white font-bold text-2xl mt-2 md:mt-4 lg:mt-8 pr-6">
+                Currently working on a <br /> Delfi protocol
+              </h1>
+              <Image
+                src={"/frame2.png"}
+                alt="frame"
+                width={280}
+                height={280}
+                className="relative ml-auto top-[30px] md:top-[-150px] lg:top-[-210px]"
+              ></Image>
+            </div>
           </div>
         </div>
       </section>
@@ -293,24 +305,24 @@ const Internship: React.FC = () => {
         <GraduateScroll />
         <div className="md:px-8 flex flex-col gap-4">
           <p className="text-[#8C52FF] text-[22px] font-bold">Achievements</p>
-            <h1 className="text-white text-5xl font-bold">
+          <h1 className="text-white text-5xl font-bold">
             ByteUprise graduates Powering Top Tech Giants
-            </h1>
-            <h2 className="text-gray-400 text-2xl">
+          </h1>
+          <h2 className="text-gray-400 text-2xl">
             Empowering the next generation of tech leaders
-            </h2>
-            <p className="text-white text-white-300">
+          </h2>
+          <p className="text-white text-white-300">
             At ByteUprise, we’re a dedicated team with a passion for innovation,
             providing expert solutions in [core areas/services, e.g., UX/UI
             design, software development]. We work closely with clients to bring
             their visions to life. Our graduates have gone on to work at some of
-            the top tech companies in the world, making significant contributions
-            to the industry. We are committed to empowering the next generation
-            of tech leaders through our comprehensive internship programs and
-            hands-on learning experiences. Our mission is to bridge the gap between
-            academic knowledge and real-world skills. Join us to transform your
-            career and make a lasting impact in the tech world.
-            </p>
+            the top tech companies in the world, making significant
+            contributions to the industry. We are committed to empowering the
+            next generation of tech leaders through our comprehensive internship
+            programs and hands-on learning experiences. Our mission is to bridge
+            the gap between academic knowledge and real-world skills. Join us to
+            transform your career and make a lasting impact in the tech world.
+          </p>
         </div>
       </div>
 
@@ -320,6 +332,7 @@ const Internship: React.FC = () => {
       <Faq />
       <ByteupriseNews />
       <SpecificQue />
+
       <Footer />
     </main>
   );

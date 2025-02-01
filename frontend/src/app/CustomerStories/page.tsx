@@ -79,6 +79,8 @@ export default function Home() {
               ref={videoRef}
               className="absolute inset-0 w-full h-full object-cover rounded-xl"
               src="/video.mp4"
+              width={50}
+              height={50}
               
             />
             
@@ -90,6 +92,8 @@ export default function Home() {
                     src="/Video Element Logo.png"
                     alt="Nietzsche Logo"
                     className="w-full"
+                    width={20}
+                    height={20}
                   />
                 </div>
                 <button 
