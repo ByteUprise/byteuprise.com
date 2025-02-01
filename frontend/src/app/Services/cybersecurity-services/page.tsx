@@ -19,6 +19,8 @@ const CybersecurityServicesPage: React.FC = () => {
           <Image
             src="/images/pixelcut-export.jpeg"
             alt="Cybersecurity GIF"
+            width={400}
+            height={400}
             className="w-full"
           />
           {/* Text Section */}
@@ -39,7 +41,9 @@ const CybersecurityServicesPage: React.FC = () => {
                 <Image
                   src="/images/threat-detection.png"
                   alt="Threat Detection Icon"
-                  className="w-12 h-12 mb-4"
+                  width={48}
+                  height={48}
+                  className=" mb-4"
                 />
               </div>
               <h3 className="text-lg font-bold text-black">Threat Detection</h3>
@@ -54,7 +58,9 @@ const CybersecurityServicesPage: React.FC = () => {
                 <Image
                   src="/images/firewall.png"
                   alt="Firewall Protection Icon"
-                  className="w-12 h-12 mb-4"
+                  width={48}
+                  height={48}
+                  className=" mb-4"
                 />
               </div>
               <h3 className="text-lg font-bold text-black">Firewall Protection</h3>
@@ -69,7 +75,9 @@ const CybersecurityServicesPage: React.FC = () => {
                 <Image
                   src="/images/encryption.png"
                   alt="Data Encryption Icon"
-                  className="w-12 h-12 mb-4"
+                  width={48}
+                  height={48}
+                  className=" mb-4"
                 />
               </div>
               <h3 className="text-lg font-bold text-black">Data Encryption</h3>
@@ -84,7 +92,9 @@ const CybersecurityServicesPage: React.FC = () => {
                 <Image
                   src="/images/monitor.png"
                   alt="Security Support Icon"
-                  className="w-12 h-12 mb-4"
+                  width={48}
+                  height={48}
+                  className="mb-4"
                 />
               </div>
               <h3 className="text-lg font-bold text-black">24/7 Security Monitoring</h3>
@@ -163,7 +173,9 @@ const CybersecurityServicesPage: React.FC = () => {
                   <Image
                     src="/images/cart-shopping-fast.png"
                     alt="E-commerce Icon"
-                    className="w-6 h-6 mr-2"
+                    width={24}
+                    height={24}
+                    className=" mr-2"
                   />
                   E-commerce
                 </div>
@@ -184,7 +196,9 @@ const CybersecurityServicesPage: React.FC = () => {
                   <Image
                     src="/images/doctor.png"
                     alt="Healthcare Icon"
-                    className="w-6 h-6 mr-2"
+                    width={48}
+                    height={48}
+                    className=" mr-2"
                   />
                   Healthcare
                 </div>
@@ -205,7 +219,9 @@ const CybersecurityServicesPage: React.FC = () => {
                   <Image
                     src="/images/accounting.png"
                     alt="Financial Services Icon"
-                    className="w-6 h-6 mr-2"
+                    width={48}
+                    height={48}
+                    className="mr-2"
                   />
                   Financial Services
                 </div>
@@ -226,7 +242,9 @@ const CybersecurityServicesPage: React.FC = () => {
                   <Image
                     src="/images/graduation-cap.png"
                     alt="Education Icon"
-                    className="w-6 h-6 mr-2"
+                    width={48}
+                    height={48}
+                    className=" mr-2"
                   />
                   Education
                 </div>
@@ -249,7 +267,9 @@ const CybersecurityServicesPage: React.FC = () => {
                   <Image
                     src="/images/menu-dots.png"
                     alt="Other Industries Icon"
-                    className="w-6 h-6 mr-2"
+                    width={48}
+                    height={48}
+                    className="mr-2"
                   />
                   Other Industries
                 </div>

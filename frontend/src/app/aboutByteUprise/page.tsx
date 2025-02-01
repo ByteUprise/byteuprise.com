@@ -162,7 +162,7 @@ const AboutByteUprise: React.FC = () => {
       {/* Certification Section */}
       <div className="py-40 px-8 md:px-12 lg:px-40 text-center">
         <h2 className="text-5xl font-bold">ByteUprise Certification</h2>
-        <div className="flex justify-center mt-10 md-10">
+        <div className="flex flex-col md:flex-row md:justify-center md:mt-10 md:md-10">
           {/* Card 1 */}
           <div className="p-14 rounded-md">
             <Image
@@ -209,7 +209,7 @@ const AboutByteUprise: React.FC = () => {
 
       {/* Stats Section */}
       <div
-        className="py-10 px-8 md:px-40 lg:px-40 text-white"
+        className="py-10 px-8 md:px-40 lg:px-40 mb-16 text-white"
         style={{ backgroundColor: "#8C52FF" }}
       >
         <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-8">

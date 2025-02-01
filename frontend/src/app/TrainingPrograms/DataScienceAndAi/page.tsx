@@ -31,7 +31,7 @@ const handleMouseLeave = () => setHover(false);
             <Header />
             <div className="flex flex-col md:flex-row items-center justify-between px-8">
                 {/* Left Side: Text Content */}
-                <div className="md:w-1/2 text-center md:text-left text-top  mt-[-128] ml-12">
+                <div className="md:w-1/2 text-center md:text-left text-top  mt-16 md:mt-[-128] md:ml-12">
                     <h1 className="text-6xl font-bold mb-8">
                         Become a Data Scientist <span className="text-purple-600"><br />& AI Expert</span>
                     </h1>
@@ -43,14 +43,14 @@ const handleMouseLeave = () => setHover(false);
 
                 {/* Right Side: Image Placeholder */}
                 <div className="md:w-1/2 flex justify-center mt-8 md:mt-0">
-                    <div className="w-[860px] h-[860px] rounded-lg flex items-center justify-center">
+                    <div className="md:w-[860px] md:h-[860px] rounded-lg flex items-center justify-center">
                         {/* Replace the div below with your actual image */}
                         <Image
                             src="/images/dsai.gif"
                             alt="Data Science & AI"
                             width={700}
                             height={700}
-                            className=" object-cover rounded-lg"
+                            className="md:h-[700px] object-cover rounded-lg"
                         />
                     </div>
                 </div>
@@ -62,7 +62,7 @@ const handleMouseLeave = () => setHover(false);
                 <p className="mt-6 text-center text-white text-lg">
                     Master Data Science and AI to build intelligent systems and analyze complex datasets.
                 </p>
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-28 mt-32 px-8 justify-center items-center max-w-7xl mx-auto">
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8 md:gap-28 mt-16 md:mt-32 px-8 justify-center items-center max-w-7xl mx-auto">
                     {[{
                         title: "Data Analysis & Visualization",
                         description: "Learn to analyze complex datasets using Python and tools like Pandas and Matplotlib, and create visualizations to present insights.",
@@ -85,7 +85,7 @@ const handleMouseLeave = () => setHover(false);
                     }].map((highlight, index) => (
                         <div
                             key={index}
-                            className="relative hover:from-black hover:to-purple-700 hover:via-black transition-all duration-1000 p-8 rounded-xl shadow-lg text-white flex flex-col justify-between h-[350px] w-full max-w-full aspect-[16/9] bg-[length:150%_150%] hover:bg-[length:100%_100%] bg-gradient-to-b from-black to-purple-500 via-[85%_purple-500] border border-gray-700"
+                            className="relative hover:from-black hover:to-purple-700 hover:via-black transition-all duration-1000 p-8 rounded-xl shadow-lg text-white flex flex-col justify-between md:h-[350px] w-full max-w-full aspect-[16/9] bg-[length:150%_150%] hover:bg-[length:100%_100%] bg-gradient-to-b from-black to-purple-500 via-[85%_purple-500] border border-gray-700"
                         >
                             {/* Icon Section */}
                             <div className="space-y-14">
@@ -115,7 +115,7 @@ const handleMouseLeave = () => setHover(false);
             <section className="p-8 md:p-16 mb-16">
                 <div className="flex flex-col items-center gap-6">
                     <h1 className="text-white text-3xl mt-40">Projects</h1>
-                    <h1 className="text-white text-4xl font-bold mb-40">Build Real-World AI & Data Science Solutions</h1>
+                    <h1 className="text-white text-4xl font-bold mb-16 md:mb-40">Build Real-World AI & Data Science Solutions</h1>
                 </div>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                     {/* Project Cards */}
@@ -139,7 +139,7 @@ const handleMouseLeave = () => setHover(false);
                     }].map((project, index) => (
                         <div
                             key={index}
-                            className="relative hover:from-black hover:to-purple-700 hover:via-black transition-all duration-1000 shadow-lg text-white flex flex-col justify-between h-[430px] w-full max-w-full aspect-[16/9] bg-[length:150%_150%] hover:bg-[length:100%_100%] bg-gradient-to-b from-black to-purple-500 via-black border border-gray-700 rounded-3xl"
+                            className="relative hover:from-black hover:to-purple-700 hover:via-black transition-all duration-1000 shadow-lg text-white flex flex-col justify-between md:h-[430px] w-full max-w-full aspect-[16/9] bg-[length:150%_150%] hover:bg-[length:100%_100%] bg-gradient-to-b from-black to-purple-500 via-black border border-gray-700 rounded-3xl"
                         >
                             <div className="relative z-10">
                                 <div className="w-full overflow-hidden rounded-t-2xl">
@@ -179,11 +179,11 @@ const handleMouseLeave = () => setHover(false);
                 <p className="mt-4 text-white text-left max-w-7xl mx-auto p-6 text-2xl mb-20">
                     This course covers everything you need to become a proficient data scientist and AI expert. You&apos;ll learn data preprocessing, machine learning algorithms, deep learning, big data technologies, and how to apply AI models in real-world scenarios.
                 </p>
-                <div className="grid grid-cols-5 lg:grid-cols-2 gap-12 mt-8 px-6 text-gray-300 p-8 ml-36">
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 mt-8 px-6 text-gray-300 p-8 md:ml-36">
                     {/* Item 1 */}
                     <div className="flex items-center space-x-4">
                         <div>
-                            <Image src="/images/fullstackdevicon1.png" alt="Mode Icon"  width={80} height={80} className="w-20 h-20" />
+                            <Image src="/images/fullstackdevicon1.png" alt="Mode Icon"  width={80} height={80} className="" />
                         </div>
                         <div>
                             <h4 className="font-bold text-xl">Mode of the Course</h4>
@@ -193,7 +193,7 @@ const handleMouseLeave = () => setHover(false);
                     {/* Item 2 */}
                     <div className="flex items-center space-x-4">
                         <div>
-                            <Image src="/images/fullstackdevicon2.png" alt="Lectures Icon" width={80} height={80} className="w-20 h-20" />
+                            <Image src="/images/fullstackdevicon2.png" alt="Lectures Icon" width={80} height={80} className="" />
                         </div>
                         <div>
                             <h4 className="font-bold text-xl">No. of Lectures</h4>
@@ -278,7 +278,7 @@ const handleMouseLeave = () => setHover(false);
             </div>
 
             {/* Call to Action Section */}
-            <section>
+            <section className="px-2">
             <div
   className="mb-48 max-w-6xl mx-auto bg-zinc-950 flex lg:flex-row sm:flex-col items-center rounded-[35px] border-2 border-solid border-purple-800 shadow-lg p-10 relative mt-[100px]"
   onMouseMove={handleMouseMove}
@@ -292,8 +292,8 @@ const handleMouseLeave = () => setHover(false);
   }}
 >
         {/* Top Section */}
-        <div className="mb-10 text-center flex flex-col items-center justify-center ml-10">
-          <h1 className="text-5xl font-bold mb-8 mt-44">
+        <div className="mb-10 text-center flex flex-col items-center justify-center md:ml-10">
+          <h1 className="text-5xl font-bold mb-8 md:mt-44">
             Ready to Kickstart Your <span className="text-purple-600"><br/>Data Science & AI Career?</span>
           </h1>
           <p className="text-white text-2xl mt-4 text-center mb-16">

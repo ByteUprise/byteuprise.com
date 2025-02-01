@@ -18,6 +18,8 @@ const DevOpsServicesPage: React.FC = () => {
           <Image
             src="/images/devops.png"
             alt="DevOps GIF"
+            width={400}
+            height={400}
             className="w-full"
           />
           {/* Text Section */}
@@ -38,7 +40,9 @@ const DevOpsServicesPage: React.FC = () => {
                 <Image
                   src="/images/marketing-automation.gif"
                   alt="Automation Icon"
-                  className="w-12 h-12 mb-4"
+                  width={48}
+                  height={48}
+                  className="mb-4"
                 />
               </div>
               <h3 className="text-lg font-bold text-black">Automation</h3>
@@ -53,7 +57,9 @@ const DevOpsServicesPage: React.FC = () => {
                 <Image
                   src="/images/web.png"
                   alt="CI/CD Icon"
-                  className="w-12 h-12 mb-4"
+                  width={48}
+                  height={48}
+                  className=" mb-4"
                 />
               </div>
               <h3 className="text-lg font-bold text-black">CI/CD Pipelines</h3>
@@ -68,7 +74,9 @@ const DevOpsServicesPage: React.FC = () => {
                 <Image
                   src="/images/cloud-service.png"
                   alt="Cloud Services Icon"
-                  className="w-12 h-12 mb-4"
+                  width={48}
+                  height={48}
+                  className=" mb-4"
                 />
               </div>
               <h3 className="text-lg font-bold text-black">Cloud Services</h3>
@@ -83,7 +91,9 @@ const DevOpsServicesPage: React.FC = () => {
                 <Image
                   src="/images\monitoring.png"
                   alt="Monitoring Icon"
-                  className="w-12 h-12 mb-4"
+                  width={48}
+                  height={48}
+                  className=" mb-4"
                 />
               </div>
               <h3 className="text-lg font-bold text-black">Monitoring & Logging</h3>
@@ -162,7 +172,9 @@ const DevOpsServicesPage: React.FC = () => {
                   <Image
                     src="/images/cart-shopping-fast.png"
                     alt="E-commerce Icon"
-                    className="w-6 h-6 mr-2"
+                    width={24}
+                    height={24}
+                    className="mr-2"
                   />
                   E-commerce
                 </div>
@@ -183,7 +195,9 @@ const DevOpsServicesPage: React.FC = () => {
                   <Image
                     src="/images/doctor.png"
                     alt="Healthcare Icon"
-                    className="w-6 h-6 mr-2"
+                    width={24}
+                    height={24}
+                    className=" mr-2"
                   />
                   Healthcare
                 </div>
@@ -204,7 +218,9 @@ const DevOpsServicesPage: React.FC = () => {
                   <Image
                     src="/images/graduation-cap.png"
                     alt="Education Icon"
-                    className="w-6 h-6 mr-2"
+                    width={24}
+                    height={24}
+                    className=" mr-2"
                   />
                   Education
                 </div>
@@ -227,7 +243,9 @@ const DevOpsServicesPage: React.FC = () => {
                   <Image
                     src="/images/menu-dots.png"
                     alt="Other Industries Icon"
-                    className="w-6 h-6 mr-2"
+                    width={24}
+                    height={24}
+                    className="mr-2"
                   />
                   Other Industries
                 </div>

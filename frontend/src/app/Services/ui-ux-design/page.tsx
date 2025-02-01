@@ -22,7 +22,7 @@ const UIUXDesignPage: React.FC = () => {
         {/* Header Section */}
         <div className="flex flex-col md:flex-row items-center justify-between px-4 md:px-8">
           {/* Left Side: Text Content */}
-          <div className="md:w-1/2 text-center md:text-left mt-[-128px] p-8">
+          <div className="md:w-1/2 text-center md:text-left md:mt-[-128px] p-8">
             <h1 className="text-4xl md:text-7xl font-bold mb-6">UI/UX Design</h1>
             <p className="mt-4 mb-4 text-xl md:text-2xl text-gray-300">
               Shaping your ideas and molding them to look <br /> effectively appealing
@@ -34,7 +34,7 @@ const UIUXDesignPage: React.FC = () => {
 
           {/* Right Side: Image Placeholder */}
           <div className="md:w-1/2 flex justify-center mt-8 md:mt-0">
-            <div className="w-full md:w-[860px] h-[460px] md:h-[860px] rounded-lg flex items-center justify-center">
+            <div className="w-full md:w-[860px]  md:h-[860px] rounded-lg flex items-center justify-center">
               <Image
                 src="/images/uiuxcube.gif"
                 alt="UI/UX Cube"

@@ -30,8 +30,8 @@ const FullStackCoursePage: React.FC = () => {
       <Header />
       <div className=" flex flex-col md:flex-row items-center justify-between px-8">
         {/* Left Side: Text Content */}
-        <div className="md:w-1/2 text-center md:text-left text-top  mt-[-128] ml-12">
-          <h1 className="text-6xl font-bold mb-8">
+        <div className="md:w-1/2 text-center md:text-left text-top mt-16 md:mt-[-128] md:ml-12">
+          <h1 className="text-5xl md:text-6xl font-bold mb-8">
             Master Full Stack{" "}
             <span className="text-purple-600">
               <br />
@@ -48,13 +48,13 @@ const FullStackCoursePage: React.FC = () => {
         </div>
 
         {/* Right Side: Image Placeholder */}
-        <div className="md:w-1/2 flex justify-center mt-8 md:mt-0">
-          <div className="w-[860px] h-[860px] rounded-lg flex items-center justify-center">
+        <div className="md:w-1/2 flex justify-center ,d:mt-8 md:mt-0">
+          <div className="w-full md:w-[860px] md:h-[860px] rounded-lg flex items-center justify-center">
             {/* Replace the div below with your actual image */}
             <Image
               src="/images/fullstackdevmaster.gif"
               alt="Image 2"
-              width={700}
+              width={1000}
               height={700}
               className=" object-cover rounded-lg"
             />
@@ -70,7 +70,7 @@ const FullStackCoursePage: React.FC = () => {
         <p className="mt-6 text-center text-white text-lg">
           Master both front-end and back-end development skills
         </p>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-28 mt-32 px-8 justify-center items-center max-w-7xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8 md:gap-28 mt-8 md:mt-32 px-8 justify-center items-center max-w-7xl mx-auto">
           {[
             {
               title: "Front-end Development",
@@ -99,7 +99,7 @@ const FullStackCoursePage: React.FC = () => {
           ].map((highlight, index) => (
             <div
               key={index}
-              className="relative bg-gradient-to-br from-black to-black via-black hover:from-black hover:to-purple-700 hover:via-black transition-all duration-1000 p-8 rounded-xl shadow-lg text-white flex flex-col justify-between h-[350px] w-full max-w-full aspect-[16/9] bg-[length:150%_150%] hover:bg-[length:100%_100%] border border-gray-700"
+              className="relative bg-gradient-to-br from-black to-black via-black hover:from-black hover:to-purple-700 hover:via-black transition-all duration-1000 p-8 rounded-xl shadow-lg text-white flex flex-col justify-between md:h-[350px] w-full max-w-full aspect-[16/9] bg-[length:150%_150%] hover:bg-[length:100%_100%] border border-gray-700"
             >
               {/* Icon Section */}
               <div className="space-y-14">
@@ -130,7 +130,7 @@ const FullStackCoursePage: React.FC = () => {
       <section className="p-8 md:p-16 mb-16">
         <div className="flex flex-col items-center gap-6">
           <h1 className="text-white text-3xl mt-40">Projects</h1>
-          <h1 className="text-white text-4xl font-bold mb-40">
+          <h1 className="text-white text-4xl text-center font-bold mb-16 md:mb-40">
             Hands-On Experience
           </h1>
         </div>
@@ -252,7 +252,7 @@ const FullStackCoursePage: React.FC = () => {
           beginners and those looking to transition into web development
           careers.{" "}
         </p>
-        <div className="grid grid-cols-5 lg:grid-cols-2 gap-12 mt-8 px-6 text-gray-300 p-8 ml-36">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 mt-8  text-gray-300 p-4 md:p-8 md:ml-36">
           {/* Item 1 */}
           <div className="flex items-center space-x-4">
             <div>
@@ -260,7 +260,7 @@ const FullStackCoursePage: React.FC = () => {
                 src="/images/fullstackdevicon1.png"
                 alt="Mode Icon"
                 width={80} height={80}
-                className="w-20 h-20"
+                className=""
               />
             </div>
             <div>
@@ -275,7 +275,7 @@ const FullStackCoursePage: React.FC = () => {
                 src="/images/fullstackdevicon2.png"
                 alt="Lectures Icon"
                 width={80} height={80}
-                className="w-20 h-20"
+                className=""
               />
             </div>
             <div>
@@ -292,7 +292,7 @@ const FullStackCoursePage: React.FC = () => {
                 src="/images/fullstackdevicon3.png"
                 alt="Recording Icon"
                 width={80} height={80}
-                className="w-20 h-20"
+                className=""
               />
             </div>
             <div>
@@ -307,7 +307,7 @@ const FullStackCoursePage: React.FC = () => {
                 src="/images/fullstackdevicon4.png"
                 alt="Validity Icon"
                 width={80} height={80}
-                className="w-20 h-20"
+                className=""
               />
             </div>
             <div>
@@ -322,7 +322,7 @@ const FullStackCoursePage: React.FC = () => {
                 src="/images/fullstackdevicon5.png"
                 alt="Doubt Classes Icon"
                 width={80} height={80}
-                className="w-20 h-20"
+                className=""
               />
             </div>
             <div>
@@ -337,7 +337,7 @@ const FullStackCoursePage: React.FC = () => {
                 src="/images/fullstackdevicon6.png"
                 alt="Technologies Icon"
                 width={80} height={80}
-                className="w-20 h-20"
+                className=""
               />
             </div>
             <div>
@@ -354,7 +354,7 @@ const FullStackCoursePage: React.FC = () => {
                 src="/images/fullstackdevicon7.png"
                 alt="Start Date Icon"
                 width={80} height={80}
-                className="w-20 h-20"
+                className=""
               />
             </div>
             <div>
@@ -369,7 +369,7 @@ const FullStackCoursePage: React.FC = () => {
                 src="/images/fullstackdevicon8.png"
                 alt="Timings Icon"
                 width={80} height={80}
-                className="w-20 h-20"
+                className=""
               />
             </div>
             <div>
@@ -386,7 +386,7 @@ const FullStackCoursePage: React.FC = () => {
                 src="/images/fullstackdevicon9.png"
                 alt="Schedule Icon"
                 width={80} height={80}
-                className="w-20 h-20"
+                className=""
               />
             </div>
             <div>
@@ -400,9 +400,9 @@ const FullStackCoursePage: React.FC = () => {
       </div>
 
       {/* Call to Action Section */}
-      <section>
+      <section className="px-4">
         <div
-          className="mb-48 max-w-6xl mx-auto bg-zinc-950 flex lg:flex-row sm:flex-col items-center rounded-[35px] border-2 border-solid border-purple-800 shadow-lg p-10 relative mt-[100px]"
+          className="mb-48 px-2 max-w-6xl mx-auto bg-zinc-950 flex lg:flex-row sm:flex-col items-center rounded-[35px] border-2 border-solid border-purple-800 shadow-lg p-10 relative mt-[100px]"
           onMouseMove={handleMouseMove}
           onMouseEnter={handleMouseEnter} // Start glow on mouse enter
           onMouseLeave={handleMouseLeave} // Remove glow on mouse leave
@@ -414,8 +414,8 @@ const FullStackCoursePage: React.FC = () => {
           }}
         >
           {/* Top Section */}
-          <div className="mb-10 text-center flex flex-col items-center justify-center ml-52">
-            <h1 className="text-5xl font-bold mb-8 mt-44">
+          <div className="mb-10  text-center flex flex-col items-center justify-center p-8 md:ml-52">
+            <h1 className="text-5xl font-bold mb-8 md:mt-44">
               Ready To Start Your{" "}
               <span className="text-purple-600">Journey?</span>
             </h1>

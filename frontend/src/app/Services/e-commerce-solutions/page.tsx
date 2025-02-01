@@ -25,8 +25,8 @@ const EcommerceSolutionsPage: React.FC = () => {
         {/* Header Section */}
         <div className=" flex flex-col md:flex-row items-center justify-between px-8">
           {/* Left Side: Text Content */}
-          <div className="md:w-1/2 text-center md:text-left text-top  mt-[-256] p-8 ">
-            <h1 className="text-7xl font-bold mb-8">
+          <div className="md:w-1/2 text-center md:text-left text-top  md:mt-[-256] p-8 ">
+            <h1 className="text-5xl md:text-7xl font-bold mb-8">
               Ecommerce Solutions
             </h1>
             <p className="mt-4 mb-4 text-2xl text-gray-300">
@@ -39,12 +39,14 @@ const EcommerceSolutionsPage: React.FC = () => {
 
           {/* Right Side: Image Placeholder */}
           <div className="md:w-1/2 flex justify-center mt-8 md:mt-0">
-            <div className="w-[860px] h-[860px] rounded-lg flex items-center justify-center">
+            <div className="md:w-[860px] md:h-[860px] rounded-lg flex items-center justify-center">
               {/* Replace the div below with your actual image */}
               <Image
                 src="/images/abox.gif"
                 alt="Ecommerce Illustration"
-                className="w-[700px] h-[700px] object-cover rounded-lg"
+                width={700}
+                height={700}
+                className=" object-cover rounded-lg"
               />
             </div>
           </div>
@@ -52,14 +54,16 @@ const EcommerceSolutionsPage: React.FC = () => {
 
         <div className="text-center mt-16 bg-black py-8">
           <h2 className="text-5xl p-5 mb-16 font-bold text-white">Optimizing Your Ecommerce Journey</h2>
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-8 p-16">
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-8 p-4 md:p-16">
             {/* Card 1 */}
             <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
               <div className="flex justify-center">
                 <Image
                   src="/images/uiuximg1.png"
                   alt="Strategy Icon"
-                  className="w-24 h-28 mb-4 mt-8"
+                  width={96}
+                  height={96}
+                  className="mb-4 mt-8"
                 />
               </div>
               <h3 className="text-2xl font-bold text-black">Business Strategy & Research</h3>
@@ -74,7 +78,9 @@ const EcommerceSolutionsPage: React.FC = () => {
                 <Image
                   src="/images/uiuximg2.png"
                   alt="Product Design Icon"
-                  className="w-24 h-28 mb-4 mt-8"
+                  width={96}
+                  height={96}
+                  className=" mb-4 mt-8"
                 />
               </div>
               <h3 className="text-2xl font-bold text-black">Custom Product Design</h3>
@@ -89,7 +95,9 @@ const EcommerceSolutionsPage: React.FC = () => {
                 <Image
                   src="/images/uiuximg3.png"
                   alt="Development Icon"
-                  className="w-24 h-28 mb-4 mt-8"
+                  width={96}
+                  height={96}
+                  className=" mb-4 mt-8"
                 />
               </div>
               <h3 className="text-2xl font-bold text-black">Seamless Ecommerce Development</h3>
@@ -104,7 +112,9 @@ const EcommerceSolutionsPage: React.FC = () => {
                 <Image
                   src="/images/uiuximg4.png"
                   alt="QA Icon"
-                  className="w-24 h-28 mb-4 mt-8"
+                  width={96}
+                  height={96}
+                  className=" mb-4 mt-8"
                 />
               </div>
               <h3 className="text-2xl font-bold text-black">Quality Assurance & Optimization</h3>
@@ -116,7 +126,7 @@ const EcommerceSolutionsPage: React.FC = () => {
         </div>
 
         {/* Call to Action */}
-        <div className="mt-8 bg-[#8C52FF] text-center py-4 px-6 rounded-3xl flex flex-col items-center w-11/12 ml-14">
+        <div className="mt-8 bg-[#8C52FF] text-center py-4 px-6 rounded-3xl flex flex-col items-center w-11/12 ml-4 md:ml-14">
           <h3 className="text-5xl font-bold py-5 mb-[-4]">Transform Your Ecommerce Vision</h3>
           <p className="text-gray-200 py-5 mb-4 text-2xl">
             We provide high-performance ecommerce solutions that drive results and optimize your business processes.
@@ -177,7 +187,7 @@ const EcommerceSolutionsPage: React.FC = () => {
           Rely on our expertise to deliver high-impact ecommerce designs and platforms that create a lasting impression on your users.
 
 </p>
-          <div className="space-y-8 p-32 gap-8">
+          <div className="space-y-8 p-4 md:p-32 gap-8">
             {/* Supply Chain */}
             <div
               className={`group bg-white p-4 rounded-xl text-black transition-all duration-300 ${
@@ -192,7 +202,9 @@ const EcommerceSolutionsPage: React.FC = () => {
                   <Image
                     src="/images/uiuxSupplyChain.png"
                     alt="Supply Chain Icon"
-                    className="w-8 h-8 mr-2 ml-2"
+                    width={32}
+                    height={32}
+                    className="mr-2 ml-2"
                   />
                   <p className="text-center text-xl font-bold text-black text-cm mt-1 py-2 ml-4">
                     Supply Chain
@@ -226,7 +238,9 @@ const EcommerceSolutionsPage: React.FC = () => {
                   <Image
                     src="/images/uiuxOnDemand.png"
                     alt="On-Demand Icon"
-                    className="w-8 h-8 mr-2 ml-2"
+                    width={32}
+                    height={32}
+                    className=" mr-2 ml-2"
                   />
                   <p className="text-center text-xl font-bold text-black text-cm mt-1 py-2 ml-4">
                     On-Demand
@@ -260,7 +274,9 @@ const EcommerceSolutionsPage: React.FC = () => {
                   <Image
                     src="/images/uiuxConglomerate.png"
                     alt="Conglomerate Icon"
-                    className="w-8 h-8 mr-2 ml-2"
+                    width={32}
+                    height={32}
+                    className=" mr-2 ml-2"
                   />
                   <p className="text-center text-xl font-bold text-black text-cm mt-1 py-2 ml-4">
                     Conglomerate
@@ -294,7 +310,9 @@ const EcommerceSolutionsPage: React.FC = () => {
                   <Image
                     src="/images/uiuxOtherIndustries.png"
                     alt="Other Industries Icon"
-                    className="w-8 h-8 mr-2 ml-2"
+                    width={32}
+                    height={32}
+                    className=" mr-2 ml-2"
                   />
                   <p className="text-center text-xl font-bold text-black text-cm mt-1 py-2 ml-4">
                     Other Industries

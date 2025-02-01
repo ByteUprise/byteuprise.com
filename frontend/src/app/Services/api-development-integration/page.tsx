@@ -19,6 +19,8 @@ const ApiDevelopmentIntegrationPage: React.FC = () => {
           <Image
             src="/images/api-removebg-preview.png"
             alt="API Development GIF"
+            width={400}
+            height={400}
             className="w-full"
           />
           {/* Text Section */}
@@ -39,7 +41,9 @@ const ApiDevelopmentIntegrationPage: React.FC = () => {
                 <Image
                   src="/images/creativity.png"
                   alt="API Design Icon"
-                  className="w-12 h-12 mb-4"
+                  width={48}
+                  height={48}
+                  className=" mb-4"
                 />
               </div>
               <h3 className="text-lg font-bold text-black">Custom API Design</h3>
@@ -54,7 +58,9 @@ const ApiDevelopmentIntegrationPage: React.FC = () => {
                 <Image
                   src="/images/integration.png"
                   alt="API Integration Icon"
-                  className="w-12 h-12 mb-4"
+                  width={48}
+                  height={48}
+                  className="mb-4"
                 />
               </div>
               <h3 className="text-lg font-bold text-black">Seamless Integration</h3>
@@ -69,7 +75,9 @@ const ApiDevelopmentIntegrationPage: React.FC = () => {
                 <Image
                   src="/images/robustness.png"
                   alt="API Security Icon"
-                  className="w-12 h-12 mb-4"
+                  width={48}
+                  height={48}
+                  className=" mb-4"
                 />
               </div>
               <h3 className="text-lg font-bold text-black">Robust Security</h3>
@@ -82,9 +90,11 @@ const ApiDevelopmentIntegrationPage: React.FC = () => {
             <div className="p-4 bg-white rounded-lg shadow-md transition duration-300 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-purple-800">
               <div className="flex justify-center">
                 <Image
-                  src="images/24-hours.png"
+                  src="/images/24_hours.png"
                   alt="API Support Icon"
-                  className="w-12 h-12 mb-4"
+                  width={48}
+                    height={48}
+                  className=" mb-4"
                 />
               </div>
               <h3 className="text-lg font-bold text-black">24/7 API Support</h3>
@@ -163,7 +173,9 @@ const ApiDevelopmentIntegrationPage: React.FC = () => {
                   <Image
                     src="/images/cart-shopping-fast.png"
                     alt="E-commerce Icon"
-                    className="w-6 h-6 mr-2"
+                    width={24}
+                    height={24}
+                    className=" mr-2"
                   />
                   E-commerce
                 </div>
@@ -184,7 +196,9 @@ const ApiDevelopmentIntegrationPage: React.FC = () => {
                   <Image
                     src="/images/doctor.png"
                     alt="Healthcare Icon"
-                    className="w-6 h-6 mr-2"
+                    width={24}
+                    height={24}
+                    className=" mr-2"
                   />
                   Healthcare
                 </div>
@@ -205,7 +219,9 @@ const ApiDevelopmentIntegrationPage: React.FC = () => {
                   <Image
                     src="/images/graduation-cap.png"
                     alt="Education Icon"
-                    className="w-6 h-6 mr-2"
+                    width={24}
+                    height={24}
+                    className=" mr-2"
                   />
                   Education
                 </div>
@@ -228,7 +244,9 @@ const ApiDevelopmentIntegrationPage: React.FC = () => {
                   <Image
                     src="/images/menu-dots.png"
                     alt="Other Industries Icon"
-                    className="w-6 h-6 mr-2"
+                    width={24}
+                    height={24}
+                    className=" mr-2"
                   />
                   Other Industries
                 </div>
