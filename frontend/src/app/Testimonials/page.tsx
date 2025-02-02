@@ -146,13 +146,13 @@ const Testimonals = () => {
               </div>
 
               {/* Details */}
-              <div className="mb-4 mt-[70px]">
+              <div className="mb-4 mt-[50px]">
                 <p className="flex  text-2xl items-center text-center font-bold text-black">
                   {card.text}
                 </p>
               </div>
 
-              <div className="mb-4 ml-[20px] mt-[70px] border-l-2 border-gray-400">
+              <div className="mb-4 ml-[20px] mt-[50px] border-l-2 border-gray-400">
                 <p className="flex items-center text-black ml-[10px]">
                   <span className="material-icons text-white mr-2"></span>
                   {card.name}
@@ -174,11 +174,11 @@ const Testimonals = () => {
         <h2 className="text-4xl font-bold text-white ml-[780px] mt-[100px]">
           Reviews
         </h2>
-        <div className="min-h-screen flex flex-wrap w-full items-center gap-8  ml-[170px]  ">
+        <div className=" flex flex-wrap w-full items-center gap-8  ml-[220px] mt-[80px] ">
           {Reviews.map((card, index) => (
             <div
               key={index}
-              className=" border border-gray-600 text-white rounded-xl p-6 w-[400px] shadow-lg bg-gradient-to-br bg-[length:150%] hover:bg-[length:110%] from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out   h-[400px] "
+              className=" border border-gray-600 text-white rounded-xl p-6 w-[400px] shadow-lg bg-gradient-to-br bg-[length:150%] hover:bg-[length:110%] from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out  h-[400px] "
             >
               {/* Details */}
               <div className="mb-4 mt-[50px]">
@@ -208,14 +208,14 @@ const Testimonals = () => {
           ))}
         </div>
       </section>
-      <section>
+      <section className="mt-[100px]">
         <svg
           width="1135"
           height="6"
           viewBox="0 0 1135 6"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
-          className="ml-[310px] mt-0"
+          className="ml-[280px] mt-0"
         >
           <line
             x1="-0.00396474"
