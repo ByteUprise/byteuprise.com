@@ -152,7 +152,7 @@ const UIUXDesignPage: React.FC = () => {
           </p>
           <div className="space-y-8 p-8 md:p-32 gap-8">
             {/* Dropdowns */}
-            {["supply-chain", "on-demand", "conglomerate", "other-industries"].map((industry) => (
+            {["supplychain", "ondemand", "conglomerate", "otherindustries"].map((industry) => (
               <div
                 key={industry}
                 className={`group bg-white p-4 rounded-xl text-black transition-all duration-300 ${openDropdown === industry ? "bg-gray-100" : ""}`}
@@ -179,7 +179,7 @@ const UIUXDesignPage: React.FC = () => {
                   className={`mt-4 text-black ml-16 ${openDropdown === industry ? "block" : "hidden"}`}
                 >
                   <p>
-                    {industry === "supply-chain"
+                    {industry === "supplychain"
                       ? "Bringing business closer to customers, educating them, and creating reliability using UI/UX enabled marketable designs."
                       : industry === "on-demand"
                       ? "Our UI/UX designs will help your brand to be vocal and gain a progressive momentum in this digital world."
