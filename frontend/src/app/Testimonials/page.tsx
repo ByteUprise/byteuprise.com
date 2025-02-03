@@ -174,19 +174,11 @@ const Testimonals = () => {
         <h2 className="text-4xl font-bold text-white text-center mt-[100px]">
           Reviews
         </h2>
-<<<<<<< HEAD
         <div className="min-h-screen flex flex-wrap w-full items-center gap-8  p-4 md:ml-[90px]  ">
           {Reviews.map((card, index) => (
             <div
               key={index}
               className=" border border-gray-600 text-white rounded-xl p-6 w-[400px] shadow-lg bg-gradient-to-br bg-[length:150%] hover:bg-[length:110%] from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out   md:h-[400px] "
-=======
-        <div className=" flex flex-wrap w-full items-center gap-8  ml-[220px] mt-[80px] ">
-          {Reviews.map((card, index) => (
-            <div
-              key={index}
-              className=" border border-gray-600 text-white rounded-xl p-6 w-[400px] shadow-lg bg-gradient-to-br bg-[length:150%] hover:bg-[length:110%] from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out  h-[400px] "
->>>>>>> e1ff342de75c93abe109664502dc9ec5eff7573d
             >
               {/* Details */}
               <div className="mb-4 mt-[50px]">
@@ -223,11 +215,7 @@ const Testimonals = () => {
           viewBox="0 0 1135 6"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
-<<<<<<< HEAD
           className="w-full px-2 md:px-0 mx-auto mt-0"
-=======
-          className="ml-[280px] mt-0"
->>>>>>> e1ff342de75c93abe109664502dc9ec5eff7573d
         >
           <line
             x1="-0.00396474"
