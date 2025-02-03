@@ -10,7 +10,7 @@ export default function Blenz() {
     <main className="bg-black text-white min-h-screen "><br></br>
       {/* Hero Section */}
       <Header />
-     <section className="bg-[#8357DA]">
+     <section className="bg-[#8357DA] h-[650px]">
       <div className=" max-w-7xl h-[700px] mx-auto ml-[220px] ">
       <p className="text-white text-4xs pt-[110px] font-bold">BUILD WITH REFOUNDRY</p>
       <h1 className="text-white text-8xl font-bold pt-[20px] ">Blenz</h1>
@@ -24,7 +24,7 @@ export default function Blenz() {
 
 <div className="relative z-10 w-[400px] h-[500px] bg-[url('/coffee.jpeg')] bg-cover bg-center ml-[500px]"></div>
 
-<svg width="388" height="388" viewBox="0 0 388 388" fill="none" xmlns="http://www.w3.org/2000/svg" className="absolute z-0 mt-[200px] ml-[850px]">
+<svg width="388" height="388" viewBox="0 0 388 388" fill="none" xmlns="http://www.w3.org/2000/svg" className="absolute z-0 mt-[200px] ml-[780px]">
 <g filter="url(#filter0_f_4694_9045)">
 <circle cx="194" cy="194" r="190" fill="black"/>
 <circle cx="194" cy="194" r="189.5" stroke="#8C52FF"/>
