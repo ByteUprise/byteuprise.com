@@ -73,7 +73,7 @@ const GraduateScroll = () => {
         <div className="my-marquee-content">
           <div className="my-marquee-animate gap-2 md:gap-6">
             {graduates.map((item, idx) => (
-              <div key={idx} className="flex flex-row gap-2 bg-indigo-900 rounded-2xl h-[100px]">
+              <div key={idx} className="flex flex-row gap-2 bg-[#8C52FF] rounded-2xl h-[100px]">
                 <Image
                   src={item.image}
                   alt={item.name}
@@ -96,7 +96,7 @@ const GraduateScroll = () => {
         <div className="my-marquee-content">
           <div className="my-marquee-animate middle gap-2 md:gap-6"> {/* Middle marquee scrolling left to right */}
             {graduates1.map((item, idx) => (
-              <div key={idx} className="flex flex-row gap-2 bg-indigo-900 rounded-2xl h-[100px]">
+              <div key={idx} className="flex flex-row gap-2  bg-[#8C52FF] rounded-2xl h-[100px]">
                 <Image
                   src={item.image}
                   alt={item.name}
@@ -119,7 +119,7 @@ const GraduateScroll = () => {
         <div className="my-marquee-content">
           <div className="my-marquee-animate gap-2 md:gap-4">
             {graduates.map((item, idx) => (
-              <div key={idx} className="flex flex-row gap-2 bg-indigo-900 rounded-2xl h-[100px]">
+              <div key={idx} className="flex flex-row gap-2  bg-[#8C52FF] rounded-2xl h-[100px]">
                 <Image
                   src={item.image}
                   alt={item.name}

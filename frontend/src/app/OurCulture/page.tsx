@@ -1,0 +1,180 @@
+import Header from '@/components/Header/Header'
+import React from 'react'
+import Image from 'next/image'
+import {
+    FaSearch,
+    FaRocket,
+  } from "react-icons/fa";
+  import { IoExtensionPuzzleOutline } from "react-icons/io5";
+  import { FaHandshake } from "react-icons/fa";
+import Footer from '@/components/footer';
+const pillars = [
+  {
+    title: "Dig Deeper",
+    description:
+      "We delve deep into understanding the intricacies of our work and always strive for excellence.",
+    icon: <FaSearch />, // React Icon component
+  },
+  {
+    title: "Leap Further",
+    description:
+      "Innovation is at our core; we challenge norms to achieve greater possibilities.",
+    icon: <FaRocket />, // React Icon component
+  },
+  {
+    title: "Stand Together",
+    description:
+      "Teamwork makes the dream work. Together, we achieve the extraordinary.",
+    icon: <FaHandshake />, // React Icon component
+  },
+  {
+    title: "Stay Clever",
+    description:
+      "Adaptability and clever thinking keep us ahead of the curve in everything we do.",
+    icon: <IoExtensionPuzzleOutline />, // React Icon component
+  },
+];
+const values = [
+    {
+      title: "Individuality",
+      description:
+        "At ByteUprise, we value and celebrate uniqueness as integral to our identity.",
+      image: "/blue-white-crystal-textured-background_53876-86340.jpg", // Corrected path for the image
+    },
+    {
+      title: "Curiosity",
+      description:
+        "Our spirit pushes for discovery, guiding every ByteUprise innovation.",
+      image: "/blue-white-crystal-textured-background_53876-86340.jpg", // Corrected path for the image
+    },
+    {
+      title: "Possibility",
+      description:
+        "Our belief in potential drives us to aim for and achieve the impossible.",
+      image: "/blue-white-crystal-textured-background_53876-86340.jpg", // Corrected path for the image
+    },
+  ];
+  
+const Culture = () => {
+  return ( 
+    <div className='relative min-h-screen bg-black text-white'>
+      <Header/>
+        <section className='relative md:px-24 py-2'>
+        <Image src={'/Rectangle.png'} alt='' width={1400} height={500}></Image>
+        <div className='relative flex flex-col md:flex-row gap-8 top-[-150px] md:top-[-500px]'>
+          <div className='px-8'>
+          <h1 className='text-6xl text-white font-bold'>Our Culture</h1>
+          <p className='text-white text-2xl mt-4'>ByteUprsie’s culture centers on determination, collaboration, continuous improvement, and bravery. These behaviors radiate from everybody who works here, and they’re the foundations on which we boldly adventure into the future.</p>
+          </div>
+          <Image  src={'/Group 24590.jpg'} alt='group' width={550} height={600} className='relative md:right-[50px] rounded-2xl'></Image>
+        </div>
+        </section>
+        <section className='relative md:px-16 md:top-[-200px]'>
+        <h1 className='text-6xl text-white text-center font-bold'>Pillars of Strength</h1>
+        <p className='text-white text-2xl text-center mt-4'>Our pillars are the reason we’re shaping the industry. Our pillars are the reason we’re unstoppable.</p>
+        <div className='grid grid-cols-1 md:grid-cols-4 gap-4 md:gap-0 mt-8 pl-8 md:pl-0'>
+        {pillars.map((pillar, index) => (
+                <div
+                  key={index}
+                  className="flex flex-col items-center  w-[300px] h-[400px] rounded-2xl bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out  border-2 border-solid border-gray-400 p-8"
+                >
+                  <div className="text-4xl w-[80px] h-[80px] mb-4 text-purple-300 flex justify-center icones">
+                    {/* Icon */}
+                    {pillar.icon}
+                  </div>
+                  <h3 className="text-xl font-semibold mb-2">{pillar.title}</h3>
+                  <p className='text-center'>{pillar.description}</p>
+                </div>
+              ))}
+
+        </div>
+        </section>
+         <section className="p-8 md:p-16">
+                <div className="flex flex-col items-center gap-2">
+                  <h1 className="text-white text-4xl  font-bold mb-4">
+                  What we stand for
+                  </h1>
+                  <p className='text-center  text-2xl mb-16'>To support our goal, we operate under 3 pillars. Each one is integral to our company culture and how we operate.</p>
+                </div>
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                  {values.map((item, index) => (
+                    <div
+                      key={index}
+                      className=" group relative flex flex-col gap-8  border-2  border-gray-600 rounded-2xl  bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out"
+                    >
+        
+                      <div className="realative z-10 ">
+                        <Image src={item.image} alt='work' width={470} height={10}></Image>
+                        <div className='p-6'>
+                        <h1 className="text-white-400  text-[24px] font-bold mb-4">
+                          {item.title}
+                        </h1>
+                        <p className="text-white-300 mb-8">{item.description}</p>
+                        </div>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </section>
+              <section className='relative  mb-16 px-4 md:px-16 '>
+                <h1 className='text-5xl md:text-6xl text-center font-bold mb-16'>Social Responsibility</h1>
+                <div className='relative flex flex-col md:flex-row items-center md:px-32'>
+                <div className='bg-[#8C52FF] py-4 md:py-8 pl-4 md:pl-16 pr-4 md:pr-24 rounded-2xl'>
+                <p className='text-white text-xl'>
+                     ByteUprise is committed to supporting philanthropic efforts
+                    to benefit children and families in both the United States
+                     and India, including social programs, medical causes, and
+                     education. Through direct corporate donations and sponsored
+                     employee team involvement in fundraising events, ByteUprise
+                     believes in elevating our shared responsibility to give back
+                     and benefit our communities:
+                  </p>
+                <ul className="list-disc pl-8 text-xl">
+                     <li>
+                       Donated medical equipment, PPE for healthcare personnel,
+                       and food for patients to multiple medical facilities in
+                      Jaipur to help address the India COVID-19 crisis.
+                     </li>
+                     <li>
+                       professionals in Jaipur hospitals as a token of
+                       representative gratitude for the dedication and compassion
+                       of all healthcare workers across India working tirelessly
+                       to treat COVID patients.
+                     </li>
+                     <li>
+                      1,000,000 meal donation to Greater Chicago Food
+                       Depository.
+                    </li>
+                     <li>
+                       Team participation in Safe Haven Run - IL to help combat
+                      homelessness.
+                     </li>
+                     <li>
+                      Monthly donation to Akshaya Patra Foundation to support
+                       food relief.
+                     </li>
+                     <li>
+                       Annual educational scholarship program sponsoring 50
+                       students.
+                     </li>
+                    <li>
+                       Monthly financial assistance for 100 thalassemia patients.
+                    </li>
+                  </ul>
+                  </div>
+                  <Image src={"/Component 86.png"} alt='' width={400} height={400} className='relative md:left-[-80px]'></Image>
+                  </div>
+              </section>
+              <Footer/>
+    </div>
+  )
+}
+
+export default Culture
+
+
+
+
+
+
+
