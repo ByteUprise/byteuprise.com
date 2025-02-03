@@ -89,8 +89,8 @@ const Testimonals = () => {
     <main className="min-h-screen bg-black text-white w-full">
       <Header />
       {/* Hero Section */}
-      <section className="relative flex flex-col md:flex-row items-center justify-between px-8 md:px-24 py-16 md:py-32">
-        <div className="max-w-full md:max-w-3xl mb-12 md:mb-0 ml-[170px]">
+      <section className="relative flex flex-col md:flex-row items-center justify-between px-8 md:px-28 py-16 md:py-32">
+        <div className="max-w-full md:max-w-3xl mb-12 md:mb-0 ">
           <h1 className="text-2xl md:text-2xl font-bold mb-4">
             Intern’s story
           </h1>
@@ -104,7 +104,7 @@ const Testimonals = () => {
           </div>
         </div>
 
-        <div className="w-[500px] h-[500px] bg-[url('/reviewBackground.jpeg')] bg-cover bg-center mr-[180px] rounded-2xl">
+        <div className="md:w-[500px] md:h-[500px] bg-[url('/reviewBackground.jpeg')] bg-cover bg-center rounded-2xl">
           <svg
             width="60"
             height="63"
@@ -131,14 +131,14 @@ const Testimonals = () => {
 
       {/* Programs Section */}
       <section>
-        <h2 className="text-4xl font-bold mb-4 text-white ml-[660px]">
+        <h2 className="text-4xl font-bold mb-4 text-white text-center">
           What our intern&apos;s say
         </h2>
-        <div className="min-h-screen flex flex-wrap w-full items-center gap-8 p-6 ml-[200px] mt-[100px] ">
+        <div className="min-h-screen flex flex-wrap w-full items-center gap-8 p-6 md:ml-[70px] mt-[100px] ">
           {cards.map((card, index) => (
             <div
               key={index}
-              className="bg-white border border-gray-600 text-white rounded-2xl p-6 w-[400px]  shadow-lg bg-gradient-to-br bg-[length:250%] hover:bg-[length:130%] from-white via-white to-gray-700 transition-all duration-300 ease-in-out  "
+              className="bg-white border border-gray-600 text-white rounded-3xl p-6 w-[400px]  shadow-lg bg-gradient-to-br bg-[length:250%] hover:bg-[length:130%] from-white via-white to-gray-700 transition-all duration-300 ease-in-out  "
             >
               {/* Icon and Title */}
               <div className="flex items-center mb-4 ">
@@ -171,14 +171,14 @@ const Testimonals = () => {
         </div>
       </section>
       <section>
-        <h2 className="text-4xl font-bold text-white ml-[780px] mt-[100px]">
+        <h2 className="text-4xl font-bold text-white text-center mt-[100px]">
           Reviews
         </h2>
-        <div className="min-h-screen flex flex-wrap w-full items-center gap-8  ml-[170px]  ">
+        <div className="min-h-screen flex flex-wrap w-full items-center gap-8  p-4 md:ml-[90px]  ">
           {Reviews.map((card, index) => (
             <div
               key={index}
-              className=" border border-gray-600 text-white rounded-xl p-6 w-[400px] shadow-lg bg-gradient-to-br bg-[length:150%] hover:bg-[length:110%] from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out   h-[400px] "
+              className=" border border-gray-600 text-white rounded-xl p-6 w-[400px] shadow-lg bg-gradient-to-br bg-[length:150%] hover:bg-[length:110%] from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out   md:h-[400px] "
             >
               {/* Details */}
               <div className="mb-4 mt-[50px]">
@@ -215,7 +215,7 @@ const Testimonals = () => {
           viewBox="0 0 1135 6"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
-          className="ml-[310px] mt-0"
+          className="w-full px-2 md:px-0 mx-auto mt-0"
         >
           <line
             x1="-0.00396474"
@@ -227,12 +227,12 @@ const Testimonals = () => {
           />
         </svg>
 
-        <div className="flex flex-col ml-[120px] md:flex-row">
+        <div className="flex flex-row">
           <div>
-            <h1 className="text-white text-7xl font-bold ml-[400px] mt-[50px]">
+            <h1 className="text-white text-5xl md:text-7xl font-bold ml-2 md:ml-[400px] mt-[50px]">
               45+
             </h1>
-            <p className=" ml-[400px]">Happy Customer</p>
+            <p className=" ml-2 md:ml-[400px]">Happy Customer</p>
           </div>
           <svg
             width="3"
@@ -240,16 +240,16 @@ const Testimonals = () => {
             viewBox="0 0 3 167"
             fill="none"
             xmlns="http://www.w3.org/2000/svg"
-            className="ml-[80px] mt-[40px]"
+            className="md:ml-[80px] mt-[40px]"
           >
             <line x1="1.5" x2="1.5" y2="167" stroke="#A1A1A1" strokeWidth="3" />
           </svg>
 
           <div>
-            <h1 className="text-white text-7xl font-bold ml-[40px] mt-[50px]">
+            <h1 className="text-white text-5xl md:text-7xl font-bold ml-2 ml-[40px] mt-[50px]">
               5k+
             </h1>
-            <p className=" ml-[40px]">Hours spent on craft</p>
+            <p className=" ml-2 md:ml-[40px]">Hours spent on craft</p>
           </div>
           <svg
             width="3"
@@ -257,16 +257,16 @@ const Testimonals = () => {
             viewBox="0 0 3 167"
             fill="none"
             xmlns="http://www.w3.org/2000/svg"
-            className="ml-[80px] mt-[40px]"
+            className="ml-2 md:ml-[80px] mt-[40px]"
           >
             <line x1="1.5" x2="1.5" y2="167" stroke="#A1A1A1" strokeWidth="3" />
           </svg>
 
           <div>
-            <h1 className="text-white text-7xl font-bold ml-[40px] mt-[50px]">
+            <h1 className="text-white text-5xl md:text-7xl font-bold ml-2 md:ml-[40px] mt-[50px]">
               4.8
             </h1>
-            <p className=" ml-[40px]">Review rate</p>
+            <p className="ml-2 md:ml-[40px]">Review rate</p>
           </div>
         </div>
       </section>
