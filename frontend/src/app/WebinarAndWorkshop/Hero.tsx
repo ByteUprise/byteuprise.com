@@ -1,0 +1,66 @@
+"use client";
+import React, { MouseEvent } from "react";
+import { FaArrowRightLong } from "react-icons/fa6";
+
+export default function Hero() {
+  const handleMouseEnter = (e: MouseEvent<HTMLButtonElement>) => {
+    const button = e.currentTarget;
+    const ripple = button.querySelector(".ripple") as HTMLElement;
+
+    // Center the ripple effect on the button
+    ripple.style.left = "-5%";
+    ripple.style.top = "50%";
+    ripple.classList.add("animate-ripple");
+  };
+
+  const handleMouseLeave = (e: MouseEvent<HTMLButtonElement>) => {
+    const button = e.currentTarget;
+    const ripple = button.querySelector(".ripple") as HTMLElement;
+    ripple.classList.remove("animate-ripple");
+  };
+
+  const buttonData = [
+    {
+      label: "Join now",
+      onClick: handleMouseEnter,
+    },
+
+
+  ];
+
+  return (
+    <div className="bg-black text-white overflow-x-hidden">
+      <div className="h-[600px] w-screen">
+        <div className="sm:pl-16 relative">
+          <img
+            src="/images/circle.png"
+            className="sm:h-[500px] sm:w-[1200px] h-[auto] w-[100%] sm:pr-0 pr-20 pt-5"
+            alt="Circle"
+          />
+          <div className="absolute sm:top-1/4 sm:left-[100px]">
+            <h1 className="sm:text-3xl sm:font-bold pl-[6rem] pt-10 sm:pl-0 text-3xl">
+              Learn , Upskills , and Network
+              <br /> with ByteUprise Webinars
+              <br /> and workshops
+            </h1>
+
+            <div className="main absolute top-1/6 left mt-8 pl-[6rem] sm:pl-0">
+              {buttonData.map((button, index) => (
+                <button
+                  key={index}
+                  onMouseEnter={handleMouseEnter}
+                  onMouseLeave={handleMouseLeave}
+                  className="group relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] px-7 py-2 rounded-s-full rounded-e-full m-2 transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white"
+                >
+                  <span className="ripple absolute w-3 h-3 bg-white/20 rounded-full -translate-x-1/2 -translate-y-1/2 "></span>
+                  {button.label}
+                  <FaArrowRightLong className="inline-block pl-1 text-[#8C52FF] group-hover:text-white transition-colors duration-200" />
+                </button>
+              ))}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
