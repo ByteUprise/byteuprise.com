@@ -20,6 +20,7 @@ export interface Config {
     activeinternships: Activeinternship;
     userstats: Userstat;
     feedback: Feedback;
+    blogview: Blogview;
     'payload-locked-documents': PayloadLockedDocument;
     'payload-preferences': PayloadPreference;
     'payload-migrations': PayloadMigration;
@@ -35,6 +36,7 @@ export interface Config {
     activeinternships: ActiveinternshipsSelect<false> | ActiveinternshipsSelect<true>;
     userstats: UserstatsSelect<false> | UserstatsSelect<true>;
     feedback: FeedbackSelect<false> | FeedbackSelect<true>;
+    blogview: BlogviewSelect<false> | BlogviewSelect<true>;
     'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
     'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
     'payload-migrations': PayloadMigrationsSelect<false> | PayloadMigrationsSelect<true>;
@@ -236,6 +238,18 @@ export interface Feedback {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "blogview".
+ */
+export interface Blogview {
+  id: string;
+  blogId: string;
+  views?: number | null;
+  engagements?: number | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "payload-locked-documents".
  */
 export interface PayloadLockedDocument {
@@ -276,6 +290,10 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'feedback';
         value: string | Feedback;
+      } | null)
+    | ({
+        relationTo: 'blogview';
+        value: string | Blogview;
       } | null);
   globalSlug?: string | null;
   user: {
@@ -457,6 +475,17 @@ export interface FeedbackSelect<T extends boolean = true> {
   comments?: T;
   createdAt?: T;
   updatedAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "blogview_select".
+ */
+export interface BlogviewSelect<T extends boolean = true> {
+  blogId?: T;
+  views?: T;
+  engagements?: T;
+  updatedAt?: T;
+  createdAt?: T;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema

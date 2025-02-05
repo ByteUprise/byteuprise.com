@@ -1,19 +1,24 @@
+// collections/Blogview.ts
 import { CollectionConfig } from 'payload';
 
-const Blogs: CollectionConfig = {
-  slug: 'blogs',
+const Blogview: CollectionConfig = {
+  slug: 'blogview',  // Ensure slug is lowercase and matches the error
+  labels: {
+    singular: 'Blogview',
+    plural: 'Blogviews',
+  },
   fields: [
     {
-      name: 'title',
-      type: 'text',
+      name: 'views',
+      type: 'number',
       required: true,
     },
     {
-      name: 'content',
-      type: 'textarea',
+      name: 'engagements',
+      type: 'number',
       required: true,
     },
   ],
 };
 
-export default Blogs;
+export default Blogview;

@@ -1,3 +1,4 @@
+
 import { CollectionConfig, buildConfig } from 'payload';
 import { mongooseAdapter } from '@payloadcms/db-mongodb';
 import { payloadCloudPlugin } from '@payloadcms/payload-cloud';
@@ -12,9 +13,9 @@ const dirname = path.dirname(filename);
 // Import your collections
 import { Users } from './collections/Users';
 import { Media } from './collections/Media';
-import Feedback from './collections/Feedback';
+import Feedback  from './collections/Feedback';
 import UserStats from './collections/UserStats';
-// import Blog from './collections/Blogs'; // Correct import for Blogs collection
+import Blogview  from './collections/Blogview';
 
 // Define the Internship collection
 const Internships: CollectionConfig = {
@@ -315,6 +316,8 @@ export default buildConfig({
       baseDir: path.resolve(dirname),
     },
   },
+  
+  // In your payload.config.ts or wherever you define collections
   collections: [
     Users,
     Media,
@@ -325,6 +328,10 @@ export default buildConfig({
     ActiveInternships,
     UserStats,
     Feedback,  // Add Feedback collection here
+    Blogview,
+
+   
+  
   ],
   editor: lexicalEditor(),
   secret: process.env.PAYLOAD_SECRET || '8a5ccccf426a64dc150ebd4f',
@@ -339,3 +346,4 @@ export default buildConfig({
     payloadCloudPlugin(),
   ],
 });
+
