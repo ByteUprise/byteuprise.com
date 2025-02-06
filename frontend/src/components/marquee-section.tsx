@@ -28,7 +28,8 @@ const MarqueeSection = () => {
               <Image
                 src={logo.image}
                 alt={logo.name}
-                className="w-34"
+                 width={40}
+                 height={40}
               />
               <span className="text-gray-300  text-xl font-bold">{logo.name}</span>
             </div>
