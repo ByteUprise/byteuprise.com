@@ -1,146 +1,133 @@
 import Link from "next/link";
 import { FC } from "react";
 import Image from "next/image";
+export const webPackages= [
+  {
+    id: 1,
+    title: "Starter Web Package",
+    icon: "/images/Group 18.png",
+    description:
+      "Ideal for small businesses with custom homepages, SEO, and mobile design.",
+    link: "/WebDevelopmentPackages/StarterWebPackage", // Link added
+  },
+  {
+    id: 2,
+    title: "Business Web Package",
+    icon: "/images/Vector11.png",
+    description:
+      "Comprehensive site for growing business: multi-pages, SEO, analytics, and lead forms.",
+    link: "/business-web-package", // Link added
+  },
+  {
+    id: 3,
+    title: "Enterprise Web Package",
+    icon: "/images/Group 19.png",
+    description:
+      "Scalable solution for large organizations custom design, APIs, e-commerce, SEO, security.",
+    link: "/enterprise-web-package", // Link added
+  },
+];
 
-interface WebPackage {
-  id: number;
-  title: string;
-  icon: string;
-  description: string;
-  link: string; // Added link property
-}
+export const services1 = [
+  {
+    id: 1,
+    icon: "/images/web development.png",
+    title: "UI/UX Design",
+    link: "/Services/ui-ux-design",
+  },
+  {
+    id: 2,
+    icon: "/images/Group (1).png",
+    title: "Web Application Development",
+    link: "/Services/web-application-development",
+  },
+  {
+    id: 3,
+    icon: "/images/Group 20 (1).png",
+    title: "Mobile Application Development",
+    link: "/Services/mobile-application-development",
+  },
+  {
+    id: 4,
+    icon: "/images/34 ecommerce 2.png",
+    title: "E-Commerce Solutions",
+    link: "/Services/e-commerce-solutions",
+  },
+  {
+    id: 5,
+    icon: "/images/Group 17 (1).png",
+    title: "Custom Software Development",
+    link: "/Services/custom-software-development",
+  },
+  {
+    id: 6,
+    icon: "/images/Group 24.png",
+    title: "Digital Marketing & SEO",
+    link: "/Services/digital-marketing-seo",
+  },
+  {
+    id: 7,
+    icon: "/images/Layer 2 (2).png",
+    title: "DevOps Services",
+    link: "/Services/devops-services",
+  },
+  {
+    id: 8,
+    icon: "/images/Vector (1).png",
+    title: "Cloud Solutions & Hosting",
+    link: "/Services/cloud-solutions-hosting",
+  },
+];
 
-interface Service {
-  id: number;
-  icon: string;
-  title: string;
-  link: string; // Added link property
-}
+export const services2= [
+  {
+    id: 1,
+    icon: "/images/Vector (2).png",
+    title: "API Development & Integration",
+    link: "/Services/api-development-integration",
+  },
+  {
+    id: 2,
+    icon: "/images/Group (4).png",
+    title: "Cybersecurity Services",
+    link: "/Services/cybersecurity-services",
+  },
+  {
+    id: 3,
+    icon: "/images/Vector (3).png",
+    title: "Data Analytics & Power BI",
+    link: "/Services/data-analytics-power-bi",
+  },
+  {
+    id: 4,
+    icon: "/images/Layer 2.png",
+    title: "Machine Learning & AI Solutions",
+    link: "/Services/machine-learning-ai-solutions",
+  },
+  {
+    id: 5,
+    icon: "/images/blockchain_1_.png",
+    title: "Blockchain Development",
+    link: "/Services/blockchain-development",
+  },
+  {
+    id: 6,
+    icon: "/images/Page-1 (1).png",
+    title: "IT Support & Maintenance",
+    link: "/Services/it-support-maintenance",
+  },
+  {
+    id: 7,
+    icon: "/images/Vector (4).png",
+    title: "Consulting Services",
+    link: "/Services/consulting-services",
+  },
+];
+
+
 
 const Navbar2: FC = () => {
-  const webPackages: WebPackage[] = [
-    {
-      id: 1,
-      title: "Starter Web Package",
-      icon: "/images/Group 18.png",
-      description:
-        "Ideal for small businesses with custom homepages, SEO, and mobile design.",
-      link: "/WebDevelopmentPackages/StarterWebPackage", // Link added
-    },
-    {
-      id: 2,
-      title: "Business Web Package",
-      icon: "/images/Vector11.png",
-      description:
-        "Comprehensive site for growing business: multi-pages, SEO, analytics, and lead forms.",
-      link: "/business-web-package", // Link added
-    },
-    {
-      id: 3,
-      title: "Enterprise Web Package",
-      icon: "/images/Group 19.png",
-      description:
-        "Scalable solution for large organizations custom design, APIs, e-commerce, SEO, security.",
-      link: "/enterprise-web-package", // Link added
-    },
-  ];
-
-  const services1: Service[] = [
-    {
-      id: 1,
-      icon: "/images/web development.png",
-      title: "UI/UX Design",
-      link: "/Services/ui-ux-design",
-    },
-    {
-      id: 2,
-      icon: "/images/Group (1).png",
-      title: "Web Application Development",
-      link: "/Services/web-application-development",
-    },
-    {
-      id: 3,
-      icon: "/images/Group 20 (1).png",
-      title: "Mobile Application Development",
-      link: "/Services/mobile-application-development",
-    },
-    {
-      id: 4,
-      icon: "/images/34 ecommerce 2.png",
-      title: "E-Commerce Solutions",
-      link: "/Services/e-commerce-solutions",
-    },
-    {
-      id: 5,
-      icon: "/images/Group 17 (1).png",
-      title: "Custom Software Development",
-      link: "/Services/custom-software-development",
-    },
-    {
-      id: 6,
-      icon: "/images/Group 24.png",
-      title: "Digital Marketing & SEO",
-      link: "/Services/digital-marketing-seo",
-    },
-    {
-      id: 7,
-      icon: "/images/Layer 2 (2).png",
-      title: "DevOps Services",
-      link: "/Services/devops-services",
-    },
-    {
-      id: 8,
-      icon: "/images/Vector (1).png",
-      title: "Cloud Solutions & Hosting",
-      link: "/Services/cloud-solutions-hosting",
-    },
-  ];
-
-  const services2: Service[] = [
-    {
-      id: 1,
-      icon: "/images/Vector (2).png",
-      title: "API Development & Integration",
-      link: "/Services/api-development-integration",
-    },
-    {
-      id: 2,
-      icon: "/images/Group (4).png",
-      title: "Cybersecurity Services",
-      link: "/Services/cybersecurity-services",
-    },
-    {
-      id: 3,
-      icon: "/images/Vector (3).png",
-      title: "Data Analytics & Power BI",
-      link: "/Services/data-analytics-power-bi",
-    },
-    {
-      id: 4,
-      icon: "/images/Layer 2.png",
-      title: "Machine Learning & AI Solutions",
-      link: "/Services/machine-learning-ai-solutions",
-    },
-    {
-      id: 5,
-      icon: "/images/blockchain_1_.png",
-      title: "Blockchain Development",
-      link: "/Services/blockchain-development",
-    },
-    {
-      id: 6,
-      icon: "/images/Page-1 (1).png",
-      title: "IT Support & Maintenance",
-      link: "/Services/it-support-maintenance",
-    },
-    {
-      id: 7,
-      icon: "/images/Vector (4).png",
-      title: "Consulting Services",
-      link: "/Services/consulting-services",
-    },
-  ];
-
+  
   return (
     <div className="inline-block group py-5">
       <span className="group-hover:text-[#8C52FF] tracking-[-0.23px] cursor-pointer">

@@ -2,147 +2,125 @@ import { FC } from "react";
 import Link from "next/link";
 import Image from "next/image";
 
-interface InternshipPackage {
-  id: number;
-  title: string;
-  icon: string;
-  description: string;
-  link: string;
-}
+export const internshipPackages = [
+  {
+    id: 1,
+    title: "Essential Plan",
+    icon: "/images/Group.png",
+    description:
+      "A short-term program ideal for gaining basic exposure and hands-on experience in specific domains",
+    link: "/Plans/EssentialPlan",
+  },
+  {
+    id: 2,
+    title: "Growth Plan",
+    icon: "/images/Group 16.png",
+    description:
+      "A medium-term internship offering a more in-depth learning experience, including real-world projects.",
+    link: "/Plans/GrowthPlan",
+  },
+  {
+    id: 3,
+    title: "Mastery Plan",
+    icon: "/images/Vector1.png",
+    description:
+      "A comprehensive program designed for those who want to develop significant expertise through long-term projects and mentorship",
+    link: "/Plans/MasteryPlan",
+  },
+];
 
-interface InternshipDomain {
-  id: number;
-  icon: string;
-  title: string;
-  link: string;
-}
+export const internshipDomains= [
+  {
+    id: 1,
+    icon: "/images/Group (1).png",
+    title: "Web Development",
+    link: "/InternshipDomain/WebDevelopment",
+  },
+  {
+    id: 2,
+    icon: "/images/Group 17.png",
+    title: "Software Development",
+    link: "/InternshipDomain/SoftwareDevelopment",
+  },
+  {
+    id: 3,
+    icon: "/images/Group 20.png",
+    title: "Android Development",
+    link: "/InternshipDomain/AndroidDevelopment",
+  },
+  {
+    id: 4,
+    icon: "/images/Layer 2.png",
+    title: "Machine Learning",
+    link: "/InternshipDomain/MachineLearning",
+  },
+  {
+    id: 5,
+    icon: "/images/Group 21.png",
+    title: "Data Science",
+    link: "/InternshipDomain/DataScience",
+  },
+  {
+    id: 6,
+    icon: "/images/Group (2).png",
+    title: "Cyber Security",
+    link: "/InternshipDomain/CyberSecurity",
+  },
+  {
+    id: 7,
+    icon: "/images/Vector4.png",
+    title: "Java Programming",
+    link: "/InternshipDomain/javaProgramming",
+  },
+  {
+    id: 8,
+    icon: "/images/Vector5.png",
+    title: "Python Programming",
+    link: "/InternshipDomain/PythonProgramming",
+  },
+  {
+    id: 9,
+    icon: "/images/Group (3).png",
+    title: "UI/UX Design",
+    link: "/InternshipDomain/UIUX-design",
+  },
+  {
+    id: 10,
+    icon: "/images/Page-1.png",
+    title: "Artificial Intelligence",
+    link: "/InternshipDomain/AI",
+  },
+];
 
-interface TrainingProgram {
-  id: number;
-  title: string;
-  icon: string;
-  description: string;
-  link: string;
-}
+export const trainingPrograms= [
+  {
+    id: 1,
+    title: "Web Development",
+    icon: "/images/Group (1).png",
+    description:
+      "Learn front-end and back-end coding skills to build functional websites.",
+    link: "/TrainingPrograms/WebDevelopment",
+  },
+  {
+    id: 2,
+    title: "Data Science",
+    icon: "/images/Vector2.png",
+    description:
+      "Dive into artificial intelligence technologies, from machine learning to AI-driven solutions",
+    link: "/TrainingPrograms/DataScienceAndAi",
+  },
+  {
+    id: 3,
+    title: "Full Stack Development",
+    icon: "/images/Layer 2 (1).png",
+    description:
+      "Comprehensive training in front-end and back-end for full web applications",
+    link: "/TrainingPrograms/FullStackDevelopment",
+  },
+];
 
 const Navbar1: FC = () => {
-  const internshipPackages: InternshipPackage[] = [
-    {
-      id: 1,
-      title: "Essential Plan",
-      icon: "/images/Group.png",
-      description:
-        "A short-term program ideal for gaining basic exposure and hands-on experience in specific domains",
-      link: "/Plans/EssentialPlan",
-    },
-    {
-      id: 2,
-      title: "Growth Plan",
-      icon: "/images/Group 16.png",
-      description:
-        "A medium-term internship offering a more in-depth learning experience, including real-world projects.",
-      link: "/Plans/GrowthPlan",
-    },
-    {
-      id: 3,
-      title: "Mastery Plan",
-      icon: "/images/Vector1.png",
-      description:
-        "A comprehensive program designed for those who want to develop significant expertise through long-term projects and mentorship",
-      link: "/Plans/MasteryPlan",
-    },
-  ];
-
-  const internshipDomains: InternshipDomain[] = [
-    {
-      id: 1,
-      icon: "/images/Group (1).png",
-      title: "Web Development",
-      link: "/InternshipDomain/WebDevelopment",
-    },
-    {
-      id: 2,
-      icon: "/images/Group 17.png",
-      title: "Software Development",
-      link: "/InternshipDomain/SoftwareDevelopment",
-    },
-    {
-      id: 3,
-      icon: "/images/Group 20.png",
-      title: "Android Development",
-      link: "/InternshipDomain/AndroidDevelopment",
-    },
-    {
-      id: 4,
-      icon: "/images/Layer 2.png",
-      title: "Machine Learning",
-      link: "/InternshipDomain/MachineLearning",
-    },
-    {
-      id: 5,
-      icon: "/images/Group 21.png",
-      title: "Data Science",
-      link: "/InternshipDomain/DataScience",
-    },
-    {
-      id: 6,
-      icon: "/images/Group (2).png",
-      title: "Cyber Security",
-      link: "/InternshipDomain/CyberSecurity",
-    },
-    {
-      id: 7,
-      icon: "/images/Vector4.png",
-      title: "Java Programming",
-      link: "/InternshipDomain/javaProgramming",
-    },
-    {
-      id: 8,
-      icon: "/images/Vector5.png",
-      title: "Python Programming",
-      link: "/InternshipDomain/PythonProgramming",
-    },
-    {
-      id: 9,
-      icon: "/images/Group (3).png",
-      title: "UI/UX Design",
-      link: "/InternshipDomain/UIUX-design",
-    },
-    {
-      id: 10,
-      icon: "/images/Page-1.png",
-      title: "Artificial Intelligence",
-      link: "/InternshipDomain/AI",
-    },
-  ];
-
-  const trainingPrograms: TrainingProgram[] = [
-    {
-      id: 1,
-      title: "Web Development",
-      icon: "/images/Group (1).png",
-      description:
-        "Learn front-end and back-end coding skills to build functional websites.",
-      link: "/TrainingPrograms/WebDevelopment",
-    },
-    {
-      id: 2,
-      title: "Data Science",
-      icon: "/images/Vector2.png",
-      description:
-        "Dive into artificial intelligence technologies, from machine learning to AI-driven solutions",
-      link: "/TrainingPrograms/DataScienceAndAi",
-    },
-    {
-      id: 3,
-      title: "Full Stack Development",
-      icon: "/images/Layer 2 (1).png",
-      description:
-        "Comprehensive training in front-end and back-end for full web applications",
-      link: "/TrainingPrograms/FullStackDevelopment",
-    },
-  ];
-
+  
   return (
     <div className="inline-block group py-5">
       <span className="group-hover:text-[#8C52FF] tracking-[-0.23px] cursor-pointer">

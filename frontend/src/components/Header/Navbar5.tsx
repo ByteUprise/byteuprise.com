@@ -1,12 +1,8 @@
-import React from "react";
+ import React from "react";
 import Image from "next/image";
 
-interface NavSection {
-  title: string;
-  items: { label: string; link: string }[]; // Update items to include both label and link
-}
 
-const navSections: NavSection[] = [
+export const navSections= [
   {
     title: "Search for jobs",
     items: [
@@ -16,11 +12,11 @@ const navSections: NavSection[] = [
   {
     title: "Life at ByteUprise",
     items: [
-      { label: "Your Journey Here", link: "/journey" },
-      { label: "Perks & Benefits", link: "/perks-benefits" },
-      { label: "Our Community", link: "/community" },
-      { label: "Work Culture", link: "/work-culture" },
-      { label: "Careers Insights", link: "/careers-insights" },
+      { label: "Your Journey Here", link: "/Careers/journey" },
+      { label: "Perks & Benefits", link: "/Careers/PerksBenefits" },
+      { label: "Our Community", link: "/Careers/community" },
+      { label: "Work Culture", link: "/Careers/WorkCulture" },
+      { label: "Careers Insights", link: "/Careers/careers-insights" },
     ],
   },
   {

@@ -15,6 +15,7 @@ import EmpowerCoders from "@/components/EmpowerCoders";
 import Benefits from "@/components/services/ExperienceKeyBenefits";
 
 
+
 interface Plan {
   title: string;
   description: string;
@@ -74,7 +75,7 @@ const Internship: React.FC = () => {
 
   return (
     <main className="bg-black text-white  min-h-screen overflow-hidden">
-      <Header />
+      <Header/>
       {/* Toggle Switch */}
       <Hero />
 

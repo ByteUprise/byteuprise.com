@@ -1,96 +1,76 @@
 import Link from "next/link";
 import { FC } from "react";
 import Image from "next/image";
+export const blogPosts= [
+  {
+    id: 1,
+    title: "Industry trends",
+    description:
+      "In-depth articles on the latest trends in web development, machine learning, digital marketing, AI, cybersecurity, and more. These articles provide forecasts on how these industries are evolving.",
+    link: "/industry-trends", // Added link
+  },
+  {
+    id: 2,
+    title: "Coding Tutorials",
+    description:
+      "Practical, step-by-step coding guides covering everything from front-end web development (HTML, CSS, JavaScript) to complex machine learning algorithms and Python programming",
+    link: "/coding-tutorials", // Added link
+  },
+  {
+    id: 3,
+    title: "Career Advice",
+    description:
+      "Articles offering tips on entering tech fields, acing interviews, building resumes, advancing skills, and finding internships or job opportunities",
+    link: "/career-advice", // Added link
+  },
+  {
+    id: 4,
+    title: "Tech News",
+    description:
+      "Updates on new technologies, tools, and software that are shaping the industry",
+    link: "/tech-news", // Added link
+  },
+];
 
-interface BlogPost {
-  id: number;
-  title: string;
-  description: string;
-  link: string; // Added link property
-}
+export const resources= [
+  {
+    id: 1,
+    title: "Internship Tracks",
+    description:
+      "Detailed outlines of various internship programs, including objectives, skills developed, and outcomes.",
+    link: "/internship-tracks", // Added link
+  },
+  {
+    id: 2,
+    title: "Roadmaps",
+    description:
+      "Comprehensive guides that map out the learning path for various fields, such as web development, data science, and AI, helping users navigate their career paths effectively.",
+    link: "/roadmaps", // Added link
+  },
+  {
+    id: 3,
+    title: "Learning Materials",
+    description:
+      "Curated resources, such as articles, videos, and exercises, to supplement learning in specific areas.",
+    link: "/learning-materials", // Added link
+  },
+  {
+    id: 4,
+    title: "E-Books",
+    description:
+      "In-depth resources on topics like web development, machine learning, and digital marketing that users can download for free.",
+    link: "/ebooks", // Added link
+  },
+];
 
-interface Resource {
-  id: number;
-  title: string;
-  description: string;
-  link: string; // Added link property
-}
-
-interface SuccessStory {
-  id: number;
-  text: string;
-  link: string; // Added link property
-}
+export const successStories = [
+  { id: 1, text: "Intern Testimonials", link: "/OurInsights/SuccessStories/Testimonials" }, // Added link
+  { id: 2, text: "Client Case Studies", link: "/OurInsights/SuccessStories/caseStudies" }, // Added link
+  { id: 3, text: "Webinars & Workshops", link: "/OurInsights/SuccessStories/WebinarsWorkshops" }, // Added link
+  { id: 4, text: "FAQs", link: "/OurInsights/SuccessStories/faqs" }, // Added link
+];
 
 const Navbar3: FC = () => {
-  const blogPosts: BlogPost[] = [
-    {
-      id: 1,
-      title: "Industry trends",
-      description:
-        "In-depth articles on the latest trends in web development, machine learning, digital marketing, AI, cybersecurity, and more. These articles provide forecasts on how these industries are evolving.",
-      link: "/industry-trends", // Added link
-    },
-    {
-      id: 2,
-      title: "Coding Tutorials",
-      description:
-        "Practical, step-by-step coding guides covering everything from front-end web development (HTML, CSS, JavaScript) to complex machine learning algorithms and Python programming",
-      link: "/coding-tutorials", // Added link
-    },
-    {
-      id: 3,
-      title: "Career Advice",
-      description:
-        "Articles offering tips on entering tech fields, acing interviews, building resumes, advancing skills, and finding internships or job opportunities",
-      link: "/career-advice", // Added link
-    },
-    {
-      id: 4,
-      title: "Tech News",
-      description:
-        "Updates on new technologies, tools, and software that are shaping the industry",
-      link: "/tech-news", // Added link
-    },
-  ];
-
-  const resources: Resource[] = [
-    {
-      id: 1,
-      title: "Internship Tracks",
-      description:
-        "Detailed outlines of various internship programs, including objectives, skills developed, and outcomes.",
-      link: "/internship-tracks", // Added link
-    },
-    {
-      id: 2,
-      title: "Roadmaps",
-      description:
-        "Comprehensive guides that map out the learning path for various fields, such as web development, data science, and AI, helping users navigate their career paths effectively.",
-      link: "/roadmaps", // Added link
-    },
-    {
-      id: 3,
-      title: "Learning Materials",
-      description:
-        "Curated resources, such as articles, videos, and exercises, to supplement learning in specific areas.",
-      link: "/learning-materials", // Added link
-    },
-    {
-      id: 4,
-      title: "E-Books",
-      description:
-        "In-depth resources on topics like web development, machine learning, and digital marketing that users can download for free.",
-      link: "/ebooks", // Added link
-    },
-  ];
-
-  const successStories: SuccessStory[] = [
-    { id: 1, text: "Intern Testimonials", link: "/intern-testimonials" }, // Added link
-    { id: 2, text: "Client Case Studies", link: "/client-case-studies" }, // Added link
-    { id: 3, text: "Webinars & Workshops", link: "/webinars-workshops" }, // Added link
-    { id: 4, text: "FAQs", link: "/faqs" }, // Added link
-  ];
 
   return (
     <div className="inline-block group py-5">

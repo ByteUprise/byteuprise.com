@@ -2,19 +2,16 @@ import Link from "next/link";
 import React from "react";
 import Image from "next/image";
 
-interface NavbarItem {
-  label: string;
-  link?: string;
-}
 
-const aboutUsItems: NavbarItem[] = [
+
+export const aboutUsItems= [
   { label: "About ByteUprise", link: "/aboutByteUprise" },
   { label: "Why ByteUprise Internship", link: "/whyByteUpriseInternship" }, //Link Added
   { label: "Our Team", link: "/our-team" },
   { label: "Our Stats", link: "/our-stats" },
 ];
 
-const teamItems: NavbarItem[] = [
+export const teamItems = [
   { label: "Team", link: "/team" },
   { label: "Culture", link: "/culture" },
 ];
