@@ -26,7 +26,8 @@ const Navbar2Mobile = () => {
                    Website Development Packages <GoChevronDown className={`${rotations1? 'rotate-180' : 'rotate-0'}`}/>
                   </summary>
                   <div>
-                    <ul className="flex flex-col gap-4 px-4">
+                  <Link href='/WebDevelopmentPackages' className='text-[#8C52FF] text-xl'>Website Development Package</Link>
+                    <ul className="flex flex-col gap-4 px-4 mt-2">
                       {
                         webPackages.map((subItem2,subindex2)=>(
                           <Link href={subItem2.link} key={subindex2}>{subItem2.title}</Link>
@@ -39,7 +40,8 @@ const Navbar2Mobile = () => {
                    Services <GoChevronDown className={`${rotations2? 'rotate-180' : 'rotate-0'}`}/>
                   </summary>
                   <div>
-                    <ul className="flex flex-col gap-4 px-4">
+                  <Link href='/Services' className='text-[#8C52FF] text-xl'>Services</Link>
+                    <ul className="flex flex-col gap-4 px-4 mt-2">
                       {
                         services1.map((subItem2,subindex2)=>(
                           <Link href={subItem2.link} key={subindex2}>{subItem2.title}</Link>

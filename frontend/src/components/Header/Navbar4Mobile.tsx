@@ -24,7 +24,8 @@ const handleClick2 = ( ) => {
                       About Us       <GoChevronDown className={`${rotations1? 'rotate-180' : 'rotate-0'}`}/>
                   </summary>
                   <div>
-                    <ul className="flex flex-col gap-4 px-4">
+                  <Link href='/aboutByteUprise' className='text-[#8C52FF] text-xl'>ABOUT US</Link>
+                    <ul className="flex flex-col gap-4 px-4 mt-2">
                       {
                         aboutUsItems.map((subItem4,subindex4)=>(
                           <Link href={subItem4.link} key={subindex4}>{subItem4.label}</Link>
@@ -37,7 +38,8 @@ const handleClick2 = ( ) => {
                   Team <GoChevronDown className={`${rotations2? 'rotate-180' : 'rotate-0'}`}/>
                   </summary>
                   <div>
-                    <ul className="flex flex-col gap-4 px-4">
+                  <Link href='/Team' className='text-[#8C52FF] text-xl'>Team</Link>
+                    <ul className="flex flex-col gap-4 px-4 mt-2">
                       {
                         teamItems.map((subItem4,subindex4)=>(
                           <Link href={subItem4.link} key={subindex4}>{subItem4.label}</Link>

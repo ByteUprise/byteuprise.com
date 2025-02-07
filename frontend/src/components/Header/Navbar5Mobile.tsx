@@ -24,7 +24,8 @@ const Navbar5Mobile = () => {
                   {item5.title} <GoChevronDown className={`${rotations[index5]? 'rotate-180' : 'rotate-0'}`}/>
                   </summary>
                   <div>
-                    <ul className="flex flex-col gap-4 px-4">
+                  <Link href='' className='text-[#8C52FF] text-xl'>{item5.title}</Link>
+                    <ul className="flex flex-col gap-4 px-4 mt-2">
                       {
                         item5.items.map((subItem5,subindex5)=>(
                           <Link href={subItem5.link} key={subindex5}>{subItem5.label}</Link>
