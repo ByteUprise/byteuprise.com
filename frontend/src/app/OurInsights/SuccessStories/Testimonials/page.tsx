@@ -104,14 +104,14 @@ const Testimonals = () => {
           </div>
         </div>
 
-        <div className="md:w-[500px] md:h-[500px] bg-[url('/reviewBackground.jpeg')] bg-cover bg-center rounded-2xl">
+        <div className="md:w-[500px] md:h-[500px]  bg-[url('/reviewBackground.jpeg')] bg-cover bg-center rounded-2xl">
           <svg
             width="60"
             height="63"
             viewBox="0 0 80 83"
             fill="none"
             xmlns="http://www.w3.org/2000/svg"
-            className="ml-[220px] mt-[210px]"
+            className="ml-[220px] mt-[210px] sm:mr-[50px]"
           >
             <ellipse
               cx="40"
@@ -131,14 +131,14 @@ const Testimonals = () => {
 
       {/* Programs Section */}
       <section>
-        <h2 className="text-4xl font-bold mb-4 text-white text-center">
+        <h2 className="md:text-4xl sm:text-2xl font-bold mb-4 text-white text-center">
           What our intern&apos;s say
         </h2>
-        <div className="min-h-screen flex flex-wrap w-full items-center gap-8 p-6 md:ml-[70px] mt-[100px] ">
+        <div className=" flex flex-wrap w-full items-center gap-8 p-6 md:ml-[230px] sm:ml-[70px] mt-[100px] ">
           {cards.map((card, index) => (
             <div
               key={index}
-              className="bg-white border border-gray-600 text-white rounded-3xl p-6 w-[400px]  shadow-lg bg-gradient-to-br bg-[length:250%] hover:bg-[length:130%] from-white via-white to-gray-700 transition-all duration-300 ease-in-out  "
+              className="bg-white border border-gray-600 text-white rounded-3xl p-6 w-[440px]  shadow-lg bg-gradient-to-br bg-[length:250%] hover:bg-[length:130%] from-white via-white to-gray-700 transition-all duration-300 ease-in-out  "
             >
               {/* Icon and Title */}
               <div className="flex items-center mb-4 ">
@@ -147,7 +147,7 @@ const Testimonals = () => {
 
               {/* Details */}
               <div className="mb-4 mt-[50px]">
-                <p className="flex  text-2xl items-center text-center font-bold text-black">
+                <p className="flex  md:text-2xl sm:text-xl items-center text-center font-bold text-black">
                   {card.text}
                 </p>
               </div>
@@ -171,10 +171,10 @@ const Testimonals = () => {
         </div>
       </section>
       <section>
-        <h2 className="text-4xl font-bold text-white text-center mt-[100px]">
+        <h2 className="md:text-4xl sm:text-2xl font-bold text-white text-center mt-[100px]">
           Reviews
         </h2>
-        <div className="min-h-screen flex flex-wrap w-full items-center gap-8  p-4 md:ml-[90px]  ">
+        <div className="flex flex-wrap w-full items-center gap-8  p-4 md:ml-[290px] sm:ml-[90px] mt-[100px] ">
           {Reviews.map((card, index) => (
             <div
               key={index}
@@ -182,24 +182,24 @@ const Testimonals = () => {
             >
               {/* Details */}
               <div className="mb-4 mt-[50px]">
-                <p className="flex  text-2xl items-center text-center text-white">
+                <p className="flex  md:text-2xl sm:text-xl items-center text-center text-white">
                   {card.rewtext}
                 </p>
               </div>
 
-              <div className="mb-4  mt-[70px] ">
-                <p className="flex items-center ml-[130px]">
+              <div className="mb-4 mt-[70px]  ">
+                <p className="flex items-center ml-[120px] ">
                   <FaStar className="text-yellow-400 text-2xl" />
                   <FaStar className="text-yellow-400 text-2xl" />
                   <FaStar className="text-yellow-400 text-2xl" />
                   <FaStar className="text-yellow-400 text-2xl" />
                   <FaStar className="text-yellow-400 text-2xl" />
                 </p>
-                <p className="flex items-center ml-[120px] mt-[25px] text-xl">
+                <p className="flex items-center ml-[120px] mt-[25px] md:text-xl sm:text-xs">
                   <span className="material-icons text-white mr-2"> </span>
                   {card.rewname}
                 </p>
-                <p className="flex items-center font-bold ml-[50px] text-xl">
+                <p className="flex items-center font-bold ml-[50px]  md:text-xl sm:text-xs">
                   <span className="material-icons text-white  mr-2"></span>
                   {card.rewcity}
                 </p>
@@ -208,7 +208,7 @@ const Testimonals = () => {
           ))}
         </div>
       </section>
-      <section className="mt-[100px]">
+      <section className="mt-[100px] ">
         <svg
           width="1135"
           height="6"
@@ -227,7 +227,7 @@ const Testimonals = () => {
           />
         </svg>
 
-        <div className="flex flex-row">
+        <div className="flex flex-row md:ml-[230px] sm:ml-[20px]">
           <div>
             <h1 className="text-white text-5xl md:text-7xl font-bold ml-2 md:ml-[400px] mt-[50px]">
               45+
