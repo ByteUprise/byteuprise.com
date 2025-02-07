@@ -248,7 +248,7 @@ const internships = [
             </ul>
             <p className="mt-8 flex items-center ml-[50px]"><MdTimer className="mr-2 text-2xl text-purple-500" /> Duration: {internship.duration}</p>
             <p className="flex items-center"><MdWork className="mr-2 text-2xl text-purple-500 ml-[50px]"  />{internship.positions}</p>
-            <p className="text-8sm font-semibold mt-[30px] ml-[50px]">Skills You'll Develop:</p>
+            <p className="text-8sm font-semibold mt-[30px] ml-[50px]">Skills You&apos;ll Develop:</p>
             <div className="flex space-x-2 mt-[30px] ml-[50px]">
             {internship.skills.map((tag, tagIndex) => (
               <span

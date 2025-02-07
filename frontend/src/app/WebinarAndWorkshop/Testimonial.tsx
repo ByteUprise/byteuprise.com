@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useEffect, useRef } from "react";
+import Image from "next/image";
 
 const data = [
   {
@@ -94,7 +95,7 @@ const Testimonial = () => {
             >
               <div className="flex pt-5 gap-5">
                 <div className=" ml-5 ">
-                  <img src={item.img} alt={item.name} height={80} width={80} />
+                  <Image src={item.img} alt={item.name} height={80} width={80} />
                 </div>
                 <div>
                   <p className="text-white pt-7 text-xl ">{item.name}</p>
@@ -104,7 +105,7 @@ const Testimonial = () => {
                 {item.description}
               </p>
               <div className="mt-8 ml-5">
-                <img src={item.rating} height={150} width={150} />
+                <Image src={item.rating} height={150} width={150} alt="image" />
               </div>
             </div>
           ))}

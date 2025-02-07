@@ -4,6 +4,7 @@ import { IoIosArrowDown } from "react-icons/io";
 import { FaArrowRightLong } from "react-icons/fa6";
 import { MouseEvent } from "react";
 import "../../components/Buttons/Button.css";
+import Image from "next/image";
 
 export default function Categories() {
   const handleMouseEnter = (e: MouseEvent<HTMLButtonElement>) => {
@@ -97,7 +98,7 @@ export default function Categories() {
               <div className="px-4 md:px-8">
                 
                 <div className=" bg-[#8C52FF]  w-[115px] md:w-[245px] h-[145px] md:h-[305px]  relative  rounded-tl-[30px] rounded-br-[30px] md:rounded-tl-[40px] md:rounded-br-[35px]  ">
-                  <img src={webinar.image} alt={webinar.title} className="md:w-[235px] md:h-[290px] rounded-tl-[30px] rounded-br-[30px]  animate-zoomInOut transition-all duration-1000" />
+                  <Image src={webinar.image} alt={webinar.title} className="md:w-[235px] md:h-[290px] rounded-tl-[30px] rounded-br-[30px]  animate-zoomInOut transition-all duration-1000" />
                 </div>
                 <div className="main mt-[130px] md:mt-[160px] md:px-6">
                   <button

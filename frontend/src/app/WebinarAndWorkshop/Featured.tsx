@@ -3,6 +3,7 @@ import React, { useRef, useState, useEffect, MouseEvent } from "react";
 import { FaArrowRightLong } from "react-icons/fa6";
 import { MdOutlineKeyboardArrowRight } from "react-icons/md";
 import { MdOutlineKeyboardArrowLeft } from "react-icons/md";
+import Image from "next/image";
 
 const Featured = () => {
 
@@ -161,7 +162,7 @@ const Featured = () => {
                 </div>
               </div>
               <div>
-                <img
+                <Image
                   src={webinar.imageUrl}
                   alt="marketingImg"
                   height={300}

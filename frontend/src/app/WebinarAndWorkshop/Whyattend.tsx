@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 
 export default function Whyattend() {
   const data = [
@@ -40,7 +41,7 @@ export default function Whyattend() {
             className="h-[325px] w-full sm:w-[325px] md:w-[325px] lg:w-[325px] border border-white rounded-[20px] mt-5 bg-custom-gradient-2 hover:bg-custom-gradient flex flex-col "
           >
             <div className="mt-8 ml-6">
-              <img src={i.img} alt={i.title} height={40} width={40} />
+              <Image src={i.img} alt={i.title} height={40} width={40} />
             </div>
             <p className="text-white pl-5 pt-6 font-bold text-lg ">{i.title}</p>
             <p className="text-white pl-5 pt-6 text-lg ">{i.description}</p>

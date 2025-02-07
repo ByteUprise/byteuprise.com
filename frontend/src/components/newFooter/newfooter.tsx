@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 
 export default function Footer() {
   return (
@@ -7,7 +8,7 @@ export default function Footer() {
         <div className="flex flex-wrap pt-20 gap-8 justify-center">
           <div className="sm:h-[300px] sm:w-[200px] w-[45%] h-[300px] lg:max-h-[300px] lg:max-w-[200]">
             <div>
-              <img
+              <Image
                 src="/images/byteUpriselogo.png"
                 alt="byteUpriseLogo"
                 height={100}
@@ -111,7 +112,7 @@ export default function Footer() {
             <p className="text-black">
               Get all the latest news , blog posts and updates from ByteUprise ,
               delievered directly to your inbox. <br />
-              We'll rarely send more than one email a month
+              We&apos;ll rarely send more than one email a month
             </p>
           </div>
           <div className="h-[150px] sm:w-[45%] md:pl-10 md:pr-10">
@@ -154,7 +155,7 @@ export default function Footer() {
 
               <div className="flex gap-2 mt-4 ml-16">
                 <div>
-                  <img
+                  <Image
                     src="images/insta.png"
                     alt="instagramIcon"
                     height={30}
@@ -163,7 +164,7 @@ export default function Footer() {
                   />
                 </div>
                 <div>
-                  <img
+                  <Image
                     src="images/linked.png"
                     alt="LinkedinIcon"
                     height={30}
@@ -172,7 +173,7 @@ export default function Footer() {
                   />
                 </div>
                 <div>
-                  <img
+                  <Image
                     src="images/facebook.png"
                     alt="FacebookIcon"
                     height={30}
@@ -181,7 +182,7 @@ export default function Footer() {
                   />
                 </div>
                 <div>
-                  <img
+                  <Image
                     src="images/twitter.png"
                     alt="X Icon"
                     height={30}

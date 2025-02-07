@@ -2,6 +2,7 @@
 import React from "react";
 import Footer from "@/components/footer";
 import Header from "@/components/Header/Header";
+import Image from "next/image";
 export default function Blenz() {
  
 
@@ -105,7 +106,7 @@ export default function Blenz() {
             </p>
           </div>
           <div className="  mt-[60px]">
-            <img
+            <Image
               src="/Blenzphase1.png"
               alt="Prototyping"
               className=" md:h-[450px] md:w-[550px]"
@@ -117,7 +118,7 @@ export default function Blenz() {
        
         <div className="grid grid-cols-1 md:grid-cols-2 gap-16 mt-[40px]">
         <div className="">
-            <img
+            <Image
               src="/Blenzphase2.png"
               alt="Style"
               className=" md:h-[450px] md:w-[550px]"

@@ -1,6 +1,7 @@
 "use client";
 import React, { MouseEvent } from "react";
 import { FaArrowRightLong } from "react-icons/fa6";
+import Image from "next/image";
 
 export default function Hero() {
   const handleMouseEnter = (e: MouseEvent<HTMLButtonElement>) => {
@@ -32,7 +33,7 @@ export default function Hero() {
     <div className="bg-black text-white ">
       <div className="md:h-[700px]">
         <div className="lg:pl-16 relative">
-          <img
+          <Image
             src="/images/circle.png"
             className="h-[500px] md:h-[600] w-full "
             alt="Circle"
