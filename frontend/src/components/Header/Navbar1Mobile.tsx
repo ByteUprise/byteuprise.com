@@ -28,7 +28,8 @@ const Navbar1Mobile = () => {
                 Internship Packages<GoChevronDown className={`${rotations1? 'rotate-180' : 'rotate-0'}`}/>
                  </summary>
                  <div>
-                   <ul className="flex flex-col gap-4 px-4">
+                 <Link href='/InternshipPackage' className='text-[#8C52FF] text-xl'>Internship Package</Link>
+                   <ul className="flex flex-col gap-4 px-4 mt-2">
                      {
                        internshipPackages.map((subItem1,subindex1)=>(
                          <Link href={subItem1.link} key={subindex1}>{subItem1.title}</Link>
@@ -41,7 +42,8 @@ const Navbar1Mobile = () => {
                 Internship Domains<GoChevronDown className={`${rotations2? 'rotate-180' : 'rotate-0'}`}/>
                  </summary>
                  <div>
-                   <ul className="flex flex-col gap-4 px-4">
+                 <Link href='/InternshipDomain' className='text-[#8C52FF] text-xl'>Internship Domain</Link>
+                   <ul className="flex flex-col gap-4 px-4 mt-2">
                      {
                        internshipDomains.map((subItem1,subindex1)=>(
                          <Link href={subItem1.link} key={subindex1}>{subItem1.title}</Link>
@@ -54,7 +56,8 @@ const Navbar1Mobile = () => {
                 Training and Learning Programs<GoChevronDown className={`${rotations3? 'rotate-180' : 'rotate-0'}`}/>
                  </summary>
                  <div>
-                   <ul className="flex flex-col gap-4 px-4">
+                 <Link href='/TrainingPrograms' className='text-[#8C52FF] text-xl'>Training & Learning Programs</Link>
+                   <ul className="flex flex-col gap-4 px-4 mt-4">
                      {
                        trainingPrograms.map((subItem1,subindex1)=>(
                          <Link href={subItem1.link} key={subindex1}>{subItem1.title}</Link>

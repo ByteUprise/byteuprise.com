@@ -156,12 +156,12 @@ const Navbar2: FC = () => {
 
             {webPackages.map((item) => (
               <a key={item.id} href={item.link} className="cursor-pointer mb-4">
-                <h2 className="text-[1.25rem] mt-4 md:text-[1.5rem] hover:text-[#8C52FF] flex items-center">
+                <h2 className="text-[1.25rem] mt-4 md:text-[1.5rem] gap-2 hover:text-[#8C52FF] flex items-center">
                   <Image
                     src={item.icon}
                     alt={item.title}
-                    width={10}
-                    height={10}
+                    width={25}
+                    height={25}
                   />
                   {item.title}
                 </h2>
@@ -185,10 +185,10 @@ const Navbar2: FC = () => {
                   href={item.link}
                   className="cursor-pointer pb-3"
                 >
-                  <h2 className="text-[1.25rem] mt-4 md:text-[1.5rem] hover:text-[#8C52FF] flex items-center">
+                  <h2 className="text-[1.25rem] mt-4 gap-2 md:text-[1.5rem] hover:text-[#8C52FF] flex items-center">
                     <Image
-                      width={10}
-                      height={10}
+                      width={25}
+                      height={25}
                       src={item.icon}
                       alt={item.title}
                     />
@@ -213,10 +213,10 @@ const Navbar2: FC = () => {
                   href={item.link}
                   className="cursor-pointer pb-3"
                 >
-                  <h2 className="text-[1.25rem] mt-4 md:text-[1.5rem] hover:text-[#8C52FF] flex items-center">
+                  <h2 className="text-[1.25rem] gap-2 mt-4 md:text-[1.5rem] hover:text-[#8C52FF] flex items-center">
                     <Image
-                      width={10}
-                      height={10}
+                      width={25}
+                      height={25}
                       src={item.icon}
                       alt={item.title}
                     />

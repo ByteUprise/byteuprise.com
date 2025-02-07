@@ -107,30 +107,15 @@ export default function Services() {
       <br></br>
       {/* Hero Section */}
       <Header />
-      <section className="mt-8">
-        <div className=" max-w-7xl h-[700px] mx-auto bg-[url('/laptops.gif')] bg-cover bg-center ml-[220px] ">
-          <h1 className="text-white text-8xl font-bold pt-[60px] ">Services</h1>
-          <p className="pt-8 inter-100 text-xl text-gray-300 ">
+      <section className="mt-8 relative px-2">
+        <div className="relative  max-w-7xl md:h-[700px] mx-auto bg-[url('/laptops.gif')] bg-cover bg-center md:ml-[220px] ">
+          <h1 className=" text-white text-5xl md:text-7xl font-bold md:pt-[60px] ">Services</h1>
+          <p className=" pt-8 inter-100 text-xl text-gray-300 mb-80">
             Embark on a transformative journey with ByteUprise Dreams evolve
             into skills,<br></br> aspirations flourish into expertise. Join us,
             where visionary paths converge into<br></br> paths converge into
             real-world mastery.
           </p>
-          <br></br>
-          <br></br> <br></br>
-          <br></br>
-          <br></br>
-          <br></br>
-          <br></br>
-          <br></br>
-          <br></br>
-          <br></br>
-          <br></br>
-          <br></br>
-          <br></br>
-          <br></br>
-          <br></br>
-          <br></br>
           <Morquee1 />
         </div>
       </section>
@@ -150,7 +135,7 @@ export default function Services() {
           />
 
           {/* Search Button */}
-          <button className="text-gray-700 px-8 py-2 ml-24 shadow-md hover:bg-[#8357DA] hover:text-white hover:px-12 ">
+          <button className="text-gray-700 md:px-8 py-2 ml-24 shadow-md hover:bg-[#8357DA] hover:text-white hover:px-12 ">
             Search
           </button>
         </div>
@@ -161,14 +146,11 @@ export default function Services() {
         <h1 className="text-4xl font-bold text-center mb-4 text-white">
           Our Popular Courses
         </h1>
-        <br></br>
-        <br></br>
-        <br></br>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 ml-[100px]">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {cards.map((service, index) => (
             <div
               key={index}
-              className="bg-gray-800  rounded-2xl overflow-hidden shadow-lg  transition-transform mt-[60px]  h-[510px] w-[400px]"
+              className="bg-gray-800  rounded-2xl overflow-hidden shadow-lg  transition-transform mt-[60px]  md:h-[510px] md:w-[400px]"
             >
               <Image
                 src={service.image}
