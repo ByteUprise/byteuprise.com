@@ -56,7 +56,9 @@ export default function Categories() {
       <div className="flex sm:justify-end sm:pr-[5rem] sm:mt-10 sm:pb-10 justify-center mt-[3rem] ">
         <div className="bg-white h-[50px] w-[200px] ">
           <div className="flex justify-between pl-2 pr-2 items-center">
-            <p className="pt-3 text-2xl font-bold">Categories</p>
+            <p className="pt-3 text-2xl font-bold text-black hover:cursor-pointer">
+              Categories
+            </p>
             <IoIosArrowDown className="block mt-4 text-2xl text-[#8C52FF]" />
           </div>
         </div>

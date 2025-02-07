@@ -6,12 +6,13 @@ import Whyattend from './Whyattend';
 import Testimonial from './Testimonial';
 import Faqs from "./Faqs"
 
-import Header from "@/components/Header/Header";
+import Header from '@/components/Header/Header';
+
 import Footer from '@/components/newFooter/newfooter';
 
 export default function page() {
   return (
-    <div className='overflow-x-hidden overflow-y-hidden'>
+    <div className='overflow-x-hidden bg-black text-white'>
       <Header/>
         <Hero/>
         <Categories/>
