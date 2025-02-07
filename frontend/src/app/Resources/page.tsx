@@ -7,7 +7,8 @@ import Footer from "@/components/footer";
 import ApplyNow from '@/components/Buttons/ApplyNow'
 import ViewPath from '@/components/Buttons/ViewPath'
 import Image from 'next/image'
-import BrowseCourses from '@/components/Buttons/BrowseCourses'
+import BrowseCourses from '@/components/Buttons/BrowseCourses';
+
 
 
 const Domain: React.FC = () => {

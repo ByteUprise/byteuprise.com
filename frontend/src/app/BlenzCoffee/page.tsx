@@ -141,9 +141,9 @@ export default function Blenz() {
         <div className="mt-6">
         <h2 className="md:text-3xl text-xl  font-bold mt-[150px]">Phase 2</h2>
           <h3 className="md:text-3xl text-xl  font-bold mt-[10px]">Bringing it all together</h3>
-          <p className="mt-2 md:text-xl text-xl  mt-[10px]">
-            The new Blenz website makes their rebranded content shine. It’s spacious, extremely easy to browse, and has
-            numerous enticing paths to get the app and place orders. There’s fresh storytelling around their ingredients,
+          <p className="mt-2 md:text-xl text-xl  ">
+            The new Blenz website makes their rebranded content shine. Its spacious, extremely easy to browse, and has
+            numerous enticing paths to get the app and place orders. There  fresh storytelling around their ingredients,
             which are their big differentiator. A mega-menu viewable on desktop devices allows promotional content. And
             we added a new store locator for them, to help people who are already on the site instead of having to exit to
             do a maps search. To top it all off, we redesigned and rebuilt their franchisee portal at the same time, all
