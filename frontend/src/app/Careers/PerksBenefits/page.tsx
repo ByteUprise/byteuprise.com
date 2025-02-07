@@ -14,10 +14,10 @@ export default function Perks() {
       {/* Hero Section */}
       <Header />
     
-      <section className="grid grid-cols-1 md:grid-cols-2 items-center bg-black text-white p-10 mt-[80px] md:px-32">
+      <section className="grid grid-cols-1 md:grid-cols-2 items-center bg-black text-white p-10 mt-[80px] md:px-32 md:ml-[200px]">
       {/* Left Side: Gray Box (Text Illustration Placeholder) */}
       <div className="md:w-[580px] md:h-[330px] bg-gray-300 rounded-2xl ">
-        <p className="text-black font-bold text-4xl text-center mt-[140px] ">Illustrations</p>
+        <p className="text-black font-bold text-4xl text-center mt-[140px]">Illustrations</p>
       </div>
 
       {/* Right Side: Text Content */}
@@ -34,7 +34,7 @@ export default function Perks() {
       
     </section>
 
-    <section className="flex flex-col md:flex-row items-center justify-center bg-black text-white p-10 mx-auto mt-[50px] md:px-32">
+    <section className="flex flex-col md:flex-row items-center justify-center bg-black text-white p-10 mx-auto mt-[50px] md:px-32 md:ml-[200px] ml-[40px]">
       {/* Left Text Section */}
       <div className="lg:w-1/2">
         <h1 className="text-4xl font-bold text-[#8357DA]">
@@ -59,7 +59,7 @@ export default function Perks() {
     </section>
 
 
-<section className="md:px-32">
+<section className="md:px-32 md:ml-[200px] ml-[50px]">
    <h1 className="text-[#8357DA] font-bold  text-5xl mt-[80px]">Your time off</h1> 
 
    <div className="flex flex-col lg:flex-row items-center justify-center gap-16  bg-black text-white p-10 mx-auto  mt-[60px]">
@@ -99,7 +99,7 @@ export default function Perks() {
     </section>
 
 
-    <section className="md:px-32">
+    <section className="md:px-32 md:ml-[200px] ml-[50px]">
    <h1 className="text-[#8357DA]  text-5xl mt-[80px]">Stay connected</h1> 
 
    <div className="flex flex-col lg:flex-row gap-16 bg-black text-white p-10 mx-auto  mt-[60px]">
