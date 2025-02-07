@@ -37,7 +37,7 @@ export default function Hero() {
             className="h-[500px] md:h-[600] w-full "
             alt="Circle"
           />
-          <div className="absolute top-1/4  lg:left-[100px]">
+          <div className="absolute top-1/4  lg:left-[50px]">
             <h1 className="font-bold md:pl-[2rem] lg:pl-[6rem] pt-10 sm:pl-0 text-4xl">
               Learn , Upskills , and Network
               <br /> with ByteUprise Webinars
