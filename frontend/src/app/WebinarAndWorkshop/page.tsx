@@ -7,11 +7,11 @@ import Testimonial from './Testimonial';
 import Faqs from "./Faqs"
 
 import Header from "@/components/Header/Header";
-import Footer from '@/components/newFooter/newfooter';
+import Footer from '@/components/footer';
 
 export default function page() {
   return (
-    <div className='overflow-x-hidden overflow-y-hidden'>
+    <div className='overflow-x-hidden bg-black text-white overflow-y-hidden'>
       <Header/>
         <Hero/>
         <Categories/>

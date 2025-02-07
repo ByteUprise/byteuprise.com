@@ -29,22 +29,22 @@ export default function Hero() {
   ];
 
   return (
-    <div className="bg-black text-white overflow-x-hidden">
-      <div className="h-[600px] w-screen">
-        <div className="sm:pl-16 relative">
+    <div className="bg-black text-white ">
+      <div className="md:h-[700px]">
+        <div className="lg:pl-16 relative">
           <img
             src="/images/circle.png"
-            className="sm:h-[500px] sm:w-[1200px] h-[auto] w-[100%] sm:pr-0 pr-20 pt-5"
+            className="h-[500px] md:h-[600] w-full "
             alt="Circle"
           />
-          <div className="absolute sm:top-1/4 sm:left-[100px]">
-            <h1 className="sm:text-3xl sm:font-bold pl-[6rem] pt-10 sm:pl-0 text-3xl">
+          <div className="absolute top-1/4  lg:left-[100px]">
+            <h1 className="font-bold md:pl-[2rem] lg:pl-[6rem] pt-10 sm:pl-0 text-4xl">
               Learn , Upskills , and Network
               <br /> with ByteUprise Webinars
               <br /> and workshops
             </h1>
 
-            <div className="main absolute top-1/6 left mt-8 pl-[6rem] sm:pl-0">
+            <div className="main absolute top-1/6 left mt-8 md:pl-[6rem] sm:pl-0">
               {buttonData.map((button, index) => (
                 <button
                   key={index}

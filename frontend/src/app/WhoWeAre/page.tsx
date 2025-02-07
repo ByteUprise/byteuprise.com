@@ -111,14 +111,14 @@ export default function WhoWeAre() {
       </div>
       <div className="  bg-gradient-to-b from-[#8C52FF] via-[#9A66FF] to-black overflow-hidden rounded-lg mt-2">
         <motion.div
-          className=" mx-auto px-4  md:py-20 lg:py-20"
+          className=" md:mx-auto px-4  md:py-20 lg:py-20"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
         >
-          <div className=" mx-20">
+          <div className=" md:mx-20">
             <motion.h1
-              className="text-md md:text-5xl lg:text-7xl font-bold text-white/90  "
+              className="text-4xl md:text-5xl lg:text-7xl font-bold text-white/90  "
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.2 }}
@@ -148,7 +148,7 @@ export default function WhoWeAre() {
       <main className="w-full  bg-black text-white ">
         <div className="container mx-auto px-4 py-16 md:py-24">
           <motion.h1
-            className="text-4xl md:text-4xl lg:text-4xl font-bold text-center mb-16 mt-20"
+            className="text-4xl md:text-6xl  font-bold text-center mb-16 mt-20"
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}

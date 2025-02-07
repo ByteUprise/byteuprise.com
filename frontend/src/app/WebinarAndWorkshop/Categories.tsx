@@ -48,7 +48,7 @@ export default function Categories() {
   ];
 
   return (
-    <div className="bg-black">
+    <div className="bg-black ">
       <h1 className="text-center font-bold text-3xl pt-8 text-white">
         Upcoming Webinars and Workshops
       </h1>
@@ -56,33 +56,33 @@ export default function Categories() {
       <div className="flex sm:justify-end sm:pr-[5rem] sm:mt-10 sm:pb-10 justify-center mt-[3rem] ">
         <div className="bg-white h-[50px] w-[200px] ">
           <div className="flex justify-between pl-2 pr-2 items-center">
-            <p className="pt-3 text-2xl font-bold">Categories</p>
+            <p className="pt-3 text-black text-2xl font-bold hover:cursor-pointer">Categories</p>
             <IoIosArrowDown className="block mt-4 text-2xl text-[#8C52FF]" />
           </div>
         </div>
       </div>
 
-      <div className="flex flex-wrap gap-[1rem] sm:pl-16 sm:pr-16 sm:pb-4 pl-[16px] pb-5 mt-5 ">
+      <div className="relative flex flex-col lg:flex-row gap-[4rem] px-2 md:px-24 items-center justify-center mt-4 md:mt-0">
         {webinars.map((webinar) => (
           <div
             key={webinar.id}
-            className="sm:h-[600px] sm:w-[510px] border border-white rounded-[10px] h-[600px] w-[400px] sm:ml-8"
+            className="relative border border-white rounded-[10px] md:w-[550px]"
           >
-            <h1 className="pl-8 text-[45px] font-bold text-[#8C52FF] pt-4">
+            <h1 className="pl-2 md:pl-8 text-[45px] font-bold text-[#8C52FF] pt-4">
               {webinar.title}
             </h1>
             <div className="flex mt-5">
-              <div>
-                <p className="text-white pl-8 pt-8 sm:text-lg text-[14px] w-[150px] sm:w-[90%]">
+              <div className="pl-2 md:pl-8">
+                <p className="text-white  pt-8  md:text-2xl ">
                   {webinar.description}
                 </p>
 
-                <h5 className="text-white pl-8 pt-8 text-lg">Guest Speaker</h5>
+                <h5 className="text-white  pt-8 text-lg">Guest Speaker</h5>
                 <p className="pl-8 text-2xl text-[#8C52FF] font-bold">
                   {webinar.speaker}
                 </p>
 
-                <p className="text-white pl-8 sm:pt-11 pt-8">
+                <p className="text-white sm:pt-11 pt-8">
                   {webinar.date.split(" ")[0]}{" "}
                   <span className="text-3xl text-white font-bold">
                     {webinar.date.split(" ")[1]}
@@ -91,16 +91,15 @@ export default function Categories() {
                     {webinar.date.split(" ")[2]}
                   </span>
                 </p>
-                <div className="h-15 w-40  ml-8 text-white p-1 mt-1">
-                  <p className="bg-[#8C52FF]">{webinar.time}</p>
-                </div>
+               
+                <p className="bg-[#8C52FF] px-1 text-center  mb-2">{webinar.time}</p>
               </div>
-              <div>
-                <div className="mt-4 ml-6 sm:h-[150px] sm:w-[220px] relative rounded-tl-[30px] rounded-br-[30px] pr-10 animate-zoomInOut transition-all duration-1000">
-                  <img src={webinar.image} alt={webinar.title} />
+              <div className="px-4 md:px-8">
+                
+                <div className=" bg-[#8C52FF]  w-[115px] md:w-[245px] h-[145px] md:h-[305px]  relative  rounded-tl-[30px] rounded-br-[30px] md:rounded-tl-[40px] md:rounded-br-[35px]  ">
+                  <img src={webinar.image} alt={webinar.title} className="md:w-[235px] md:h-[290px] rounded-tl-[30px] rounded-br-[30px]  animate-zoomInOut transition-all duration-1000" />
                 </div>
-
-                <div className="main  sm:mt-[14rem] mt-[12rem]">
+                <div className="main mt-[130px] md:mt-[160px] md:px-6">
                   <button
                     onMouseEnter={handleMouseEnter}
                     onMouseLeave={handleMouseLeave}

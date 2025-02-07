@@ -29,6 +29,30 @@ const data = [
       '"The webinar was informative engaging and full of practical insights, making it valuable for all skills levels. it provide clear explaination and actionable startegies for digital marketing success"',
     rating: "/images/rating.png",
   },
+  {
+    id: 4,
+    img: "/images/user.png",
+    name: "Henry Arthur",
+    description:
+      '"The webinar was informative engaging and full of practical insights, making it valuable for all skills levels. it provide clear explaination and actionable startegies for digital marketing success"',
+    rating: "/images/rating.png",
+  },
+  {
+    id: 5,
+    img: "/images/user.png",
+    name: "Henry Arthur",
+    description:
+      '"The webinar was informative engaging and full of practical insights, making it valuable for all skills levels. it provide clear explaination and actionable startegies for digital marketing success"',
+    rating: "/images/rating.png",
+  },
+  {
+    id: 6,
+    img: "/images/user.png",
+    name: "Henry Arthur",
+    description:
+      '"The webinar was informative engaging and full of practical insights, making it valuable for all skills levels. it provide clear explaination and actionable startegies for digital marketing success"',
+    rating: "/images/rating.png",
+  },
 ];
 
 const Testimonial = () => {
