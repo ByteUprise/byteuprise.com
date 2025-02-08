@@ -1,0 +1,130 @@
+import React from "react";
+import { FaArrowRight } from "react-icons/fa6";
+
+
+export default function Featured() {
+  const featuredData = [
+    {
+      img: "/images/b-1.png",
+      date: "June 21, 2025",
+      title: "ByteUprise Corporation Blog",
+      description:
+        "ByteUprise and OpenAI evolve partnership to drive the next phase of AI.",
+    },
+    {
+      img: "/images/b-2.png",
+      date: "June 21, 2025",
+      title: "Innovation Blog",
+      description:
+        "ByteUprise unveils groundbreaking AI research center in Silicon Valley.",
+    },
+  ];
+
+  const newsData = [
+    {
+      img: "/images/b-3.png",
+      date: "Jan 13, 2025",
+      title: "ByteUprise Corporate Blogs",
+      description:
+        "Introducing CoreAI - Platform and Tools",
+    },
+    {
+      img: "/images/b-4.png",
+      date: "Nov 12, 2024",
+      title: "Chief Marketing Office Blog",
+      description:
+        "IDC's 2024 AI opportunity study : Top five AI trends to watch",
+    },
+  ];
+
+  const xData = [
+    {
+      date: "Oct 13, 2024",
+      title: "ByteUprise Corporate Blog",
+      description:
+        "ByteUprise names Jay Parikh as a member of the senior leadership team.",
+    },
+    {
+      date: "Oct 15, 2024",
+      title: "ByteUprise Corporate Blog",
+      description:
+        "ByteUprise announces new AI-powered features for ByteUprise 365",
+    },
+    {
+      date: "Oct 1, 2024",
+      title: "Developer Blog",
+      description:
+        "Introducing new developer tools for AI Integration",
+    },
+    {
+      date: "Dec 15, 2024",
+      title: "ByteUprise Corporate Blog",
+      description:
+        "ByteUprise Announces breakthrough in qunatum computing research ",
+    },
+  ];
+
+  return (
+    <div className="bg-black text-white overflow-x-hidden pb-10 ">
+        {/* FEATURED DATA */}
+        
+      <div className="flex sm:pl-20 sm:pt-20 sm:pr-20  gap-5 flex-wrap pl-3 pr-2 ">
+        <div>
+        <h1 className="text-xl font-bold text-center sm:text-start sm-pt-0 pt-5 md:text-center">Featured</h1>
+          {featuredData.map((item, idx) => (
+            <div
+              key={idx}
+              className="sm:height-[600px] sm:w-[700px]  mt-3 rounded-[10px] bg-custom-gradient-2 hover:bg-custom-gradient h-[500px] w-[400px]"
+            >
+              <div>
+                <img src={item.img} className="sm:h-[400px] sm:w-[750px] p-2 rounded-[20px] h-[400px] w-[500px]"/>
+              </div>
+              <div className="flex gap-4 pl-4 pt-4">
+                <p className="text-[10px]">{item.date}</p>
+                <p  className="text-[10px] text-[#8C52FF]">{item.title}</p>
+              </div>
+              <p className="pl-4 pt-1 pb-3 text-sm font-bold ">{item.description}<span><FaArrowRight className="inline ml-2"/></span></p>
+            </div>
+          ))}
+        </div>
+
+        {/* NEWS DIV */}
+       
+        <div className="">
+
+        <h1 className="text-xl font-bold text-center sm:text-start sm:mt-5">More News</h1>
+            
+          {newsData.map((item, idx) => (
+            <div
+              key={idx}
+              className="h-[250px] w-[375px]  bg-custom-gradient-2 hover:bg-custom-gradient  mt-[13px] ml-5 sm:ml-0 "
+            >
+              <div className="">
+                <img src={item.img} className="h-[170px] w-[100%]" />
+              </div>
+              <div className="flex gap-4">
+                <p  className="text-[10px] pt-2 pl-2">{item.date}</p>
+                <p className="text-[10px] text-[#8C52FF] pt-2 pl-1">{item.title}</p>
+              </div>
+              <p className="pt-3 pl-2 text-sm font-bold">{item.description}<span><FaArrowRight className="inline ml-2"/></span></p>
+            </div>
+          ))}
+
+          {/* X datda */} 
+          {xData.map((item, idx) => (
+            <div
+              key={idx}
+              className="h-[90px] w-[375px]  bg-custom-gradient-2 hover:bg-custom-gradient mt-8 rounded-[10px] ml-5 sm:ml-0"
+            >
+              <div className="flex">
+                <p  className="text-[10px] pt-2 pl-2">{item.date}</p>
+                <p className="text-[10px] text-[#8C52FF]  pt-2 pl-1">{item.title}</p>
+              </div>
+              <p className="text-sm font-bold pt-3 pl-2">{item.description}<span><FaArrowRight className="inline ml-2"/></span></p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+}

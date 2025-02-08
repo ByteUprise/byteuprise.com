@@ -1,0 +1,142 @@
+import React from "react";
+
+export default function Trend () {
+  const data = [
+    {
+      Image: "/images/b-13.png",
+      Field: "web Development",
+      Time: "5 min read",
+      Title: "The Rise of Web Assembly",
+      Description:
+        "Exploring how WebAssembly is revolutionizing web performance and enabling new possibilities in browser-based applications",
+      userImage: "/images/b-19.png",
+      userName: "Sarah Johnson",
+      postDate: "Posted on July 12, 2023",
+    },
+
+    {
+      Image: "/images/b-14.png",
+      Field: "Machine Learning",
+      Time: "7 min read",
+      Title: "The Future of Neural Network",
+      Description:
+        "Deep dive into how neural networks are evolving and their impact on artificial intelligence applications",
+      userImage: "/images/b-20.png",
+      userName: "Michael chen",
+      postDate: "Posted on July 10, 2023",
+    },
+
+    {
+      Image: "/images/b-15.png",
+      Field: "CyberSecurity",
+      Time: "6 min read",
+      Title: "Zero Trust Security Model",
+      Description:
+        "Understanding the implementation and benefits of zero trust architecture in modern security frameworks",
+      userImage: "/images/b-21.png",
+      userName: "Emily Rodriguez",
+      postDate: "Posted on July 8, 2023",
+    },
+
+    {
+      Image: "/images/b-16.png",
+      Field: "Digital Marketing",
+      Time: "5 min read",
+      Title: "Digital Marketing Trend 2024",
+      Description:
+        "New strategies and technologies reshaping the digital marketing landscape",
+      userImage: "/images/b-22.png",
+      userName: "Alex Turner",
+      postDate: "Posted on July 7, 2023",
+    },
+
+    {
+      Image: "/images/b-17.png",
+      Field: "IoT",
+      Time: "6 min read",
+      Title: "IoT Revolution",
+      Description:
+        "How the Internet of Things is transforming industries and daily life",
+      userImage: "/images/b-23.png",
+      userName: "David Park",
+      postDate: "Posted on July 5, 2023",
+    },
+
+    {
+      Image: "/images/b-18.png",
+      Field: "Cloud Computing",
+      Time: "7 min read",
+      Title: "Future of cloud computing",
+      Description:
+        "Latest developments in cloud technologies and their impact on business",
+      userImage: "/images/b-24.png",
+      userName: "Rachel Wong",
+      postDate: "Posted on July 3, 2023",
+    },
+  ];
+
+  const fieldColors = [
+    "bg-red-500",
+    "bg-yellow-500",
+    "bg-blue-500",
+    "bg-green-500",
+    "bg-orange-500",
+    "bg-purple-500",
+  ];
+
+  return (
+    <div className="bg-black text-white pb-20 sm:pl-20 sm:pr-20 pr-2">
+      <div className="flex sm:pl-10 sm:pr-10 sm:justify-between  justify-center flex-wrap">
+        <div>
+          <h1 className="text-2xl font-bold mt-4 sm:mt-0">Latest Trends</h1>
+        </div>
+        <div className="flex gap-5 flex-wrap justify-center mt-4">
+          <div className="h-10 w-[160px] bg-white text-black text-center text-xs p-3">
+            <p>All Categories</p>
+          </div>
+          <div className="h-10 w-[160px] bg-white text-black text-center text-xs p-3">
+            <p>Latest First</p>
+          </div>
+        </div>
+      </div>
+
+      {/* CARD PART */}
+      <div className="flex flex-wrap gap-4">
+        {data.map((item, idx) => (
+          <div
+            key={idx}
+            className=" sm:h-[375px] sm:w-[350px] w-[400px]  h-[420px] bg-custom-gradient-2 hover:bg-custom-gradient mt-20   ml-4 sm:ml-0"
+          >
+            <div>
+              <img src={item.Image} alt={item.Title} />
+            </div>
+            <div className="flex gap-2 pt-2 items-center">
+              <p
+                className={`${
+                  fieldColors[idx % fieldColors.length]
+                } ml-4 pt-[2px] px-4 text-[10px] rounded-[5px] font-bold`}
+              >
+                {item.Field}
+              </p>
+              <p className="text-[12px] pt-1">{item.Time}</p>
+            </div>
+            <div>
+              <p className="pl-4 pt-2">{item.Title}</p>
+              <p className="pt-2 pl-4 text-[14px]">{item.Description}</p>
+            </div>
+
+            <div className="flex">
+              <div className={`${idx === 1 || idx === 2 ? 'mt-8' : 'mt-3'} ml-4`}>
+                <img src={item.userImage}className={` h-[30px] w-[30px]`} />
+              </div>
+              <div className={`${idx === 1 || idx === 2 ? 'pt-8' : 'pt-3'}`}>
+                <p className="pl-2 text-[12px]">{item.userName}</p>
+                <p className="pl-2 text-[11px]">{item.postDate}</p>
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
