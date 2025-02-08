@@ -16,6 +16,7 @@ import { Media } from './collections/Media';
 import Feedback  from './collections/Feedback';
 import UserStats from './collections/UserStats';
 import Blogview  from './collections/Blogview';
+import Newsletter from './collections/Newsletter';
 
 // Define the Internship collection
 const Internships: CollectionConfig = {
@@ -316,6 +317,7 @@ export default buildConfig({
       baseDir: path.resolve(dirname),
     },
   },
+ 
   
   // In your payload.config.ts or wherever you define collections
   collections: [
@@ -329,7 +331,7 @@ export default buildConfig({
     UserStats,
     Feedback,  // Add Feedback collection here
     Blogview,
-
+    Newsletter,
    
   
   ],
@@ -339,7 +341,8 @@ export default buildConfig({
     outputFile: path.resolve(dirname, 'payload-types.ts'),
   },
   db: mongooseAdapter({
-    url: process.env.DATABASE_URI || '',
+    url: process.env.DATABASE_URI || 'mongodb://127.0.0.1/backend',
+
   }),
   sharp,
   plugins: [

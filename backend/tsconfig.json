@@ -1,3 +1,47 @@
+// {
+//   "compilerOptions": {
+//     "baseUrl": ".",
+//     "lib": [
+//       "DOM",
+//       "DOM.Iterable",
+//       "ES2022"
+//     ],
+//     "allowJs": true,
+//     "skipLibCheck": true,
+//     "strict": true,
+//     "noEmit": true,
+//     "esModuleInterop": true,
+//     "module": "esnext",
+//     "moduleResolution": "bundler",
+//     "resolveJsonModule": true,
+//     "isolatedModules": true,
+//     "jsx": "preserve",
+//     "incremental": true,
+//     "plugins": [
+//       {
+//         "name": "next"
+//       }
+//     ],
+//     "paths": {
+//       "@/*": ["./src/*"],
+//       "@payload-config": ["./src/payload.config.ts"],
+//       "payload": ["./node_modules/payload"],
+//       "payload/types": ["./src/payload-types.ts"]
+//     },
+//     "target": "ES2022"
+//   },
+//   "include": [
+//     "next-env.d.ts",
+//     "**/*.ts",
+//     "**/*.tsx",
+//     ".next/types/**/*.ts",
+//     "src/payload-types.ts"
+//   ],
+//   "exclude": [
+//     "node_modules"
+//   ]
+// }
+
 {
   "compilerOptions": {
     "baseUrl": ".",
@@ -12,7 +56,7 @@
     "noEmit": true,
     "esModuleInterop": true,
     "module": "esnext",
-    "moduleResolution": "bundler",
+    "moduleResolution": "node",  // Change to 'node'
     "resolveJsonModule": true,
     "isolatedModules": true,
     "jsx": "preserve",
@@ -25,8 +69,7 @@
     "paths": {
       "@/*": ["./src/*"],
       "@payload-config": ["./src/payload.config.ts"],
-      "payload": ["./node_modules/payload"],
-      "payload/types": ["./src/payload-types.ts"]
+      "payload": ["./node_modules/payload"]
     },
     "target": "ES2022"
   },
@@ -35,7 +78,8 @@
     "**/*.ts",
     "**/*.tsx",
     ".next/types/**/*.ts",
-    "src/payload-types.ts"
+    "src/**/*",
+    "types/**/*"  // Ensure this includes 'types' folder if you have one
   ],
   "exclude": [
     "node_modules"

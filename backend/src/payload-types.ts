@@ -21,6 +21,7 @@ export interface Config {
     userstats: Userstat;
     feedback: Feedback;
     blogview: Blogview;
+    newsletter: Newsletter;
     'payload-locked-documents': PayloadLockedDocument;
     'payload-preferences': PayloadPreference;
     'payload-migrations': PayloadMigration;
@@ -37,6 +38,7 @@ export interface Config {
     userstats: UserstatsSelect<false> | UserstatsSelect<true>;
     feedback: FeedbackSelect<false> | FeedbackSelect<true>;
     blogview: BlogviewSelect<false> | BlogviewSelect<true>;
+    newsletter: NewsletterSelect<false> | NewsletterSelect<true>;
     'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
     'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
     'payload-migrations': PayloadMigrationsSelect<false> | PayloadMigrationsSelect<true>;
@@ -83,8 +85,9 @@ export interface User {
   lastName: string;
   role: 'visitor' | 'admin';
   profilePicture?: (string | null) | Media;
-  updatedAt: string;
+  status: 'active' | 'inactive';
   createdAt: string;
+  updatedAt: string;
   email: string;
   resetPasswordToken?: string | null;
   resetPasswordExpiration?: string | null;
@@ -250,6 +253,33 @@ export interface Blogview {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "newsletter".
+ */
+export interface Newsletter {
+  id: string;
+  title: string;
+  content: {
+    root: {
+      type: string;
+      children: {
+        type: string;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  };
+  image: string | Media;
+  subscriptionCount?: number | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "payload-locked-documents".
  */
 export interface PayloadLockedDocument {
@@ -294,6 +324,10 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'blogview';
         value: string | Blogview;
+      } | null)
+    | ({
+        relationTo: 'newsletter';
+        value: string | Newsletter;
       } | null);
   globalSlug?: string | null;
   user: {
@@ -346,8 +380,9 @@ export interface UsersSelect<T extends boolean = true> {
   lastName?: T;
   role?: T;
   profilePicture?: T;
-  updatedAt?: T;
+  status?: T;
   createdAt?: T;
+  updatedAt?: T;
   email?: T;
   resetPasswordToken?: T;
   resetPasswordExpiration?: T;
@@ -484,6 +519,18 @@ export interface BlogviewSelect<T extends boolean = true> {
   blogId?: T;
   views?: T;
   engagements?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "newsletter_select".
+ */
+export interface NewsletterSelect<T extends boolean = true> {
+  title?: T;
+  content?: T;
+  image?: T;
+  subscriptionCount?: T;
   updatedAt?: T;
   createdAt?: T;
 }
