@@ -50,7 +50,7 @@ export default function Categories() {
 
   return (
     <div className="bg-black ">
-      <h1 className="text-center font-bold text-3xl pt-8 text-white">
+      <h1 className="text-center font-bold text-3xl pt-[25rem] sm:pt-5 text-white"> 
         Upcoming Webinars and Workshops
       </h1>
 
@@ -63,6 +63,8 @@ export default function Categories() {
         </div>
       </div>
 
+      {/* CARD PORTION */}
+
       <div className="relative flex flex-col lg:flex-row gap-[4rem] px-2 md:px-24 items-center justify-center mt-4 md:mt-0">
         {webinars.map((webinar) => (
           <div
@@ -74,16 +76,16 @@ export default function Categories() {
             </h1>
             <div className="flex mt-5">
               <div className="pl-2 md:pl-8">
-                <p className="text-white  pt-8  md:text-2xl ">
+                <p className="text-white  pt-8  md:text-xl ">
                   {webinar.description}
                 </p>
 
-                <h5 className="text-white  pt-8 text-lg">Guest Speaker</h5>
-                <p className="pl-8 text-2xl text-[#8C52FF] font-bold">
+                <h5 className="text-white  pt-8 ">Guest Speaker</h5>
+                <p className="text-lg text-[#8C52FF] font-bold">
                   {webinar.speaker}
                 </p>
 
-                <p className="text-white sm:pt-11 pt-8">
+                <p className="text-white sm:pt-5 pt-8">
                   {webinar.date.split(" ")[0]}{" "}
                   <span className="text-3xl text-white font-bold">
                     {webinar.date.split(" ")[1]}
@@ -93,18 +95,18 @@ export default function Categories() {
                   </span>
                 </p>
                
-                <p className="bg-[#8C52FF] px-1 text-center  mb-2">{webinar.time}</p>
+                <p className="bg-[#8C52FF] px-1 text-center  mb-2 w-[70%]">{webinar.time}</p>
               </div>
               <div className="px-4 md:px-8">
                 
                 <div className=" bg-[#8C52FF]  w-[115px] md:w-[245px] h-[145px] md:h-[305px]  relative  rounded-tl-[30px] rounded-br-[30px] md:rounded-tl-[40px] md:rounded-br-[35px]  ">
-                  <Image src={webinar.image} alt={webinar.title} className="md:w-[235px] md:h-[290px] rounded-tl-[30px] rounded-br-[30px]  animate-zoomInOut transition-all duration-1000" />
+                  <Image src={webinar.image} alt={webinar.title} className="md:w-[235px] md:h-[290px] rounded-tl-[30px] rounded-br-[30px]  animate-zoomInOut transition-all duration-1000" height={145}  width={115}/>
                 </div>
-                <div className="main mt-[130px] md:mt-[160px] md:px-6">
+                <div className="main mt-[130px] md:mt-[130px] md:px-6">
                   <button
                     onMouseEnter={handleMouseEnter}
                     onMouseLeave={handleMouseLeave}
-                    className="group relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] px-5 sm:py-2 py-3 rounded-s-full rounded-e-full m-2 transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white text-[14px] sm:text-[12px] "
+                    className="group relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] px-5 sm:py-2  rounded-s-full rounded-e-full m-2 transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white text-[14px] sm:text-[12px] "
                   >
                     <span className="ripple absolute w-3 h-3 bg-white/20 rounded-full -translate-x-1/2 -translate-y-1/2  "></span>
                     Register now
