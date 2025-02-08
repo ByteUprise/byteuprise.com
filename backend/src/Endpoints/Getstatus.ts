@@ -1,27 +1,23 @@
-import { Endpoint } from 'payload';
-import { PayloadHandler, PayloadRequest } from 'payload/types';
-import { Response, NextFunction } from 'express';
+import { PayloadRequest } from 'payload';
 
-const getStatsHandler: PayloadHandler = async (
-  req: PayloadRequest,
-  res: Response,
-  next: NextFunction
-) => {
+const getStatsHandler = async (req: PayloadRequest) => {
   try {
     const stats = await req.payload.find({
-      collection: 'blogview' as const, // Ensure correct type
+      collection: 'blogview',
     });
 
-    res.json(stats.docs);
+    return {
+      status: 200,
+      json: stats.docs, // Payload expects `{ status, json }`
+    };
   } catch (error) {
-    next(error);
+    const err = error as Error; // Explicitly cast 'error' as an Error object
+
+    return {
+      status: 500,
+      json: { message: 'Internal Server Error', error: err.message },
+    };
   }
 };
 
-const getStats: Endpoint = {
-  path: '/stats',
-  method: 'get',
-  handler: [getStatsHandler], // Ensure it's an array
-};
-
-export default getStats;
+export default getStatsHandler;
