@@ -32,15 +32,15 @@ export default function Hero() {
   return (
     <div className="bg-black text-white ">
       <div className="md:h-[700px]">
-        <div className=" relative sm:left-16 lg:left-16 pr-16 mt-4">
+        <div className=" relative  lg:left-24 pr-16 mt-4">
           <Image
-            src="/images/circle.png"
-            className="md:h-[600] w-full h-auto mr-16"
+            src="/images/circle.gif"
+            className="h-[300] md:h-[700] w-full  mr-16"
             alt="Circle"
-            height={500}
-            width={900}
+            height={700}
+            width={1500}
           />
-          <div className="absolute sm:top-1/4  lg:left-4">
+          <div className="absolute sm:top-1/4">
             <h1 className="font-bold  lg:pl-2 pt-10 sm:pl-0 text-4xl text-center">
               Learn , Upskills , and Network
               <br /> with ByteUprise Webinars

@@ -215,19 +215,19 @@ const internships = [
          
          <Header/>
           
-          <div className=" md:max-w-6xl max-w-xl md:h-[700px] md:mx-auto  bg-[url('/ResourcesBg.png')] bg-cover bg-center ">
+          <div className=" md:max-w-6xl max-w-xl h-[300px] md:h-[700px] md:mx-auto  bg-[url('/ResourcesBg.gif')] bg-cover bg-center ">
           <button className=" text-lg dm-sans px-5 py-1 rounded-s-full rounded-e-full bg-[#8C52FF] border-[1px] border-[#8C52FF] hover:bg-transparent hover:border-[#8C52FF] transition-all duration-300 mt-[600px] md:ml-[100px] ml-[20px]">Get Started</button>
           <BrowseCourses/>
       
           </div>
 <section>
-          <div className=" bg-black text-white px-8 py-12">
+          <div className=" bg-black text-white px-2 md:px-16 py-12">
       <h1 className="text-3xl font-bold text-center">Internship Programs</h1>
       <p className="text-center text-xl  mt-[20px] mb-8">
         Discover opportunities to gain hands-on experience and kickstart your career with<br></br> our industry-leading internship programs.
       </p>
 
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:w-[1500px]  md:ml-[150px] md:mt-[100px] ">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-center jutify-center   md:mt-[100px] ">
           {internships.map((internship, index)=> (
             <div
               key={index}
@@ -272,13 +272,13 @@ const internships = [
 
    <section>
 
-    <div className="min-h-screen bg-black text-white px-8 py-12">
+    <div className="min-h-screen bg-black text-white px-2 md:px-16 py-12">
       <h1 className="text-3xl font-bold text-center">Roadmaps</h1>
       <p className="text-center text-xl  mt-2 mb-8">
         Comprehensive guides that map out the learning path for various fields, such as web development,<br></br> data science, and AI, helping users navigate their career paths effectively.
       </p>
      
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:w-[1500px] md:ml-[150px] md:mt-[100px] ">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-4  md:mt-[100px] ">
           {roadmaps.map((roadmap, index)=> (
             <div
               key={index}
@@ -305,7 +305,7 @@ const internships = [
     </section> 
 
    <section>
-    <div className="min-h-screen bg-black text-white px-8 py-12">
+    <div className="min-h-screen bg-black text-white px-2 md:px-16 py-12">
       <div className="md:flex md:flex-row flex flex-col md:ml-[150px]">
         <h1 className="text-3xl font-bold">Learning Materials</h1>
       <div className="flex space-x-4 mt-4 md:ml-[850px]">
@@ -314,7 +314,7 @@ const internships = [
         <button className="bg-gray-700 px-4 py-2 rounded-lg">Any Duration</button>
       </div>
       </div>
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:w-[1500px] md:ml-[150px] mt-[50px]">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-4  mt-[50px]">
           {materials.map((material, index)=> (
             <div
               key={index}

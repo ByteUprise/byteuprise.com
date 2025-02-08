@@ -22,18 +22,18 @@ const AboutByteUprise: React.FC = () => {
         {/* About Section Images Layout */}
         <div className="relative w-[600px] h-[600px]">
           {/* Top Left Image */}
-          <div className="absolute top-[30] left-[-100]">
+          <div className="absolute top-[30] left-[12%] md:left-[-100]">
             <Image
               src="/images/aboutusimg2.gif"
               alt="Image 2"
-              className="w-48 h-48 object-cover rounded-lg"
+              className="md:w-48 md:h-48 object-cover rounded-lg"
               width={192} // Added width
               height={192} // Added height
             />
           </div>
 
           {/* Top Center Image */}
-          <div className="absolute top-[4%] left-[20%]">
+          <div className="absolute top-[2%] md:top-[4%] left-[38%] md:left-[20%]">
             <Image
               src="/images/aboutusimg1.jpg"
               alt="Image 1"
@@ -44,7 +44,7 @@ const AboutByteUprise: React.FC = () => {
           </div>
 
           {/* Middle Center Image */}
-          <div className="absolute top-[9%] left-[44%]">
+          <div className="absolute top-[9%] left-[60%] md:left-[44%]">
             <Image
               src="/images/aboutusimg3.gif"
               alt="people 3"
@@ -59,29 +59,29 @@ const AboutByteUprise: React.FC = () => {
             <Image
               src="/images/aboutusimg5.gif"
               alt="blue 5"
-              className="w-60 h-32 object-cover rounded-lg"
+              className="w-48 h-28 md:w-60 md:h-32 object-cover rounded-lg"
               width={240} // Added width
               height={128} // Added height
             />
           </div>
 
           {/* Bottom Left Image */}
-          <div className="absolute bottom-[34%] left-[-40]">
+          <div className="absolute bottom-[34%] left-[140] md:left-[-40]">
             <Image
               src="/images/aboutusimg4.gif"
               alt="webimage 4"
-              className="w-72 h-40 object-cover rounded-lg"
+              className="w-28 h-24 md:w-72 h-40 object-cover rounded-lg"
               width={288} // Added width
               height={160} // Added height
             />
           </div>
 
           {/* Bottom Right Image */}
-          <div className="absolute bottom-[16%] right-[13%]">
+          <div className="absolute bottom-[18%] md:bottom-[16%] right-[21%] md:right-[13%]">
             <Image
               src="/images/aboutusimg6.gif"
               alt="eye 6"
-              className="w-64 h-40 object-cover rounded-lg"
+              className="w-52 h-30 md:w-64 md:h-40 object-cover rounded-lg"
               width={256} // Added width
               height={160} // Added height
             />

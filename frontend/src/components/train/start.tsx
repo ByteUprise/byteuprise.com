@@ -15,9 +15,9 @@ const GetStartedSection: React.FC = () => {
   };
 
   return (
-    <section className="px-4 md:px-16 py-8 md:py-24 bg-black">
+    <section className="px-4 md:px-16 py-4 md:py-24 bg-black">
       <div
-        className="relative flex flex-col justify-center items-center text-center p-8 md:p-12 bg-black rounded-3xl border border-[#8C52FF] min-h-[750px] max-w-full mx-auto overflow-hidden"
+        className="relative flex flex-col justify-center items-center text-center p-4 md:p-12 bg-black rounded-3xl border border-[#8C52FF] min-h-[750px] max-w-full mx-auto overflow-hidden"
         onMouseMove={handleMouseMove}
         onMouseLeave={handleMouseLeave}
       >

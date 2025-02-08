@@ -17,7 +17,7 @@ const ValuePage: React.FC = () => {
   return (
     <div className="flex items-center justify-center min-h-screen bg-black px-2 md:px-6 py-4 md:py-8">
       <div
-        className="relative w-[90vw] h-[75vh] bg-black  md:p-28 rounded-[30px] shadow-xl text-center border border-purple-500 overflow-hidden"
+        className="relative w-[90vw]  md:h-[75vh] bg-black p-4 md:p-28 rounded-[30px] shadow-xl text-center border border-purple-500 overflow-hidden"
         onMouseMove={handleMouseMove}
         onMouseLeave={handleMouseLeave}
       >
@@ -42,7 +42,7 @@ const ValuePage: React.FC = () => {
             <br />
             Connecting Startups and Customers
           </h1>
-          <p className="text-lg md:text-xl text-gray-300 md:mb-12 leading-relaxed max-w-4xl">
+          <p className="text-lg md:text-xl text-gray-300 mb-6 md:mb-12 leading-relaxed max-w-4xl">
             At ByteUprise, we bridge the gap between innovative startups and customers
             looking for cutting-edge solutions. Whether you&apos;re a startup ready to showcase
             your ideas or a customer seeking tailored products and services, we provide the

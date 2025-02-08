@@ -20,7 +20,7 @@ const Startapplicationbutton = () => {
       };
 
   return (
-    <div className="main inline-block mt-[590px] ml-[440px]">
+    <div className="main inline-block mt-[450px] md:mt-[590px] ml-[100px] md:ml-[440px]">
       <button
         onMouseEnter={handleMouseEnter}
         onMouseLeave={handleMouseLeave}

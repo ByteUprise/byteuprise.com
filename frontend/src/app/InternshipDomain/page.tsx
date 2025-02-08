@@ -157,7 +157,7 @@ const Domain: React.FC = () => {
          
          <Header/>
           
-          <div className=" max-w-6xl h-[700px] mx-auto bg-[url('/Intern.gif')] bg-cover bg-center ">
+          <div className=" max-w-6xl h-[500px] md:h-[700px] px-2 mx-auto bg-[url('/Intern.gif')] bg-cover bg-center ">
           
           <SearchInternship/>
       
@@ -168,7 +168,7 @@ const Domain: React.FC = () => {
     
           <section>
           {/* Search Section */}
-          <div className="flex items-center bg-gray-800 border border-gray-500 h-[50px] px-4 py-2  max-w-7xl mt-[150px] ml-[200px] rounded-xl">
+          <div className="flex items-center justify-center bg-gray-800 border border-gray-500 h-[50px] mx-auto px-4 py-2  max-w-6xl mt-[150px]  rounded-xl">
       <input
         type="text"
         
@@ -192,11 +192,11 @@ const Domain: React.FC = () => {
     </section>
      
 <section>
-    <div className="min-h-screen flex flex-wrap w-full items-center gap-8 p-6 ml-[180px] mt-[100px] ">
+    <div className="min-h-screen flex flex-wrap w-full items-center justify-between gap-8 md:px-16 p-6  md:mt-[100px] ">
       {cards.map((card, index) => (
         <div
           key={index}
-          className="border border-gray-600 text-white rounded-xl p-6 w-[400px] shadow-lg bg-gradient-to-br bg-[length:150%] hover:bg-[length:110%] from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out  mt-[50px] h-[350px]  "
+          className="border border-gray-600 text-white rounded-xl p-6 md:w-[400px] shadow-lg bg-gradient-to-br bg-[length:150%] hover:bg-[length:110%] from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out  mt-[50px] md:h-[350px]  "
         >
           
             

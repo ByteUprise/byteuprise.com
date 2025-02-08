@@ -32,7 +32,7 @@ const Training = () => {
         </div>
         <div className="w-full md:w-1/2">
           <Image
-            src="images/desktop.gif"
+            src="/images/desktop.gif"
             alt="Tech workspace"
             width={1024}
             height={500}
@@ -59,28 +59,28 @@ const Training = () => {
               description:
                 "Master front-end and back-end technologies to build modern web applications.",
               duration: "24 weeks",
-              image: "images/image 15.png",
+              image: "/images/image 15.png",
             },
             {
               title: "Data Science",
               description:
                 "Learn to analyze data and build predictive models using cutting-edge tools.",
               duration: "20 weeks",
-              image: "images/image 15 (1).png",
+              image: "/images/image 15 (1).png",
             },
             {
               title: "Artificial Intelligence",
               description:
                 "Explore machine learning, deep learning, and neural networks.",
               duration: "28 weeks",
-              image: "images/image 15 (2).png",
+              image: "/images/image 15 (2).png",
             },
             {
               title: "Full Stack Development",
               description:
                 "Become proficient in both front-end and back-end development.",
               duration: "32 weeks",
-              image: "images/image 15 (3).png",
+              image: "/images/image 15 (3).png",
             },
           ].map((program, index) => (
             <div
@@ -90,6 +90,8 @@ const Training = () => {
               <Image
                 src={program.image}
                 alt={program.title}
+                width={400}
+                height={192}
                 className="w-full h-48 object-cover"
               />
               <div className="p-6">
@@ -129,19 +131,19 @@ const Training = () => {
                 "Build real-world projects to apply your knowledge and build portfolio",
             },
             {
-              image: "/images/clip path group.png", // Path to your image
+              image: "/images/Clip_path_group.png", // Path to your image
               title: "Expert Instructors",
               description:
                 "Learn from industry professionals with years of experience",
             },
             {
-              image: "/images/clip path group (1).png", // Path to your image
+              image: "/images/Clip_path_group1.png", // Path to your image
               title: "Industry-relevant Curriculum",
               description:
                 "Updated content aligned with current industry demands",
             },
             {
-              image: "/images/clip path group (2).png", // Path to your image
+              image: "/images/Clip_path_group2.png", // Path to your image
               title: "Career Support",
               description:
                 "Get guidance for job preparation and placement assistance",
@@ -149,7 +151,7 @@ const Training = () => {
           ].map((feature, index) => (
             <div
               key={index}
-              className="relative bg-gradient-to-br from-black to-black via-black hover:from-black hover:to-purple-700 hover:via-black transition-all duration-1000 p-12 md:p-16 mx-auto w-full md:w-[30rem] h-auto md:h-[25rem] hover:shadow-lg text-white flex flex-col justify-between bg-[length:150%_150%] hover:bg-[length:100%_100%] border border-gray-700 rounded-3xl"
+              className="relative bg-gradient-to-br from-black to-black via-black hover:from-black hover:to-purple-700 hover:via-black transition-all duration-1000 p-12 md:p-16 mx-auto w-full md:w-[30rem] h-auto md:h-[25rem] hover:shadow-lg text-white flex flex-col items-center justify-center bg-[length:150%_150%] hover:bg-[length:100%_100%] border border-gray-700 rounded-3xl"
               style={{
                 borderRadius: "28.88px",
                 position: "relative",
@@ -164,18 +166,20 @@ const Training = () => {
                   zIndex: 0,
                 }}
               />
-              <div className="relative z-10 bg-purple-600 p-6 rounded-lg w-24 h-24 flex items-center justify-center ml-32">
+              <div className="relative z-10 bg-purple-600 p-6 rounded-lg w-24 h-24 flex items-center justify-center ">
                 <Image
                   src={feature.image}
                   alt={feature.title}
+                  width={64}
+                  height={64}
                   className="w-16 h-16 rounded-lg"
                 />
               </div>
 
-              <h4 className="relative z-19 text-xl md:text-2xl font-bold text-white text-center mb-[40] mt-6">
+              <h4 className="relative z-19 text-xl md:text-2xl font-bold text-white text-center  mt-6">
                 {feature.title}
               </h4>
-              <p className="relative z-10 text-white text-center text-base md:text-lg mb-[112]">
+              <p className="relative z-10 text-white text-center text-base md:text-lg ">
                 {feature.description}
               </p>
             </div>
