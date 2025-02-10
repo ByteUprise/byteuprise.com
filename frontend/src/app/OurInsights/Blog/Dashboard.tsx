@@ -30,9 +30,9 @@ export default function Dashboard() {
       </div>
 
       {/* Flex container for two divs */}
-      <div className="flex gap-10 mt-10 flex-wrap">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mt-10 ">
         {data.map((item, idx) => (
-          <div key={idx} className=" sm:h-[350px] sm:w-[520px] h-[300px] w-[90%] ml-5 sm:ml-0 ">
+          <div key={idx} className=" md:h-[350px] md:w-[600px]">
             <p className="text-center sm:text-start">{item.Title}</p>
             <div className="">
               <img src={item.image} alt="Industry" className="w-[100%] h-[90%] pt-8" />

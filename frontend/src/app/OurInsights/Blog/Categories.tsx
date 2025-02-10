@@ -1,6 +1,6 @@
 import React from "react";
 
-export default function () {
+export default function Categories () {
   const data = [
     {
       image: "/images/b-8.png",
@@ -33,7 +33,7 @@ export default function () {
     },
   ];
   return (
-    <div className="sm:pl-20 sm:pr-20 bg-black text-white ">
+    <div className=" bg-black text-white md:px-16">
       <h1 className="text-center text-xl font-bold pt-20">
         Featured Categories
       </h1>
@@ -41,15 +41,15 @@ export default function () {
         Explore the latest trend across the across different industires{" "}
       </p>
 
-      <div className="flex flex-wrap pb-20 pt-20 gap-6 pl-20 sm:pl-0 ">
+      <div className="flex  flex-col md:flex-row items-center justify-between pb-20 pt-20 gap-8 ">
         {data.map((item, idx) => (
-          <div className="flex h-[100px] w-[200px] " key={idx} >
+          <div className="flex   " key={idx} >
             <div>
               <img src={item.image} className="h-12 w-12 pt-1" />
             </div>
             <div>
-              <p className="pl-3 font-medium ">{item.title}</p>
-              <p className="pl-3 text-[11px]">{item.description}</p>
+              <p className="md:pl-3 font-medium ">{item.title}</p>
+              <p className="md:pl-3 text-[11px]">{item.description}</p>
             </div>
           </div>
         ))}
