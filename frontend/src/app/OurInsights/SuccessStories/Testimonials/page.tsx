@@ -134,11 +134,11 @@ const Testimonals = () => {
         <h2 className="md:text-4xl sm:text-2xl font-bold mb-4 text-white text-center">
           What our intern&apos;s say
         </h2>
-        <div className=" flex flex-wrap w-full items-center gap-8 p-6 md:ml-[230px] sm:ml-[70px] mt-[100px] ">
+        <div className=" grid grid-cols-1 md:grid-cols-3 w-full items-center gap-8 p-6 mt-[100px] md:px-24 ">
           {cards.map((card, index) => (
             <div
               key={index}
-              className="bg-white border border-gray-600 text-white rounded-3xl p-6 w-[440px]  shadow-lg bg-gradient-to-br bg-[length:250%] hover:bg-[length:130%] from-white via-white to-gray-700 transition-all duration-300 ease-in-out  "
+              className="bg-white border border-gray-600 text-white rounded-3xl p-6   shadow-lg bg-gradient-to-br bg-[length:250%] hover:bg-[length:130%] from-white via-white to-gray-700 transition-all duration-300 ease-in-out  "
             >
               {/* Icon and Title */}
               <div className="flex items-center mb-4 ">
@@ -174,11 +174,11 @@ const Testimonals = () => {
         <h2 className="md:text-4xl sm:text-2xl font-bold text-white text-center mt-[100px]">
           Reviews
         </h2>
-        <div className="flex flex-wrap w-full items-center gap-8  p-4 md:ml-[290px] sm:ml-[90px] mt-[100px] ">
+        <div className="grid grid-cols-1 md:grid-cols-3 w-full items-center gap-8  p-4  mt-[100px] md:px-16 ">
           {Reviews.map((card, index) => (
             <div
               key={index}
-              className=" border border-gray-600 text-white rounded-xl p-6 w-[400px] shadow-lg bg-gradient-to-br bg-[length:150%] hover:bg-[length:110%] from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out   md:h-[400px] "
+              className="border border-gray-600 text-white rounded-xl p-6  shadow-lg bg-gradient-to-br bg-[length:150%] hover:bg-[length:110%] from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out   md:h-[400px] "
             >
               {/* Details */}
               <div className="mb-4 mt-[50px]">
@@ -188,18 +188,18 @@ const Testimonals = () => {
               </div>
 
               <div className="mb-4 mt-[70px]  ">
-                <p className="flex items-center ml-[120px] ">
+                <p className="flex items-center justify-center ">
                   <FaStar className="text-yellow-400 text-2xl" />
                   <FaStar className="text-yellow-400 text-2xl" />
                   <FaStar className="text-yellow-400 text-2xl" />
                   <FaStar className="text-yellow-400 text-2xl" />
                   <FaStar className="text-yellow-400 text-2xl" />
                 </p>
-                <p className="flex items-center ml-[120px] mt-[25px] md:text-xl sm:text-xs">
+                <p className="flex justify-center items-center mt-[25px] md:text-xl sm:text-xs">
                   <span className="material-icons text-white mr-2"> </span>
                   {card.rewname}
                 </p>
-                <p className="flex items-center font-bold ml-[50px]  md:text-xl sm:text-xs">
+                <p className="flex justify-center font-bold text-center  md:text-xl sm:text-xs">
                   <span className="material-icons text-white  mr-2"></span>
                   {card.rewcity}
                 </p>
@@ -227,7 +227,7 @@ const Testimonals = () => {
           />
         </svg>
 
-        <div className="flex flex-row md:ml-[230px] sm:ml-[20px]">
+        <div className="flex flex-row ">
           <div>
             <h1 className="text-white text-5xl md:text-7xl font-bold ml-2 md:ml-[400px] mt-[50px]">
               45+

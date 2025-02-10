@@ -27,7 +27,7 @@ const Navbar3Mobile = () => {
                   Blog <GoChevronDown className={`${rotations1? 'rotate-180' : 'rotate-0'}`}/>
                   </summary>
                   <div>
-                  <Link href='/Blog' className='text-[#8C52FF] text-xl'>BLOG</Link>
+                  <Link href='/OurInsights/Blog' className='text-[#8C52FF] text-xl'>BLOG</Link>
                     <ul className="flex flex-col gap-4 px-4 mt-2">
                       {
                         blogPosts.map((subItem3,subindex3)=>(
@@ -41,7 +41,7 @@ const Navbar3Mobile = () => {
                   Resources <GoChevronDown className={`${rotations2? 'rotate-180' : 'rotate-0'}`}/>
                   </summary>
                   <div>
-                  <Link href='/Resources' className='text-[#8C52FF] text-xl'>Resources</Link>
+                  <Link href='/OurInsights/Resources' className='text-[#8C52FF] text-xl'>Resources</Link>
                     <ul className="flex flex-col gap-4 px-4">
                       {
                         resources.map((subItem3,subindex3)=>(

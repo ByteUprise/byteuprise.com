@@ -3,7 +3,7 @@ import React from "react";
 import { FaArrowRightLong } from "react-icons/fa6";
 
 import { MouseEvent } from "react";
-import "../../components/Buttons/Button.css";
+import "../../../components/Buttons/Button.css";
 
 export default function Tutorial() {
   const data = [

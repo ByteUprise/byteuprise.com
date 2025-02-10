@@ -215,7 +215,7 @@ const internships = [
          
          <Header/>
           
-          <div className=" md:max-w-6xl max-w-xl h-[300px] md:h-[700px] md:mx-auto  bg-[url('/ResourcesBg.gif')] bg-cover bg-center ">
+          <div className=" md:max-w-6xl max-w-xl h-[300px] md:h-[700px] md:mx-auto  bg-[url('/ResourcesBg.png')] bg-cover bg-center ">
           <button className=" text-lg dm-sans px-5 py-1 rounded-s-full rounded-e-full bg-[#8C52FF] border-[1px] border-[#8C52FF] hover:bg-transparent hover:border-[#8C52FF] transition-all duration-300 mt-[600px] md:ml-[100px] ml-[20px]">Get Started</button>
           <BrowseCourses/>
       
@@ -234,22 +234,23 @@ const internships = [
               className=" group relative flex flex-col gap-8  border-2 rounded-b-2xl border-gray-600   bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out "
             >
               <div className="realative z-10 ">
-                <Image src={internship.image} alt='work' width={600} height={10} className="h-[250px]"></Image>
+                <Image src={internship.image} alt='work' width={600} height={10} className="h-[250px] "></Image>
+                <div className="ml-8 md:ml-[50px]">
                 <div className="flex flex-row  mt-[30px]">
-            <div className=" px-3 py-1  rounded-full text-white bg-purple-500 ml-[50px]"><p className="text-4xs  ">{internship.category}</p></div>
-            <p className="text-green-400 mt-1 md:ml-[130px] ml-[60px]">Accepting Applications</p></div>
-            <h2 className="text-xl font-semibold mt-4 ml-[50px]">{internship.title}</h2>
-            <p className="mt-4 ml-[50px] ">{internship.description}</p>
-            <p className="text-8sm font-semibold mt-4 ml-[50px]">Key Objectives:</p>
-            <ul className="mt-4 text-sm ml-[50px] ">
+            <div className=" px-3 py-1  rounded-full text-white bg-purple-500 "><p className="text-4xs  ">{internship.category}</p></div>
+            <p className="text-green-400 mt-1 md:ml-[130px] ml-[50px]">Accepting Applications</p></div>
+            <h2 className="text-xl font-semibold mt-4">{internship.title}</h2>
+            <p className="mt-4  ">{internship.description}</p>
+            <p className="text-8sm font-semibold mt-4 ">Key Objectives:</p>
+            <ul className="mt-4 text-sm  ">
               {internship.objectives.map((objective, idx) => (
                 <li key={idx} className="list-disc ml-4 marker:text-purple-500 ">{objective}</li>
               ))}
             </ul>
-            <p className="mt-8 flex items-center ml-[50px]"><MdTimer className="mr-2 text-2xl text-purple-500" /> Duration: {internship.duration}</p>
-            <p className="flex items-center"><MdWork className="mr-2 text-2xl text-purple-500 ml-[50px]"  />{internship.positions}</p>
-            <p className="text-8sm font-semibold mt-[30px] ml-[50px]">Skills You&apos;ll Develop:</p>
-            <div className="flex space-x-2 mt-[30px] ml-[50px]">
+            <p className="mt-8 flex items-center "><MdTimer className="mr-2 text-2xl text-purple-500" /> Duration: {internship.duration}</p>
+            <p className="flex items-center"><MdWork className="mr-2 text-2xl text-purple-500 "  />{internship.positions}</p>
+            <p className="text-8sm font-semibold mt-[30px] ">Skills You&apos;ll Develop:</p>
+            <div className="flex space-x-2 mt-[30px] ">
             {internship.skills.map((tag, tagIndex) => (
               <span
                 key={tagIndex}
@@ -260,6 +261,7 @@ const internships = [
             ))}
           </div>
            <button className="ml-[100px] mb-[30px] md:text-lg"> <ApplyNow/></button>
+           </div>
           </div>
           </div>
           ))}
@@ -306,9 +308,9 @@ const internships = [
 
    <section>
     <div className="min-h-screen bg-black text-white px-2 md:px-16 py-12">
-      <div className="md:flex md:flex-row flex flex-col md:ml-[150px]">
+      <div className="md:flex md:flex-row flex flex-col ">
         <h1 className="text-3xl font-bold">Learning Materials</h1>
-      <div className="flex space-x-4 mt-4 md:ml-[850px]">
+      <div className="flex space-x-4 mt-4 ml-auto">
         <button className="bg-gray-700 px-4 py-2 rounded-lg border border-gray-500 ">All Levels</button>
         <button className="bg-gray-700 px-4 py-2 rounded-lg">All Formats</button>
         <button className="bg-gray-700 px-4 py-2 rounded-lg">Any Duration</button>
@@ -327,7 +329,7 @@ const internships = [
               <h2 className="text-xl font-semibold mt-[40px]">{material.title}</h2>
               <p className=" mt-2 ">{material.description}</p>
               <div className="md:flex md:flex-row mt-[20px]"><p className=" mt-2 ">{material.duration}</p>
-              <span className="mt-2 ml-[330px] text-purple-600"><FaRegBookmark size={20} /></span></div>
+              <span className="mt-2 ml-[310px] text-purple-600"><FaRegBookmark size={20} /></span></div>
             </div>
               </div>
             </div>
@@ -337,7 +339,7 @@ const internships = [
     </div>
     </section> 
 
-    <div className="min-h-screen bg-black text-white px-10 py-10 md:ml-[140px]">
+    <div className="min-h-screen bg-black text-white px-10 py-10 ">
       <h1 className="text-3xl font-bold mb-6">E-Books Library</h1>
       <div className="overflow-x-auto whitespace-nowrap mt-[50px]">
         <div className="flex gap-14">

@@ -61,7 +61,7 @@ export default function CaseStudies() {
     <div className="bg-black text-white">
         <Header/>
       {/* Header Section */}
-      <div className="relative h-[600px] flex items-center mt-16 p-20">
+      <div className="relative md:h-[600px] flex flex-col md:flex-row items-center mt-16 p-4 md:p-20">
         <Image
           src="/images/notebook.png"
           alt="Header Image"
@@ -69,7 +69,7 @@ export default function CaseStudies() {
           objectFit="cover"
           className='p-10 fit'
         />
-        <div className="relative z-10 mb-80 max-w-2xl px-10">
+        <div className="relative z-10 md:mb-80 max-w-2xl md:px-10">
           <h1 className="text-6xl font-bold mt-8">Case Studies</h1>
           <h1 className="text-2xl font-bold text-[#8C52FF] mt-4">Our Work in Action</h1>
 

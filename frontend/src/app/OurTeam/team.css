@@ -1,0 +1,17 @@
+
+#team1{
+    animation:teamzoom1 1s infinite  alternate;
+    animation-delay: 3s;
+}
+#team2{
+    animation:teamzoom1 1s infinite  alternate;
+}
+
+@keyframes teamzoom1{
+    100%{
+        transform: scale(1.7);
+    }
+    50%{
+        transform: scale(1);
+    }
+}
