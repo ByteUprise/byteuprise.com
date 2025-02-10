@@ -95,11 +95,11 @@ export default function Tutorial() {
       </h1>
 
       {/* CARD PART */}
-      <div className="flex flex-wrap gap-4 ">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-4 ">
         {data.map((item, idx) => (
           <div
             key={idx}
-            className="sm:h-[400px] sm:w-[350px] bg-custom-gradient-2 hover:bg-custom-gradient mt-20  "
+            className="md:h-[400px] md:w-[400px] bg-custom-gradient-2 hover:bg-custom-gradient mt-20  "
           >
             <div>
               <img src={item.Image} alt={item.Title} />

@@ -68,16 +68,16 @@ export default function Featured() {
     <div className="bg-black text-white overflow-x-hidden pb-10 ">
         {/* FEATURED DATA */}
         
-      <div className="flex sm:pl-20 sm:pt-20 sm:pr-20  gap-5 flex-wrap pl-3 pr-2 ">
+      <div className="flex md:flex-row flex-col items-center justify-center   gap-5  ">
         <div>
         <h1 className="text-xl font-bold text-center sm:text-start sm-pt-0 pt-5 md:text-center">Featured</h1>
           {featuredData.map((item, idx) => (
             <div
               key={idx}
-              className="sm:height-[600px] sm:w-[700px]  mt-3 rounded-[10px] bg-custom-gradient-2 hover:bg-custom-gradient h-[500px] w-[400px]"
+              className="  mt-3 rounded-[10px] bg-custom-gradient-2 hover:bg-custom-gradient md:h-[550px] md:w-[800px]"
             >
               <div>
-                <img src={item.img} className="sm:h-[400px] sm:w-[750px] p-2 rounded-[20px] h-[400px] w-[500px]"/>
+                <img src={item.img} className="md:h-[480px] md:w-[800px] p-2 rounded-[20px] "/>
               </div>
               <div className="flex gap-4 pl-4 pt-4">
                 <p className="text-[10px]">{item.date}</p>

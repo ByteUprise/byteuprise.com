@@ -1,7 +1,7 @@
 
 #team1{
     animation:teamzoom1 1s infinite  alternate;
-    animation-delay: 3s;
+    animation-delay: 1s;
 }
 #team2{
     animation:teamzoom1 1s infinite  alternate;

@@ -5,6 +5,7 @@ import Image from 'next/image'
 import React from 'react'
 import { useEffect,useRef } from 'react'
 import './team.css'
+import { CiPlay1 } from 'react-icons/ci'
 const team=[
     {
         name:'Jhon martin',
@@ -84,6 +85,7 @@ const OurTeam = () => {
             <p className='text-center text-2xl mb-8'>Together, we strive to deliver the best solutions for our clients,<br/> while also supporting each other’s growth and development</p>
             <div>
             <Image src={'/team1.png'} alt='' width={1000} height={500} className=''></Image>
+            <CiPlay1 className='relative mx-auto  p-4 text-white rounded-full'/>
             </div>
         </section>
         <section className='px-2 md:px-20 mb-24'>
