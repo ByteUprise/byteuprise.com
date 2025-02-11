@@ -23,7 +23,7 @@ export default function Dashboard() {
   ];
 
   return (
-    <div className="bg-black text-white sm:pl-20 sm:pr-20 pb-20">
+    <div className="bg-black text-white sm:pl-20 sm:pr-20 pb-20 pl-2 pr-2">
       <div>
         <h1 className="text-center font-bold text-xl">Industry Insights Dashboard</h1>
         <p className="text-center pt-4 pb-4">Track Key metrics and industry growth indicators</p>
