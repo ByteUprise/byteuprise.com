@@ -138,7 +138,7 @@ const InternshipPackages = () => {
         </div>
       </div>
         <ApplyProcess/>
-        <section>
+        <section className='mb-20 mt-20'>
             <h1 className='text-4xl md:text-6xl text-center font-bold mb-16'>Success Stories</h1>
             <Interns/>
         </section>

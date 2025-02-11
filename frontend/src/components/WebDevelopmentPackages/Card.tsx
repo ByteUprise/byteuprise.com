@@ -19,7 +19,7 @@ const Card: React.FC<CardProps> = ({ cardData }) => {
       >
         <div className="flex flex-col space-y-3 justify-center items-center px-5">
           <div className='bg-[#8C52FF] rounded-full h-16 w-16 flex justify-center items-center'>
-            <Image className='h-8' src={cardData.img} alt="icons" />
+            <Image className='h-8' src={cardData.img} alt="icons" width={64} height={64} />
           </div>
           <h1 className="text-xl text-nowrap">{cardData.title}</h1>
           <p className="text-center text-xs">{cardData.text}</p>

@@ -1,19 +1,19 @@
 [
     {
         "id" : 1,
-        "img" : "images/PackageTracking.png",
+        "img" : "/images/PackageTracking.png",
         "title" : "Starter Web Package",
         "text" : "Ideal for small businesses with custom homepage, SEO, and mobile design."
     },
     {
         "id" : 2,
-        "img" : "images/BusinessGoal.png",
+        "img" : "/images/BusinessGoal.png",
         "title" : "Business Web Package",
         "text" : "Comprehensive site for growing businesses: multi-pages, SEO, analytics, and lead forms."
     },
     {
         "id" : 3,
-        "img" : "images/Enterprise.png",
+        "img" : "/images/Enterprise.png",
         "title" : "Enterprise Web Package",
         "text" : "Scalable solution for large organizations: custom design, APIs, e-commerce, SEO, security."
     }

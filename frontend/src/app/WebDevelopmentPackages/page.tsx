@@ -14,7 +14,7 @@ function page() {
         <div className="mt-12 flex flex-col sm:flex-row justify-center sm:justify-between space-x-0  items-center max-w-7xl mx-auto mb-20 md:mb-44 flex-wrap relative ">
           {/* left */}
           <div className="space-y-4 order-2 md:order-1 mt-28 md:mt-0 flex flex-col">
-            <h1 className="font-bold text-6xl ">
+            <h1 className="font-bold text-5xl md:text-6xl ">
               Website Development <br /> Packages
             </h1>
             <p className="text-center text-xl md:text-start pt-4">
@@ -28,21 +28,27 @@ function page() {
           </div>
 
           {/* right images */}
-          <div className="relative order-1 md:order-2 w-96 h-96 right-10 top-16">
+          <div className="relative order-1 md:order-2 w-96 h-96 md:right-10 top-16">
             <Image
               className="h-[26rem] w-[18rem] absolute left-14 bottom-8"
-              src="images/Vector.png"
+              src="/images/Vector.png"
+              width={384}
+              height={224}
               alt=""
             />
 
             <Image
-              className="h-56 w-96  rounded-md border mr-16 absolute right-14 bottom-56 inset-0 object-cover"
-              src="images/Rectangle543.png"
+              className="h-48 w-64 md:h-56 md:w-96  rounded-md border md:mr-16 absolute md:right-14 bottom-56 inset-0 object-cover"
+              src="/images/Rectangle543.png"
+              width={384}
+              height={224}
               alt="hhih"
             />
             <Image
-              className=" h-56 w-94  rounded-md mt-20 ml-16 border absolute right-14 bottom-40 inset-0 object-cover"
-              src="images/Rectangle544.png"
+              className=" h-48 md:h-56 w-64 md:w-94  rounded-md mt-20 ml-8 md:ml-16 border absolute right-14 bottom-40 inset-0 object-cover"
+              src="/images/Rectangle544.png"
+              width={384}
+              height={224}
               alt="hihi"
             />
           </div>
@@ -61,22 +67,22 @@ function page() {
           <div className="flex space-x-16 items-center mb-16 animate-loop-scroll max-w-7xl">
             <div className="flex space-x-16">
               <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="Images/google.png" alt="" />
+                <Image className="h-7" src="/images/google.png" alt="" width={28} height={28} />
                 <span>Google</span>
               </div>
 
               <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="Images/logoipsum1.png" alt="" />
+                <Image className="h-7" src="/images/logoipsum1.png" alt="" width={28} height={28}  />
                 <span>Logoipsum</span>
               </div>
 
               <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="Images/logoipsum2.png" alt="" />
+                <Image className="h-7" src="/images/logoipsum2.png" alt="" width={28} height={28} />
                 <span>Logoipsum</span>
               </div>
 
               <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="Images/TwitterX.png" alt="" />
+                <Image className="h-7" src="/images/TwitterX.png" alt="" width={28} height={28} />
                 <span>Twitter</span>
               </div>
             </div>
@@ -85,22 +91,22 @@ function page() {
 
             <div className="flex space-x-16 ">
               <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="Images/google.png" alt="" />
+                <Image className="h-7" src="/images/google.png" alt="" width={28} height={28} />
                 <span>Google</span>
               </div>
 
               <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="Images/logoipsum1.png" alt="" />
+                <Image className="h-7" src="/images/logoipsum1.png" alt="" width={28} height={28} />
                 <span>Logoipsum</span>
               </div>
 
               <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="Images/logoipsum2.png" alt="" />
+                <Image className="h-7" src="/images/logoipsum2.png" alt="" width={28} height={28} />
                 <span>Logoipsum</span>
               </div>
 
               <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="Images/TwitterX.png" alt="" />
+                <Image className="h-7" src="/images/TwitterX.png" alt="" width={28} height={28} />
                 <span>Twitter</span>
               </div>
             </div>
@@ -109,32 +115,32 @@ function page() {
 
             <div className="flex space-x-16 ">
               <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="Images/google.png" alt="" />
+                <Image className="h-7" src="/images/google.png" alt="" width={28} height={28} />
                 <span>Google</span>
               </div>
 
               <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="Images/logoipsum1.png" alt="" />
+                <Image className="h-7" src="/images/logoipsum1.png" alt="" width={28} height={28} />
                 <span>Logoipsum</span>
               </div>
 
               <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="Images/logoipsum2.png" alt="" />
+                <Image className="h-7" src="/images/logoipsum2.png" alt="" width={28} height={28} />
                 <span>Logoipsum</span>
               </div>
 
               <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="Images/TwitterX.png" alt="" />
+                <Image className="h-7" src="/images/TwitterX.png" alt="" width={28} height={28} />
                 <span>Twitter</span>
               </div>
 
               <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="Images/logoipsum1.png" alt="" />
+                <Image className="h-7" src="/images/logoipsum1.png" alt="" width={28} height={28} />
                 <span>Logoipsum</span>
               </div>
 
               <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="Images/logoipsum2.png" alt="" />
+                <Image className="h-7" src="/images/logoipsum2.png" alt="" width={28} height={28} />
                 <span>Logoipsum</span>
               </div>
             </div>
@@ -143,32 +149,32 @@ function page() {
 
             <div className="flex space-x-16 ">
               <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="Images/google.png" alt="" />
+                <Image className="h-7" src="/images/google.png" alt="" width={28} height={28} />
                 <span>Google</span>
               </div>
 
               <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="Images/logoipsum1.png" alt="" />
+                <Image className="h-7" src="/images/logoipsum1.png" alt="" width={28} height={28} />
                 <span>Logoipsum</span>
               </div>
 
               <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="Images/logoipsum2.png" alt="" />
+                <Image className="h-7" src="/images/logoipsum2.png" alt="" width={28} height={28} />
                 <span>Logoipsum</span>
               </div>
 
               <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="Images/logoipsum1.png" alt="" />
+                <Image className="h-7" src="/images/logoipsum1.png" alt="" width={28} height={28} />
                 <span>Logoipsum</span>
               </div>
 
               <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="Images/logoipsum2.png" alt="" />
+                <Image className="h-7" src="/images/logoipsum2.png" alt="" width={28} height={28} />
                 <span>Logoipsum</span>
               </div>
 
               <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="Images/TwitterX.png" alt="" />
+                <Image className="h-7" src="/images/TwitterX.png" alt="" width={28} height={28} />
                 <span>Twitter</span>
               </div>
             </div>
