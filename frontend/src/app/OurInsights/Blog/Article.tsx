@@ -116,7 +116,7 @@ export default function Article() {
         {data.map((item, idx) => (
           <div
             key={idx}
-            className=" w-[400px] h-[400px] bg-custom-gradient-2 hover:bg-custom-gradient mt-20  "
+            className=" w-[350px] h-[400px] bg-custom-gradient-2 hover:bg-custom-gradient mt-20  "
           >
             <div>
               <img src={item.Image} alt={item.Title} />

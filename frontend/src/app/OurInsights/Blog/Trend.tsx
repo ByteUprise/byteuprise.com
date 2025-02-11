@@ -101,11 +101,11 @@ export default function Trend () {
       </div>
 
       {/* CARD PART */}
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-4 px-4 md:px-16">
+      <div className="grid grid-cols-1 md:grid-cols-3 sm:gap-24  md:px-16 gap-10 mt-10 pl-2 pr-2 lg:mr-12 ">
         {data.map((item, idx) => (
           <div
             key={idx}
-            className="md:w-[400px] md:h-[400px] bg-custom-gradient-2 hover:bg-custom-gradient md:mt-20"
+            className="md:w-[380px] md:h-[400px] bg-custom-gradient-2 hover:bg-custom-gradient md:mt-20 "
           >
             <div>
               <img src={item.Image} alt={item.Title} />

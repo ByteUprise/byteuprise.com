@@ -32,10 +32,10 @@ export default function Hero() {
   return (
     <div className="bg-black text-white ">
       <div className="md:h-[700px]">
-        <div className=" relative  lg:left-24 pr-16 mt-4">
+        <div className=" relative  lg:left-24 pr-16 sm:pr-0 mt-4">
           <Image
-            src="/images/circle.gif"
-            className="h-[300] md:h-[700] w-full  mr-16"
+            src="/images/circle.png"
+            className="h-[auto] md:h-[700] w-full  mr-16 lg:h-[600px]"
             alt="Circle"
             height={700}
             width={1500}
