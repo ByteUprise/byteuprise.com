@@ -112,11 +112,11 @@ export default function Article() {
       </div>
 
       {/* CARD PART */}
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-8 " >
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-8 pl-3 pr-2" >
         {data.map((item, idx) => (
           <div
             key={idx}
-            className=" w-[400px] h-[400px] bg-custom-gradient-2 hover:bg-custom-gradient mt-20  "
+            className=" lg:w-[350px] lg:h-[400px] sm:h-[400px] sm:w-[350px] h-[400px] w-[400px] bg-custom-gradient-2 hover:bg-custom-gradient mt-20  "
           >
             <div>
               <img src={item.Image} alt={item.Title} />

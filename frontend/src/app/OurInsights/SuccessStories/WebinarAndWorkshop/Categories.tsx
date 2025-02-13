@@ -69,7 +69,7 @@ export default function Categories() {
         {webinars.map((webinar) => (
           <div
             key={webinar.id}
-            className="relative border border-white rounded-[10px] md:w-[550px]"
+            className="relative border border-white rounded-[10px] md:w-[550px] sm:h-[40rem]"
           >
             <h1 className="pl-2 md:pl-8 text-[45px] font-bold text-[#8C52FF] pt-4">
               {webinar.title}
@@ -95,7 +95,7 @@ export default function Categories() {
                   </span>
                 </p>
                
-                <p className="bg-[#8C52FF] px-1 text-center  mb-2 w-[70%]">{webinar.time}</p>
+                <p className="bg-[#8C52FF] px-1 text-center  mb-2 w-full">{webinar.time}</p>
               </div>
               <div className="px-4 md:px-8">
                 

@@ -23,7 +23,7 @@ export default function Dashboard() {
   ];
 
   return (
-    <div className="bg-black text-white sm:pl-20 sm:pr-20 pb-20">
+    <div className="bg-black text-white sm:pl-20 sm:pr-20 pb-20 pl-2 pr-2">
       <div>
         <h1 className="text-center font-bold text-xl">Industry Insights Dashboard</h1>
         <p className="text-center pt-4 pb-4">Track Key metrics and industry growth indicators</p>
@@ -32,7 +32,7 @@ export default function Dashboard() {
       {/* Flex container for two divs */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mt-10 ">
         {data.map((item, idx) => (
-          <div key={idx} className=" md:h-[350px] md:w-[600px]">
+          <div key={idx} className=" md:h-[350px] md:w-[550px]">
             <p className="text-center sm:text-start">{item.Title}</p>
             <div className="">
               <img src={item.image} alt="Industry" className="w-[100%] h-[90%] pt-8" />

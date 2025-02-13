@@ -125,7 +125,7 @@ const Navbar3: FC = () => {
           </div>
 
           <div className="w-full md:w-1/3 pe-4 md:pe-16">
-            <Link href={"/SuccessStories"}>
+            <Link href={"/OurInsights/SuccessStories"}>
               <h3 className="uppercase text-[#8C52FF] text-lg pb-1">
                 Success Stories
               </h3>

@@ -19,7 +19,7 @@ export default function Skills() {
   };
 
   return (
-    <div className="bg-black text-white pl-[3rem] pr-[3rem] pb-5 md:pl-[5rem] md:pr-[5rem] lg:pl-[5rem] lg:pr-[5rem]">
+    <div className="bg-black text-white pl-[1.5rem] pr-[1.5rem] pb-5 md:pl-[5rem] md:pr-[5rem] lg:pl-[5rem] lg:pr-[5rem]">
       <div
         className="min-h-[550px] border-2 sm:border md:border-2 border-[#8C52FF] rounded-3xl pl-5 pr-5 overflow-hidden"
         style={{

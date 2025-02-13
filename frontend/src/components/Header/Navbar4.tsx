@@ -7,13 +7,13 @@ import Image from "next/image";
 export const aboutUsItems= [
   { label: "About ByteUprise", link: "/aboutByteUprise" },
   { label: "Why ByteUprise Internship", link: "/whyByteUpriseInternship" }, //Link Added
-  { label: "Our Team", link: "/our-team" },
+  { label: "Our Team", link: "/OurTeam" },
   { label: "Our Stats", link: "/our-stats" },
 ];
 
 export const teamItems = [
   { label: "Team", link: "/team" },
-  { label: "Culture", link: "/culture" },
+  { label: "Culture", link: "/OurCulture" },
 ];
 
 const Navbar4: React.FC = () => {

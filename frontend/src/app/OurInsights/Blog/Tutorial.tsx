@@ -99,7 +99,7 @@ export default function Tutorial() {
         {data.map((item, idx) => (
           <div
             key={idx}
-            className="md:h-[400px] md:w-[400px] bg-custom-gradient-2 hover:bg-custom-gradient mt-20  "
+            className="md:h-[400px] md:w-[400px] bg-custom-gradient-2 hover:bg-custom-gradient mt-20 lg:h-[380px] lg:w-[350px] "
           >
             <div>
               <img src={item.Image} alt={item.Title} />

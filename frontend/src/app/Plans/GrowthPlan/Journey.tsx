@@ -25,7 +25,7 @@ export default function Journey() {
       };
 
   return (
-    <div className="bg-black text-white  pb-5  pl-[3rem] pr-[3rem] pt-[10rem]  md:pl-[5rem] md:pr-[5rem] lg:pl-[5rem] lg:pr-[5rem]">
+    <div className="bg-black text-white  pb-5  pl-[1.5rem] pr-[1.5rem] pt-[10rem]  md:pl-[5rem] md:pr-[5rem] lg:pl-[5rem] lg:pr-[5rem]">
       <div className="min-h-[750px]  border-2 sm:border-4 md:border-2 border-[#8C52FF] rounded-3xl pl-5 pr-5  bg-custom-gradient-2 hover:bg-custom-gradient ">
         <h1 className="text-center font-bold text-3xl sm:text-3xl md:text-5xl pt-[5rem]">
           Start Your Web Development Journey Today
