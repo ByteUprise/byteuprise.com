@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useRouter } from "next/router";
 import { registerUser } from "@/firebase/auth";
 
+
 const Register = () => {
   const router = useRouter();
   const [email, setEmail] = useState("");
