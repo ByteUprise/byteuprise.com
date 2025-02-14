@@ -15,11 +15,11 @@ const EcommerceSolutionsPage: React.FC = () => {
         {/* Header Section */}
         <div className=" flex flex-col md:flex-row items-center justify-between px-8">
           {/* Left Side: Text Content */}
-          <div className="md:w-1/2 text-center md:text-left text-top  md:mt-[-256] p-8 ">
-            <h1 className="text-5xl md:text-7xl font-bold mb-8">
+          <div className="md:w-1/2 text-center md:text-left text-top  md:mt-[-256] md:ml-[80px] p-8 ">
+            <h1 className="text-[32px] md:text-7xl font-bold mb-8">
               ML and AL Solutions
             </h1>
-            <p className="mt-4 mb-4 text-2xl text-gray-300">
+            <p className="mt-4 mb-4 md:text-2xl text-[16px] text-gray-300">
             Machine Learning and Artificial Intelligence are reshaping industries by providing businesses with tools to predict trends, automate repetitive tasks, and enhance customer experiences. Our ML and AI solutions are tailored to your unique needs, helping you achieve greater efficiency, innovation, and growth.
             </p>
           </div>
@@ -39,11 +39,11 @@ const EcommerceSolutionsPage: React.FC = () => {
           </div>
         </div>
 
-        <div className="text-center mt-16 bg-black py-8">
-          <h2 className="text-5xl p-5 mb-16 font-bold text-white">Optimizing Your ML and AI  Journey</h2>
+        <div className="text-center mt-6 bg-black py-8">
+          <h2 className="md:text-5xl text-[32px] p-5 mb-16 font-bold text-white">Optimizing Your ML and AI  Journey</h2>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-8 p-4 md:p-16">
             {/* Card 1 */}
-            <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
+            <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
               <div className="flex justify-center">
                 <Image
                   src="/images/uiuximg1.png"
@@ -53,14 +53,14 @@ const EcommerceSolutionsPage: React.FC = () => {
                   className=" mb-4 mt-8"
                 />
               </div>
-              <h3 className="text-2xl font-bold text-black"> Predictive Analytics</h3>
-              <p className="text-gray-900 mt-2 text-lg">
+              <h3 className="md:text-2xl text-[24px] font-bold text-black"> Predictive Analytics</h3>
+              <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
               Harness the power of data to forecast market trends, customer behavior, and sales performance. Stay ahead with accurate predictions.
               </p>
             </div>
 
             {/* Card 2 */}
-            <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
+            <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
               <div className="flex justify-center">
                 <Image
                   src="/images/uiuximg2.png"
@@ -70,14 +70,14 @@ const EcommerceSolutionsPage: React.FC = () => {
                   className="mb-4 mt-8"
                 />
               </div>
-              <h3 className="text-2xl font-bold text-black">Process Automation</h3>
-              <p className="text-gray-900 mt-2 text-lg">
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">Process Automation</h3>
+              <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
               Automate repetitive and time-consuming tasks, freeing up resources to focus on strategy and growth.
               </p>
             </div>
 
             {/* Card 3 */}
-            <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
+            <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
               <div className="flex justify-center">
                 <Image
                   src="/images/uiuximg3.png"
@@ -87,14 +87,14 @@ const EcommerceSolutionsPage: React.FC = () => {
                   className="mb-4 mt-8"
                 />
               </div>
-              <h3 className="text-2xl font-bold text-black">Enhanced Customer Experience</h3>
-              <p className="text-gray-900 mt-2 text-lg">
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">Enhanced Customer Experience</h3>
+              <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
               Use AI to personalize customer interactions, improve engagement, and boost satisfaction.
               </p>
             </div>
 
             {/* Card 4 */}
-            <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
+            <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
               <div className="flex justify-center">
                 <Image
                   src="/images/uiuximg4.png"
@@ -104,8 +104,8 @@ const EcommerceSolutionsPage: React.FC = () => {
                   className="mb-4 mt-8"
                 />
               </div>
-              <h3 className="text-2xl font-bold text-black">Real-Time Decision-Making</h3>
-              <p className="text-gray-900 mt-2 text-lg mb-12">
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">Real-Time Decision-Making</h3>
+              <p className="text-gray-900 mt-2 md:text-lg text-[16px] mb-12">
               Leverage AI-driven insights for fast, data-backed decisions that improve efficiency and reduce risks.
               </p>
             </div>
@@ -114,8 +114,8 @@ const EcommerceSolutionsPage: React.FC = () => {
 
         {/* Call to Action */}
         <div className="mt-8 bg-[#8C52FF] text-center py-4 px-6 rounded-3xl flex flex-col items-center w-11/12 ml-4 md:ml-14">
-          <h3 className="text-5xl font-bold py-5 mb-[-4]">Tailored ML & AI Solutions for Every Need</h3>
-          <p className="text-gray-200 py-5 mb-4 text-2xl">
+          <h3 className="md:text-4xl text-[32px] font-bold py-5 mb-[-4]">Tailored ML & AI Solutions for Every Need</h3>
+          <p className="text-gray-200 py-5 mb-4  md:text-2xl text-[16px]">
           Develop AI models tailored to your business objectives.Ensure your data is ready for analysis.Deliver insights in a visually engaging and actionable way.
           </p>
           <button className="dm-sans w-[160px] px-6 py-2 rounded-s-full rounded-e-full bg-[white] border-[1px] border-[#8C52FF] :bg-transparent :border-white -all duration-300 m-2 text-black flex justify-center items-center relative overflow-hidden">
@@ -165,11 +165,11 @@ const EcommerceSolutionsPage: React.FC = () => {
 
         {/* Serving Every Industry */}
         <div className="mt-16 bg-black text-white py-8 mb-16">
-          <h2 className="text-center text-5xl font-bold py-4">AI-Powered Solutions for Every Industry</h2>
-          <p className="text-center text-gray-200 mt-2 py-2 text-2xl">
+          <h2 className="text-center md:text-5xl text-[32px] font-bold py-4">AI-Powered Solutions for Every Industry</h2>
+          <p className="text-center text-gray-200 mt-2 py-2 md:text-2xl text-[16px]">
           No matter the sector, Machine Learning and Artificial Intelligence can unlock unparalleled opportunities for innovation, efficiency, and growth. 
           </p>
-          <p className="text-center text-gray-300 text-lg mt-1 py-2">
+          <p className="text-center text-gray-300 md:text-lg text-[16px] mt-1 py-2">
           From automating operations to delivering actionable insights, our solutions are tailored to meet the unique challenges of your industry.
           </p>
           <div className="space-y-8 p-4 md:p-32 gap-8">

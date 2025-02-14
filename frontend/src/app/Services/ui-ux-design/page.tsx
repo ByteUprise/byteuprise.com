@@ -22,9 +22,9 @@ const UIUXDesignPage: React.FC = () => {
         {/* Header Section */}
         <div className="flex flex-col md:flex-row items-center justify-between px-4 md:px-8">
           {/* Left Side: Text Content */}
-          <div className="md:w-1/2 text-center md:text-left md:mt-[-128px] p-8">
-            <h1 className="text-4xl md:text-7xl font-bold mb-6">UI/UX Design</h1>
-            <p className="mt-4 mb-4 text-xl md:text-2xl text-gray-300">
+          <div className="md:w-1/2 text-center md:text-left md:mt-[-146px] p-8 md:ml-[100px]">
+            <h1 className=" text-[32px] md:text-7xl font-bold mb-6">UI/UX Design</h1>
+            <p className="mt-4 mb-4 text-[16px] md:text-2xl text-gray-300">
               Shaping your ideas and molding them to look <br /> effectively appealing
               and easy to navigate <br /> for your users. Our UI/UX design and <br />
               development services strike the perfect <br /> balance between creative
@@ -33,7 +33,7 @@ const UIUXDesignPage: React.FC = () => {
           </div>
 
           {/* Right Side: Image Placeholder */}
-          <div className="md:w-1/2 flex justify-center mt-8 md:mt-0">
+          <div className="md:w-1/2 flex justify-center md:mr-[80px] md:mt-12 md:mt-0">
             <div className="w-full md:w-[860px]  md:h-[860px] rounded-lg flex items-center justify-center">
               <Image
                 src="/images/uiuxcube.gif"
@@ -46,11 +46,11 @@ const UIUXDesignPage: React.FC = () => {
           </div>
         </div>
 
-        <div className="text-center mt-16 bg-black py-8">
-          <h2 className="text-4xl md:text-5xl p-5 mb-16 font-bold text-white">Streamlining the Development Journey</h2>
+        <div className="text-center mt-6 bg-black py-8">
+          <h2 className="text-[32px] md:text-5xl p-5 mb-16 font-bold text-white">Streamlining the Development Journey</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-8 px-4 md:px-16">
             {/* Card 1 */}
-            <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
+            <div className="p-4 bg-white rounded-lg shadow-2xl     hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
               <div className="flex justify-center">
                 <Image
                   src="/images/uiuximg1.png"
@@ -60,14 +60,14 @@ const UIUXDesignPage: React.FC = () => {
                   className="mb-4 mt-8"
                 />
               </div>
-              <h3 className="text-xl md:text-2xl font-bold text-black">Strategy and Research</h3>
-              <p className="text-gray-900 mt-2 text-lg">
+              <h3 className="text-[24px] md:text-2xl font-bold text-black">Strategy and Research</h3>
+              <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
                 Executing extensive research practices for your project idea we devise a robust strategy that synchronizes with your thought process and our agile methodology.
               </p>
             </div>
 
             {/* Card 2 */}
-            <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
+            <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
               <div className="flex justify-center">
                 <Image
                   src="/images/uiuximg2.png"
@@ -77,14 +77,14 @@ const UIUXDesignPage: React.FC = () => {
                   className="mb-4 mt-8"
                 />
               </div>
-              <h3 className="text-xl md:text-2xl font-bold text-black">Prospective Product Design</h3>
-              <p className="text-gray-900 mt-2 text-lg">
+              <h3 className="text-[24px] md:text-2xl font-bold text-black">Prospective Product Design</h3>
+              <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
                 Every division of our team starts brainstorming to put forward the best possible solutions capable of providing a comprehensive and secure user experience.
               </p>
             </div>
 
             {/* Card 3 */}
-            <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
+            <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
               <div className="flex justify-center">
                 <Image
                   src="/images/uiuximg3.png"
@@ -94,14 +94,14 @@ const UIUXDesignPage: React.FC = () => {
                   className="mb-4 mt-8"
                 />
               </div>
-              <h3 className="text-xl md:text-2xl font-bold text-black">Robust and Secure Development</h3>
-              <p className="text-gray-900 mt-2 text-lg">
+              <h3 className="text-[24px] md:text-2xl font-bold text-black">Robust and Secure Development</h3>
+              <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
                 We have a team of skilled developers led by experienced leaders putting together their collaborative approach, developing an optimum and scalable solution.
               </p>
             </div>
 
             {/* Card 4 */}
-            <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
+            <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
               <div className="flex justify-center">
                 <Image
                   src="/images/uiuximg4.png"
@@ -111,8 +111,8 @@ const UIUXDesignPage: React.FC = () => {
                   className="mb-4 mt-8"
                 />
               </div>
-              <h3 className="text-xl md:text-2xl font-bold text-black">Quality Assurance and Support</h3>
-              <p className="text-gray-900 mt-2 text-lg mb-12">
+              <h3 className="text-[24px] md:text-2xl font-bold text-black">Quality Assurance and Support</h3>
+              <p className="text-gray-900 mt-2 md:text-lg text-[16px] mb-12">
                 We ensure a bug-free life cycle for the product/solution by using industry-standard quality testing practices and our support team is there for you 24/7.
               </p>
             </div>
@@ -121,8 +121,8 @@ const UIUXDesignPage: React.FC = () => {
 
         {/* Call to Action */}
         <div className="mt-8 bg-[#8C52FF] text-center py-4 px-6 rounded-3xl flex flex-col items-center w-11/12 mx-auto">
-          <h3 className="text-3xl md:text-5xl font-bold py-5 mb-[-4]">Your Ideas and Our Empirical Solutions</h3>
-          <p className="text-gray-200 py-5 mb-4 text-xl md:text-2xl">
+          <h3 className="text-[32px] md:text-5xl font-bold py-5 mb-[-4]">Your Ideas and Our Empirical Solutions</h3>
+          <p className="text-gray-200 py-5 mb-4 text-[16px] md:text-2xl">
             We offer creatively elegant and functionally articulate designs for
             enhancing your visual presence.
           </p>
@@ -143,11 +143,11 @@ const UIUXDesignPage: React.FC = () => {
 
         {/* Serving Every Industry */}
         <div className="mt-16 bg-black text-white py-8 mb-16">
-          <h2 className="text-center text-4xl md:text-5xl font-bold py-4">Serving Every Industry</h2>
-          <p className="text-center text-gray-200 mt-2 py-2 text-2xl md:text-3xl">
+          <h2 className="text-center text-[32px] md:text-5xl font-bold py-4">Serving Every Industry</h2>
+          <p className="text-center text-gray-200 mt-2 py-2 text-[16px] md:text-3xl">
             We have been successfully serving every industry
           </p>
-          <p className="text-center text-gray-300 text-lg mt-1 py-2">
+          <p className="text-center text-gray-300 md:text-lg text-[16px] mt-1 py-2">
             Trust our designing process and skills as they will leave a positive and healthy brand perception on your users.
           </p>
           <div className="space-y-8 p-8 md:p-32 gap-8">

@@ -24,17 +24,17 @@ const WebAppDevelopmentPage: React.FC = () => {
         {/* Header Section */}
         <div className="flex flex-col md:flex-row items-center justify-between px-8">
           {/* Left Side: Text Content */}
-          <div className="md:w-1/2 text-center md:text-left text-top md:mt-[-256] p-8">
-            <h1 className="text-5xl md:text-7xl font-bold mb-8">
+          <div className="md:w-1/2 text-center md:text-left text-top md:mt-[-256] md:ml-[80px] p-8">
+            <h1 className="text-[32px] md:text-7xl font-bold mb-8">
               Web Application Development
             </h1>
-            <p className="mt-4 mb-4 text-2xl text-gray-300">
+            <p className="mt-4 mb-4 md:text-2xl text-[16px] text-gray-300">
               Building robust, scalable, and interactive web applications that <br /> cater to your business needs and elevate your online presence. <br /> Our web application development services blend modern technology with <br /> user-centric design to provide seamless and efficient solutions.
             </p>
           </div>
 
           {/* Right Side: Image Placeholder */}
-          <div className="md:w-1/2 flex justify-center mt-8 md:mt-0">
+          <div className="md:w-1/2 flex justify-center mt-2 md:mt-0">
             <div className="md:w-[860px] md:h-[860px] rounded-lg flex items-center justify-center">
               {/* Replace the div below with your actual image */}
               <Image
@@ -48,13 +48,13 @@ const WebAppDevelopmentPage: React.FC = () => {
           </div>
         </div>
 
-        <div className="text-center mt-16 bg-black py-8">
-          <h2 className="text-5xl p-5 mb-16 font-bold text-white">
+        <div className="text-center mt-6 bg-black py-8">
+          <h2 className="md:text-5xl text-[32px] p-5 mb-16 font-bold text-white">
             Streamlining the Development Journey
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-8 p-4 md:p-16">
             {/* Card 1 */}
-            <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
+            <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
               <div className="flex justify-center">
                 <Image
                   src="/images/uiuximg1.png"
@@ -64,14 +64,14 @@ const WebAppDevelopmentPage: React.FC = () => {
                   className=" mb-4 mt-8"
                 />
               </div>
-              <h3 className="text-2xl font-bold text-black">Planning and Research</h3>
-              <p className="text-gray-900 mt-2 text-lg">
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">Planning and Research</h3>
+              <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
                 We start by understanding your business needs and target audience, conducting in-depth research to lay a solid foundation for the project.
               </p>
             </div>
 
             {/* Card 2 */}
-            <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
+            <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
               <div className="flex justify-center">
                 <Image
                   src="/images/uiuximg2.png"
@@ -81,14 +81,14 @@ const WebAppDevelopmentPage: React.FC = () => {
                   className="mb-4 mt-8"
                 />
               </div>
-              <h3 className="text-2xl font-bold text-black">Custom Web Application Design</h3>
-              <p className="text-gray-900 mt-2 text-lg">
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">Custom Web Application Design</h3>
+              <p className="text-gray-900 mt-2 md:text-lg text-[16px] ">
                 We create intuitive and responsive web designs that not only look great but also provide an outstanding user experience across all devices.
               </p>
             </div>
 
             {/* Card 3 */}
-            <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
+            <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
               <div className="flex justify-center">
                 <Image
                   src="/images/uiuximg3.png"
@@ -98,14 +98,14 @@ const WebAppDevelopmentPage: React.FC = () => {
                   className=" mb-4 mt-8"
                 />
               </div>
-              <h3 className="text-2xl font-bold text-black">Robust and Scalable Development</h3>
-              <p className="text-gray-900 mt-2 text-lg">
+              <h3 className=" md:text-2xl text-[24px] font-bold text-black">Robust and Scalable Development</h3>
+              <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
                 Using the latest technologies, we develop scalable, fast, and secure web applications that meet your business needs and growth objectives.
               </p>
             </div>
 
             {/* Card 4 */}
-            <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
+            <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
               <div className="flex justify-center">
                 <Image
                   src="/images/uiuximg4.png"
@@ -115,8 +115,8 @@ const WebAppDevelopmentPage: React.FC = () => {
                   className=" mb-4 mt-8"
                 />
               </div>
-              <h3 className="text-2xl font-bold text-black">Quality Assurance and Ongoing Support</h3>
-              <p className="text-gray-900 mt-2 text-lg mb-12">
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">Quality Assurance and Ongoing Support</h3>
+              <p className="text-gray-900 mt-2 md:text-lg text-[16px] mb-12">
                 Our rigorous testing process ensures a bug-free and high-performance application. Plus, our support team is always ready to assist you post-launch.
               </p>
             </div>
@@ -125,8 +125,8 @@ const WebAppDevelopmentPage: React.FC = () => {
 
         {/* Call to Action */}
         <div className="mt-8 bg-[#8C52FF] text-center py-4 px-6 rounded-3xl flex flex-col items-center w-11/12 ml-4 md:ml-14">
-          <h3 className="text-5xl font-bold py-5 mb-[-4]">Empowering Your Business with Custom Web Solutions</h3>
-          <p className="text-gray-200 py-5 mb-4 text-2xl">
+          <h3 className="md:text-5xl text-[32px] font-bold py-5 mb-[-4]">Empowering Your Business with Custom Web Solutions</h3>
+          <p className="text-gray-200 py-5 mb-4 md:text-2xl text-[16px]">
             Our web development services are tailored to help you build powerful, functional applications that drive business success.
           </p>
           <button className="dm-sans w-[160px] px-6 py-2 rounded-s-full rounded-e-full bg-[white] border-[1px] border-[#8C52FF] :bg-transparent :border-white -all duration-300 m-2 text-black flex justify-center items-center relative overflow-hidden">
@@ -176,11 +176,11 @@ const WebAppDevelopmentPage: React.FC = () => {
 
           {/* Serving Every Industry */}
           <div className="mt-16 bg-black text-white py-8 mb-16">
-          <h2 className="text-center text-5xl font-bold py-4">Serving Every Industry</h2>
-          <p className="text-center text-gray-200 mt-2 py-2 text-4xl">
+          <h2 className="text-center md:text-5xl text-[32px] font-bold py-4">Serving Every Industry</h2>
+          <p className="text-center text-gray-200 mt-2 py-2 md:text-4xl text-[16px]">
             We have been successfully serving every industry
           </p>
-          <p className="text-center text-gray-300 text-lg mt-1 py-2">
+          <p className="text-center text-gray-300 md:text-lg text-[16px] mt-1 py-2">
           Leverage our expertise in developing custom web applications that transform businesses and engage users.
 
 </p>

@@ -25,11 +25,11 @@ const CustomSoftwareDevelopmentPage: React.FC = () => {
         {/* Header Section */}
         <div className="flex flex-col md:flex-row items-center justify-between px-8">
           {/* Left Side: Text Content */}
-          <div className="md:w-1/2 text-center md:text-left text-top md:mt-[-256] p-8 ">
-            <h1 className="text-5xl md:text-7xl font-bold mb-8">
+          <div className="md:w-1/2 text-center md:text-left text-top md:mt-[-256] md:ml-[80px] p-8 ">
+            <h1 className="text-[32px] md:text-7xl font-bold mb-8">
               Custom Software Development
             </h1>
-            <p className="mt-4 mb-4 text-2xl text-gray-300">
+            <p className="mt-4 mb-4 md:text-2xl text-[16px] text-gray-300">
               Tailored software solutions designed to meet your unique business
               needs. We specialize in creating scalable, secure, and high-performing
               software to accelerate your business growth and success.
@@ -52,10 +52,10 @@ const CustomSoftwareDevelopmentPage: React.FC = () => {
         </div>
 
         <div className="text-center mt-16 bg-black py-8">
-          <h2 className="text-5xl p-5 mb-16 font-bold text-white">Transforming Ideas into Impactful Solutions</h2>
+          <h2 className="md:text-5xl text-[32px] p-5 mb-16 font-bold text-white">Transforming Ideas into Impactful Solutions</h2>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-8 p-4 md:p-16">
             {/* Card 1 */}
-            <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
+            <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
               <div className="flex justify-center">
                 <Image
                   src="/images/uiuximg1.png"
@@ -65,14 +65,14 @@ const CustomSoftwareDevelopmentPage: React.FC = () => {
                   className=" mb-4 mt-8"
                 />
               </div>
-              <h3 className="text-2xl font-bold text-black">Planning and Strategy</h3>
-              <p className="text-gray-900 mt-2 text-lg">
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">Planning and Strategy</h3>
+              <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
                 We conduct thorough research and strategic planning to ensure your custom software aligns with your business goals and addresses your unique challenges.
               </p>
             </div>
 
             {/* Card 2 */}
-            <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
+            <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
               <div className="flex justify-center">
                 <Image
                   src="/images/uiuximg2.png"
@@ -82,14 +82,14 @@ const CustomSoftwareDevelopmentPage: React.FC = () => {
                   className=" mb-4 mt-8"
                 />
               </div>
-              <h3 className="text-2xl font-bold text-black">Design and Prototyping</h3>
-              <p className="text-gray-900 mt-2 text-lg">
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">Design and Prototyping</h3>
+              <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
                 Our design team crafts intuitive and user-centric prototypes to ensure your software offers the best possible user experience, while being visually appealing.
               </p>
             </div>
 
             {/* Card 3 */}
-            <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
+            <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
               <div className="flex justify-center">
                 <Image
                   src="/images/uiuximg3.png"
@@ -99,14 +99,14 @@ const CustomSoftwareDevelopmentPage: React.FC = () => {
                   className=" mb-4 mt-8"
                 />
               </div>
-              <h3 className="text-2xl font-bold text-black">Development and Implementation</h3>
-              <p className="text-gray-900 mt-2 text-lg">
+              <h3 className="md:text-2xl  text-[24px] font-bold text-black">Development and Implementation</h3>
+              <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
                 Our skilled development team brings your vision to life by building scalable, secure, and high-performance software solutions that meet your business needs.
               </p>
             </div>
 
             {/* Card 4 */}
-            <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
+            <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
               <div className="flex justify-center">
                 <Image
                   src="/images/uiuximg4.png"
@@ -116,8 +116,8 @@ const CustomSoftwareDevelopmentPage: React.FC = () => {
                   className=" mb-4 mt-8"
                 />
               </div>
-              <h3 className="text-2xl font-bold text-black">Testing and Quality Assurance</h3>
-              <p className="text-gray-900 mt-2 text-lg mb-12">
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">Testing and Quality Assurance</h3>
+              <p className="text-gray-900 mt-2 md:text-lg text-[16px] mb-12">
                 We implement a rigorous testing process to ensure that your software is bug-free, reliable, and ready to perform at scale in any environment.
               </p>
             </div>
@@ -126,8 +126,8 @@ const CustomSoftwareDevelopmentPage: React.FC = () => {
 
         {/* Call to Action */}
         <div className="mt-8 bg-[#8C52FF] text-center py-4 px-6 rounded-3xl flex flex-col items-center w-11/12 ml-4 md:ml-14">
-          <h3 className="text-5xl font-bold py-5 mb-[-4]">Your Vision, Our Expertise</h3>
-          <p className="text-gray-200 py-5 mb-4 text-2xl">
+          <h3 className="md:text-5xl text-[32px] font-bold py-5 mb-[-4]">Your Vision, Our Expertise</h3>
+          <p className="text-gray-200 py-5 mb-4 md:text-2xl text-[16px]">
             We deliver tailor-made software solutions that drive growth and innovation for your business.
           </p>
           <button className="dm-sans w-[160px] px-6 py-2 rounded-s-full rounded-e-full bg-[white] border-[1px] border-[#8C52FF] :bg-transparent :border-white -all duration-300 m-2 text-black flex justify-center items-center relative overflow-hidden">
@@ -177,12 +177,12 @@ const CustomSoftwareDevelopmentPage: React.FC = () => {
 
           {/* Serving Every Industry */}
           <div className="mt-16 bg-black text-white py-8 mb-16">
-          <h2 className="text-center text-5xl font-bold py-4">Serving Every Industry</h2>
-          <p className="text-center text-gray-200 mt-2 py-2 text-4xl">
+          <h2 className="text-center text-[32px] md:text-5xl font-bold py-4">Serving Every Industry</h2>
+          <p className="text-center text-gray-200 mt-2 py-2 md:text-4xl text-[16px]">
           We have successfully delivered custom software solutions across multiple industries.
 
 </p>
-          <p className="text-center text-gray-300 text-lg mt-1 py-2">
+          <p className="text-center text-gray-300 md:text-lg text-[16px] mt-1 py-2">
           Trust our development process and expertise to transform your ideas into impactful software solutions.
 
 </p>

@@ -11,15 +11,15 @@ const EcommerceSolutionsPage: React.FC = () => {
       {/* Header Section */}
       <Header />
 
-      <div className="bg-black text-white font-sans">
+      <div className="bg-black text-white font-sans md:mt-[400px]">
         {/* Header Section */}
         <div className=" flex flex-col md:flex-row items-center justify-between px-8">
           {/* Left Side: Text Content */}
-          <div className="md:w-1/2 text-center md:text-left text-top  p-8 ">
-            <h1 className="text-5xl md:text-7xl font-bold mb-8">
+          <div className="md:w-1/2 text-center md:text-left text-top  p-8 md:mt-[-256] md:ml-[80px]">
+            <h1 className="text-[32px] md:text-7xl font-bold mb-8">
               Data Analytics & Power BI
             </h1>
-            <p className="mt-4 mb-4 text-2xl text-gray-300">
+            <p className="mt-4 mb-4 md:text-2xl text-[16px]  text-gray-300">
               In the digital age, data is the new oil. With our Data Analytics
               expertise and Power BI solutions, we help businesses turn complex
               datasets into powerful insights. Whether it&apos;s improving
@@ -29,7 +29,7 @@ const EcommerceSolutionsPage: React.FC = () => {
           </div>
 
           {/* Right Side: Image Placeholder */}
-          <div className="md:w-1/2 flex justify-center mt-8 md:mt-0 relative">
+          <div className="md:w-1/2 flex justify-center mt-8 md:mt-[50px]">
             <div className="md:w-[600px] md:h-[50px] rounded-lg flex items-center justify-center  ">
               {/* Replace the div below with your actual image */}
               <Image
@@ -43,13 +43,13 @@ const EcommerceSolutionsPage: React.FC = () => {
           </div>
         </div>
 
-        <div className="text-center mt-16 bg-black py-8 mt-32">
-          <h2 className="text-5xl p-5 mb-16 font-bold text-white">
+        <div className="text-center mt-16 bg-black py-8 md:mt-[500px]">
+          <h2 className="md:text-5xl text-[32px] p-5 mb-16 font-bold text-white">
             Optimizing Your Data Analytics & Power BI Journey
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-8 p-4 md:p-16">
             {/* Card 1 */}
-            <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
+            <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
               <div className="flex justify-center">
                 <Image
                   src="/images/uiuximg1.png"
@@ -59,10 +59,10 @@ const EcommerceSolutionsPage: React.FC = () => {
                   className="mb-4 mt-8"
                 />
               </div>
-              <h3 className="text-2xl font-bold text-black">
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">
                 Interactive Dashboards
               </h3>
-              <p className="text-gray-900 mt-2 text-lg">
+              <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
                 Get a 360° view of your business operations with real-time,
                 visually rich dashboards. Customize data visualization to meet
                 your business needs and make critical decisions faster.
@@ -70,7 +70,7 @@ const EcommerceSolutionsPage: React.FC = () => {
             </div>
 
             {/* Card 2 */}
-            <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
+            <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
               <div className="flex justify-center">
                 <Image
                   src="/images/uiuximg2.png"
@@ -80,10 +80,10 @@ const EcommerceSolutionsPage: React.FC = () => {
                   className="mb-4 mt-8"
                 />
               </div>
-              <h3 className="text-2xl font-bold text-black">
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">
                 Data Integration & Cleansing
               </h3>
-              <p className="text-gray-900 mt-2 text-lg">
+              <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
                 Consolidate data from multiple sources into a single platform.
                 Our integration and cleansing services ensure your datasets are
                 accurate, consistent, and analysis-ready.
@@ -91,7 +91,7 @@ const EcommerceSolutionsPage: React.FC = () => {
             </div>
 
             {/* Card 3 */}
-            <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
+            <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
               <div className="flex justify-center">
                 <Image
                   src="/images/uiuximg3.png"
@@ -101,10 +101,10 @@ const EcommerceSolutionsPage: React.FC = () => {
                   className="mb-4 mt-8"
                 />
               </div>
-              <h3 className="text-2xl font-bold text-black">
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">
                 Predictive Analytics
               </h3>
-              <p className="text-gray-900 mt-2 text-lg">
+              <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
                 Stay ahead of the competition with predictive analytics. Utilize
                 machine learning models to forecast customer behavior, sales
                 trends, and more for proactive planning.
@@ -112,7 +112,7 @@ const EcommerceSolutionsPage: React.FC = () => {
             </div>
 
             {/* Card 4 */}
-            <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
+            <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
               <div className="flex justify-center">
                 <Image
                   src="/images/uiuximg4.png"
@@ -122,10 +122,10 @@ const EcommerceSolutionsPage: React.FC = () => {
                   className=" mb-4 mt-8"
                 />
               </div>
-              <h3 className="text-2xl font-bold text-black">
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">
                 Custom Power BI Solutions
               </h3>
-              <p className="text-gray-900 mt-2 text-lg mb-12">
+              <p className="text-gray-900 mt-2 md:text-lg text-[16px] mb-12">
                 Every business is unique, and so are our Power BI solutions.
                 Build dashboards tailored to your industry and KPIs, enabling
                 smarter decisions and faster growth.
@@ -136,10 +136,10 @@ const EcommerceSolutionsPage: React.FC = () => {
 
         {/* Call to Action */}
         <div className="mt-8 bg-[#8C52FF] text-center py-4 px-6 rounded-3xl flex flex-col items-center w-11/12 ml-4 md:ml-14">
-          <h3 className="text-5xl font-bold py-5 mb-[-4]">
+          <h3 className="md:text-4xl text-[32px] font-bold py-5 mb-[-4]">
             Training & Support
           </h3>
-          <p className="text-gray-200 py-5 mb-4 text-2xl">
+          <p className="text-gray-200 py-5 mb-4 md:text-2xl text-[16px]">
             Equip your employees with the skills to make the most of Power BI.
             Our training programs ensure your team is ready to analyze and act
             on critical insights.
@@ -191,16 +191,16 @@ const EcommerceSolutionsPage: React.FC = () => {
 
         {/* Serving Every Industry */}
         <div className="mt-16 bg-black text-white py-8 mb-16">
-          <h2 className="text-center text-5xl font-bold py-4">
+          <h2 className="text-center md:text-5xl text-[32px] font-bold py-4">
             Unlock Efficiency in Your Supply Chain with Data Analytics & Power
             BI
           </h2>
-          <p className="text-center text-gray-200 mt-2 py-2 text-2xl">
+          <p className="text-center text-gray-200 mt-2 py-2 md:text-2xl text-[16px]">
             Power BI helps you track inventory, forecast demand, optimize
             logistics, and analyze supplier performance—all and ensure seamless
             operations with data-driven solutions.
           </p>
-          <p className="text-center text-gray-300 text-lg mt-1 py-2">
+          <p className="text-center text-gray-300 md:text-lg text-[16px] mt-1 py-2">
             Transform your supply chain with real-time insights and smarter
             decisions.
           </p>

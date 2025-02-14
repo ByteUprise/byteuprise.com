@@ -25,15 +25,15 @@ const EcommerceSolutionsPage: React.FC = () => {
         {/* Header Section */}
         <div className=" flex flex-col md:flex-row items-center justify-between px-8">
           {/* Left Side: Text Content */}
-          <div className="md:w-1/2 text-center md:text-left text-top  md:mt-[-256] p-8 ">
-            <h1 className="text-5xl md:text-7xl font-bold mb-8">
+          <div className="md:w-1/2 text-center md:text-left text-top  md:mt-[-256] md:ml-[80px] p-8 ">
+            <h1 className="text-[32px] md:text-7xl font-bold mb-8">
               Ecommerce Solutions
             </h1>
-            <p className="mt-4 mb-4 text-2xl text-gray-300">
-              Empowering your business with customized <br /> ecommerce solutions <br />
-              that help drive sales, improve customer engagement, <br /> and streamline operations. 
-              We design and develop <br /> intuitive, user-friendly platforms that <br />
-              elevate your online presence and boost your revenue. 
+            <p className="mt-4 mb-4 md:text-2xl text-[16px] text-gray-300">
+              Empowering your business with customized <br /> ecommerce solutions 
+              that help drive sales,<br></br> improve customer engagement,and streamline  <br /> operations. 
+              We design and develop  intuitive, <br />user-friendly platforms that 
+              elevate your online <br />presence and boost your revenue. 
             </p>
           </div>
 
@@ -53,10 +53,10 @@ const EcommerceSolutionsPage: React.FC = () => {
         </div>
 
         <div className="text-center mt-16 bg-black py-8">
-          <h2 className="text-5xl p-5 mb-16 font-bold text-white">Optimizing Your Ecommerce Journey</h2>
+          <h2 className="md:text-5xl text-[32px] p-5 mb-16 font-bold text-white">Optimizing Your Ecommerce Journey</h2>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-8 p-4 md:p-16">
             {/* Card 1 */}
-            <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
+            <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
               <div className="flex justify-center">
                 <Image
                   src="/images/uiuximg1.png"
@@ -66,14 +66,14 @@ const EcommerceSolutionsPage: React.FC = () => {
                   className="mb-4 mt-8"
                 />
               </div>
-              <h3 className="text-2xl font-bold text-black">Business Strategy & Research</h3>
-              <p className="text-gray-900 mt-2 text-lg">
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">Business Strategy & Research</h3>
+              <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
                 We conduct thorough research and strategy planning to understand your market and customers, ensuring your ecommerce platform is tailored for success.
               </p>
             </div>
 
             {/* Card 2 */}
-            <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
+            <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
               <div className="flex justify-center">
                 <Image
                   src="/images/uiuximg2.png"
@@ -83,14 +83,14 @@ const EcommerceSolutionsPage: React.FC = () => {
                   className=" mb-4 mt-8"
                 />
               </div>
-              <h3 className="text-2xl font-bold text-black">Custom Product Design</h3>
-              <p className="text-gray-900 mt-2 text-lg">
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">Custom Product Design</h3>
+              <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
                 Our design team creates visually appealing and functional product layouts that enhance user experience and increase conversions.
               </p>
             </div>
 
             {/* Card 3 */}
-            <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
+            <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
               <div className="flex justify-center">
                 <Image
                   src="/images/uiuximg3.png"
@@ -100,14 +100,14 @@ const EcommerceSolutionsPage: React.FC = () => {
                   className=" mb-4 mt-8"
                 />
               </div>
-              <h3 className="text-2xl font-bold text-black">Seamless Ecommerce Development</h3>
-              <p className="text-gray-900 mt-2 text-lg">
+              <h3 className="md:text-2xl  text-[24px] font-bold text-black">Seamless Ecommerce Development</h3>
+              <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
                 Our developers work with cutting-edge technology to build robust, scalable, and secure ecommerce solutions that support your business growth.
               </p>
             </div>
 
             {/* Card 4 */}
-            <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
+            <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
               <div className="flex justify-center">
                 <Image
                   src="/images/uiuximg4.png"
@@ -117,8 +117,8 @@ const EcommerceSolutionsPage: React.FC = () => {
                   className=" mb-4 mt-8"
                 />
               </div>
-              <h3 className="text-2xl font-bold text-black">Quality Assurance & Optimization</h3>
-              <p className="text-gray-900 mt-2 text-lg mb-12">
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">Quality Assurance & Optimization</h3>
+              <p className="text-gray-900 mt-2 md:text-lg text-[16px] mb-12">
                 We ensure a seamless shopping experience through rigorous quality testing and performance optimization for high-conversion results.
               </p>
             </div>
@@ -127,8 +127,8 @@ const EcommerceSolutionsPage: React.FC = () => {
 
         {/* Call to Action */}
         <div className="mt-8 bg-[#8C52FF] text-center py-4 px-6 rounded-3xl flex flex-col items-center w-11/12 ml-4 md:ml-14">
-          <h3 className="text-5xl font-bold py-5 mb-[-4]">Transform Your Ecommerce Vision</h3>
-          <p className="text-gray-200 py-5 mb-4 text-2xl">
+          <h3 className="md:text-5xl text-[32px] font-bold py-5 mb-[-4]">Transform Your Ecommerce Vision</h3>
+          <p className="text-gray-200 py-5 mb-4 text-[16px] md:text-2xl">
             We provide high-performance ecommerce solutions that drive results and optimize your business processes.
           </p>
           <button className="dm-sans w-[160px] px-6 py-2 rounded-s-full rounded-e-full bg-[white] border-[1px] border-[#8C52FF] :bg-transparent :border-white -all duration-300 m-2 text-black flex justify-center items-center relative overflow-hidden">
@@ -178,12 +178,12 @@ const EcommerceSolutionsPage: React.FC = () => {
 
           {/* Serving Every Industry */}
           <div className="mt-16 bg-black text-white py-8 mb-16">
-          <h2 className="text-center text-5xl font-bold py-4">Serving Every Industry</h2>
-          <p className="text-center text-gray-200 mt-2 py-2 text-4xl">
+          <h2 className="text-center text-[32px] md:text-5xl font-bold py-4">Serving Every Industry</h2>
+          <p className="text-center text-gray-200 mt-2 py-2 md:text-4xl text-[16px]">
           We provide industry-specific ecommerce solutions that meet the unique needs of every business sector.
 
 </p>
-          <p className="text-center text-gray-300 text-lg mt-1 py-2">
+          <p className="text-center text-gray-300 md:text-lg text-[16px] mt-1 py-2">
           Rely on our expertise to deliver high-impact ecommerce designs and platforms that create a lasting impression on your users.
 
 </p>
