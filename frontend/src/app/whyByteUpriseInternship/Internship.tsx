@@ -20,7 +20,7 @@ const Internship = () => {
             passionate learners.
           </p>
 
-          <p className="p2 text-[20px] "style={{fontSize:"20px"}}>
+          <p className="p2  "style={{fontSize:"20px"}}>
             with ByteUprise , student gain hand on experience , bridge teh gap
             between <br /> theory and practice , and join a supportive
             environment dedicated to shaping <br /> the tech leaders of

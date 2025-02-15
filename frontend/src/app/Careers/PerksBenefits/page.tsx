@@ -17,15 +17,15 @@ export default function Perks() {
       <section className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center bg-black text-white lg:p-10 mt-[80px] md:px-20 p-[10px] ">
       {/* Left Side: Gray Box (Text Illustration Placeholder) */}
       <div className="md:w-[100%] md:h-[330px] bg-gray-300 rounded-2xl  h-[300px] w-[100%] ">
-        <p className="text-black font-bold text-4xl text-center mt-[140px] ">Illustrations</p>
+        <p className="text-black font-bold lg:text-4xl text-center mt-[140px] text-[32px] ">Illustrations</p>
       </div>
 
       {/* Right Side: Text Content */}
       <div className="md:w-[100%]  ">
-        <h2 className="text-5xl font-bold text-[#8357DA] mt-8 md:mt-0 lg:pl-8 text-center lg:text-start">
+        <h2 className="lg:text-5xl text-[32px] font-bold text-[#8357DA] mt-8 md:mt-0 lg:pl-8 text-center lg:text-start">
           Benefits for the whole<br></br> you
         </h2>
-        <p className="text-2xl mt-8 pl-8 text-center lg:text-start ">
+        <p className="lg:text-2xl text-[16px] mt-8 pl-8 text-center lg:text-start ">
           Our benefits support your well-being at work and <br></br>at home, 
           so you can achieve your aspirations <br></br>personally and professionally.
         </p>
@@ -37,10 +37,10 @@ export default function Perks() {
     <section className="flex flex-col md:flex-row items-center justify-center bg-black text-white p-10 mx-auto mt-[50px] md:px-20 ">
       {/* Left Text Section */}
       <div className="lg:w-1/2">
-        <h1 className="text-5xl font-bold text-[#8357DA] w-[550px]  text-center lg:text-start pl-[4rem] pr-[4rem] lg:p-0">
+        <h1 className="lg:text-5xl text-[32px] font-bold text-[#8357DA] w-[550px]  text-center lg:text-start pl-[4rem] pr-[4rem] lg:p-0">
           Your financial well-<br></br>being
         </h1>
-        <p className="text-2xl mt-8  text-center lg:text-start pl-[4rem] pr-[4rem] lg:p-0 ">
+        <p className="lg:text-2xl text-[16px] mt-8  text-center lg:text-start pl-[4rem] pr-[4rem] lg:p-0 ">
           Our benefits support your well-being at work and <br></br>at home, so you can
           achieve your aspirations <br></br>personally and professionally.
         </p>
@@ -60,7 +60,7 @@ export default function Perks() {
 
 
 <section className="md:px-20">
-   <h1 className="text-[#8357DA] font-bold  text-5xl mt-[80px] text-center lg:text-start">Your time off</h1> 
+   <h1 className="text-[#8357DA] font-bold  lg:text-5xl text-[32px] mt-[80px] text-center lg:text-start">Your time off</h1> 
 
    <div className="flex flex-col lg:flex-row items-center justify-center gap-16  bg-black text-white mx-auto  mt-[60px]">
       {/* PTO Section */}
@@ -74,8 +74,8 @@ export default function Perks() {
           className="rounded-lg shadow-lg "
         />
         </div>
-        <h1 className="text-4xl font-bold text-[#8357DA] mt-[10px] ml-[30px] md:ml-0 text-center lg:text-start">Paid time off (PTO)</h1>
-        <p className="text-xl mt-4 text-center lg:text-start">
+        <h1 className="lg:text-4xl text-[32px] font-bold text-[#8357DA] mt-[10px] ml-[30px] md:ml-0 text-center lg:text-start">Paid time off (PTO)</h1>
+        <p className="lg:text-xl text-[16px] mt-4 text-center lg:text-start">
           Our benefits support your well-being at work and<br></br> at home, so you can
           achieve your aspirations<br></br> personally and professionally.
         </p>
@@ -92,8 +92,8 @@ export default function Perks() {
           className="rounded-lg shadow-lg"
         />
         </div>
-        <h1 className="text-4xl font-bold text-[#8357DA] mt-[10px] text-center lg:text-start">Holidays</h1>
-        <p className="text-xl mt-4 text-center lg:text-start">
+        <h1 className="lg:text-4xl text-[32px] font-bold text-[#8357DA] mt-[10px] text-center lg:text-start">Holidays</h1>
+        <p className="lg:text-xl text-[16px] mt-4 text-center lg:text-start">
           Our benefits support your well-being at work and <br></br>at home, so you can
           achieve your aspirations <br></br>personally and professionally.
         </p>
@@ -104,7 +104,7 @@ export default function Perks() {
 
 
     <section className="md:px-20 ">
-   <h1 className="text-[#8357DA]  text-5xl mt-[80px] text-center lg:text-start">Stay connected</h1> 
+   <h1 className="text-[#8357DA]  lg:text-5xl text-[32px] mt-[80px] text-center lg:text-start">Stay connected</h1> 
 
    <div className="flex flex-col md:flex-row gap-16 bg-black text-white p-10 mx-auto  mt-[60px]">
       {/* PTO Section */}
@@ -120,12 +120,12 @@ export default function Perks() {
         />
         </div>
         </div>
-        <h1 className="text-4xl font-bold text-[#8357DA] mt-[10px] text-center lg:text-start lg:mt-8">Join Us</h1>
-        <p className="text-xl mt-4 lg:mt-0 text-center lg:text-start">
+        <h1 className="lg:text-4xl text-[32px] font-bold text-[#8357DA] mt-[10px] text-center lg:text-start lg:mt-8">Join Us</h1>
+        <p className="lg:text-xl  text-[16px] mt-4 lg:mt-0 text-center lg:text-start">
           Our benefits support your wellbeing at work and at home, so you can
           achieve your aspirations personally and professionally.
         </p>
-      <p className="text-[#8357DA] mt-4 text-center lg:text-start">More →</p>
+      <p className="text-[#8357DA] mt-4 text-center lg:text-start text-[16px]">More →</p>
 
       </div>
 
@@ -140,12 +140,12 @@ export default function Perks() {
           className="rounded-lg shadow-lg ml-[30px]"
         />
         </div>
-        <h1 className="text-4xl font-bold text-[#8357DA] mt-[10px] text-center lg:text-start">Stay in touch</h1>
-        <p className="text-xl mt-4 text-center lg:text-start">
+        <h1 className="lg:text-4xl text-[32px] font-bold text-[#8357DA] mt-[10px] text-center lg:text-start">Stay in touch</h1>
+        <p className="lg:text-xl text-[16px] mt-4 text-center lg:text-start">
           Our benefits support your wellbeing at work and at home, so you can
           achieve your aspirations personally and professionally.
         </p>
-        <p className="text-[#8357DA] mt-4 text-center lg:text-start">More →</p>
+        <p className="text-[#8357DA] mt-4 text-center lg:text-start text-[16px]">More →</p>
       </div>
 
       {/* PTO Section */}
@@ -159,12 +159,12 @@ export default function Perks() {
           className="rounded-lg shadow-lg ml-[30px]"
         />
         </div>
-        <h1 className="text-4xl font-bold text-[#8357DA] mt-[10px] text-center lg:text-start">Get job alert</h1>
-        <p className="text-xl mt-4 text-center lg:text-start">
+        <h1 className="lg:text-4xl  text-[32px] font-bold text-[#8357DA] mt-[10px] text-center lg:text-start">Get job alert</h1>
+        <p className="lg:text-xl text-[16px] mt-4 text-center lg:text-start">
           Our benefits support your wellbeing at work and at home, so you can
           achieve your aspirations personally and professionally.
         </p>
-        <p className="text-[#8357DA] mt-4 text-center lg:text-start">More →</p>
+        <p className="text-[#8357DA] mt-4 text-center lg:text-start text-[16px]">More →</p>
       </div>
     </div>
 

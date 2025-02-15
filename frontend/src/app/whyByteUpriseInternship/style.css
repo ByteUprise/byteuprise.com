@@ -50,6 +50,35 @@ body {
   .heading {
     text-align: center !important;
     padding: 0 !important;
+    font-size: 24px !important;
+  }
+
+  .head{
+    font-size: 32px;
+  }
+
+  .p1 , .p2{
+    font-size: 16px;
+  }
+
+  .head-2{
+    font-size: 32px !important;
+  }
+
+  .check-div p{
+    font-size: 16px;
+  }
+
+  .compare{
+    font-size: 32px !important;
+  }
+
+  .diff{
+    font-size: 24px !important;
+  }
+
+  .pt-1{
+    font-size: 16px !important;
   }
 
   .image {

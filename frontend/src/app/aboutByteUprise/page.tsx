@@ -13,7 +13,7 @@ const AboutByteUprise: React.FC = () => {
       <Header />
       {/* Header Section */}
       <div className="text-center py-10">
-        <h1 className="lg:text-[90px] font-bold text-[60px]">About ByteUprise</h1>
+        <h1 className="lg:text-[90px] font-bold text-[32px]">About ByteUprise</h1>
       </div>
 
       {/* About Section */}
@@ -90,10 +90,10 @@ const AboutByteUprise: React.FC = () => {
 
         {/* Right Side: Text Content */}
         <div className="lg:w-[600px] lg:h-[600px]">
-          <h2 className="text-[40px] font-bold ">
+          <h2 className="lg:text-[40px] text-[24px] font-bold ">
             Welcome to ByteUprise where innovation fuels Aspiration!
           </h2>
-          <p className="mt-4 text-white-400 leading-relaxed text-[20px]">
+          <p className="mt-4 text-white-400 leading-relaxed text-[16px] lg:text-[20px]">
             Welcome to ByteUprise, your ultimate destination for innovation tech
             education. At ByteUprise, we are dedicated to reshaping teh learning
             experience by seamlessly integrating cutting-edge e-learning with
@@ -103,7 +103,7 @@ const AboutByteUprise: React.FC = () => {
             technological advancement, ensuring they stay ahead in the
             ever-changing digital landscape.
           </p>
-          <p className="mt-4 mb-6 text-white-400 leading-relaxed text-[20px]">
+          <p className="mt-4 mb-6 text-white-400 leading-relaxed lg:text-[20px] text-[16px]">
             ByteUprise isn’t just an educational platform, Its a vibrant global
             community where the enthusiasts converge, collaborate, and innovate.
             Through our exclusive real-world internships, we bridge the gap
@@ -119,16 +119,16 @@ const AboutByteUprise: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
           {/* Text Section */}
           <div>
-            <h2 className="text-[40px] font-medium  text-white mt-10 lg:mt-32 ">
+            <h2 className="lg:text-[40px] text-[24px] font-medium  text-white mt-10 lg:mt-32 ">
               Empowering Growth, Igniting <br></br>Innovation
             </h2>
-            <p className="mt-10 text-md text-white-400 text-[20px]">
+            <p className="mt-10 text-md text-white-400 lg:text-[20px] text-[16px]">
               Welcome to ByteUprise, where we&apos;re committed to empowering
               individuals to reach new heights and fostering innovation that
               drives positive change. At ByteUprise, we believe that learning
               should be accessible, engaging, and transformative for all.
             </p>
-            <h5 className=" mt-8 font-semibold text-white text-[30px]">
+            <h5 className=" mt-8 font-semibold text-white lg:text-[30px] text-[24px]">
               Why ByteUprise?
             </h5>
             <ul className="mt-5 pl-6 text-white-400 space-y-2">
@@ -161,7 +161,7 @@ const AboutByteUprise: React.FC = () => {
 
       {/* Certification Section */}
       <div className="py-40 px-8 md:px-12 lg:px-16 text-center">
-        <h2 className="text-[50px] font-bold">ByteUprise Certification</h2>
+        <h2 className="lg:text-[50px] font-bold text-[32px]">ByteUprise Certification</h2>
         <div className="flex gap-20 mt-20 justify-center flex-wrap">
           {/* Card 1 */}
           
@@ -219,7 +219,7 @@ const AboutByteUprise: React.FC = () => {
           <div className="p-8 bg-white rounded-lg shadow-md transition duration-3000 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-gray-800">
             <div className="flex justify-center"></div>
             <h3 className="text-4xl font-bold text-black">299</h3>
-            <p className="text-gray-700 mt-2">
+            <p className="text-gray-700 mt-2 text-[16px]">
               Success in getting happy customer
             </p>
           </div>
@@ -228,7 +228,7 @@ const AboutByteUprise: React.FC = () => {
           <div className="p-8 bg-white rounded-lg shadow-md transition duration-3000 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-gray-800">
             <div className="flex justify-center"></div>
             <h3 className="text-4xl font-bold text-black">25</h3>
-            <p className="text-gray-700 mt-2">
+            <p className="text-gray-700 mt-2 text-[16px]">
               Thousands of successful business{" "}
             </p>
           </div>
@@ -237,7 +237,7 @@ const AboutByteUprise: React.FC = () => {
           <div className="p-8 bg-white rounded-lg shadow-md transition duration-3000 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-gray-800">
             <div className="flex justify-center"></div>
             <h3 className="text-4xl font-bold text-black">120</h3>
-            <p className="text-gray-700 mt-2">
+            <p className="text-gray-700 mt-2 text-[16px]">
               Total clients who love byteUprise
             </p>
           </div>
@@ -246,7 +246,7 @@ const AboutByteUprise: React.FC = () => {
           <div className="p-8 bg-white rounded-lg shadow-md transition duration-3000 hover:bg-gradient-to-br hover:from-white hover:via-white hover:to-gray-800">
             <div className="flex justify-center"></div>
             <h3 className="text-4xl font-bold text-black">5</h3>
-            <p className="text-gray-700 mt-2">
+            <p className="text-gray-700 mt-2 text-[16px]">
               Stars reviews given by satisfied clients
             </p>
           </div>
