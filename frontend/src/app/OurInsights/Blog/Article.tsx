@@ -88,10 +88,10 @@ export default function Article() {
   };
 
   return (
-    <div className="bg-black text-white pb-20 sm:pl-20 sm:pr-20">
+    <div className="bg-black text-white pb-20 lg:pl-16 lg:pr-16 ">
       {/* HEADING */}
 
-      <div className="flex sm:justify-between item-center flex-wrap justify-center">
+      <div className="flex sm:justify-between item-center flex-wrap justify-center lg:pl-16 lg:pr-16">
         <div>
       <h1 className=" font-bold text-white text-3xl pt-20 w-[100%]">
         Latest Article <br/>
@@ -112,11 +112,11 @@ export default function Article() {
       </div>
 
       {/* CARD PART */}
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-8 pl-3 pr-2" >
+      <div className=" flex flex-wrap  pl-3 pr-2 gap-4" >
         {data.map((item, idx) => (
           <div
             key={idx}
-            className=" lg:w-[350px] lg:h-[400px] sm:h-[400px] sm:w-[350px] h-[400px] w-[400px] bg-custom-gradient-2 hover:bg-custom-gradient mt-20  "
+            className=" lg:w-[350px] lg:h-[400px]  sm:w-[370px] h-[400px] w-[400px] bg-custom-gradient-2 hover:bg-custom-gradient  mt-10"
           >
             <div>
               <img src={item.Image} alt={item.Title} />

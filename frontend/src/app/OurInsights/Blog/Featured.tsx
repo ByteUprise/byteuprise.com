@@ -68,16 +68,16 @@ export default function Featured() {
     <div className="bg-black text-white overflow-x-hidden pb-10 ">
         {/* FEATURED DATA */}
         
-      <div className="flex md:flex-row flex-col items-center justify-center   gap-5  ">
+      <div className="flex  flex-wrap   gap-5 lg:pl-16 lg:pr-16 justify-center pt-10 ">
         <div>
         <h1 className="text-xl font-bold text-center sm:text-start sm-pt-0 pt-5 md:text-center">Featured</h1>
           {featuredData.map((item, idx) => (
             <div
               key={idx}
-              className="  mt-3 rounded-[10px] bg-custom-gradient-2 hover:bg-custom-gradient md:h-[550px] md:w-[800px]"
+              className="  mt-3 rounded-[10px] bg-custom-gradient-2 hover:bg-custom-gradient md:h-[550px] md:w-[750px] lg:w-[700px] "
             >
               <div>
-                <img src={item.img} className="md:h-[480px] md:w-[800px] p-2 rounded-[20px] "/>
+                <img src={item.img} className="md:h-[480px] md:w-[750px] p-2 rounded-[20px]  "/>
               </div>
               <div className="flex gap-4 pl-4 pt-4">
                 <p className="text-[10px]">{item.date}</p>
@@ -97,7 +97,7 @@ export default function Featured() {
           {newsData.map((item, idx) => (
             <div
               key={idx}
-              className="h-[250px] w-[375px]  bg-custom-gradient-2 hover:bg-custom-gradient  mt-[13px] ml-5 sm:ml-0 "
+              className="h-[250px] w-[375px]  bg-custom-gradient-2 hover:bg-custom-gradient  mt-[13px] ml-5 sm:ml-0  md:w-[500px] md:h-[250px] lg:w-[400px] "
             >
               <div className="">
                 <img src={item.img} className="h-[170px] w-[100%]" />
@@ -114,7 +114,7 @@ export default function Featured() {
           {xData.map((item, idx) => (
             <div
               key={idx}
-              className="h-[90px] w-[375px]  bg-custom-gradient-2 hover:bg-custom-gradient mt-8 rounded-[10px] ml-5 sm:ml-0"
+              className="h-[90px] w-[375px]  bg-custom-gradient-2 hover:bg-custom-gradient mt-8 rounded-[10px] ml-5 sm:ml-0 md:w-[500px] lg:w-[400px]"
             >
               <div className="flex">
                 <p  className="text-[10px] pt-2 pl-2">{item.date}</p>

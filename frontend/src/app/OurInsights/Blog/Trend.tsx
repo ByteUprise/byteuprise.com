@@ -88,9 +88,9 @@ export default function Trend () {
     <div className="bg-black text-white pb-20">
       <div className="flex sm:pl-10 sm:pr-10 sm:justify-between  justify-center flex-wrap">
         <div>
-          <h1 className="text-2xl font-bold mt-4 sm:mt-0">Latest Trends</h1>
+          <h1 className="text-2xl font-bold mt-4 sm:mt-0 lg:pl-16 lg:pr-16">Latest Trends</h1>
         </div>
-        <div className="flex gap-5 flex-wrap justify-center mt-4">
+        <div className="flex gap-5 flex-wrap justify-center mt-4 lg:pr-16">
           <div className="h-10 w-[160px] bg-white text-black text-center text-xs p-3">
             <p>All Categories</p>
           </div>
@@ -101,11 +101,11 @@ export default function Trend () {
       </div>
 
       {/* CARD PART */}
-      <div className="grid grid-cols-1 md:grid-cols-3 sm:gap-24  md:px-16 gap-10 mt-10 pl-2 pr-2 lg:mr-12 ">
+      <div className="    mt-10 lg:pl-16 lg:pr-16 flex flex-wrap gap-5 pl-2 pr-2 ">
         {data.map((item, idx) => (
           <div
             key={idx}
-            className="md:w-[380px] md:h-[400px] bg-custom-gradient-2 hover:bg-custom-gradient md:mt-20 "
+            className="md:w-[360px] md:h-[400px] bg-custom-gradient-2 hover:bg-custom-gradient md:mt-20 mt-10 "
           >
             <div>
               <img src={item.Image} alt={item.Title} />

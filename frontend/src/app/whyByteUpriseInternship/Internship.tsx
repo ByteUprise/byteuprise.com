@@ -4,11 +4,11 @@ import Image from "next/image";
 const Internship = () => {
   return (
     <>
-      <h1 className="head">Why ByteUprise Internship</h1>
+      <h1 className="head ">Why ByteUprise Internship</h1>
       <section className="container">
         <div className="item div1">
-          <h2 className="heading text-xl">Why ByteUprise</h2>
-          <p className="p1">
+          <h2 className="heading" style={{fontSize:"50px" , fontWeight:"700"}}>Why ByteUprise</h2>
+          <p className="p1 " style={{fontSize:"20px"}}>
             Fueling futures , empowering students choose excellence , choose
             ByteUprise.
             <br />
@@ -20,7 +20,7 @@ const Internship = () => {
             passionate learners.
           </p>
 
-          <p className="p2">
+          <p className="p2 text-[20px] "style={{fontSize:"20px"}}>
             with ByteUprise , student gain hand on experience , bridge teh gap
             between <br /> theory and practice , and join a supportive
             environment dedicated to shaping <br /> the tech leaders of
@@ -29,46 +29,46 @@ const Internship = () => {
             heart of technology.
           </p>
           <div className="title">
-            <h3 className="head-2">Why ByteUprise?</h3>
+            <h3 className="head-2"style={{fontSize:"30px"}}>Why ByteUprise?</h3>
             <div className="check-div">
-              <FaCheck style={{ color: "#8C52FF" }} />
+              <FaCheck style={{ color: "#8C52FF"  , marginTop:"10px"}} />
               <p>MSME Certified</p>
             </div>
 
             <div className="check-div">
-              <FaCheck style={{ color: "#8C52FF" }} />
+              <FaCheck style={{ color: "#8C52FF" ,marginTop:"10px" }} />
               <p>Engaging Experiences</p>
             </div>
 
             <div className="check-div">
-              <FaCheck style={{ color: "#8C52FF" }} />
+              <FaCheck style={{ color: "#8C52FF" , marginTop:"10px"}} />
               <p>Expert Guidance</p>
             </div>
 
             <div className="check-div">
-              <FaCheck style={{ color: "#8C52FF" }} />
+              <FaCheck style={{ color: "#8C52FF" ,marginTop:"10px"}} />
               <p>Community-Centric Approach</p>
             </div>
 
             <div className="check-div">
-              <FaCheck style={{ color: "#8C52FF" }} />
+              <FaCheck style={{ color: "#8C52FF" ,marginTop:"10px"}} />
               <p>International Interns</p>
             </div>
 
             <div className="check-div">
-              <FaCheck style={{ color: "#8C52FF" }} />
+              <FaCheck style={{ color: "#8C52FF",marginTop:"10px" }} />
               <p>Placements</p>
             </div>
 
             <div className="check-div">
-              <FaCheck style={{ color: "#8C52FF" }} />
+              <FaCheck style={{ color: "#8C52FF",marginTop:"10px" }} />
               <p>Live Projects</p>
             </div>
           </div>
         </div>
         <div className="item">
-          <div className="image">
-            <Image src="/images/computer.png" alt="computer-img" height={400} width={400} />
+          <div className="">
+            <Image src="/images/computer.png" alt="computer-img" height={600} width={500} />
           </div>
         </div>
       </section>

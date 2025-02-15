@@ -59,31 +59,31 @@ const Culture = () => {
   return ( 
     <div className='relative min-h-screen bg-black text-white'>
       <Header/>
-        <section className='relative md:px-24 py-2'>
-        <Image src={'/Rectangle.png'} alt='' width={1400} height={500}></Image>
+        <section className='relative md:px-16 mt-16'>
+        <Image src={'/Rectangle.png'} alt='' width={1400} height={500} className='pl-[10px] pr-[10px]'></Image>
         <div className='relative flex flex-col md:flex-row gap-8 top-[-150px] md:top-[-500px]'>
           <div className='px-8'>
-          <h1 className='text-6xl text-white font-bold'>Our Culture</h1>
+          <h1 className='text-6xl text-white font-bold lg:mt-14 md:mt-[10rem]'>Our Culture</h1>
           <p className='text-white text-2xl mt-4'>ByteUprsie’s culture centers on determination, collaboration, continuous improvement, and bravery. These behaviors radiate from everybody who works here, and they’re the foundations on which we boldly adventure into the future.</p>
           </div>
-          <Image  src={'/Group 24590.jpg'} alt='group' width={550} height={600} className='relative md:right-[50px] rounded-2xl'></Image>
+          <Image  src={'/Group 24590.jpg'} alt='group' width={550} height={600} className='relative md:right-[50px] rounded-2xl pl-[10px] pr-[10px] lg:mt-16 md:mt-[10rem]'></Image>
         </div>
         </section>
         <section className='relative md:px-16 md:top-[-200px]'>
         <h1 className='text-6xl text-white text-center font-bold'>Pillars of Strength</h1>
-        <p className='text-white text-2xl text-center mt-4'>Our pillars are the reason we’re shaping the industry. Our pillars are the reason we’re unstoppable.</p>
-        <div className='grid grid-cols-1 md:grid-cols-4 gap-4 md:gap-0 mt-8 pl-8 md:pl-0'>
+        <p className='text-white text-2xl text-center mt-4 pl-[10px] pr-[10px]'>Our pillars are the reason we’re shaping the industry. Our pillars are the reason we’re unstoppable.</p>
+        <div className='flex flex-wrap justify-between gap-4 md:gap-0 mt-10 pl-8 md:pl-0 '>
         {pillars.map((pillar, index) => (
                 <div
                   key={index}
-                  className="flex flex-col items-center  w-[300px] h-[400px] rounded-2xl bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out  border-2 border-solid border-gray-400 p-8"
+                  className="flex flex-col items-center  lg:w-[260px] lg:h-[350px] rounded-2xl bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out  border-2 border-solid border-gray-400 h-[400px] w-[95%] mt-4 "
                 >
-                  <div className="text-4xl w-[80px] h-[80px] mb-4 text-purple-300 flex justify-center icones">
+                  <div className="text-8xl w-[80px] h-[80px] mb-4 text-[#8C52FF] flex justify-center icones pt-6 ">
                     {/* Icon */}
                     {pillar.icon}
                   </div>
-                  <h3 className="text-xl font-semibold mb-2">{pillar.title}</h3>
-                  <p className='text-center'>{pillar.description}</p>
+                  <h3 className="text-xl font-semibold mb-2 pt-14">{pillar.title}</h3>
+                  <p className='text-center pt-12 text-[16px]'>{pillar.description}</p>
                 </div>
               ))}
 
@@ -91,10 +91,10 @@ const Culture = () => {
         </section>
          <section className="p-8 md:p-16">
                 <div className="flex flex-col items-center gap-2">
-                  <h1 className="text-white text-4xl  font-bold mb-4">
+                  <h1 className="text-white text-[50px]  font-bold mb-4">
                   What we stand for
                   </h1>
-                  <p className='text-center  text-2xl mb-16'>To support our goal, we operate under 3 pillars. Each one is integral to our company culture and how we operate.</p>
+                  <p className='text-center  text-[25px] mb-16'>To support our goal, we operate under 3 pillars. Each one is integral to our company culture and how we operate.</p>
                 </div>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                   {values.map((item, index) => (
@@ -104,7 +104,7 @@ const Culture = () => {
                     >
         
                       <div className="realative z-10 ">
-                        <Image src={item.image} alt='work' width={470} height={10}></Image>
+                        <Image src={item.image} alt='work' width={470} height={10} className='h-[200px] rounded-tl-[15px] rounded-tr-[15px] sm:w-[100%] md:h'></Image>
                         <div className='p-6'>
                         <h1 className="text-white-400  text-[24px] font-bold mb-4">
                           {item.title}

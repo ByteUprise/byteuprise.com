@@ -9,15 +9,15 @@ import Image from "next/image";
 
 const AboutByteUprise: React.FC = () => {
   return (
-    <div className="bg-black text-white">
+    <div className="bg-black text-white overflow-x-hidden">
       <Header />
       {/* Header Section */}
       <div className="text-center py-10">
-        <h1 className="text-5xl font-bold">About ByteUprise</h1>
+        <h1 className="lg:text-[90px] font-bold text-[60px]">About ByteUprise</h1>
       </div>
 
       {/* About Section */}
-      <div className="px-8 md:px-20 lg:px-40 py-10 flex flex-col lg:flex-row items-center lg:items-start gap-8">
+      <div className="px-8 md:px-16 lg:ml-16 py-10 flex flex-col lg:flex-row items-center lg:items-start  ">
         {/* Left Side: Image Collage */}
         {/* About Section Images Layout */}
         <div className="relative w-[600px] h-[600px]">
@@ -89,11 +89,11 @@ const AboutByteUprise: React.FC = () => {
         </div>
 
         {/* Right Side: Text Content */}
-        <div className="flex-1">
-          <h2 className="text-3xl font-bold">
+        <div className="lg:w-[600px] lg:h-[600px]">
+          <h2 className="text-[40px] font-bold ">
             Welcome to ByteUprise where innovation fuels Aspiration!
           </h2>
-          <p className="mt-4 text-white-400 leading-relaxed">
+          <p className="mt-4 text-white-400 leading-relaxed text-[20px]">
             Welcome to ByteUprise, your ultimate destination for innovation tech
             education. At ByteUprise, we are dedicated to reshaping teh learning
             experience by seamlessly integrating cutting-edge e-learning with
@@ -103,7 +103,7 @@ const AboutByteUprise: React.FC = () => {
             technological advancement, ensuring they stay ahead in the
             ever-changing digital landscape.
           </p>
-          <p className="mt-4 mb-6 text-white-400 leading-relaxed">
+          <p className="mt-4 mb-6 text-white-400 leading-relaxed text-[20px]">
             ByteUprise isn’t just an educational platform, Its a vibrant global
             community where the enthusiasts converge, collaborate, and innovate.
             Through our exclusive real-world internships, we bridge the gap
@@ -115,20 +115,20 @@ const AboutByteUprise: React.FC = () => {
       </div>
 
       {/* Features Section */}
-      <div className="bg-black-800 py-10 px-10 md:px-20 lg:px-40">
+      <div className="bg-black-800 py-10 px-10 md:px-20 lg:px-20 lg:mt-40">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
           {/* Text Section */}
           <div>
-            <h2 className="text-4xl font-bold text-white">
+            <h2 className="text-[40px] font-medium  text-white mt-10 lg:mt-32 ">
               Empowering Growth, Igniting <br></br>Innovation
             </h2>
-            <p className="mt-10 text-md text-white-400">
+            <p className="mt-10 text-md text-white-400 text-[20px]">
               Welcome to ByteUprise, where we&apos;re committed to empowering
               individuals to reach new heights and fostering innovation that
               drives positive change. At ByteUprise, we believe that learning
               should be accessible, engaging, and transformative for all.
             </p>
-            <h5 className="text-xl mt-8 font-semibold text-white">
+            <h5 className=" mt-8 font-semibold text-white text-[30px]">
               Why ByteUprise?
             </h5>
             <ul className="mt-5 pl-6 text-white-400 space-y-2">
@@ -147,7 +147,7 @@ const AboutByteUprise: React.FC = () => {
           </div>
 
           {/* Image Section */}
-          <div className="flex justify-center">
+          <div className="flex justify-center flex-wrap">
             <Image
               src="/images/aboutusrobot.gif"
               alt="ByteUprise Innovation"
@@ -160,30 +160,32 @@ const AboutByteUprise: React.FC = () => {
       </div>
 
       {/* Certification Section */}
-      <div className="py-40 px-8 md:px-12 lg:px-40 text-center">
-        <h2 className="text-5xl font-bold">ByteUprise Certification</h2>
-        <div className="flex flex-col md:flex-row md:justify-center md:mt-10 md:md-10">
+      <div className="py-40 px-8 md:px-12 lg:px-16 text-center">
+        <h2 className="text-[50px] font-bold">ByteUprise Certification</h2>
+        <div className="flex gap-20 mt-20 justify-center flex-wrap">
           {/* Card 1 */}
-          <div className="p-14 rounded-md">
+          
+          <div className=" rounded-md">
             <Image
               src="/images/msmeimage.png"
               alt="MSME"
-              className="w-64 h-88 mx-auto"
-              width={256} // Added width
+              className="w-100 h-88 "
+              width={300} // Added width
               height={352} // Added height
             />
             <div className="bg-white text-black text-center py-2 mt-[-4px] rounded-b-md">
               MSME
             </div>
           </div>
+         
 
           {/* Card 2 */}
-          <div className="p-14 rounded-md">
+          <div className=" rounded-md">
             <Image
               src="/images/msmeimage.png"
               alt="MSME"
-              className="w-64 h-88 mx-auto"
-              width={256} // Added width
+              className="w-100 h-88 mx-auto"
+              width={300} // Added width
               height={352} // Added height
             />
             <div className="bg-white text-black text-center py-2 mt-[-4px] rounded-b-md">
@@ -192,12 +194,12 @@ const AboutByteUprise: React.FC = () => {
           </div>
 
           {/* Card 3 */}
-          <div className="p-14 rounded-md">
+          <div className="rounded-md">
             <Image
               src="/images/msmeimage.png"
               alt="MSME"
-              className="w-64 h-88 mx-auto"
-              width={256} // Added width
+              className="w-100 h-88 mx-auto"
+              width={300} // Added width
               height={352} // Added height
             />
             <div className="bg-white text-black text-center py-2 mt-[-4px] rounded-b-md">
