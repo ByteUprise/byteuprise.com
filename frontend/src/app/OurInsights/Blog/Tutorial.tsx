@@ -4,6 +4,7 @@ import { FaArrowRightLong } from "react-icons/fa6";
 
 import { MouseEvent } from "react";
 import "../../../components/Buttons/Button.css";
+import Image from "next/image";
 
 export default function Tutorial() {
   const data = [
@@ -102,7 +103,7 @@ export default function Tutorial() {
             className="sm:h-[400px] sm:w-[350px] bg-custom-gradient-2 hover:bg-custom-gradient mt-20  "
           >
             <div>
-              <img src={item.Image} alt={item.Title} />
+              <Image src={item.Image} alt={item.Title} />
             </div>
             <div className="flex gap-2 pt-2 items-center">
               <p

@@ -1,7 +1,7 @@
 "use client";
 import React from "react";
 import { FaArrowRightLong } from "react-icons/fa6";
-
+import Image from "next/image";
 import { MouseEvent } from "react";
 import "../../../components/Buttons/Button.css";
 
@@ -119,7 +119,7 @@ export default function Article() {
             className="sm:h-[400px] sm:w-[350px] w-[400px] h-[410px]] bg-custom-gradient-2 hover:bg-custom-gradient mt-20 "
           >
             <div>
-              <img src={item.Image} alt={item.Title} />
+              <Image src={item.Image} alt={item.Title} />
             </div>
             <div className="flex gap-2 pt-2 items-center">
               <p

@@ -1,5 +1,5 @@
 import React from "react";
-
+import Image from "next/image";
 export default function Trend () {
   const data = [
     {
@@ -108,7 +108,7 @@ export default function Trend () {
             className=" sm:h-[375px] sm:w-[350px] w-[400px]  h-[420px] bg-custom-gradient-2 hover:bg-custom-gradient mt-20   ml-4 sm:ml-0"
           >
             <div>
-              <img src={item.Image} alt={item.Title} />
+              <Image src={item.Image} alt={item.Title} />
             </div>
             <div className="flex gap-2 pt-2 items-center">
               <p
@@ -127,7 +127,7 @@ export default function Trend () {
 
             <div className="flex">
               <div className={`${idx === 1 || idx === 2 ? 'mt-8' : 'mt-3'} ml-4`}>
-                <img src={item.userImage}className={` h-[30px] w-[30px]`} />
+                <Image src={item.userImage}className={` h-[30px] w-[30px]`} alt="image" />
               </div>
               <div className={`${idx === 1 || idx === 2 ? 'pt-8' : 'pt-3'}`}>
                 <p className="pl-2 text-[12px]">{item.userName}</p>

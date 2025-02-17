@@ -28,7 +28,7 @@ export default function JobPosting() {
 
           <h2 className="text-2xl font-semibold mt-[50px]">Minimum qualifications:</h2>
           <ul className="pl-5 text-white text-[18px] space-y-2 mt-[20px]">
-            <li className="flex items-center gap-2"><FaCheck className="text-[#8357DA]  " /> Bachelor's degree or equivalent practical experience.</li>
+            <li className="flex items-center gap-2"><FaCheck className="text-[#8357DA]  " /> Bachelor&apos;s degree or equivalent practical experience.</li>
             <li className="flex items-center gap-2"><FaCheck className="text-[#8357DA] " /> 6 years of experience in product design or UX design.</li>
             <li className="flex items-center gap-2"><FaCheck className="text-[#8357DA] " /> Include a portfolio, website, or any other relevant link to your work in your resume (providing a viewable link and/or access instructions).</li>
           </ul>
@@ -37,7 +37,7 @@ export default function JobPosting() {
         <section className="mt-[50px]">
           <h2 className="text-2xl font-semibold">Preferred qualifications:</h2>
           <ul className="pl-5 text-white space-y-2 text-[18px] mt-[20px]">
-          <li className="flex items-center gap-2"><FaStar className="text-[#8357DA] " /> Master's degree in Design, Human-Computer Interaction, Computer Science, a related field, or equivalent practical experience.</li>
+          <li className="flex items-center gap-2"><FaStar className="text-[#8357DA] " /> Master&apos;s degree in Design, Human-Computer Interaction, Computer Science, a related field, or equivalent practical experience.</li>
             <li className="flex items-center gap-2"><FaStar className="text-[#8357DA]" /> 8 years of experience in product design or UX.</li>
             <li className="flex items-center gap-2"><FaStar className="text-[#8357DA] " /> 3 years of experience working in a cross-functional organization.</li>
             <li className="flex items-center gap-2"><FaStar className="text-[#8357DA] " /> 2 years of experience leading design projects.</li>
@@ -48,10 +48,10 @@ export default function JobPosting() {
         <section className="mt-[50px]">
           <h2 className="text-2xl font-semibold">About the job</h2>
           <p className="text-white text-[18px] mt-[20px]">
-          At Byteuprise, we follow a simple but vital premise: "Focus on the user and all else will follow." Byteuprise's
+          At Byteuprise, we follow a simple but vital premise: &quot;Focus on the user and all else will follow.&quot; Byteuprise&apos;s
             Interaction Designers take complex tasks and make them intuitive and easy-to-use for billions of people around
             the globe. Throughout the design process from creating user flows and wireframes to building user interface
-            mockups and prototypes you'll envision how people will experience our products, and bring that vision to life in
+            mockups and prototypes you&apos;ll envision how people will experience our products, and bring that vision to life in
             a way that feels inspired, refined, and even magical.
           </p>
         </section>

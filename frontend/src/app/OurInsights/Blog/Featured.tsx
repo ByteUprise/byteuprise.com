@@ -1,5 +1,6 @@
 import React from "react";
 import { FaArrowRight } from "react-icons/fa6";
+import Image from "next/image";
 
 
 export default function Featured() {
@@ -77,7 +78,7 @@ export default function Featured() {
               className="sm:height-[600px] sm:w-[700px]  mt-3 rounded-[10px] bg-custom-gradient-2 hover:bg-custom-gradient h-[500px] w-[400px]"
             >
               <div>
-                <img src={item.img} className="sm:h-[400px] sm:w-[750px] p-2 rounded-[20px] h-[400px] w-[500px]"/>
+                <Image src={item.img} className="sm:h-[400px] sm:w-[750px] p-2 rounded-[20px] h-[400px] w-[500px]" alt="Image"/>
               </div>
               <div className="flex gap-4 pl-4 pt-4">
                 <p className="text-[10px]">{item.date}</p>
@@ -100,7 +101,7 @@ export default function Featured() {
               className="h-[250px] w-[375px]  bg-custom-gradient-2 hover:bg-custom-gradient  mt-[13px] ml-5 sm:ml-0 "
             >
               <div className="">
-                <img src={item.img} className="h-[170px] w-[100%]" />
+                <Image src={item.img} className="h-[170px] w-[100%]" alt="image" />
               </div>
               <div className="flex gap-4">
                 <p  className="text-[10px] pt-2 pl-2">{item.date}</p>

@@ -3,7 +3,7 @@ import React from "react";
 import { FaArrowRightLong } from "react-icons/fa6";
 import { FaArrowRight } from "react-icons/fa6";
 import { MouseEvent } from "react";
-
+import Image from "next/image";
 import "../../../components/Buttons/Button.css";
 export default function Update() {
   const Data = [
@@ -55,7 +55,7 @@ export default function Update() {
           <div key={idx} className="pt-4  h-[300px] w-[350px] relative">
             {" "}
            
-            <img
+            <Image
               src={item.img}
               alt="Update Image"
               className="sm:h-[100%] sm:w-[100%]"
