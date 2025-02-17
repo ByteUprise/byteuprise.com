@@ -103,14 +103,13 @@ export default function Services() {
   ];
 
   return (
-    <main className="bg-black text-white min-h-screen ">
-      <br></br>
+    <div className="bg-black text-white mi-h-screen">
       {/* Hero Section */}
       <Header />
-      <section className="mt-8 relative px-2">
-        <div className="relative  max-w-7xl md:h-[700px] mx-auto bg-[url('/laptops.gif')] bg-cover bg-center md:ml-[220px] ">
-          <h1 className=" text-white text-5xl md:text-7xl font-bold md:pt-[60px] ">Services</h1>
-          <p className=" pt-8 inter-100 text-xl text-gray-300 mb-80">
+      <section className=" relative px-[20px] md:px-[105px]">
+        <div className="relative  max-w-7xl md:h-[700px] mx-auto bg-[url('/laptops.gif')] bg-cover bg-center py-20">
+          <h1 className=" text-white text-[40px] md:text-6xl font-bold md:pt-[60px] text-center md:text-left">Services</h1>
+          <p className=" pt-8 inter-100 text-center md:text-left text-[20px] text-xl text-gray-300 mb-80">
             Embark on a transformative journey with ByteUprise Dreams evolve
             into skills,<br></br> aspirations flourish into expertise. Join us,
             where visionary paths converge into<br></br> paths converge into
@@ -121,7 +120,7 @@ export default function Services() {
       </section>
 
       {/* Search Section */}
-      <section className=" flex flex-col justify-center items-center mt-[200px] ">
+      <section className=" flex flex-col justify-center items-center mt-[200px] px-[20px] md:px-[105px] ">
         <h1 className="text-4xl font-bold text-center mb-12">Search Courses</h1>
         <div className="flex items-center bg-white shadow-md rounded-full px-4 py-2 w-full max-w-3xl">
           {/* Search Icon */}
@@ -135,14 +134,14 @@ export default function Services() {
           />
 
           {/* Search Button */}
-          <button className="text-gray-700 md:px-8 py-2 ml-24 shadow-md hover:bg-[#8357DA] hover:text-white hover:px-12 ">
+          <button className="text-gray-700 md:px-8 py-2 md:ml-24 shadow-md hover:bg-[#8357DA] hover:text-white hover:px-12 ">
             Search
           </button>
         </div>
       </section>
 
       {/* Services Grid */}
-      <section className="container mx-auto px-4 py-8  mt-[100px] mb-[100px]">
+      <section className="container mx-auto py-8 px-[20px]  mt-[100px] mb-[100px]">
         <h1 className="text-4xl font-bold text-center mb-4 text-white">
           Our Popular Courses
         </h1>
@@ -171,6 +170,6 @@ export default function Services() {
 
       {/* Footer */}
       <Footer />
-    </main>
+    </div>
   );
 }

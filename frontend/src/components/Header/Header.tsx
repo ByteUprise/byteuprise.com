@@ -76,9 +76,11 @@ const Header: React.FC = () => {
           <li className="px-2">
             <div className="flex flex-col md:flex-row space-x-4 md:pl-16">
               <Button />
+              <Link href={'/SignIn'}>
               <button className="dm-sans px-5 py-2 rounded-s-full rounded-e-full bg-[#8C52FF] border-[1px] border-[#8C52FF] hover:bg-transparent hover:border-white transition-all duration-300 m-2">
                 LogIn
               </button>
+              </Link>
             </div>
           </li>
         </ul>
@@ -102,9 +104,11 @@ const Header: React.FC = () => {
           <Link href=" " onClick={() => toggleItem5()} className="flex flex-row items-center justify-between text-xl">Careers <GoChevronRight/></Link>
           
           <Button />
+          <Link href={'/SignIn'}>
           <button className="w-full px-5 py-2 rounded-full bg-[#8C52FF] border border-[#8C52FF] text-white hover:bg-transparent hover:text-[#8C52FF] transition-all duration-300">
             LogIn
           </button>
+          </Link>
         </nav>
       </div>
       <div

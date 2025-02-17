@@ -14,10 +14,10 @@ const ApiDevelopmentIntegrationPage: React.FC = () => {
 
       {/* Main Content Section */}
     
-         <div className=" mx-auto px-4 py-16 bg-black text-white relative">
-                 <div className="flex flex-col md:flex-row items-center justify-between px-8">
+         <div className=" mx-auto px-4  bg-black text-white relative">
+                 <div className="flex flex-col md:flex-row items-center justify-between px-[20px] md:px-[105px]">
                                           {/* Left Side: Text Content */}
-                                          <div className="md:w-1/2 text-center md:text-left text-top md:mt-[-256] md:ml-[80px] p-8 ">
+                                          <div className="md:w-1/2 text-center md:text-left text-top mt-16 md:mt-0">
                                             <h1 className="text-[32px] md:text-7xl font-bold mb-8">
                                             API Development & Integration
                                             </h1>
@@ -42,9 +42,9 @@ const ApiDevelopmentIntegrationPage: React.FC = () => {
                                         </div>
         
 
-        <div className="text-center mt-16 bg-black py-8">
+        <div className="text-center mt-16 bg-black py-8 px-[20px] md:px-[105px]">
           <h2 className="md:text-5xl text-[32px] font-bold text-white">Enhancing Your API Strategy</h2>
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-8 p-4 md:p-16">
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-8 py-4 md:py-16">
             {/* Card 1 */}
             <div className="p-4 bg-white rounded-lg shadow-md hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
               <div className="flex justify-center">
@@ -116,7 +116,7 @@ const ApiDevelopmentIntegrationPage: React.FC = () => {
         </div>
 
         {/* Call to Action */}
-        <div className="mt-8 bg-[#8C52FF] text-center py-4 px-6 rounded-3xl flex flex-col items-center w-11/12 ml-4 md:ml-16">
+        <div className="mt-8 bg-[#8C52FF] text-center py-4 px-[20px] md:px-[105px] rounded-3xl flex flex-col items-center w-10/12 mx-auto">
           <h3 className="md:text-4xl text-[32px] font-bold py-5">Transform Your Digital Ecosystem</h3>
           <p className="text-gray-200 mt-2 py-5 md:text-2xl text-[16px]">
             Partner with us for innovative API solutions that drive business growth and efficiency.
@@ -167,7 +167,7 @@ const ApiDevelopmentIntegrationPage: React.FC = () => {
         </div>
 
         {/* Serving Every Industry */}
-        <div className="mt-16 bg-black text-white py-8">
+        <div className="mt-16 bg-black text-white py-8 px-[20px] md:px-[105px]">
           <h2 className="text-center md:text-5xl text-[32px] font-bold py-4">Serving Every Industry</h2>
           <p className="text-center text-gray-200 mt-2 py-2 md:text-2xl text-[16px]">
             Our API solutions cater to a wide range of industries.
@@ -175,7 +175,7 @@ const ApiDevelopmentIntegrationPage: React.FC = () => {
           <p className="text-center text-gray-300 md:text-lg text-[16px] mt-1 py-2">
             Trust our expertise to enhance your digital infrastructure and business operations.
           </p>
-          <div className="space-y-8 p-4 md:p-32 gap-8">
+          <div className="space-y-8 py-4 md:py-32 gap-8">
             {/* E-commerce */}
             <details className="group bg-white p-4 rounded-md text-black transition-all duration-300">
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">

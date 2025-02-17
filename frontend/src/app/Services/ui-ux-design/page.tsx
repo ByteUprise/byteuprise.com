@@ -20,20 +20,20 @@ const UIUXDesignPage: React.FC = () => {
 
       <div className="bg-black text-white font-sans">
         {/* Header Section */}
-        <div className="flex flex-col md:flex-row items-center justify-between px-4 md:px-8">
+        <div className="flex flex-col md:flex-row items-center justify-between px-[20px] md:px-[105px]">
           {/* Left Side: Text Content */}
-          <div className="md:w-1/2 text-center md:text-left md:mt-[-146px] p-8 md:ml-[100px]">
+          <div className="md:w-1/2 text-center md:text-left mt-16 md:mt-[-146px] p-8">
             <h1 className=" text-[32px] md:text-7xl font-bold mb-6">UI/UX Design</h1>
             <p className="mt-4 mb-4 text-[16px] md:text-2xl text-gray-300">
-              Shaping your ideas and molding them to look <br /> effectively appealing
-              and easy to navigate <br /> for your users. Our UI/UX design and <br />
-              development services strike the perfect <br /> balance between creative
-              virtualization <br /> and disciplined composition.
+              Shaping your ideas and molding them to look <br  className="hidden md:block"/> effectively appealing
+              and easy to navigate <br className="hidden md:block"/> for your users. Our UI/UX design and <br className="hidden md:block"/>
+              development services strike the perfect <br className="hidden md:block" /> balance between creative
+              virtualization <br className="hidden md:block"/> and disciplined composition.
             </p>
           </div>
 
           {/* Right Side: Image Placeholder */}
-          <div className="md:w-1/2 flex justify-center md:mr-[80px] md:mt-12 md:mt-0">
+          <div className="md:w-1/2 flex justify-center ">
             <div className="w-full md:w-[860px]  md:h-[860px] rounded-lg flex items-center justify-center">
               <Image
                 src="/images/uiuxcube.gif"
@@ -48,7 +48,7 @@ const UIUXDesignPage: React.FC = () => {
 
         <div className="text-center mt-6 bg-black py-8">
           <h2 className="text-[32px] md:text-5xl p-5 mb-16 font-bold text-white">Streamlining the Development Journey</h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-8 px-4 md:px-16">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-8 px-[20px] md:px-[105px]">
             {/* Card 1 */}
             <div className="p-4 bg-white rounded-lg shadow-2xl     hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
               <div className="flex justify-center">
@@ -120,7 +120,7 @@ const UIUXDesignPage: React.FC = () => {
         </div>
 
         {/* Call to Action */}
-        <div className="mt-8 bg-[#8C52FF] text-center py-4 px-6 rounded-3xl flex flex-col items-center w-11/12 mx-auto">
+        <div className="mt-8 bg-[#8C52FF] text-center py-4 px-[20px] md:px-[105px] rounded-3xl flex flex-col items-center w-10/12 mx-auto">
           <h3 className="text-[32px] md:text-5xl font-bold py-5 mb-[-4]">Your Ideas and Our Empirical Solutions</h3>
           <p className="text-gray-200 py-5 mb-4 text-[16px] md:text-2xl">
             We offer creatively elegant and functionally articulate designs for
@@ -150,7 +150,7 @@ const UIUXDesignPage: React.FC = () => {
           <p className="text-center text-gray-300 md:text-lg text-[16px] mt-1 py-2">
             Trust our designing process and skills as they will leave a positive and healthy brand perception on your users.
           </p>
-          <div className="space-y-8 p-8 md:p-32 gap-8">
+          <div className="space-y-8 py-8 px-[20px] md:px-[105px] md:py-32 gap-8">
             {/* Dropdowns */}
             {["supplychain", "ondemand", "conglomerate", "otherindustries"].map((industry) => (
               <div

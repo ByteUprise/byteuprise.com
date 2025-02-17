@@ -11,11 +11,11 @@ const EcommerceSolutionsPage: React.FC = () => {
       {/* Header Section */}
       <Header />
 
-      <div className="bg-black text-white font-sans md:mt-[400px]">
+      <div className="bg-black text-white font-sans">
         {/* Header Section */}
-        <div className=" flex flex-col md:flex-row items-center justify-between px-8">
+        <div className=" flex flex-col md:flex-row items-center justify-between px-[20px] md:px-[105px]">
           {/* Left Side: Text Content */}
-          <div className="md:w-1/2 text-center md:text-left text-top  p-8 md:mt-[-256] md:ml-[80px]">
+          <div className="md:w-1/2 text-center md:text-left text-top   mt-16 md:mt-36 ">
             <h1 className="text-[32px] md:text-7xl font-bold mb-8">
               Data Analytics & Power BI
             </h1>
@@ -29,7 +29,7 @@ const EcommerceSolutionsPage: React.FC = () => {
           </div>
 
           {/* Right Side: Image Placeholder */}
-          <div className="md:w-1/2 flex justify-center mt-8 md:mt-[50px]">
+          <div className="md:w-1/2 flex justify-center mt-8 md:mt-36">
             <div className="md:w-[600px] md:h-[50px] rounded-lg flex items-center justify-center  ">
               {/* Replace the div below with your actual image */}
               <Image
@@ -37,17 +37,17 @@ const EcommerceSolutionsPage: React.FC = () => {
                 alt="Ecommerce Illustration"
                 width={600}
                     height={50}
-                className="object-cover rounded-lg"
+                className=" rounded-lg"
               />
             </div>
           </div>
         </div>
 
-        <div className="text-center mt-16 bg-black py-8 md:mt-[500px]">
+        <div className="text-center mt-16 bg-black py-8 px-[20px] md:px-[105px] md:mt-[300px]">
           <h2 className="md:text-5xl text-[32px] p-5 mb-16 font-bold text-white">
             Optimizing Your Data Analytics & Power BI Journey
           </h2>
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-8 p-4 md:p-16">
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-8 py-4 md:py-16">
             {/* Card 1 */}
             <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
               <div className="flex justify-center">
@@ -135,7 +135,7 @@ const EcommerceSolutionsPage: React.FC = () => {
         </div>
 
         {/* Call to Action */}
-        <div className="mt-8 bg-[#8C52FF] text-center py-4 px-6 rounded-3xl flex flex-col items-center w-11/12 ml-4 md:ml-14">
+        <div className="mt-8 bg-[#8C52FF] text-center py-4 px-[20px] md:px-[105px] rounded-3xl flex flex-col items-center w-10/12 mx-auto">
           <h3 className="md:text-4xl text-[32px] font-bold py-5 mb-[-4]">
             Training & Support
           </h3>
@@ -190,7 +190,7 @@ const EcommerceSolutionsPage: React.FC = () => {
         </div>
 
         {/* Serving Every Industry */}
-        <div className="mt-16 bg-black text-white py-8 mb-16">
+        <div className="mt-16 bg-black text-white py-8 mb-16 px-[20px] md:px-[105px]">
           <h2 className="text-center md:text-5xl text-[32px] font-bold py-4">
             Unlock Efficiency in Your Supply Chain with Data Analytics & Power
             BI
@@ -204,7 +204,7 @@ const EcommerceSolutionsPage: React.FC = () => {
             Transform your supply chain with real-time insights and smarter
             decisions.
           </p>
-          <div className="space-y-8 p-4 md:p-32 gap-8">
+          <div className="space-y-8 py-4 md:py-32 gap-8">
             {/* Supply Chain */}
             <details className="group bg-white p-4 rounded-xl text-black transition-all duration-300">
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">

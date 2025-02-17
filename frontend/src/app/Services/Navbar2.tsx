@@ -25,7 +25,7 @@ export const webPackages= [
     description:
       "Scalable solution for large organizations custom design, APIs, e-commerce, SEO, security.",
     link: "/enterprise-web-package", // Link added
-  },
+  }
 ];
 
 export const services1 = [

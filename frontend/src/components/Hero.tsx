@@ -164,7 +164,7 @@ export default function Hero() {
           </section>
 
           {/* Right Column */}
-          <section className="hidden md:block right-[-100px] relative md:h-[600px]  block pb-6 md:mb-[100px] ">
+          <section className="hidden md:block right-[-100px] relative md:h-[600px] pb-6 md:mb-[100px] ">
             <button
               onClick={() => setIsInternship(!isInternship)}
               className="absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2 text-4xl py-4 px-10  border-2 rounded-s-[40px] rounded-e-[40px] border-dashed text-white border-white font-bold cursor-pointer mt-6"

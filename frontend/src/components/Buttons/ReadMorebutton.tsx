@@ -24,7 +24,7 @@ const ReadMorebutton = () => {
       <button
         onMouseEnter={handleMouseEnter}
         onMouseLeave={handleMouseLeave}
-        className="animated-button text-[#8C52FF] relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] hover:text-[white] px-5 py-2 rounded-s-full rounded-e-full m-2 transition-all duration-300 overflow-hidden"
+        className="animated-button ml-[68px] md:ml-0 text-[#8C52FF] relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] hover:text-[white] px-5 py-2 rounded-s-full rounded-e-full m-2 transition-all duration-300 overflow-hidden"
       >
         <span className="ripple absolute w-4 h-4 bg-white/30 rounded-full -translate-x-1/2 -translate-y-1/2"></span>
         Read More →

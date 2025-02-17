@@ -4,6 +4,7 @@ import Cards from "@/components/WebDevelopmentPackages/Cards";
 import Header from "@/components/Header/Header";
 import Footer from "@/components/footer";
 import Image from "next/image";
+import Morquee1 from "@/components/morquee1";
 
 function page() {
   return (
@@ -11,13 +12,13 @@ function page() {
       <Header />
       {/* Hero section start */}
       <div>
-        <div className="mt-12 flex flex-col sm:flex-row justify-center sm:justify-between space-x-0  items-center max-w-7xl mx-auto mb-20 md:mb-44 flex-wrap relative ">
+        <div className=" flex flex-col sm:flex-row  justify-center sm:justify-between space-x-0  items-center max-w-7xl mx-auto mb-20 md:mb-44 flex-wrap relative ">
           {/* left */}
-          <div className="space-y-4 order-2 md:order-1 mt-28 md:mt-0 flex flex-col">
-            <h1 className="font-bold text-5xl md:text-6xl ">
+          <div className="space-y-4 order-2  md:order-1 mt-28 md:mt-0 flex flex-col py-36">
+            <h1 className="font-bold text-[40px] text-center md:text-left md:text-6xl ">
               Website Development <br /> Packages
             </h1>
-            <p className="text-center text-xl md:text-start pt-4">
+            <p className="text-center text-[20px] text-center md:text-left md:text-xl md:text-start pt-4">
               Are you looking for affordable website development packages in
               India?
             </p>
@@ -28,9 +29,9 @@ function page() {
           </div>
 
           {/* right images */}
-          <div className="relative order-1 md:order-2 w-96 h-96 md:right-10 top-16">
+          <div className="relative order-1 md:order-2 w-96 h-96 md:right-10 top-32 md:top-24">
             <Image
-              className="h-[26rem] w-[18rem] absolute left-14 bottom-8"
+              className="h-[26rem] w-[18rem] absolute left-16 md:left-14 bottom-8"
               src="/images/Vector.png"
               width={384}
               height={224}
@@ -54,171 +55,45 @@ function page() {
           </div>
         </div>
       </div>
-      {/* Hero section ends */}
+    
 
-      {/* Company section starts */}
+      <div className=" flex flex-col mb-14 px-[20px] md:px-[105px]">
+        <h1 className="mb-11 text-center">Our students placed in company</h1>
+        <Morquee1/>
+      </div>
 
-      <div className="max-w-5xl mx-auto flex flex-col justify-center items-center mb-14">
-        <h1 className="mb-11">Our students placed in company</h1>
-
-        {/* slider */}
-
-        <div className="max-w-[100vw] md:max-w-10xl overflow-hidden">
-          <div className="flex space-x-16 items-center mb-16 animate-loop-scroll max-w-7xl">
-            <div className="flex space-x-16">
-              <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="/images/google.png" alt="" width={28} height={28} />
-                <span>Google</span>
-              </div>
-
-              <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="/images/logoipsum1.png" alt="" width={28} height={28}  />
-                <span>Logoipsum</span>
-              </div>
-
-              <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="/images/logoipsum2.png" alt="" width={28} height={28} />
-                <span>Logoipsum</span>
-              </div>
-
-              <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="/images/TwitterX.png" alt="" width={28} height={28} />
-                <span>Twitter</span>
-              </div>
-            </div>
-
-            {/* copy1 icon */}
-
-            <div className="flex space-x-16 ">
-              <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="/images/google.png" alt="" width={28} height={28} />
-                <span>Google</span>
-              </div>
-
-              <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="/images/logoipsum1.png" alt="" width={28} height={28} />
-                <span>Logoipsum</span>
-              </div>
-
-              <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="/images/logoipsum2.png" alt="" width={28} height={28} />
-                <span>Logoipsum</span>
-              </div>
-
-              <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="/images/TwitterX.png" alt="" width={28} height={28} />
-                <span>Twitter</span>
-              </div>
-            </div>
-
-            {/* copy2 icon */}
-
-            <div className="flex space-x-16 ">
-              <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="/images/google.png" alt="" width={28} height={28} />
-                <span>Google</span>
-              </div>
-
-              <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="/images/logoipsum1.png" alt="" width={28} height={28} />
-                <span>Logoipsum</span>
-              </div>
-
-              <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="/images/logoipsum2.png" alt="" width={28} height={28} />
-                <span>Logoipsum</span>
-              </div>
-
-              <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="/images/TwitterX.png" alt="" width={28} height={28} />
-                <span>Twitter</span>
-              </div>
-
-              <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="/images/logoipsum1.png" alt="" width={28} height={28} />
-                <span>Logoipsum</span>
-              </div>
-
-              <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="/images/logoipsum2.png" alt="" width={28} height={28} />
-                <span>Logoipsum</span>
-              </div>
-            </div>
-
-            {/* copy3 icon */}
-
-            <div className="flex space-x-16 ">
-              <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="/images/google.png" alt="" width={28} height={28} />
-                <span>Google</span>
-              </div>
-
-              <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="/images/logoipsum1.png" alt="" width={28} height={28} />
-                <span>Logoipsum</span>
-              </div>
-
-              <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="/images/logoipsum2.png" alt="" width={28} height={28} />
-                <span>Logoipsum</span>
-              </div>
-
-              <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="/images/logoipsum1.png" alt="" width={28} height={28} />
-                <span>Logoipsum</span>
-              </div>
-
-              <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="/images/logoipsum2.png" alt="" width={28} height={28} />
-                <span>Logoipsum</span>
-              </div>
-
-              <div className="flex space-x-1 items-center">
-                <Image className="h-7" src="/images/TwitterX.png" alt="" width={28} height={28} />
-                <span>Twitter</span>
-              </div>
-            </div>
-          </div>
-        </div>
-        {/* end slider */}
 
         <div
-          className="flex mt-12 flex-col md:flex-row items-center justify-center md:justify-between space-x-0
-     md:space-x-48"
+          className="flex  flex-col md:flex-row justify-between gap-32 px-[20px] md:px-[105px] mb-20"
         >
-          {/* left */}
+          
           <div>
-            <h1 className="font-bold text-5xl text-nowrap mb-5 ">
-              About Website
-              <br />
-              Development <br /> Packages
+            <h1 className="font-bold text-center md:text-left text-[32px] md:text-5xl  mb-5 ">
+              About Website Development Packages
             </h1>
           </div>
 
-          {/* right */}
+          
           <div>
-            <p className="text-center">
+            <p className="text-center text-center md:text-left text-[16px] md:text-lg">
               Give your business a kick start with developing a website. RankON
               Technologies offers affordable website development packages for
               small businesses, and provide great features to make your website
-              unique and attractive to your industry <br />
-              competitors. <br /> We understand the benefits of a website for
+              unique and attractive to your industry <br className="hidden md:block"/>
+              competitors. <br className="hidden md:block"/> We understand the benefits of a website for
               any business thus we offer affordable website development pricing
               packages to serve every single business no matter small, big or
               startup.
             </p>
           </div>
         </div>
-      </div>
-
-      {/* Company section ends */}
 
       <Cards />
-      <div className="max-w-6xl m-auto flex flex-col justify-center items-center space-y-6 mt-10 md:mt-20 mb-24">
-        <h1 className="font-bold text-3xl text-center">
+      <div className="max-w-6xl m-auto flex flex-col justify-center items-center space-y-6 mt-10 md:mt-20 mb-24 px-[20px] md:px-[105px]">
+        <h1 className="font-bold text-[32px] md:text-3xl text-center">
           Why Should You Invest In Website Development Packages
         </h1>
-        <p className="text-center text-xl  mx-7">
+        <p className="text-center text-[16px] md:text-xl">
           Website development packages are affordable and affordable for Indian
           web development companies. It’s always a good decision to outsource
           website development to India to reduce the cost of website

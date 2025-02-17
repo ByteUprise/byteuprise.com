@@ -4,26 +4,26 @@ import Image from "next/image";
 const Internship = () => {
   return (
     <>
-      <h1 className="head ">Why ByteUprise Internship</h1>
+      <h1 className="head">Why ByteUprise Internship</h1>
       <section className="container">
         <div className="item div1">
           <h2 className="heading" style={{fontSize:"50px" , fontWeight:"700"}}>Why ByteUprise</h2>
-          <p className="p1 " style={{fontSize:"20px"}}>
+          <p className="p1 text-center md:text-left" style={{fontSize:"20px"}}>
             Fueling futures , empowering students choose excellence , choose
             ByteUprise.
-            <br />
+            <br className="hidden md:block"/>
             Choose ByteUprise for an unparalleled tech education experience.
-            <br />
+            <br className="hidden md:block"/>
             Our dynamic platform goes beyond traditional learning, offering
             real-world
-            <br /> internships, expert guidance, and a global community of
+            <br className="hidden md:block" /> internships, expert guidance, and a global community of
             passionate learners.
           </p>
 
-          <p className="p2  "style={{fontSize:"20px"}}>
+          <p className="p2  text-center md:text-left"style={{fontSize:"20px"}}>
             with ByteUprise , student gain hand on experience , bridge teh gap
-            between <br /> theory and practice , and join a supportive
-            environment dedicated to shaping <br /> the tech leaders of
+            between <br className="hidden md:block" /> theory and practice , and join a supportive
+            environment dedicated to shaping <br className="hidden md:block" /> the tech leaders of
             tomorrow. elevate your education , ignite your aspirations,
             <br /> and choose ByteUprise for a transformative journey into the
             heart of technology.

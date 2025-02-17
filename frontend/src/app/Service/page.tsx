@@ -108,21 +108,21 @@ export default function Home() {
           </div>
         </div>
         {/* Hero Section */}
-        <div className="container mx-auto px-2">
+        <div className="container px-[20px] md:px-[105px]">
           <div className="flex flex-col flex-col-reverse md:grid grid-cols-1 lg:grid-cols-2 gap-4 items-center">
             {/* Left Column */}
-            <section className="pt-2  md:pl-4 lg:pt-0 pb-14 md:w-[1000px]">
-              <h1 className="uppercase text-center md:text-left text-[40px] md:text-5xl lg:text-5xl font-bold inter-800 text-white italic pt-2">
+            <section className="md:relative  pt-2 lg:pt-0 pb-14 md:w-[1134px]">
+              <h1 className="uppercase  text-center sm:text-left text-[40px] md:text-[70px] leading-tight font-bold inter-800 text-white italic pt-2">
                 CONNECTING YOU TO THE {" "}
-                <span className="inter-100-italic text-white font-normal">WORLD</span>,<br />
+                <span className="inter-100-italic text-white font-normal">WORLD</span>
                 EXPLORE {" "}
                 <span className="text-[#8357DA] transition-all duration-500   font-normal">
                   {technologies[currentTech]}
                 </span>
               </h1>
-              <p className="pt-12 text-center md:text-left text-[16px] inter-100 text-gray-400 text-lg">
-                Embark on a transformative journey with ByteUprise 
-                Dreams evolve into skills, aspirations flourish into expertise.
+              <p className="pt-12 text-center md:text-left text-[16px] inter-100 text-gray-400 md:text-lg">
+                Embark on a transformative journey with ByteUprise<br className="hidden md:block"  />
+                Dreams evolve into skills, aspirations flourish into expertise.<br className="hidden md:block" />
                 Join us, where visionary paths converge into real-world mastery.
               </p>
               <div className="flex justify-center md:justify-start py-8">
@@ -164,7 +164,7 @@ export default function Home() {
             </section>
 
             {/* Right Column */}
-            <section className="md:block hidden relative h-[500px] hidden lg:block pb-6 mb-[100px] mr-[100px]">
+            <section className="md:block hidden relative right-[-100px] h-[00px] pb-6 md:mb-[100px] ">
               <button
                 onClick={() => setIsInternship(!isInternship)}
                 className="absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2 text-4xl py-4 px-10  border-2 rounded-s-[40px] rounded-e-[40px] border-dashed text-white border-white font-bold cursor-pointer mt-6"

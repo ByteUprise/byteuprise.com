@@ -10,13 +10,13 @@ import Header from "@/components/Header/Header";
 export default function Perks() {
  
   return (
-    <main className="bg-black text-white min-h-screen overflow-x-hidden"><br></br>
+    <main className="bg-black text-white min-h-screen overflow-x-hidden">
       {/* Hero Section */}
       <Header />
     
-      <section className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center bg-black text-white lg:p-10 mt-[80px] md:px-20 p-[10px] ">
+      <section className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center bg-black text-white  mt-[80px] md:px-[105px] px-[20px] py-[10px] ">
       {/* Left Side: Gray Box (Text Illustration Placeholder) */}
-      <div className="md:w-[100%] md:h-[330px] bg-gray-300 rounded-2xl  h-[300px] w-[100%] ">
+      <div className="md:w-[100%] md:h-[400px] bg-gray-300 rounded-2xl  h-[300px] w-[100%] ">
         <p className="text-black font-bold lg:text-4xl text-center mt-[140px] text-[32px] ">Illustrations</p>
       </div>
 
@@ -59,10 +59,10 @@ export default function Perks() {
     </section>
 
 
-<section className="md:px-20">
-   <h1 className="text-[#8357DA] font-bold  lg:text-5xl text-[32px] mt-[80px] text-center lg:text-start">Your time off</h1> 
+<section className="px-[20px] md:px-[105px]">
+   <h1 className="text-[#8357DA] font-bold  md::text-5xl text-[32px] mt-[80px] text-center lg:text-start">Your time off</h1> 
 
-   <div className="flex flex-col lg:flex-row items-center justify-center gap-16  bg-black text-white mx-auto  mt-[60px]">
+   <div className="flex flex-col lg:flex-row items-center  justify-center gap-16  bg-black text-white mx-auto  mt-[60px]">
       {/* PTO Section */}
       <div className="lg:w-1/2 pr-5 text-center ">
       <div className="flex justify-center mb-10 lg:justify-start md:justify-start">
@@ -103,7 +103,7 @@ export default function Perks() {
     </section>
 
 
-    <section className="md:px-20 ">
+    <section className="px-[20px] md:px-[105px] ">
    <h1 className="text-[#8357DA]  lg:text-5xl text-[32px] mt-[80px] text-center lg:text-start">Stay connected</h1> 
 
    <div className="flex flex-col md:flex-row gap-16 bg-black text-white p-10 mx-auto  mt-[60px]">

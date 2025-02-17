@@ -61,7 +61,7 @@ const Future: React.FC = () => {
   }, [isScrolling]); // Effect depends on the `isScrolling` state
 
   return (
-    <div className="pl-12 bg-black max-w-[2000px] m-4 md:m-[80px] my-20 px-[105px] py-6 md:py-10 bg-black text-white rounded-3xl border-[1.5px] border-[#8C52FF]">
+    <div className="pl-12 bg-black max-w-[2000px] m-4 md:m-[80px] my-20 px-[20px] md:px-[105px] py-6 md:py-10 bg-black text-white rounded-3xl border-[1.5px] border-[#8C52FF]">
       <h1 className="text-center text-[32px] md:text-4xl mb-10 font-bold">Shaping the Future of Business</h1>
 
       <div className="flex flex-col lg:flex-row lg:items-center bg-[#111] bg-black rounded-2xl overflow-hidden mb-10">

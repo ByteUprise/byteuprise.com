@@ -90,10 +90,10 @@ const AboutByteUprise: React.FC = () => {
 
         {/* Right Side: Text Content */}
         <div className="lg:w-[600px] lg:h-[600px]">
-          <h2 className="lg:text-[40px] text-[24px] font-bold ">
+          <h2 className="lg:text-[40px] text-center md:text-left text-[24px] font-bold ">
             Welcome to ByteUprise where innovation fuels Aspiration!
           </h2>
-          <p className="mt-4 text-white-400 leading-relaxed text-[16px] lg:text-[20px]">
+          <p className="mt-4 text-white-400 text-center md:text-left leading-relaxed text-[16px] lg:text-[20px]">
             Welcome to ByteUprise, your ultimate destination for innovation tech
             education. At ByteUprise, we are dedicated to reshaping teh learning
             experience by seamlessly integrating cutting-edge e-learning with
@@ -103,7 +103,7 @@ const AboutByteUprise: React.FC = () => {
             technological advancement, ensuring they stay ahead in the
             ever-changing digital landscape.
           </p>
-          <p className="mt-4 mb-6 text-white-400 leading-relaxed lg:text-[20px] text-[16px]">
+          <p className="mt-4 mb-6 text-white-400 text-center md:text-left leading-relaxed lg:text-[20px] text-[16px]">
             ByteUprise isn’t just an educational platform, Its a vibrant global
             community where the enthusiasts converge, collaborate, and innovate.
             Through our exclusive real-world internships, we bridge the gap
@@ -119,16 +119,16 @@ const AboutByteUprise: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
           {/* Text Section */}
           <div>
-            <h2 className="lg:text-[40px] text-[24px] font-medium  text-white mt-10 lg:mt-32 ">
+            <h2 className="lg:text-[40px] text-[24px] text-center md:text-left font-medium  text-white mt-10 lg:mt-32 ">
               Empowering Growth, Igniting <br></br>Innovation
             </h2>
-            <p className="mt-10 text-md text-white-400 lg:text-[20px] text-[16px]">
+            <p className="mt-10 text-md text-white-400 text-center md:text-left lg:text-[20px] text-[16px]">
               Welcome to ByteUprise, where we&apos;re committed to empowering
               individuals to reach new heights and fostering innovation that
               drives positive change. At ByteUprise, we believe that learning
               should be accessible, engaging, and transformative for all.
             </p>
-            <h5 className=" mt-8 font-semibold text-white lg:text-[30px] text-[24px]">
+            <h5 className=" mt-8 font-semibold text-center md:text-left text-white lg:text-[30px] text-[24px]">
               Why ByteUprise?
             </h5>
             <ul className="mt-5 pl-6 text-white-400 space-y-2">

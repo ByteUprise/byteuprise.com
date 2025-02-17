@@ -23,17 +23,17 @@ const EcommerceSolutionsPage: React.FC = () => {
 
       <div className="bg-black text-white font-sans">
         {/* Header Section */}
-        <div className=" flex flex-col md:flex-row items-center justify-between px-8">
+        <div className=" flex flex-col md:flex-row items-center justify-between  px-[20px] md:px-[105px]">
           {/* Left Side: Text Content */}
-          <div className="md:w-1/2 text-center md:text-left text-top  md:mt-[-256] md:ml-[80px] p-8 ">
+          <div className="md:w-1/2 text-center md:text-left text-top  mt-16 md:mt-36 p-8 ">
             <h1 className="text-[32px] md:text-7xl font-bold mb-8">
               Ecommerce Solutions
             </h1>
             <p className="mt-4 mb-4 md:text-2xl text-[16px] text-gray-300">
-              Empowering your business with customized <br /> ecommerce solutions 
-              that help drive sales,<br></br> improve customer engagement,and streamline  <br /> operations. 
+              Empowering your business with customized <br className="hidden md:block"  /> ecommerce solutions 
+              that help drive sales,<br className="hidden md:block" ></br> improve customer engagement,and streamline  <br className="hidden md:block" /> operations. 
               We design and develop  intuitive, <br />user-friendly platforms that 
-              elevate your online <br />presence and boost your revenue. 
+              elevate your online <br className="hidden md:block"  />presence and boost your revenue. 
             </p>
           </div>
 
@@ -52,9 +52,9 @@ const EcommerceSolutionsPage: React.FC = () => {
           </div>
         </div>
 
-        <div className="text-center mt-16 bg-black py-8">
+        <div className="text-center mt-16 bg-black py-8  px-[20px] md:px-[105px]">
           <h2 className="md:text-5xl text-[32px] p-5 mb-16 font-bold text-white">Optimizing Your Ecommerce Journey</h2>
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-8 p-4 md:p-16">
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-8 py-4 md:py-16">
             {/* Card 1 */}
             <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
               <div className="flex justify-center">
@@ -126,7 +126,7 @@ const EcommerceSolutionsPage: React.FC = () => {
         </div>
 
         {/* Call to Action */}
-        <div className="mt-8 bg-[#8C52FF] text-center py-4 px-6 rounded-3xl flex flex-col items-center w-11/12 ml-4 md:ml-14">
+        <div className="mt-8 bg-[#8C52FF] text-center py-4  px-[20px] md:px-[105px] rounded-3xl flex flex-col items-center w-10/12 mx-auto">
           <h3 className="md:text-5xl text-[32px] font-bold py-5 mb-[-4]">Transform Your Ecommerce Vision</h3>
           <p className="text-gray-200 py-5 mb-4 text-[16px] md:text-2xl">
             We provide high-performance ecommerce solutions that drive results and optimize your business processes.
@@ -177,7 +177,7 @@ const EcommerceSolutionsPage: React.FC = () => {
         </div>
 
           {/* Serving Every Industry */}
-          <div className="mt-16 bg-black text-white py-8 mb-16">
+          <div className="mt-16 bg-black text-white py-8  px-[20px] md:px-[105px] mb-16">
           <h2 className="text-center text-[32px] md:text-5xl font-bold py-4">Serving Every Industry</h2>
           <p className="text-center text-gray-200 mt-2 py-2 md:text-4xl text-[16px]">
           We provide industry-specific ecommerce solutions that meet the unique needs of every business sector.
@@ -187,7 +187,7 @@ const EcommerceSolutionsPage: React.FC = () => {
           Rely on our expertise to deliver high-impact ecommerce designs and platforms that create a lasting impression on your users.
 
 </p>
-          <div className="space-y-8 p-4 md:p-32 gap-8">
+          <div className="space-y-8 py-4 md:py-32 gap-8">
             {/* Supply Chain */}
             <div
               className={`group bg-white p-4 rounded-xl text-black transition-all duration-300 ${

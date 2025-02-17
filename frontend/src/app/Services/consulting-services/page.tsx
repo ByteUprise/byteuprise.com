@@ -13,9 +13,9 @@ const EcommerceSolutionsPage: React.FC = () => {
 
       <div className="bg-black text-white font-sans">
         {/* Header Section */}
-        <div className=" flex flex-col md:flex-row items-center justify-between px-8">
+        <div className=" flex flex-col md:flex-row items-center justify-between px-[20px] md:px-[105px]">
           {/* Left Side: Text Content */}
-          <div className="md:w-1/2 text-center md:text-left text-top  md:mt-[-256] md:ml-[80px] p-8 ">
+          <div className="md:w-1/2 text-center md:text-left text-top  mt-16 md:mt-24">
             <h1 className="text-[32px] md:text-7xl md:text-7xl font-bold mb-8">
               Consulting
             </h1>
@@ -39,9 +39,9 @@ const EcommerceSolutionsPage: React.FC = () => {
           </div>
         </div>
 
-        <div className="text-center mt-6 bg-black py-8">
+        <div className="text-center mt-6 bg-black py-8 px-[20px] md:px-[105px]">
           <h2 className="md:text-5xl text-[32px] p-5 mb-16 font-bold text-white">Optimizing Your  Consulting Journey</h2>
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-8 p-4 md:p-16">
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-8 py-4 md:py-16">
             {/* Card 1 */}
             <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
               <div className="flex justify-center">
@@ -113,7 +113,7 @@ const EcommerceSolutionsPage: React.FC = () => {
         </div>
 
         {/* Call to Action */}
-        <div className="mt-8 bg-[#8C52FF] text-center py-4 px-6 rounded-3xl flex flex-col items-center w-11/12 ml-4 md:ml-14">
+        <div className="mt-8 bg-[#8C52FF] text-center py-4 px-[20px] md:px-[105px] rounded-3xl flex flex-col items-center w-10/12 mx-auto">
           <h3 className="md:text-4xl text-[32px] font-bold py-5 mb-[-4]">Expert Consulting Services to Drive Business Growth</h3>
           <p className="text-gray-200 py-5 mb-4 md:text-2xl text-[16px]">
           Strategic insights and actionable solutions to help your business thrive in todays competitive landscape.&quot;
@@ -164,7 +164,7 @@ const EcommerceSolutionsPage: React.FC = () => {
         </div>
 
         {/* Serving Every Industry */}
-        <div className="mt-16 bg-black text-white py-8 mb-16">
+        <div className="mt-16 bg-black text-white py-8 mb-16 px-[20px] md:px-[105px]">
           <h2 className="text-center md:text-5xl text-[32px] font-bold py-4">Unlock Your Business Potential with Our Consulting Services</h2>
           <p className="text-center text-gray-200 mt-2 py-2 md:text-2xl text-[16px]">
           Our consulting services are designed to provide you with the strategic guidance needed to navigate challenges, optimize operations, and accelerate growth.
@@ -172,7 +172,7 @@ const EcommerceSolutionsPage: React.FC = () => {
           <p className="text-center text-gray-300 md:text-lg text-[16px] mt-1 py-2">
           Whether you&apos;re seeking to improve efficiency, implement new technologies, or expand into new markets, we offer expert advice and customized solutions to meet your business needs.
           </p>
-          <div className="space-y-8 p-4 md:p-32 gap-8">
+          <div className="space-y-8 py-4 md:py-32 gap-8">
             {/* Supply Chain */}
             <details className="group bg-white p-4 rounded-xl text-black transition-all duration-300">
               <summary className="cursor-pointer text-lg font-semibold flex items-center justify-between">
