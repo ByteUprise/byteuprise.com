@@ -3,11 +3,11 @@ import Image from "next/image";
 
 export default function ProgramTimeline() {
   return (
-    <div className="bg-black text-white pb-[8rem]">
+    <div className="bg-black text-white pb-[8rem] px-[20px] md:px-[105px]">
       <h1 className="text-center font-bold text-3xl">Program Timeline</h1>
 
-      <div className="flex flex-wrap justify-between gap-4 pl-[1.5rem] md:pl-[5rem] md:pr-[5rem] pb-[5rem] pt-[4rem]">
-        <div className="w-[325px] h-[210px]    rounded-[15px]  mt-[2.5rem] border  bg-custom-gradient-2 hover:bg-custom-gradient border-[#8C52FF80]">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="rounded-[15px]  mt-[2.5rem] p-8 border  bg-custom-gradient-2 hover:bg-custom-gradient border-[#8C52FF80]">
           <div className="flex justify-center pt-10">
             <Image
               src="/images/resources.png"
@@ -18,13 +18,13 @@ export default function ProgramTimeline() {
             />
           </div>
           <p className="text-center pt-2 text-[20px] font-medium">Week 1</p>
-          <p className="text-center text-[15px] pt-3">
+          <p className="text-center text-[16px] pt-3">
             foundation learning with comprehensive study <br /> material and
             interactive lesson
           </p>
         </div>
 
-        <div className="w-[325px] h-[210px]    rounded-[15px]  mt-[2.5rem] border  bg-custom-gradient-2 hover:bg-custom-gradient border-[#8C52FF80]">
+        <div className="  rounded-[15px]  mt-[2.5rem] border  bg-custom-gradient-2 hover:bg-custom-gradient border-[#8C52FF80]">
           <div className="flex justify-center pt-10">
             <Image
               src="/images/img-1.png"
@@ -35,12 +35,12 @@ export default function ProgramTimeline() {
             />
           </div>
           <p className="text-center pt-2 text-[20px] font-medium">Week 2</p>
-          <p className="text-center text-[15px] pt-3">
+          <p className="text-center text-[16px] pt-3">
             Hand on practice with coding expercise and real-world example
           </p>
         </div>
 
-        <div className="w-[325px] h-[210px]    rounded-[15px]  mt-[2.5rem] border  bg-custom-gradient-2 hover:bg-custom-gradient border-[#8C52FF80]">
+        <div className="   rounded-[15px]  mt-[2.5rem] border  bg-custom-gradient-2 hover:bg-custom-gradient border-[#8C52FF80]">
           <div className="flex justify-center pt-10 ">
             <Image
               src="/images/img-2.png"
@@ -50,7 +50,7 @@ export default function ProgramTimeline() {
             />
           </div>
           <p className="text-center pt-2 text-[20px] font-medium">week 3-4</p>
-          <p className="text-center text-[15px] pt-3">
+          <p className="text-center text-[16px] pt-3">
             Project development phase with mentorship and <br /> portfolio
             building
           </p>

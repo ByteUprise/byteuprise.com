@@ -116,32 +116,35 @@ const Card: React.FC = () => {
   }, []);
 
   return (
-    <div className="max-w-6xl mx-auto mt-12 overflow-hidden ">
+    <div className=" md:px-[105px] mt-12 overflow-hidden ">
       {/* Infinite scrolling container */}
       <div ref={containerRef} className="relative">
-        <div className="scroll-container flex overflow-x-hidden justify-between gap-6 ">
+        <div className="scroll-container flex  overflow-x-hidden justify-between gap-4 md:gap-6 ">
           {duplicatedCards.map((card, index) => (
             <div
               key={index}
-              className="flex-shrink-0  flex flex-row  justify-between w-[1000px] h-[350px] rounded-xl mx-auto overflow-hidden bg-zinc-950 shadow-lg border border-purple-700 relative "
+              className="flex-shrink-0  flex flex-col-reverse md:flex-row  justify-between w-[372px] md:w-[1000px] h-[515px] md:h-[350px] rounded-xl mx-auto overflow-hidden bg-zinc-950 shadow-lg border border-purple-700 py-6 md:relative "
             >
               {/* Left Content */}
-              <div className="p-8 text-left w-[960px]">
-                <h2 className="text-purple-400 text-3xl font-semibold">
+              <div className="p-4 md:p-8 text-left  md:w-[960px]">
+                <h2 className="hidden md:block text-[#8C52FF] text-2xl md:text-3xl font-semibold">
                   {card.title}
                 </h2>
-                <p className="text-white-300 mt-4">{card.description}</p>
-                <button className="border-[1.5px] border-[#8357DA] border-solid rounded-full text-[#8357DA] px-5 text-2xs pb-2 mt-16 hover:bg-[#8357DA] hover:text-white transition-all duration-300 text-center">
+                <p className="text-white-300 mt-2 text-[16px] md:mt-4">{card.description}</p>
+                <button className="border-[1.5px] border-[#8357DA] border-solid rounded-full text-[#8357DA] px-5 text-2xs pb-2 mt-2 md:mt-16 hover:bg-[#8357DA] hover:text-white transition-all duration-300 text-center">
                   Apply Now <span className="ml-2 text-xl">&rarr;</span>
                 </button>
               </div>
 
               {/* Right Image */}
-              <div className="relative">
+              <div className="md:relative px-4">
+              <h2 className="md:hidden block text-[#8C52FF] text-[28px] md:text-3xl font-semibold mb-4">
+                  {card.title}
+                </h2>
                 <Image
                   src={card.imageSrc}
                   alt={card.altText}
-                  className="h-[300px] w-[500px] mt-6 mr-8 object-cover"
+                  className="h-[150px] md:h-[300px] md:w-[500px] md:mt-6 rounded-2xl mr-8 object-cover"
                   width={800}
                   height={700}
                 />

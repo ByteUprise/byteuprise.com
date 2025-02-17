@@ -28,10 +28,10 @@ export default function plan() {
   
   return (
     <div className="bg-black text-white h-[800px] w-auto">
-      <h1 className="font-medium text-center pt-[8rem] text-6xl  md:pl-[5rem] md:pr-[5rem]">
+      <h1 className="font-medium text-center pt-[8rem] text-[40px] md:text-6xl  md:pl-[5rem] md:pr-[5rem]">
         Growth Plan
       </h1>
-      <p className="text-center text-xl pt-5 pl-5 pr-5">
+      <p className="text-center text-[20px] md:text-xl pt-5 pl-5 pr-5">
         Master web development fundamentals in just 1 month with our intensive,
         <br /> hands-on program designed for beginners
       </p>

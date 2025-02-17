@@ -44,7 +44,7 @@ const Header: React.FC = () => {
     };
     
   return (
-    <header className="relative flex flex-row-reverse md:flex-row items-center justify-between  px-4 sm:px-8 w-full z-20 border-b-[1px] pb-2 border-[#9161f1]">
+    <header className=" fixed flex flex-row-reverse md:flex-row bg-black items-center justify-between  px-4 sm:px-8 w-full z-20 border-b-[1px] pb-2 border-[#9161f1] py-2  md:py-0">
       <div>
         <Link href="/">
           <h2 className="relative  left-[-100px] md:left-0 text-[#9161f1] text-2xl sm:text-3xl font-bold cursor-pointer">

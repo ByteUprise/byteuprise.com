@@ -23,16 +23,16 @@ export default function Journey() {
   };
 
   return (
-    <div className="bg-black text-white  pb-5  pl-[1.5rem] pr-[1.5rem] pt-[10rem]  md:pl-[5rem] md:pr-[5rem] lg:pl-[5rem] lg:pr-[5rem]">
-      <div className="min-h-[750px]  border-2 sm:border-4 md:border-2 border-[#8C52FF] rounded-3xl pl-5 pr-5  bg-custom-gradient-2 hover:bg-custom-gradient ">
-        <h1 className="text-center font-bold text-3xl sm:text-3xl md:text-5xl pt-[5rem]">
+    <div className="bg-black text-white  pb-5   pt-[10rem] px-[20px] md:px-[105px]">
+      <div className="min-h-[750px]  border-2 sm:border-4 md:border-2 border-[#8C52FF] rounded-[50px] py-[6rem]  bg-custom-gradient-2 hover:bg-custom-gradient ">
+        <h1 className="text-center font-bold text-[32px] md:text-5xl">
           Start Your Web Development Journey Today
         </h1>
 
         <p className="text-center pt-[1rem] text-xl">
           Transform your career with our comprehensive web development program
         </p>
-        <h3 className="text-center font-medium text-5xl pt-[2rem]">
+        <h3 className="text-center font-medium text-[24px] md:text-4xl pt-[2rem]">
           Essential plan
         </h3>
         <p className="text-center mt-8">
@@ -117,7 +117,7 @@ export default function Journey() {
             <p className="text-center pt-2 ">Career support included</p>
           </div>
         </div>
-        <div className="main flex justify-center pt-6 pb-6">
+        <div className="main flex justify-center pt-6">
           <button
             onMouseEnter={handleMouseEnter}
             onMouseLeave={handleMouseLeave}

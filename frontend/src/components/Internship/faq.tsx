@@ -40,11 +40,11 @@ const Faq = () => {
     setRotations(newRotations);
   };
   return (
-    <section className="px-4 md:px-16 py-20">
-    <p className="text-white  text-center text-4xl">
+    <section className="px-[20px] md:px-[105px] py-20">
+    <p className="text-white  text-center text-[24px] md:text-4xl">
       Any Questions? Answered.
     </p>
-    <h1 className="text-white text-center text-4xl  font-bold mb-16">
+    <h1 className="text-white text-center text-[32px] md:text-4xl  font-bold mb-16">
       Frequently asked questions
     </h1>
     <div className="grid grid-cols-1 md:grid-cols-2 gap-2">

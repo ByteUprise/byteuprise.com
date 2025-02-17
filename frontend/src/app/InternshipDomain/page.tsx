@@ -21,40 +21,37 @@ const Domain: React.FC = () => {
 
     const tagColors: Record<
     string,
-    { bgColor: string; textColor: string }
+    { bgColor: string;}
   > = {
-        "C++": {bgColor:"bg-blue-200" , textColor:"text-blue-500"},
-        "C#": {bgColor:"bg-green-200", textColor:"text-green-500"},
-        ".NET":{bgColor:"bg-purple-200", textColor:"text-purple-500"},
-        "React": {bgColor:"bg-cyan-200", textColor:"text-cyan-500"},
-        "Node.js": {bgColor:"bg-yellow-200", textColor:"text-yellow-500"},
-        "CSS": {bgColor:"bg-pink-200", textColor:"text-pink-500"},
-        "Flutter": {bgColor:"bg-teal-200", textColor:"text-teal-500"},
-        "React Native": {bgColor:"bg-indigo-200" , textColor:"text-indigo-500"},
-        "Kotlin": {bgColor:"bg-green-200", textColor:"text-green-500"},
-        "Java": {bgColor:"bg-red-200", textColor:"text-red-400"},
-        "Android SDK": {bgColor:"bg-purple-200", textColor:"text-purple-500"},
-        "Python": {bgColor:"bg-orange-200", textColor:"text-orange-500"},
-        "TensorFlow":{ bgColor:"bg-blue-200", textColor:"text-blue-500"},
-        "PyTorch": {bgColor:"bg-red-200", textColor:"text-red-400"},
-        "R": {bgColor:"bg-green-200", textColor:"text-green-500"},
-        "SQL": {bgColor:"bg-blue-200", textColor:"text-blue-500"},
-        "Figma": {bgColor:"bg-red-200", textColor:"text-red-400"},
-        "Sketch": {bgColor:"bg-purple-200", textColor:"text-purple-500"},
-        "Adobe XD": {bgColor:"bg-blue-200", textColor:"text-blue-500"},
-        "Network Security": {bgColor:"bg-red-200", textColor:"text-red-400"},
-        "Cryptography": {bgColor:"bg-purple-200", textColor:"text-purple-500"},
-        "Ethical Hacking": {bgColor:"bg-blue-200", textColor:"text-blue-500"},
-        "Django": {bgColor:"bg-green-200", textColor:"text-green-500"},
-        "Flask": {bgColor:"bg-blue-200", textColor:"text-blue-500"},
-        "Data Analytics": {bgColor:"bg-red-200", textColor:"text-red-400"},
-        "Spring": {bgColor:"bg-green-200", textColor:"text-green-500"},
-        "Hibernate":{bgColor:"bg-blue-200", textColor:"text-blue-500"},
-        "J2EE": {bgColor:"bg-red-200", textColor:"text-red-400"},
-        "Deep Learning": {bgColor:"bg-blue-200", textColor:"text-blue-500"},
-        "NLP": {bgColor:"bg-green-200", textColor:"text-green-500"},
-        "HTML": {bgColor:"bg-blue-200", textColor:"text-blue-500"},
-        "Javascript": {bgColor:"bg-red-100", textColor:"text-red-400"},
+        "C++": {bgColor:"bg-[#EF1E1E]"},
+        "C#": {bgColor:"bg-[#11A74F]"},
+        ".NET":{bgColor:"bg-[#F4D60C]"},
+        "CSS": {bgColor:"bg-[#11A74F]"},
+        "Flutter": {bgColor:"bg-teal-200"},
+        "Kotlin": {bgColor:"bg-[#FF5A01]"},
+        "Java": {bgColor:"bg-[#FF11C7]"},
+        "Android SDK": {bgColor:"bg-[#FF0101]"},
+        "Python": {bgColor:"bg-[#1C61E1]"},
+        "TensorFlow":{ bgColor:"bg-[#C52828]"},
+        "PyTorch": {bgColor:"bg-[#27FB14BF]"},
+        "R": {bgColor:"bg-[#F15C00]"},
+        "SQL": {bgColor:"bg-[#01D278]"},
+        "Figma": {bgColor:"bg-[#FF0092]"},
+        "Sketch": {bgColor:"bg-[#079FB0]"},
+        "Adobe XD": {bgColor:"bg-[#FF1500]"},
+        "Network Security": {bgColor:"bg-[#1A4EF9]"},
+        "Cryptography": {bgColor:"bg-[#E009CB]"},
+        "Ethical Hacking": {bgColor:"bg-[#FF0000]"},
+        "Django": {bgColor:"bg-[#FF2FA1]"},
+        "Flask": {bgColor:"bg-[#0A893F]"},
+        "Data Analytics": {bgColor:"bg-[#B432DF]"},
+        "Spring": {bgColor:"bg-[#0051FF]"},
+        "Hibernate":{bgColor:"bg-[#32D624E0]"},
+        "J2EE": {bgColor:"bg-[#EF0A0A]"},
+        "Deep Learning": {bgColor:"bg-[#E4CC10]"},
+        "NLP": {bgColor:"bg-[#FF0040]"},
+        "HTML": {bgColor:"bg-[#E009CB]"},
+        "Javascript": {bgColor:"bg-[#EF2D2D]"},
         
       };
     const cards = [
@@ -65,7 +62,7 @@ const Domain: React.FC = () => {
           salary: "$700 - $1500 /month",
           duration: "4-6 months",
           tags: ["C++", "C#", ".NET"],
-          icon: <FaLaptopCode className="text-white text-2xl" />,
+          icon: <FaLaptopCode className="text-white text-4xl" />,
         },
         {
           title: "Android Development",
@@ -74,7 +71,7 @@ const Domain: React.FC = () => {
           salary: "$600 - $1200 /month",
           duration: "4-6 months",
           tags: ["Kotlin", "Java", "Android SDK"],
-          icon: <FaAndroid className="text-2xl" />,
+          icon: <FaAndroid className="text-4xl" />,
         },
         {
           title: "Machine Learning",
@@ -83,7 +80,7 @@ const Domain: React.FC = () => {
           salary: "$800 - $1500 /month",
           duration: "6 months",
           tags: ["Python", "TensorFlow", "PyTorch"],
-          icon: <FaRobot className="text-2xl" />,
+          icon: <FaRobot className="text-4xl" />,
         },
         {
             title: "Data Science",
@@ -92,7 +89,7 @@ const Domain: React.FC = () => {
             salary: "$700 - $1400 /month",
             duration: "4-6 months",
             tags: ["Python", "R", "SQL"],
-            icon: <SiDatabricks className="text-2xl" />,
+            icon: <SiDatabricks className="text-4xl" />,
           },
           {
             title: "UI /UX Design",
@@ -101,7 +98,7 @@ const Domain: React.FC = () => {
             salary: "$600 - $1200 /month",
             duration: "3-6 months",
             tags: ["Figma", "Adobe XD", "Sketch"],
-            icon: <MdDesignServices className="text-2xl" />,
+            icon: <MdDesignServices className="text-4xl" />,
           },
           {
             title: "Cyber Security",
@@ -110,7 +107,7 @@ const Domain: React.FC = () => {
             salary: "$800 - $1600 /month",
             duration: "4-6 months",
             tags: ["Network Security", "Cryptography", "Ethical Hacking"],
-            icon: <FaShieldAlt className="text-2xl" />,
+            icon: <FaShieldAlt className="text-4xl" />,
           },
           {
             title: "Python Programming",
@@ -119,7 +116,7 @@ const Domain: React.FC = () => {
             salary: "$600 - $1300 /month",
             duration: "3-6 months",
             tags: ["Django", "Flask", "Data Analytics"],
-            icon: <SiPython className="text-2xl" />,
+            icon: <SiPython className="text-4xl" />,
           },
           {
             title: "Java Programming",
@@ -128,7 +125,7 @@ const Domain: React.FC = () => {
             salary: "$700 - $1400 /month",
             duration: "4-6 months",
             tags: ["Spring", "Hibernate", "J2EE"],
-            icon: <FaJava className="text-2xl" />,
+            icon: <FaJava className="text-4xl" />,
           },
           {
             title: "Artificail Intelligence",
@@ -137,7 +134,7 @@ const Domain: React.FC = () => {
             salary: "$900 - $1800 /month",
             duration: "6 months",
             tags: ["Python", "Deep Learning", "NLP"],
-            icon: <FaBrain className="text-2xl" />,
+            icon: <FaBrain className="text-4xl" />,
           },
           {
             title: "Web Development",
@@ -146,7 +143,7 @@ const Domain: React.FC = () => {
             salary: "$500 - $1000 /month",
             duration: "3-6 months",
             tags: ["HTML", "CSS", "Javascript"],
-            icon: <FaLaptopCode className="text-white text-2xl" />,
+            icon: <FaLaptopCode className="text-white text-4xl" />,
           },
       ];
  
@@ -166,9 +163,9 @@ const Domain: React.FC = () => {
         
          
     
-          <section>
+          <section className="px-[20px] md:px-[105px]">
           {/* Search Section */}
-          <div className="flex items-center justify-center bg-gray-800 border border-gray-500 h-[50px] mx-auto px-4 py-2  max-w-6xl mt-[150px]  rounded-xl">
+          <div className="flex items-center justify-center bg-gray-800 border border-gray-500 h-[50px] py-2  w-full mt-[150px]  rounded-xl">
       <input
         type="text"
         
@@ -192,7 +189,7 @@ const Domain: React.FC = () => {
     </section>
      
 <section>
-    <div className="min-h-screen flex flex-wrap w-full items-center justify-between gap-8 md:px-16 p-6  md:mt-[100px] ">
+    <div className="min-h-screen grid grid-cols-1 md:grid-cols-3 px-[20px] md:px-[105px] md:mt-[100px] ">
       {cards.map((card, index) => (
         <div
           key={index}
@@ -202,7 +199,7 @@ const Domain: React.FC = () => {
             
           {/* Icon and Title */}
           <div className="flex items-center mb-4 mt-[20px] ">
-            <div className="bg-purple-500 p-3 rounded-full">{card.icon}</div>
+            <div className="bg-purple-500 p-6 rounded-2xl">{card.icon}</div>
             <div className="ml-4">
               <h3 className="text-2xl font-semibold">{card.title}</h3>
               <p className="text-[20px] text-gray-400">{card.subtitle}</p>
@@ -230,7 +227,7 @@ const Domain: React.FC = () => {
             {card.tags.map((tag, tagIndex) => (
               <span
                 key={tagIndex}
-                className={`px-3 py-1 rounded-full text-[12px] ${tagColors[tag]?.bgColor || "bg-gray-700"} ${tagColors[tag]?.textColor || "text-white"}`}
+                className={`px-3 py-1 rounded-full text-[12px] ${tagColors[tag]?.bgColor || "bg-gray-700"} text-white`}
               >
                 {tag}
               </span>

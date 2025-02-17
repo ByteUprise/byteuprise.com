@@ -24,9 +24,9 @@ const GetStartedbutton = () => {
       <button
         onMouseEnter={handleMouseEnter}
         onMouseLeave={handleMouseLeave}
-        className="animated-button w-full text-[#8C52FF] text-lg md:text-2xl relative inline-block border-[1px] border-gray-600 hover:bg-[#8C52FF] hover:text-[white] hover:border-[#8C52FF] px-4 py-2 rounded-s-full rounded-e-full m-2 transition-all duration-300 overflow-hidden"
+        className="animated-button w-full text-[#8C52FF] text-[20px] relative inline-block border-[1px] border-gray-600 hover:bg-[#8C52FF] hover:text-[white] hover:border-[#8C52FF] px-4 rounded-s-full rounded-e-full m-2 transition-all duration-300 overflow-hidden"
       >
-        <span className="ripple absolute w-64 h-12 bg-white/30 rounded-full -translate-x-1/2 -translate-y-1/2"></span>
+        <span className="ripple absolute w-64 h-[43.05px] bg-white/30 rounded-full -translate-x-1/2 -translate-y-1/2"></span>
        Get Started →
       </button>
     </div>

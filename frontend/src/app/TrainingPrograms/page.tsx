@@ -11,14 +11,14 @@ const Training = () => {
     <div className="min-h-screen bg-black text-white">
       <Header />
       {/* Hero Section */}
-      <section className="relative flex flex-col md:flex-row items-center justify-between px-8 md:px-24 py-16 md:py-32">
+      <section className="relative flex flex-col md:flex-row items-center justify-between px-[20px] md:px-[105px] py-16 md:py-36">
         <div className="max-w-full md:max-w-3xl mb-12 md:mb-0">
-          <h1 className="text-4xl md:text-6xl font-bold mb-4">
+          <h1 className="text-[40px] text-center md:text-left md:text-6xl font-bold mb-4">
             Master Tech Skills
             <br />
             <span className="text-[#8C52FF]">Transform Your Career</span>
           </h1>
-          <p className="text-gray-300 mb-10 text-md md:text-xl">
+          <p className="text-gray-300 mb-10 text-[24px] text-center md:text-left md:text-xl">
             Industry-leading training programs in Web Development, Data Science,
             AI, and Full Stack Development. Learn from experts and build
             real-world projects.
@@ -42,12 +42,12 @@ const Training = () => {
       </section>
 
       {/* Programs Section */}
-      <section className="px-4 md:px-16 py-16 md:py-32 bg-black">
+      <section className="px-[20px] md:px-[105px] py-16 md:py-32 bg-black">
         <div className="text-center mb-12 md:mb-16">
-          <h2 className="text-purple-500 text-lg md:text-2xl mb-2">
+          <h2 className="text-purple-500 text-[16px] md:text-2xl mb-2">
             Our Programs
           </h2>
-          <h3 className="text-white text-xl md:text-3xl font-bold">
+          <h3 className="text-white text-[32px] md:text-4xl font-bold">
             Choose Your Learning Path
           </h3>
         </div>
@@ -85,7 +85,7 @@ const Training = () => {
           ].map((program, index) => (
             <div
               key={index}
-              className="relative bg-gradient-to-br from-black to-black via-black hover:from-black hover:to-purple-700 hover:via-black transition-all duration-1000 rounded-xl shadow-lg text-white flex flex-col justify-between h-[480px] w-full max-w-full aspect-[16/9] bg-[length:150%_150%] hover:bg-[length:100%_100%] border border-gray-700"
+              className="relative bg-gradient-to-br from-black to-black via-black hover:from-black hover:to-purple-700 hover:via-black transition-all duration-1000 rounded-b-2xl shadow-lg text-white flex flex-col  h-[440px] w-full max-w-full aspect-[16/9] bg-[length:150%_150%] hover:bg-[length:100%_100%] border border-gray-700"
             >
               <Image
                 src={program.image}
@@ -94,14 +94,14 @@ const Training = () => {
                 height={192}
                 className="w-full h-48 object-cover"
               />
-              <div className="p-6">
-                <h4 className="text-lg md:text-xl font-bold mb-2">
+              <div className="px-6 py-6">
+                <h4 className="text-[20px]  font-bold mb-4 ">
                   {program.title}
                 </h4>
-                <p className="text-gray-400 mb-4 text-sm md:text-base">
+                <p className="text-gray-400 text-[16px]  mb-4">
                   {program.description}
                 </p>
-                <div className="text-purple-500 mb-4 flex items-center">
+                <div className="text-purple-500 flex items-center mb-4">
                   <span className="mr-2">⏱️</span> {program.duration}
                 </div>
                 <LearnMoreButton />
@@ -112,17 +112,17 @@ const Training = () => {
       </section>
 
       {/* Features Section */}
-      <section className="px-4 md:px-40 py-20 md:py-40 bg-black">
+      <section className="px-[20px] md:px-[160px] py-20 md:py-40 bg-black">
         <div className="text-center mb-12 md:mb-24">
-          <h2 className="text-purple-500 text-2xl md:text-4xl mb-6">
+          <h2 className="text-purple-500 text-[16px] md:text-2xl md:text-4xl mb-6">
             Features
           </h2>
-          <h3 className="text-white text-3xl md:text-5xl font-bold">
+          <h3 className="text-white text-[32px] md:text-5xl font-bold">
             Why Choose Our Programs
           </h3>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-12 max-w-6xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mx-auto">
           {[
             {
               image: "/images/c1.png", // Path to your image
@@ -151,35 +151,26 @@ const Training = () => {
           ].map((feature, index) => (
             <div
               key={index}
-              className="relative bg-gradient-to-br from-black to-black via-black hover:from-black hover:to-purple-700 hover:via-black transition-all duration-1000 p-12 md:p-16 mx-auto w-full md:w-[30rem] h-auto md:h-[25rem] hover:shadow-lg text-white flex flex-col items-center justify-center bg-[length:150%_150%] hover:bg-[length:100%_100%] border border-gray-700 rounded-3xl"
+              className="border-[1.75px] border-gray-700 flex flex-col items-center justify-center px-4 py-4 md:px-[49.68px] md:py-[47.37px] md:w-[550px] md:h-[500px] bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out"
               style={{
                 borderRadius: "28.88px",
                 position: "relative",
               }}
             >
-              <div
-                className="absolute inset-0 transition-opacity duration-300 opacity-0 hover:opacity-100"
-                style={{
-                  background:
-                    "radial-gradient(circle at bottom right, rgba(140, 82, 255, 0.5), transparent 70%)",
-                  borderRadius: "inherit",
-                  zIndex: 0,
-                }}
-              />
-              <div className="relative z-10 bg-purple-600 p-6 rounded-lg w-24 h-24 flex items-center justify-center ">
+              <div className="relative z-10 bg-purple-600 p-6 rounded-lg w-16 h-16 md:w-24 md:h-24 flex items-center justify-center  ">
                 <Image
                   src={feature.image}
                   alt={feature.title}
                   width={64}
                   height={64}
-                  className="w-16 h-16 rounded-lg"
+                  className="w-8 h-8 md:w-16 md:h-16 rounded-lg"
                 />
               </div>
 
-              <h4 className="relative z-19 text-xl md:text-2xl font-bold text-white text-center  mt-6">
+              <h4 className="relative z-19 text-[20px] md:text-3xl font-bold text-white text-center  mt-6">
                 {feature.title}
               </h4>
-              <p className="relative z-10 text-white text-center text-base md:text-lg ">
+              <p className="relative z-10 text-white text-center text-[16px] md:text-2xl ">
                 {feature.description}
               </p>
             </div>

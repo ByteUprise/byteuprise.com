@@ -24,14 +24,14 @@ const Morquee1 = () => {
       <div className="my-marquee-content">
         <div className="my-marquee-animate">
           {logos.map((logo, idx) => (
-            <div key={idx} className="my-marquee1-item flex flex-col">
+            <div key={idx} className="my-marquee1-item flex flex-col gap-2">
               <Image
                 src={logo.image}
                 alt={logo.name}
-                width={55}
-                height={55}
-              />
-              <span className="text-gray-300  text-xl font-bold">{logo.name}</span>
+                width={50}
+                height={56}
+              className='w-[49.44px] h-[55.37px]'/>
+              <span className="text-[#A4B3C3]  text-[24.72px] text- font-bold">{logo.name}</span>
             </div>
           ))}
         </div>

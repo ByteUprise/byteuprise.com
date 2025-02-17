@@ -1,187 +1,84 @@
 import React from "react";
 import Image from "next/image";
+const features=[
+  {
+    name:"Exclusive Offer Letter",
+    description:'Receive an offical offer letter recognizing your participation and achievements in the program',
+    image:'/images/letter.png'
+  },
+  {
+    name:" Internship Certificate",
+    description:' Earn a verified certificate upon sucessfull completion of the internship program.',
+    image:'/images/certificate.png'
+  },
+  {
+    name:"Digital Badge",
+    description:' Showcase your achievement with a verified digital badge for your online portfolio',
+    image:'/images/badge.png'
+  },
+  {
+    name:"LinkedIn Profile Badge",
+    description:'Add a professional badge to your Linkedin profile to highlight your internship experience',
+    image:'/images/linkedin.png'
+  },
+  {
+    name:" Weekly Session",
+    description:' Participate in regular interactive sessions with industry expert and mentors',
+    image:'/images/weeklySession.png'
+  },
+  {
+    name:"Final Project",
+    description:'Work on real-world projects to build your portfolio and gain practical experience',
+    image:'/images/finalProject.png'
+  },
+  {
+    name:" Task Evaluation",
+    description:'Receive regular feedback and evaluation on your performance and progress',
+    image:'/images/task.png'
+  },
+  {
+    name:"Learning Resources",
+    description:'Access comprehensive learning materials and resources to support your growth',
+    image:'/images/resources.png'
+  },
+  {
+    name:"Technical Training",
+    description:'Get hands on technical training in your field of interest with expert guidance',
+    image:'/images/techTraining.png'
+  }
+]
 export default function ProgramFeature() {
   return (
-    <div className=" text-white bg-black pb-[8rem] mt-5">
+    <div className=" text-white bg-black pb-[8rem] mt-5 px-[20px] md:px-[105px]">
+      <div>
       <h1 className="text-center font-bold text-3xl">Program Features</h1>
       <p className="text-center  text-lg pt-5">
         Discover the comprehensive aand opportunities that our internship
         program offers to
-        <br /> enhance your professional journey
+         enhance your professional journey
       </p>
-
-      <div className="flex flex-wrap justify-between gap-4 pl-[1.5rem]  md:pl-[5rem] md:pr-[5rem] pt-[2rem]">
-        <div className="w-[325px] md:h-[210px]    rounded-[15px] mt-[2.5rem] border bg-custom-gradient-2 hover:bg-custom-gradient border-[#8C52FF80]">
-          <div className="flex justify-center pt-10">
-            <Image
-              src="/images/letter.png"
-              alt="letter-icon"
-              // className="h-[50px] w-[60px]"
-              height={60}
-              width={60}
-            />
-          </div>
-          <p className="text-center pt-2 text-[20px] font-medium">
-            Exclusive Offer Letter
-          </p>
-          <p className="text-center text-[15px] pt-3">
-            Receive an offical offer letter recognizing your <br />
-            participation and achievements in the program
-          </p>
-        </div>
-
-        <div className="w-[325px] md:h-[210px]    rounded-[15px]  mt-[2.5rem] border bg-custom-gradient-2 hover:bg-custom-gradient border-[#8C52FF80]">
-          <div className="flex justify-center pt-10">
-            <Image
-              src="/images/certificate.png"
-              alt="certificate-icon"
-              className="h-[60px] w-[60px]"
-              height={60}
-              width={60}
-            />
-          </div>
-          <p className="text-center pt-2 text-[20px] font-medium">
-            Internship Certificate
-          </p>
-          <p className="text-center text-[15px] pt-3">
-            Earn a verified certificate upon sucessfull <br />
-            completion of the internship program.
-          </p>
-        </div>
-
-        <div className="w-[325px] md:-[210px]    rounded-[15px]  mt-[2.5rem] border  bg-custom-gradient-2 hover:bg-custom-gradient  border-[#8C52FF80]">
-          <div className="flex justify-center pt-10">
-            <Image
-              src="/images/badge.png"
-              alt="badge-icon"
-              className="h-[60px] w-[60px]"
-              height={60}
-              width={60}
-            />
-          </div>
-          <p className="text-center pt-2 text-[20px] font-medium">
-            Digital Badge
-          </p>
-          <p className="text-center text-[15px] pt-3">
-            Showcase your achievement with a verified digital
-            <br /> badge for your online portfolio
-          </p>
-        </div>
-
-        <div className="w-[325px] md:h-[210px]    rounded-[15px]  mt-[2.5rem] border  bg-custom-gradient-2 hover:bg-custom-gradient  border-[#8C52FF80]">
-          <div className="flex justify-center pt-10">
-            <Image
-              src="/images/linkedin.png"
-              alt="linkedIn-icon"
-              className="h-[60px] w-[60px]"
-              height={60}
-              width={60}
-            />
-          </div>
-          <p className="text-center pt-2 text-[20px] font-medium">
-            LinkedIn Profile Badge
-          </p>
-          <p className="text-center text-[15px] pt-3">
-            Add a professional badge to your Linkedin profile to
-            <br /> highlight your internship experience
-          </p>
-        </div>
-
-        <div className="w-[325px] md:h-[210px]    rounded-[15px]  mt-[2.5rem] border  bg-custom-gradient-2 hover:bg-custom-gradient border-[#8C52FF80]">
-          <div className="flex justify-center pt-10">
-            <Image
-              src="/images/weeklySession.png"
-              alt="calender-icon"
-              className="h-[60px] w-[60px]"
-              height={60}
-              width={60}
-            />
-          </div>
-          <p className="text-center pt-2 text-[20px] font-medium">
-            Weekly Session
-          </p>
-          <p className="text-center text-[15px] pt-3">
-            Participate in regular interactive sessions with
-            <br /> industry expert and mentors
-          </p>
-        </div>
-
-        <div className="w-[325px] md:h-[210px]    rounded-[15px]  mt-[2.5rem] border  bg-custom-gradient-2 hover:bg-custom-gradient border-[#8C52FF80]">
-          <div className="flex justify-center pt-10">
-            <Image
-              src="/images/finalProject.png"
-              alt="project-icon"
-              className="h-[60px] w-[60px]"
-              height={60}
-              width={60}
-            />
-          </div>
-          <p className="text-center pt-2 text-[20px] font-medium">
-            Final Project
-          </p>
-          <p className="text-center text-[15px] pt-3">
-            Work on real-world projects to build your portfolio
-            <br /> and gain practical experience
-          </p>
-        </div>
-
-        <div className="w-[325px] md:h-[210px]    rounded-[15px]  mt-[2.5rem] border  bg-custom-gradient-2 hover:bg-custom-gradient border-[#8C52FF80]">
-          <div className="flex justify-center pt-10">
-            <Image
-              src="/images/task.png"
-              alt="task-list-icon"
-              className="h-[60px] w-[60px]"
-              height={60}
-              width={60}
-            />
-          </div>
-          <p className="text-center pt-2 text-[20px] font-medium">
-            Task Evaluation
-          </p>
-          <p className="text-center text-[15px] pt-3">
-            Receive regular feedback and evaluation on your <br />
-            performance and progress
-          </p>
-        </div>
-
-        <div className="w-[325px] md:h-[210px]    rounded-[15px]  mt-[2.5rem] border  bg-custom-gradient-2 hover:bg-custom-gradient border-[#8C52FF80]">
-          <div className="flex justify-center pt-10">
-            <Image
-              src="/images/resources.png"
-              alt="resources-icon"
-              className="h-[60px] w-[60px]"
-              height={60}
-              width={60}
-            />
-          </div>
-          <p className="text-center pt-2 text-[20px] font-medium">
-            Learning Resources
-          </p>
-          <p className="text-center text-[15px] pt-3">
-            Access comprehensive learning materials and
-            <br /> resources to support your growth
-          </p>
-        </div>
-
-        <div className="w-[325px] md:h-[210px]    rounded-[15px]  mt-[2.5rem] border  bg-custom-gradient-2 hover:bg-custom-gradient border-[#8C52FF80]">
-          <div className="flex justify-center pt-10">
-            <Image
-              src="/images/techTraining.png"
-              alt="setting-icon"
-              className="h-[60px] w-[60px]"
-              height={60}
-              width={60}
-            />
-          </div>
-          <p className="text-center pt-2 text-[20px] font-medium">
-            Technical Training
-          </p>
-          <p className="text-center text-[15px] pt-3">
-            Get hands on technical training in your field of <br />
-            interest with expert guidance
-          </p>
-        </div>
       </div>
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-20">
+        {
+          features.map((item,index)=>(
+            <div key={index} className="flex flex-col items-center justify-center gap-4 border-[1.75px] border-gray-700 rounded-2xl p-8 bg-custom-gradient-2 hover:bg-custom-gradient">
+              <Image src={item.image} alt="image" width={60} height={60}></Image>
+              <h1 className="font-bold text-[20px] ">{item.name}</h1>
+              <p className="text-center md:text-left text-[16px]">{item.description}</p>
+            </div>
+          ))
+        }
+      </div>
+      
+
+        
+
+         
+      
+       
+
+      
+     
     </div>
   );
 }

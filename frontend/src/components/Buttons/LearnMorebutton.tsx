@@ -24,9 +24,9 @@ const LearnMorebutton = () => {
       <button
         onMouseEnter={handleMouseEnter}
         onMouseLeave={handleMouseLeave}
-        className="ml-4 animated-button text-[#8C52FF] relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] hover:text-[white] px-20 py-3 rounded-s-full rounded-e-full m-2 transition-all duration-300 overflow-hidden"
+        className="animated-button text-[#8C52FF] relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] px-8 py-2 w-full hover:text-[white]  rounded-s-full rounded-e-full  transition-all duration-300 overflow-hidden"
       >
-        <span className="ripple absolute w-8 h-8 bg-white/30 rounded-full -translate-x-1/2 -translate-y-1/2"></span>
+        <span className="ripple absolute w-1/2 h-8 bg-white/30 rounded-full -translate-x-1/2 -translate-y-1/2"></span>
         Learn More
       </button>
     </div>
