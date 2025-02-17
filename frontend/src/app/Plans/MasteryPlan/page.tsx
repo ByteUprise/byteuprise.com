@@ -1,8 +1,8 @@
 import React from "react";
 import Plan from "./Plan";
-import ProgramFeature from "./ProgramFeature";
-import ProgramTimeline from "./ProgramTimeline";
-import Skills from "./Skills";
+import ProgramFeature from "../EssentialPlan/ProgramFeature";
+import ProgramTimeline from "../EssentialPlan/ProgramTimeline";
+import Skills from "../EssentialPlan/Skills";
 import Journey from "./Journey";
 
 import Footer from "@/components/footer";

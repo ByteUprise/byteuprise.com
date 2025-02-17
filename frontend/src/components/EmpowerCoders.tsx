@@ -16,9 +16,9 @@ const EmpowerCoders = () => {
     });
   };
   return (
-    <section className="mb-16 px-4 md:m-10">
+    <section className="mb-16 px-[20px] md:px-[105px] md:my-10">
       <div
-        className="max-w-8xl  lg:h-[600px] text-2xl bg-zinc-950 flex flex-col lg:flex-row  items-center rounded-[35px]  border-2 border-solid border-purple-800 shadow-lg  md:p-16 relative mt-[100px] "
+        className="max-w-8xl  lg:h-[600px] text-2xl bg-zinc-950 flex flex-col lg:flex-row  items-center rounded-[35px]  border-2 border-solid border-purple-800 shadow-lg  p-2 md:p-16 relative mt-[100px] "
         style={{
           ...glowStyle,
           border: "1px solid #8c52FF",
@@ -27,21 +27,21 @@ const EmpowerCoders = () => {
         onMouseLeave={() => setGlowStyle({ transform: "scale(1)" })}
       >
         {/* Top Section */}
-        <div className="mb-10 px-2">
-          <h3 className="text-purple-400 text-2xl  m-2 md:m-0 md:mb-6 uppercase font-bold">
+        <div className="mb-10 px-4 py-4">
+          <h3 className="text-purple-400 text-[28px] md:text-2xl  m-2 md:m-0 md:mb-6 uppercase font-bold">
             Who are We
           </h3>
-          <h1 className="text-white text-4xl lg:text-5xl mb-10 font-bold mt-2">
+          <h1 className="text-white text-[28px] md:text-4xl lg:text-5xl mb-10 font-bold mt-2">
             Inspiring Innovation, <br /> Transforming Futures
           </h1>
-          <p className="text-gray-300 lg:text-lg mt-4 mb-2">
+          <p className="text-gray-300 text-[16px] lg:text-lg mt-4 mb-2">
             Unveil the essence of ByteUprise: a community-driven platform
-            <br></br> dedicated to empowering coders of all levels. Discover who
+            <br className="hidden md:block"></br> dedicated to empowering coders of all levels. Discover who
             we are and how we’re shaping the future of coding education.
           </p>
           <button
-            className="border-[1.5px] border-[#8357DA] border-solid  rounded-full text-white px-5 md:text-xl font-bold py-2 mr-6  mt-12 hover:bg-[#8357DA] hover:text-white transition-all duration-300  bg-[#8357DA]"
-            onMouseEnter={() => setHover(true)}
+            className="border-[1.5px] border-[#8357DA] border-solid  rounded-full text-white px-5 text-lg md:text-xl font-bold py-2 mr-6  mt-12 hover:bg-[#8357DA] hover:text-white transition-all duration-300  bg-[#8357DA]"
+            onMouseEnter={() => setHover(true)} 
             onMouseLeave={() => setHover(false)}
           >
             Lets Connect<span className="ml-2 text-xl">&rarr;</span>
@@ -52,11 +52,11 @@ const EmpowerCoders = () => {
             />
           </button>
         </div>
-
+        <div className="block md:hidden bg-[#8c52FF] h-[2px] w-full mx-auto"></div> 
         {/* Features Section */}
         <div className=" lg:ml-8">
           {/* Feature 1 */}
-          <div className="flex flex-col items-start">
+          <div className="flex flex-row md:flex-col items-start">
             <div className="w-12 h-12 border-white-500 text-black flex items-center justify-center rounded-full ml-2">
               <span className="text-2xl">🚀</span>
             </div>
@@ -64,7 +64,7 @@ const EmpowerCoders = () => {
               <h3 className="text-white font-semibold text-lg">
                 Achieve: Reach New Heights
               </h3>
-              <p className="text-gray-300 mt-2">
+              <p className="text-gray-300 text-[16px] mt-2">
                 Advance with ByteUprise Achieve. Enhance your skills and unlock
                 new career opportunities.
               </p>
@@ -72,15 +72,15 @@ const EmpowerCoders = () => {
           </div>
 
           {/* Feature 2 */}
-          <div className="flex flex-col items-start mt-8">
-            <div className="w-12 h-12 text-black border-white-500 flex items-center justify-center rounded-full ml-2">
+          <div className="flex flex-row md:flex-col items-start mt-8">
+            <div className="w-12 h-12 text-black border-white-500 flex md:items-center md:justify-center rounded-full ml-2">
               <span className="text-2xl">📚</span>
             </div>
             <div className="ml-4 md:mt-4">
               <h3 className="text-white font-semibold text-lg">
                 Grow: Elevate Your Career
               </h3>
-              <p className="text-gray-300 mt-2">
+              <p className="text-gray-300 text-[16px] mt-2">
                 Climb with ByteUprise Grow. Upskill through ByteUprise and
                 achieve career success.
               </p>

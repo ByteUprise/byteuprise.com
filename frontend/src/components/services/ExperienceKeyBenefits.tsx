@@ -5,17 +5,17 @@ import Image from 'next/image';
 
 const Benefits = () => {
   return (
-    <div className="bg-black min-h-screen flex flex-col items-center justify-center text-white px-4">
+    <div className="bg-black min-h-screen flex flex-col items-center justify-center text-white px-[20px] md:px-[105px]">
       <div className="mb-8">
         <button className="bg-transparent border border-gray-700 rounded-full px-6 py-2 text-lg">
           Benefits
         </button>
       </div>
-      <h1 className="text-3xl md:text-5xl font-bold mb-12 text-center">
+      <h1 className="text-[32px] md:text-5xl font-bold mb-12 text-center">
         Experience the key benefits
       </h1>
 
-      <div className="flex flex-col md:h-[355px] md:flex-row space-y-2 md:space-y-0 m-4 md:space-x-6">
+      <div className="flex flex-col md:h-[355px] md:flex-row space-y-2 md:space-y-0 my-4 md:space-x-6">
         {[1, 2, 3].map((item) => (
           <div
             key={item}

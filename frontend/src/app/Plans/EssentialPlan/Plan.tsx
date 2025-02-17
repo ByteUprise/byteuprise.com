@@ -27,11 +27,11 @@ export default function plan() {
     };
   
   return (
-    <div className="bg-black text-white h-[800px] w-auto">
-      <h1 className="font-medium text-center pt-[8rem] text-6xl pl-[5rem] pr-[5rem]">
+    <div className="bg-black text-white px-[20px] md:px-[105px] mt-32">
+      <h1 className="text-[40px] md:text-[70px] text-center">
         Essential Plan
       </h1>
-      <p className="text-center text-xl pt-5 pl-5 pr-5 ">
+      <p className="text-center text-[20px] md:text-xl ">
         Master web development fundamentals in just 1 month with our intensive,
         <br /> hands-on program designed for beginners
       </p>
@@ -48,8 +48,8 @@ export default function plan() {
   </button>
 </div>
 
-<div className="h-[500px] w-[100%]  flex justify-center">
-  <Image src="/images/NN.gif" alt="NN-Image" height={100} width={1200} className="block"/>
+<div className="">
+  <Image src="/images/NN.gif" alt="NN-Image" height={200} width={2000} className=" w-[2000px] block"/>
 </div>
 
     </div>

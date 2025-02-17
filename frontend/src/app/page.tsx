@@ -13,7 +13,7 @@ import Header from "@/components/Header/Header";
 import GraduateScroll from "@/components/graduateScroll";
 import EmpowerCoders from "@/components/EmpowerCoders";
 import Benefits from "@/components/services/ExperienceKeyBenefits";
-
+import { MdContentCopy } from "react-icons/md";
 
 
 interface Plan {
@@ -79,19 +79,19 @@ const Internship: React.FC = () => {
       {/* Toggle Switch */}
       <Hero />
 
-      <section className="text-center bg-black py-5 px-16">
+      <section className="text-center bg-black py-5  md:px-[105px]">
         <h2 className="text-lg font-bold mb-4 text-white">
           Our students placed in company
         </h2>
         <Morquee1 />
       </section>
 
-      <section className="px-4">
+      <section className="px-[20px] md:px-[105px]">
         <div className="text-center mt-[100px]">
-          <button className="border-2 border-solid  border-[#A5A5A5] px-6 py-4 rounded-full  text-white">
+          <button className="border-2 border-solid text-[14px] text-center md:text-[22px]  border-[#A5A5A5] px-[16px] py-[18px] rounded-full  text-white">
             Internship Domain
           </button>
-          <h1 className="text-white text-4xl font-bold mt-10">
+          <h1 className="text-white text-[32px]  md:text-[59.97px] font-bold mt-10">
             More About Internships
           </h1>
         </div>
@@ -104,13 +104,13 @@ const Internship: React.FC = () => {
           <button className=" border-2 border-solid  border-[#A5A5A5] px-6 py-4 rounded-full  text-white ">
             Internships
           </button>
-          <h1 className="text-white text-4xl font-bold mt-10">
+          <h1 className="text-white text-[32px] md:text-4xl font-bold mt-10">
             Internship Durations and Plans
           </h1>
         </div>
         <div className="max-w-6xl mx-auto space-y-8 mt-[80px]">
           {/* Tabs */}
-          <div className="flex justify-center">
+          <div className="hidden md:flex justify-center">
             <div className="bg-gray-900/50 p-2 md:rounded-full rounded-xl flex flex-col md:flex-row gap-2">
               {tabs.map((tab) => (
                 <button
@@ -146,23 +146,23 @@ const Internship: React.FC = () => {
                 }}
               >
                 <div className="space-y-4">
-                  <h3 className="text-xl font-bold text-white">{plan.title}</h3>
-                  <p className="text-gray-400 text-sm">{plan.description}</p>
+                  <h3 className="text-[24px] md:text-xl font-bold text-white">{plan.title}</h3>
+                  <p className="text-gray-400 text-[16px] md:text-sm">{plan.description}</p>
                   <div className="py-4">
-                    <span className="text-4xl font-bold text-white">
+                    <span className="text-[48px] md:text-4xl font-bold text-white">
                       {plan.duration}
                     </span>
-                    <span className="text-white-400 ml-2">Internship</span>
+                    <span className="text-white-400 text-[20px] ml-2">Internship</span>
                   </div>
                   <div className="space-y-2">
-                    <p className="text-white font-medium">
+                    <p className="text-white text-[24px] font-medium">
                       What&apos;s included
                     </p>
                     <ul className="space-y-2">
                       {plan.features.map((feature, i) => (
                         <li
                           key={i}
-                          className="flex items-center text-white-400"
+                          className="flex items-center text-[20px] text-white-400"
                         >
                           <span className="mr-2">•</span>
                           {feature}
@@ -174,7 +174,7 @@ const Internship: React.FC = () => {
                     className={`w-full py-3 rounded-full font-medium ${
                       index === 1
                         ? "bg-purple-600 text-white"
-                        : "border border-solid border-purple-600 text-purple-400 flex flex-row justify-center items-center px-6 py-4 gap-2 isolate w-[300px] h-[40px] rounded-[40px] flex-none order-1 self-stretch flex-grow-0"
+                        : "border border-solid border-purple-600 text-[18px] text-purple-400 flex flex-row justify-center items-center px-6 py-4 gap-2 isolate w-[300px] h-[40px] rounded-[40px] flex-none order-1 self-stretch flex-grow-0"
                     }`}
                   >
                     Let&apos;s Connect
@@ -187,8 +187,8 @@ const Internship: React.FC = () => {
       </section>
 
       {/* student testimonals */}
-      <section className="p-4 md:p-[70px] mt-16">
-        <h1 className="text-white text-center text-4xl font-montreal font-bold pb-16">
+      <section className="px-[20px] md:px-[105px] mt-16">
+        <h1 className="text-white text-center text-[32px] md:text-4xl font-montreal font-bold pb-16">
           Students Testimonials
         </h1>
         <div className="flex flex-col md:flex-row gap-4">
@@ -219,7 +219,7 @@ const Internship: React.FC = () => {
                 <p className="text-gray-300 py-4">
                   I constantly try to improve
                 </p>
-                <h1 className="text-white font-bold text-4xl">My tech stack</h1>
+                <h1 className="text-white font-bold text-3xl md:text-4xl">My tech stack</h1>
               </div>
               <div className="flex flex-col  md:flex-row gap-2 ml-auto md:p-0">
                 <div className="flex flex-col gap-6 m-8">
@@ -252,10 +252,10 @@ const Internship: React.FC = () => {
 
         {/* Tech Enthusiast */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 mt-12">
-          <div className="grid grid-cols-1 gap-2">
+          <div className="grid grid-cols-1 gap-6">
             <div className="flex md:h-[203px]">
               <div className="relative p-4">
-                <h1 className="bg-transparent text-white font-bold text-3xl border-2  border-[#717171] rounded-2xl p-8 mb-auto">
+                <h1 className="bg-transparent text-white font-bold text-[20px] md:text-3xl border-2  border-[#717171] rounded-2xl p-8 mb-auto">
                   Tech enthusiast with a passion for development
                 </h1>
                 <Image
@@ -263,27 +263,21 @@ const Internship: React.FC = () => {
                   alt="frame"
                   width={200}
                   height={200}
-                  className=" relative top-[-50] ml-auto pr-8"
+                  className="hidden md:block relative top-[-50] ml-auto pr-8"
                 ></Image>
               </div>
             </div>
             <div className="border-2  border-[#717171] rounded-2xl p-6 md:p-16  bg-gradient-to-bl from-purple-900 via-red-700 to-blue">
-              <h1 className="text-white font-bold text-3xl md:pb-16">
+              <h1 className="text-white font-bold text-[20px] md:text-3xl md:pb-16">
                 Do you want to project together
               </h1>
-              <button className="flex items-center justify-center w-[150px] md:w-[270px] gap-4 p-4 bg-gray-500 bg-opacity-20 rounded-2xl text-lg md:text-xl md:ml-16  hover:bg-[#8C52FF] hover:text-white">
-                Copy my email
-                <Image
-                  src={"/images/Copy.png"}
-                  alt="copy"
-                  width={20}
-                  height={20}
-                ></Image>
+              <button className="flex items-center justify-center  md:w-[270px] gap-4 p-2 bg-gray-500 bg-opacity-20 rounded-2xl text-lg md:text-xl md:ml-16 mt-16  hover:bg-[#8C52FF] hover:text-white">
+                Copy my email <MdContentCopy/>
               </button>
             </div>
           </div>
-          <div className="relative bg-[url('/bgstudent.png')] md:h-[500px] lg:w-[600px] lg:h-[800px] lg:mr-24">
-            <div className=" flex border-2 lg:w-[600px] md:h-[300px] lg:h-[400px] border-solid border-gray-700 rounded-2xl pl-8 md:py-2  flex-col gap-8 md:gap-12 lg:gap-20">
+          <div className="relative bg-[url('/bgstudent.png')] md:h-[500px] lg:w-[620px] lg:h-[800px] ">
+            <div className=" flex border-2 lg:w-[620px] md:h-[300px] lg:h-[400px] border-solid border-gray-700 rounded-2xl pl-8 md:py-2  flex-col gap-8 md:gap-12 lg:gap-20">
               <p className="text-gray-400 mt-8 md:mt-16 lg:mt-32">
                 The Inside Scoop
               </p>
@@ -302,17 +296,17 @@ const Internship: React.FC = () => {
         </div>
       </section>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 p-8 md:p-8">
+      <div className="grid grid-cols-1 md:grid-cols-2 py-8 px-[20px] md:px-[105px] py-8">
         <GraduateScroll />
-        <div className="md:px-8 flex flex-col gap-4">
-          <p className="text-[#8C52FF] text-[22px] font-bold">Achievements</p>
-          <h1 className="text-white text-5xl font-bold">
+        <div className="md:pl-4 flex flex-col gap-4">
+          <p className="text-[#8C52FF] text-center md:text-left text-[32px] md:text-[31.7px] font-bold">Achievements</p>
+          <h1 className="text-white text-center md:text-left text-[32px] md:text-5xl font-bold">
             ByteUprise graduates Powering Top Tech Giants
           </h1>
-          <h2 className="text-gray-400 text-2xl">
+          <h2 className="text-gray-400 text-center md:text-left text-[24px] md:text-2xl">
             Empowering the next generation of tech leaders
           </h2>
-          <p className="text-white text-white-300">
+          <p className="text-white text-center md:text-left text-[20px]">
             At ByteUprise, we’re a dedicated team with a passion for innovation,
             providing expert solutions in [core areas/services, e.g., UX/UI
             design, software development]. We work closely with clients to bring

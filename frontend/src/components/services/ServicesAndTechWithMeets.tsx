@@ -25,8 +25,8 @@ function HeroSection() {
   const [showSearch, setShowSearch] = useState(false)
 
   return (
-    <section className="max-w-7xl mx-auto text-center mb-16">
-      <h1 className="text-4xl md:text-5xl font-bold mb-6">Services and Technologies</h1>
+    <section className="max-w-7xl mx-auto text-center mb-16 px-[20px] md:px-[105px]">
+      <h1 className="text-[32px] md:text-5xl font-bold mb-6">Services and Technologies</h1>
       <div className="relative max-w-3xl mx-auto">
         {showSearch ? (
           <div className="relative ">
@@ -37,7 +37,7 @@ function HeroSection() {
             />
           </div>
         ) : (
-          <p className="text-lg text-gray-300 mr-12  pr-6">
+          <p className="text-[16px] md:text-lg text-gray-300 mr-12  pr-6">
             From Next Generation to cutting edge hybrid cloud solutions to the deep expertise of ByteUprise,
             ByteUprise has what it takes to help you reinvent how your business works in all services.
           </p>
@@ -203,13 +203,13 @@ export default function Page() {
   };
 
   return (
-    <main className="min-h-screen bg-black text-white px-4 py-12 m-6  md:px-6 lg:px-8">
+    <main className="min-h-screen bg-black text-white px-[20px] py-12 m-6  md:px-[105px]">
       <HeroSection />
 
       <ServicesGrid />
 
       <section className="max-w-8xl  mx-auto my-24 text-center mb-2">
-        <h2 className="text-4xl md:text-5xl font-bold mb-16 ">
+        <h2 className="text-[32px] md:text-5xl font-bold mb-16 ">
           Where Technology Meets Business Excellence
         </h2>
         
@@ -224,7 +224,7 @@ export default function Page() {
         >
           <div className="grid lg:grid-cols-2 gap-12 md:mt-12">
             <div className="space-y-6">
-              <h3 className="text-3xl lg:text-4xl font-bold text-left">
+              <h3 className="text-[24px] md:text-4xl font-bold text-left">
                 Stay connected with
                 Our <br></br>cloud software
               </h3>

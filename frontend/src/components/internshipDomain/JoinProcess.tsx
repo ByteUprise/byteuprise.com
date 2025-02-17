@@ -28,10 +28,10 @@ const joinProcess = [
   ];
 const JoinProcess = () => {
   return (
-    <section className="p-8 md:p-16">
+    <section className="px-[20px] md:px-[105px] my-20">
         <div className="flex flex-col items-center gap-2">
-        <p className='text-center text-[#8C52FF] text-2xl mb-4'>Application Process</p>
-          <h1 className="text-white text-4xl  font-bold mb-16">
+        <p className='text-center text-[#8C52FF] text-[16px]  md:text-2xl mb-4'>Application Process</p>
+          <h1 className="text-white text-[32px] md:text-4xl  font-bold mb-16">
             How to Join Us
           </h1>
         </div>
@@ -39,7 +39,7 @@ const JoinProcess = () => {
           {joinProcess.map((item, index) => (
             <div
               key={index}
-              className=" group relative flex flex-col gap-8 p-4 md:p-8 border-2 rounded-2xl border-[#8C52FF]  bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out"
+              className=" group relative flex flex-col gap-8 p-4 md:p-8 border-[1.75px] rounded-2xl border-gray-700  bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out"
             >
           
               <div className="realative z-10 flex flex-col items-center ">

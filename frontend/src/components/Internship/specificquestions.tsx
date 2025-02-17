@@ -272,7 +272,7 @@ const SpecificQue=()=>{
      setRotations(newRotations);
    };
     return(
-      <section className="px-4 md:px-16 py-20">
+      <section className="px-[20px] md:px-[105px] py-20">
       <h1 className="text-white text-center text-4xl  font-bold mb-16">
         For specific questions, get in touch below
       </h1>

@@ -1,0 +1,76 @@
+.my-marquee-content {
+    display: flex;
+    white-space: nowrap; /* Prevent content wrapping */
+    align-items: center; /* Vertically align items */
+  }
+.my-marquee-animate.middle {
+    display: flex;
+    animation: scroll-left 75s linear infinite ; /* Left to right animation */
+  }
+  .my-marquee-animate {
+    display: flex;
+    animation: scroll-right 35s linear infinite; /* Smooth horizontal scrolling */
+  }
+  
+  /* Left-to-right animation for the middle marquee */
+  .my-marquee-animate.middle {
+    display: flex;
+    animation: scroll-left 75s linear infinite ; /* Left to right animation */
+  }
+  .my-marquee-animateS {
+    display: flex;
+    flex-direction: column;
+    animation: scroll-up 35s linear infinite; /* Smooth horizontal scrolling */
+  }
+  
+  /* Left-to-right animation for the middle marquee */
+  .my-marquee-animateS.middle {
+    display: flex;
+    flex-direction: column;
+    animation: scroll-down 75s linear infinite ; /* Left to right animation */
+  }
+  .my-marquee-contentS{
+    display: flex;
+ /* Vertically align items */
+  }
+
+  @keyframes scroll-right {
+    0% {
+      transform: translateX(0); /* Start at the initial position */
+    }
+    100% {
+      transform: translateX(-50%); /* Move halfway since content is doubled */
+    }
+  }
+  
+  /* Add scrolling effect using keyframes for left-to-right */
+  @keyframes scroll-left {
+    0% {
+      transform: translateX(-100%); /* Start at the initial position */
+    }
+    100% {
+      transform: translateX(0%); /* Move halfway since content is doubled */
+    }
+  }
+  
+  
+  @keyframes scroll-up {
+    0% {
+      transform: translatey(0); /* Start at the initial position */
+    }
+    100% {
+      transform: translatey(-50%); /* Move halfway since content is doubled */
+    }
+  }
+  
+  /* Add scrolling effect using keyframes for left-to-right */
+  @keyframes scroll-down {
+    0% {
+      transform: translatey(-100%); /* Start at the initial position */
+    }
+    100% {
+      transform: translatey(0%); /* Move halfway since content is doubled */
+    }
+  }
+  
+  

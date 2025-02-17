@@ -50,8 +50,8 @@ const ByteupriseNews = () => {
   }, [])
 
   return (
-    <section className="px-2 md:px-16 py-20 bg-black">
-      <h1 className="text-white text-center text-4xl font-bold mb-16">ByteUprise News</h1>
+    <section className="px-[20px] md:px-[105px] py-20 bg-black">
+      <h1 className="text-white text-center text-[32px] md:text-4xl font-bold mb-16">ByteUprise News</h1>
       <div className="relative overflow-hidden">
         <div className="flex gap-6 overflow-x-hidden" ref={scrollContainerRef}>
           {[...news, ...news].map((item, index) => (
