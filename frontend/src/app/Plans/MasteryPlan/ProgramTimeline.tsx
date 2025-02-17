@@ -6,7 +6,7 @@ export default function ProgramTimeline() {
     <div className="bg-black text-white pb-[8rem]">
       <h1 className="text-center font-bold text-3xl">Program Timeline</h1>
 
-      <div className="flex flex-wrap justify-between gap-4 p-[5rem]">
+      <div className="flex flex-wrap justify-between gap-4 p-[1.5rem] md:p-[5rem]">
         <div className="w-[325px] h-[210px]    rounded-[15px]  mt-[2.5rem] border  bg-custom-gradient-2 hover:bg-custom-gradient border-[#8C52FF80]">
           <div className="flex justify-center pt-10">
             <Image

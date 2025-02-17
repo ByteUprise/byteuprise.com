@@ -86,7 +86,7 @@ const Testimonial = () => {
       <h1 className="text-white text-center text-4xl font-bold mb-16">
         Testimonials
       </h1>
-      <div className="relative overflow-hidden">
+      <div className="relative overflow-y-hidden">
         <div className="flex gap-6 overflow-x-hidden" ref={scrollContainerRef}>
           {[...data, ...data].map((item, index) => (
             <div

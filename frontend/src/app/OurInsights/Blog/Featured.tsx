@@ -2,7 +2,6 @@ import React from "react";
 import { FaArrowRight } from "react-icons/fa6";
 import Image from "next/image";
 
-
 export default function Featured() {
   const featuredData = [
     {
@@ -26,8 +25,7 @@ export default function Featured() {
       img: "/images/b-3.png",
       date: "Jan 13, 2025",
       title: "ByteUprise Corporate Blogs",
-      description:
-        "Introducing CoreAI - Platform and Tools",
+      description: "Introducing CoreAI - Platform and Tools",
     },
     {
       img: "/images/b-4.png",
@@ -54,8 +52,7 @@ export default function Featured() {
     {
       date: "Oct 1, 2024",
       title: "Developer Blog",
-      description:
-        "Introducing new developer tools for AI Integration",
+      description: "Introducing new developer tools for AI Integration",
     },
     {
       date: "Dec 15, 2024",
@@ -67,61 +64,91 @@ export default function Featured() {
 
   return (
     <div className="bg-black text-white overflow-x-hidden pb-10 ">
-        {/* FEATURED DATA */}
-        
-      <div className="flex sm:pl-20 sm:pt-20 sm:pr-20  gap-5 flex-wrap pl-3 pr-2 ">
+      {/* FEATURED DATA */}
+
+      <div className="flex  flex-wrap   gap-5 lg:pl-16 lg:pr-16 justify-center pt-10 ">
         <div>
-        <h1 className="text-xl font-bold text-center sm:text-start sm-pt-0 pt-5 md:text-center">Featured</h1>
+          <h1 className="text-xl font-bold text-center sm:text-start sm-pt-0 pt-5 md:text-center">
+            Featured
+          </h1>
           {featuredData.map((item, idx) => (
             <div
               key={idx}
-              className="sm:height-[600px] sm:w-[700px]  mt-3 rounded-[10px] bg-custom-gradient-2 hover:bg-custom-gradient h-[500px] w-[400px]"
+              className="  mt-3 rounded-[10px] bg-custom-gradient-2 hover:bg-custom-gradient md:h-[550px] md:w-[750px] lg:w-[700px] "
             >
               <div>
-                <Image src={item.img} className="sm:h-[400px] sm:w-[750px] p-2 rounded-[20px] h-[400px] w-[500px]" alt="Image"/>
+                <Image
+                  src={item.img}
+                  className="md:h-[480px] md:w-[750px] p-2 rounded-[20px]"
+                  alt="image"
+                />
               </div>
               <div className="flex gap-4 pl-4 pt-4">
                 <p className="text-[10px]">{item.date}</p>
-                <p  className="text-[10px] text-[#8C52FF]">{item.title}</p>
+                <p className="text-[10px] text-[#8C52FF]">{item.title}</p>  
               </div>
-              <p className="pl-4 pt-1 pb-3 text-sm font-bold ">{item.description}<span><FaArrowRight className="inline ml-2"/></span></p>
+              <p className="pl-4 pt-1 pb-3 text-sm font-bold ">
+                {item.description}
+                <span>
+                  <FaArrowRight className="inline ml-2" />
+                </span>
+              </p>
             </div>
           ))}
         </div>
 
         {/* NEWS DIV */}
-       
-        <div className="">
 
-        <h1 className="text-xl font-bold text-center sm:text-start sm:mt-5">More News</h1>
-            
+        <div className="">
+          <h1 className="text-xl font-bold text-center sm:text-start sm:mt-5">
+            More News
+          </h1>
+
           {newsData.map((item, idx) => (
             <div
               key={idx}
-              className="h-[250px] w-[375px]  bg-custom-gradient-2 hover:bg-custom-gradient  mt-[13px] ml-5 sm:ml-0 "
+              className="h-[250px] w-[375px]  bg-custom-gradient-2 hover:bg-custom-gradient  mt-[13px] ml-5 sm:ml-0  md:w-[500px] md:h-[250px] lg:w-[400px] "
             >
               <div className="">
-                <Image src={item.img} className="h-[170px] w-[100%]" alt="image" />
+                <Image
+                  src={item.img}
+                  className="h-[170px] w-[100%]"
+                  alt="image"
+                />
               </div>
               <div className="flex gap-4">
-                <p  className="text-[10px] pt-2 pl-2">{item.date}</p>
-                <p className="text-[10px] text-[#8C52FF] pt-2 pl-1">{item.title}</p>
+                <p className="text-[10px] pt-2 pl-2">{item.date}</p>
+                <p className="text-[10px] text-[#8C52FF] pt-2 pl-1">
+                  {item.title}
+                </p>
               </div>
-              <p className="pt-3 pl-2 text-sm font-bold">{item.description}<span><FaArrowRight className="inline ml-2"/></span></p>
+              <p className="pt-3 pl-2 text-sm font-bold">
+                {item.description}
+                <span>
+                  <FaArrowRight className="inline ml-2" />
+                </span>
+              </p>
             </div>
           ))}
 
-          {/* X datda */} 
+          {/* X datda */}
           {xData.map((item, idx) => (
             <div
               key={idx}
-              className="h-[90px] w-[375px]  bg-custom-gradient-2 hover:bg-custom-gradient mt-8 rounded-[10px] ml-5 sm:ml-0"
+              className="h-[90px] w-[375px]  bg-custom-gradient-2 hover:bg-custom-gradient mt-8 rounded-[10px] ml-5 sm:ml-0 md:w-[500px] lg:w-[400px]"
             >
               <div className="flex">
-                <p  className="text-[10px] pt-2 pl-2">{item.date}</p>
-                <p className="text-[10px] text-[#8C52FF]  pt-2 pl-1">{item.title}</p>
+                <p className="text-[10px] pt-2 pl-2">{item.date}</p>
+                <p className="text-[10px] text-[#8C52FF]  pt-2 pl-1">
+                  {item.title}
+                </p>
               </div>
-              <p className="text-sm font-bold pt-3 pl-2">{item.description}<span><FaArrowRight className="inline ml-2"/></span></p>
+              <p className="text-sm font-bold pt-3 pl-2">
+                {item.description}
+                <span>
+                  <FaArrowRight className="inline ml-2" />
+                </span>
+              </p>
             </div>
           ))}
         </div>

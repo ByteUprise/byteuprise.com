@@ -88,7 +88,7 @@ const Java: React.FC  = () => {
         <Header/> 
         <section className='px-4  grid drid-cols-1 md:grid-cols-2 md:ml-[100px]'>
           <div className=' mt-20 flex flex-col gap-8'>
-            <h1 className='text-white font-bold text-6xl'>Launch Your Career in <span className='text-[#8C52FF]'>Java Programming</span></h1>
+            <h1 className='text-white font-bold text-5xl md:text-6xl'>Launch Your Career in <span className='text-[#8C52FF]'>Java Programming</span></h1>
             <p className='text-white text-2xl'>Join our internship program and work on realprojects with experienced designers.Learn modern tools and methodologies while building your portfilio.</p>
              <Startapplicationbutton/> 
           </div>

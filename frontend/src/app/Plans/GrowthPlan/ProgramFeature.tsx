@@ -10,7 +10,7 @@ export default function ProgramFeature() {
         <br /> enhance your professional journey
       </p>
 
-      <div className="flex flex-wrap justify-between gap-4 pl-[5rem] pr-[5rem] pt-[2rem]">
+      <div className="flex flex-wrap justify-between gap-4 pl-[1.5rem] md:pl-[5rem] md:pr-[5rem] pt-[2rem]">
         <div className="w-[325px] h-[210px]    rounded-[15px] mt-[2.5rem] border bg-custom-gradient-2 hover:bg-custom-gradient border-[#8C52FF80]">
           <div className="flex justify-center pt-10">
             <Image

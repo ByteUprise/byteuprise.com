@@ -6,7 +6,7 @@ export default function ProgramTimeline() {
     <div className="bg-black text-white pb-[8rem]">
       <h1 className="text-center font-bold text-3xl">Program Timeline</h1>
 
-      <div className="flex flex-wrap justify-between gap-4 pl-[5rem] pr-[5rem] pb-[5rem] pt-[4rem]">
+      <div className="flex flex-wrap justify-between gap-4 pl-[1.5rem] md:pl-[5rem] md:pr-[5rem] pb-[5rem] pt-[4rem]">
         <div className="w-[325px] h-[210px]    rounded-[15px]  mt-[2.5rem] border  bg-custom-gradient-2 hover:bg-custom-gradient border-[#8C52FF80]">
           <div className="flex justify-center pt-10">
             <Image
@@ -17,8 +17,8 @@ export default function ProgramTimeline() {
               width={60}
             />
           </div>
-          <p className="text-center pt-2 text-[15px] font-medium">Week 1</p>
-          <p className="text-center text-[11px] pt-3">
+          <p className="text-center pt-2 text-[20px] font-medium">Week 1</p>
+          <p className="text-center text-[15px] pt-3">
             foundation learning with comprehensive study <br /> material and
             interactive lesson
           </p>
@@ -34,10 +34,9 @@ export default function ProgramTimeline() {
               width={60}
             />
           </div>
-          <p className="text-center pt-2 text-[15px] font-medium">Week 2</p>
-          <p className="text-center text-[11px] pt-3">
-            Hand on practice with coding expercise and real-
-            <br /> world example
+          <p className="text-center pt-2 text-[20px] font-medium">Week 2</p>
+          <p className="text-center text-[15px] pt-3">
+            Hand on practice with coding expercise and real-world example
           </p>
         </div>
 
@@ -50,8 +49,8 @@ export default function ProgramTimeline() {
               width={60}
             />
           </div>
-          <p className="text-center pt-2 text-[15px] font-medium">week 3-4</p>
-          <p className="text-center text-[11px] pt-3">
+          <p className="text-center pt-2 text-[20px] font-medium">week 3-4</p>
+          <p className="text-center text-[15px] pt-3">
             Project development phase with mentorship and <br /> portfolio
             building
           </p>

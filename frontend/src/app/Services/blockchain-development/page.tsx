@@ -15,11 +15,11 @@ const EcommerceSolutionsPage: React.FC = () => {
         {/* Header Section */}
         <div className=" flex flex-col md:flex-row items-center justify-between px-8">
           {/* Left Side: Text Content */}
-          <div className="md:w-1/2 text-center md:text-left text-top  md:mt-[-256] p-8 ">
-            <h1 className="text-5xl md:text-7xl font-bold mb-8">
+          <div className="md:w-1/2 text-center md:text-left text-top  md:mt-[-256] md:ml-[80px] p-8 ">
+            <h1 className="text-[32px] md:text-7xl font-bold mb-8">
               Blockchain Development
             </h1>
-            <p className="mt-4 mb-4 text-2xl text-gray-300">
+            <p className="mt-4 mb-4 md:text-2xl text-[16px] text-gray-300">
             Blockchain technology is revolutionizing industries by offering unmatched security, transparency, and efficiency. Whether you want to develop decentralized applications, smart contracts, or secure data-sharing platforms, our blockchain development services are designed to help your business thrive in the digital era.
             </p>
           </div>
@@ -39,11 +39,11 @@ const EcommerceSolutionsPage: React.FC = () => {
           </div>
         </div>
 
-        <div className="text-center mt-16 bg-black py-8">
-          <h2 className="text-5xl p-5 mb-16 font-bold text-white">Optimizing Your Blockchain Development Journey</h2>
+        <div className="text-center mt-6 bg-black py-8">
+          <h2 className="md:text-5xl text-[32px] p-5 mb-16 font-bold text-white">Optimizing Your Blockchain Development Journey</h2>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-8 p-4 md:p-16">
             {/* Card 1 */}
-            <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
+            <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
               <div className="flex justify-center">
                 <Image
                   src="/images/uiuximg1.png"
@@ -53,14 +53,14 @@ const EcommerceSolutionsPage: React.FC = () => {
                   className="mb-4 mt-8"
                 />
               </div>
-              <h3 className="text-2xl font-bold text-black">Enhanced Security</h3>
-              <p className="text-gray-900 mt-2 text-lg">
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">Enhanced Security</h3>
+              <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
               Leverage blockchain&apos;s tamper-proof structure to safeguard data and prevent unauthorized access. Perfect for sensitive transactions and recordkeeping.
               </p>
             </div>
 
             {/* Card 2 */}
-            <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
+            <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
               <div className="flex justify-center">
                 <Image
                   src="/images/uiuximg2.png"
@@ -70,14 +70,14 @@ const EcommerceSolutionsPage: React.FC = () => {
                   className=" mb-4 mt-8"
                 />
               </div>
-              <h3 className="text-2xl font-bold text-black">Transparent Transactions</h3>
-              <p className="text-gray-900 mt-2 text-lg">
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">Transparent Transactions</h3>
+              <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
               Ensure complete transparency with a decentralized ledger, fostering trust in every transaction.
               </p>
             </div>
 
             {/* Card 3 */}
-            <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
+            <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
               <div className="flex justify-center">
                 <Image
                   src="/images/uiuximg3.png"
@@ -87,14 +87,14 @@ const EcommerceSolutionsPage: React.FC = () => {
                   className=" mb-4 mt-8"
                 />
               </div>
-              <h3 className="text-2xl font-bold text-black">Cost-Effective Solutions</h3>
-              <p className="text-gray-900 mt-2 text-lg">
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">Cost-Effective Solutions</h3>
+              <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
               Reduce overheads by eliminating intermediaries, streamlining operations, and enabling faster transactions.
               </p>
             </div>
 
             {/* Card 4 */}
-            <div className="p-4 bg-white rounded-lg shadow-2xl transition duration-500 hover:bg-gradient-to-br hover:from-gray-300 hover:via-gray-300 hover:to-[#8C52FF]">
+            <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
               <div className="flex justify-center">
                 <Image
                   src="/images/uiuximg4.png"
@@ -104,8 +104,8 @@ const EcommerceSolutionsPage: React.FC = () => {
                   className=" mb-4 mt-8"
                 />
               </div>
-              <h3 className="text-2xl font-bold text-black">Smart Contracts</h3>
-              <p className="text-gray-900 mt-2 text-lg mb-12">
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">Smart Contracts</h3>
+              <p className="text-gray-900 mt-2 md:text-lg text-[16px]  mb-12">
               Automate agreements with self-executing smart contracts, reducing manual intervention and increasing efficiency.
               </p>
             </div>
@@ -114,8 +114,8 @@ const EcommerceSolutionsPage: React.FC = () => {
 
         {/* Call to Action */}
         <div className="mt-8 bg-[#8C52FF] text-center py-4 px-6 rounded-3xl flex flex-col items-center w-11/12 ml-4 md:ml-14">
-          <h3 className="text-5xl font-bold py-5 mb-[-4]">Transform Your Business with Custom Blockchain Solutions&quot;</h3>
-          <p className="text-gray-200 py-5 mb-4 text-2xl">
+          <h3 className="md:text-4xl text-[32px] font-bold py-5 mb-[-4]">Transform Your Business with Custom Blockchain Solutions&quot;</h3>
+          <p className="text-gray-200 py-5 mb-4 md:text-2xl text-[16px]">
           End-to-End Blockchain Development Tailored for Your Business
           </p>
           <button className="dm-sans w-[160px] px-6 py-2 rounded-s-full rounded-e-full bg-[white] border-[1px] border-[#8C52FF] :bg-transparent :border-white -all duration-300 m-2 text-black flex justify-center items-center relative overflow-hidden">
@@ -165,11 +165,11 @@ const EcommerceSolutionsPage: React.FC = () => {
 
         {/* Serving Every Industry */}
         <div className="mt-16 bg-black text-white py-8 mb-16">
-          <h2 className="text-center text-5xl font-bold py-4">Blockchain Solutions Tailored for Every Industry</h2>
-          <p className="text-center text-gray-200 mt-2 py-2 text-2xl">
+          <h2 className="text-center md:text-5xl text-[32px] font-bold py-4">Blockchain Solutions Tailored for Every Industry</h2>
+          <p className="text-center text-gray-200 mt-2 py-2 md:text-2xl text-[16px]">
           Blockchain technology is transforming industries across the globe. Whether it&apos;s enhancing transparency, ensuring data security,
           </p>
-          <p className="text-center text-gray-300 text-lg mt-1 py-2">
+          <p className="text-center text-gray-300 md:text-lg text-[16px] mt-1 py-2">
           our blockchain solutions adapt to meet the unique challenges of every sector. Discover how blockchain can revolutionize your business, no matter your industry.
           </p>
           <div className="space-y-8 p-4 md:p-32 gap-8">

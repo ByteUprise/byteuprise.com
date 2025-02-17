@@ -1,7 +1,7 @@
 import React from "react";
 import Image from "next/image";
 
-export default function FeaturedCategories() {
+export default function Categories () {
   const data = [
     {
       image: "/images/b-8.png",
@@ -31,24 +31,23 @@ export default function FeaturedCategories() {
   ];
 
   return (
-    <div className="sm:px-20 px-5 bg-black text-white">
+    <div className=" bg-black text-white md:px-16">
       <h1 className="text-center text-xl font-bold pt-20">
         Featured Categories
       </h1>
-      <p className="text-center text-[12px] pt-5">
-        Explore the latest trends across different industries
+      <p className="text-center text-[12px] pt-5 pl-1 pr-1 sm:p-0">
+        Explore the latest trend across the across different industires{" "}
       </p>
 
-      <div className="flex flex-wrap justify-center gap-6 pt-20 pb-20">
+      <div className="flex  flex-wrap  items-center gap-4 justify-center pb-20 pt-20  lg:pl-16 lg:pr-16 ">
         {data.map((item, idx) => (
-          <div
-            className="flex h-[100px] w-[200px] items-center space-x-3"
-            key={idx}
-          >
-            <Image src={item.image} alt={item.title} className="h-12 w-12" />
+          <div className="flex  mt-4 " key={idx} >
             <div>
-              <p className="font-medium">{item.title}</p>
-              <p className="text-[11px]">{item.description}</p>
+              <Image src={item.image} className="h-12 w-12 pt-1" alt="image" />
+            </div>
+            <div>
+              <p className="md:pl-3 font-medium ">{item.title}</p>
+              <p className="md:pl-3 text-[11px]">{item.description}</p>
             </div>
           </div>
         ))}

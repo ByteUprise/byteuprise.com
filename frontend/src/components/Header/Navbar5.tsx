@@ -14,7 +14,7 @@ export const navSections= [
     items: [
       { label: "Your Journey Here", link: "/Careers/journey" },
       { label: "Perks & Benefits", link: "/Careers/PerksBenefits" },
-      { label: "Our Community", link: "/Careers/community" },
+      { label: "Our Community", link: "/Careers/Community" },
       { label: "Work Culture", link: "/Careers/WorkCulture" },
       { label: "Careers Insights", link: "/Careers/careers-insights" },
     ],
