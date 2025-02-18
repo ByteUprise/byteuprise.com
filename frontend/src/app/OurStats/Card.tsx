@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 
 export default function Card() {
   const cardData = [
@@ -62,7 +63,7 @@ export default function Card() {
             className="h-[150px] w-[350px] bg-custom-gradient-2 hover:bg-custom-gradient rounded-[10px] border border-[white]"
           >
             <div className="mt-4 ml-4">
-              <img src={item.image} height={40} width={40} />
+              <Image src={item.image} height={40} width={40} alt="image"/>
             </div>
             <h1 className="pl-4 pt-2 text-[32px] font-bold">{item.count}</h1>
             <p className="pl-4 ">{item.title}</p>
@@ -82,11 +83,12 @@ export default function Card() {
               {item.Heading}
             </h1>
             <div className="h-[420px] w-[100%]  item-center ">
-              <img
+              <Image
                 src={item.Image}
                 height={300}
                 width={300}
                 className="w-[100%] pl-8 pr-8 lg:pt-4 pt-16"
+                alt="image"
               />
             </div>
           </div>

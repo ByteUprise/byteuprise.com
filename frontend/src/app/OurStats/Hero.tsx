@@ -1,6 +1,7 @@
 "use client";
 import React, { MouseEvent } from "react";
 import "../../components/Buttons/Button.css";
+import Image from "next/image";
 
 export default function Hero() {
   const handleMouseEnter = (e: MouseEvent<HTMLButtonElement>) => {
@@ -24,7 +25,7 @@ export default function Hero() {
       <div className="lg:h-[600px] lg:w-full pt-12 lg:pt-2">
         <div className="relative">
           {/* Responsive Image */}
-          <img
+          <Image
             src="/images/statsAnimation.png"
             alt="statsAnimation"
             className="w-full h-auto lg:h-[600px] lg:w-[1200px] sm:h-[400px] sm:w-full pr-32 sm:pr-0 md:pr-0 lg:pr-0"
@@ -36,7 +37,7 @@ export default function Hero() {
           </h1>
           <p className="absolute lg:left-0 lg:top-36 sm:top-[100px] md:top-[100px] left-8 lg:text-[24px] text-[16px] md:text-[16px] mt-24 md:mt-0 sm:text-[14px]  lg:mt-0 sm:mt-0">
             We take pride in our journey of innovation, growth, <br /> and
-            excellence. Here's how Bytuprise is making a difference!
+            excellence. Here&apos;s how Bytuprise is making a difference!
           </p>
 
           {/* Button Section */}

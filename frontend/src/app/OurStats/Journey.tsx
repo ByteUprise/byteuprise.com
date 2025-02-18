@@ -1,5 +1,6 @@
 import React from "react";
 import { GoArrowDown } from "react-icons/go";
+import Image from "next/image";
 
 export default function Journey() {
   const data = [
@@ -49,7 +50,7 @@ export default function Journey() {
 
                 {/* Right side Image */}
                 <div className="flex-1 p-4 flex justify-center mt-2">
-                  <img
+                  <Image
                     src={item.image}
                     className="lg:h-[250px] lg:w-[400px] h-[200px] z-10 "
                     alt="Journey"
