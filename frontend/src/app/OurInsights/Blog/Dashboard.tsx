@@ -23,7 +23,7 @@ export default function Dashboard() {
   ];
 
   return (
-    <div className="bg-black text-white pb-20 pl-2 pr-2 lg:pl-16 lg:pr-16">
+    <div className="bg-black text-white pb-20 pl-2 pr-2 lg:pl-16 lg:pr-16 md:pl-16 md:pr-16 sm:pl-16 sm:pr-16">
       <div>
         <h1 className="text-center font-bold text-xl">
           Industry Insights Dashboard
@@ -34,12 +34,12 @@ export default function Dashboard() {
       </div>
 
       {/* Flex container for two divs */}
-      <div className="flex flex-wrap  gap-8">
+      <div className="flex flex-wrap  gap-8 ">
         {data.map((item, idx) => (
-          <div key={idx} className=" md:h-[350px] md:w-[100%] md:mt-14 lg:w-[550px] ">
+          <div key={idx} className=" h-[350px] md:w-[100%] lg:w-[550px] mt-14 ">
             <p className="text-center sm:text-start">{item.Title}</p>
             <div className="">
-              <Image src={item.image} alt="Industry" className="w-[100%] h-[90%] pt-8 lg:h-[350px] " height={350} width={550} />
+              <Image src={item.image} alt="Industry" className="w-[100%] h-[400px] pt-8 lg:h-[350px] " height={350} width={550} />
             </div>
           </div>
         ))}

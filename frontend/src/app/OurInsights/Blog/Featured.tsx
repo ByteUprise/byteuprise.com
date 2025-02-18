@@ -63,12 +63,12 @@ export default function Featured() {
   ];
 
   return (
-    <div className="bg-black text-white overflow-x-hidden pb-10 ">
+    <div className="bg-black text-white overflow-x-hidden pb-10 lg:pt-20 md:pt-20 sm:pt-40 ">
       {/* FEATURED DATA */}
 
       <div className="flex  flex-wrap   gap-5 lg:pl-16 lg:pr-16 justify-center pt-10 ">
         <div>
-          <h1 className="text-xl font-bold text-center sm:text-start sm-pt-0 pt-5 md:text-center">
+          <h1 className="text-xl font-bold text-center  sm-pt-0 pt-5 md:text-center sm:text-center">
             Featured
           </h1>
           {featuredData.map((item, idx) => (

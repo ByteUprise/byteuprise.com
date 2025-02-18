@@ -58,11 +58,11 @@ export default function Update() {
             <Image
               src={item.img}
               alt="Update Image"
-              className="sm:h-[100%] sm:w-[100%]"
+              className="sm:h-[100%] sm:w-[100%] h-[350px] w-[100%]"
               height={350}
               width={350}
             />
-            <div className="flex gap-4 mt-2">
+            <div className="flex gap-4 mt-2 ">
               {/* Date and title with proper position */}
               <p className="text-[10px]  absolute sm:bottom-[60px] bottom-10 sm:left-4 text-white">
                 {item.date}
