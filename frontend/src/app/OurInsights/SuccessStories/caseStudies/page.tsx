@@ -61,19 +61,19 @@ export default function CaseStudies() {
     <div className="bg-black text-white">
         <Header/>
       {/* Header Section */}
-      <div className="relative md:h-[600px] flex flex-col md:flex-row items-center mt-16 p-4 md:p-20">
+      <div className="relative md:h-[600px] flex flex-col md:flex-row items-center px-[20px] md:px-[105px] py-4 md:py-20">
         <Image
           src="/images/notebook.png"
           alt="Header Image"
           layout="fill"
           objectFit="cover"
-          className='p-10 fit'
+          className='p-10 fit mt-24'
         />
-        <div className="relative z-10 md:mb-80 max-w-2xl md:px-10">
-          <h1 className="text-6xl font-bold mt-8">Case Studies</h1>
-          <h1 className="text-2xl font-bold text-[#8C52FF] mt-4">Our Work in Action</h1>
+        <div className="relative z-10 md:mb-80 max-w-2xl mt-16 md:mt-36">
+          <h1 className="md:text-6xl text-[40px] text-center md:text-left  font-bold mt-8">Case Studies</h1>
+          <h1 className="md:text-2xl text-[24px] font-bold text-[#8C52FF] text-center md:text-left  mt-4">Our Work in Action</h1>
 
-          <p className="text-2xl text-gray-300 mt-4">
+          <p className="md:text-2xl text-[20px] text-center md:text-left  text-gray-300 mt-4">
             Explore our web design case studies to see how we craft experiences that look great, perform well, 
             and drive serious results.
           </p>
@@ -81,10 +81,10 @@ export default function CaseStudies() {
       </div>
 
       {/* Grid Section */}
-      <div className="mt-36 max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-2 gap-20 mb-8">
+      <div className="mt-36 max-w-7xl mx-auto px-[20px] md:px-[105px]  py-12 grid grid-cols-1 md:grid-cols-2 gap-20 mb-8">
         {caseStudies.map((study, index) => (
           <div key={index} className="relative group w-[95%] mx-auto">
-            <div className="relative w-full h-[650px] overflow-hidden">
+            <div className="relative w-full h-[400px] md:h-[650px] overflow-hidden">
               <Image
                 src={study.image}
                 alt={study.title}
@@ -110,8 +110,8 @@ export default function CaseStudies() {
             </div>
             {/* Details Section */}
             <div className="mt-6">
-            <div className="text-4xl mb-6 font-bold">{study.descTitle}</div>
-            <p className="text-2xl text-gray-300">{study.description}</p>
+            <div className="text-[24px] text-center md:text-left  md:text-4xl mb-6 font-bold">{study.descTitle}</div>
+            <p className="text-[20px] text-center md:text-left md:text-2xl text-gray-300">{study.description}</p>
               <ReadMoreButton/>
             </div>
           </div>

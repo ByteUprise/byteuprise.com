@@ -109,7 +109,7 @@ export default function WhoWeAre() {
       <div>
         <Header />
       </div>
-      <div className="  bg-gradient-to-b from-[#8C52FF] via-[#9A66FF] to-black overflow-hidden rounded-lg mt-2">
+      <div className="  bg-gradient-to-b from-[#8C52FF] via-[#9A66FF] to-black overflow-hidden rounded-lg">
         <motion.div
           className=" md:mx-auto px-4  md:py-20 lg:py-20"
           initial={{ opacity: 0, y: 20 }}
@@ -118,7 +118,7 @@ export default function WhoWeAre() {
         >
           <div className=" md:mx-20">
             <motion.h1
-              className="text-4xl md:text-5xl lg:text-7xl font-bold text-white/90  "
+              className="text-4xl md:text-5xl lg:text-7xl font-bold text-white/90 mt-24 "
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.2 }}

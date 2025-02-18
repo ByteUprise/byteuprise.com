@@ -5,9 +5,9 @@ import Image from "next/image";
 
 export default function RelatedProduct() {
   return (
-    <div>
-      <h2 className="prod-head">Related Product</h2>
-      <section className="product">
+    <div className="px-[20px] md:px-[105px]">
+      <h2 className="prod-head ">Related Product</h2>
+      <section className="product mt-16">
         <div className="card">
           <Image src="/images/card-img.png" alt="card "height={200} width={400} />
           <p>Business Web Package</p>

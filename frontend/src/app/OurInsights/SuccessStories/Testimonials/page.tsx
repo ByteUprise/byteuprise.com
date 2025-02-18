@@ -89,12 +89,12 @@ const Testimonals = () => {
     <main className="min-h-screen bg-black text-white w-full">
       <Header />
       {/* Hero Section */}
-      <section className="relative flex flex-col md:flex-row items-center justify-between px-8 md:px-28 py-16 md:py-32">
+      <section className="relative flex flex-col md:flex-row items-center justify-between px-[20px] md:px-[105px] py-16 md:py-32">
         <div className="max-w-full md:max-w-3xl mb-12 md:mb-0 ">
-          <h1 className="text-2xl md:text-2xl font-bold mb-4">
+          <h1 className="text-[40px] md:text-2xl font-bold mb-4">
             Intern’s story
           </h1>
-          <p className=" mb-10 text-md md:text-4xl">
+          <p className=" mb-10 text-[20px] text-center md:text-left md:text-4xl">
             “Our growth no longer <br></br>necessitates the recruitment<br></br>{" "}
             and education of additional <br></br> design professionals”
           </p>
@@ -130,11 +130,11 @@ const Testimonals = () => {
       </section>
 
       {/* Programs Section */}
-      <section>
-        <h2 className="md:text-4xl sm:text-2xl font-bold mb-4 text-white text-center">
+      <section className="px-[20px] md:px-[105px]">
+        <h2 className="md:text-4xl text-[32px] font-bold mb-4 text-white text-center">
           What our intern&apos;s say
         </h2>
-        <div className=" grid grid-cols-1 md:grid-cols-3 w-full items-center gap-8 p-6 mt-[100px] md:px-24 ">
+        <div className=" grid grid-cols-1 md:grid-cols-3 w-full items-center gap-8 py-6 mt-[100px]  ">
           {cards.map((card, index) => (
             <div
               key={index}
@@ -170,11 +170,11 @@ const Testimonals = () => {
           ))}
         </div>
       </section>
-      <section>
-        <h2 className="md:text-4xl sm:text-2xl font-bold text-white text-center mt-[100px]">
+      <section className="px-[20px] md:px-[105px]">
+        <h2 className="md:text-4xl text-[32px] font-bold text-white text-center mt-[100px]">
           Reviews
         </h2>
-        <div className="grid grid-cols-1 md:grid-cols-3 w-full items-center gap-8  p-4  mt-[100px] md:px-16 ">
+        <div className="grid grid-cols-1 md:grid-cols-3 w-full items-center gap-8  py-4  mt-[100px] ">
           {Reviews.map((card, index) => (
             <div
               key={index}
@@ -208,7 +208,7 @@ const Testimonals = () => {
           ))}
         </div>
       </section>
-      <section className="mt-[100px] ">
+      <section className="mt-[100px] px-[20px] md:px-[105px]">
         <svg
           width="1135"
           height="6"

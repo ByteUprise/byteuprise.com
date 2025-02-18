@@ -6,7 +6,7 @@ export default function Description() {
     <div>
       <section className="desc-container">
         <hr className="cutom-hr" />
-        <h1 className="desc">Description</h1>
+        <h1 className="desc text-[32px] md:text-4xl">Description</h1>
         <p className="desc-para ">
           Embark on your online journey with simplicity and impact. Our Starter
           Web Package is perfect for personal portfolios and small businesses

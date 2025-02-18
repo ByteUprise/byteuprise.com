@@ -39,7 +39,7 @@ export default function Faqs() {
   };
 
   return (
-    <div className="bg-black pb-20">
+    <div className="bg-black pb-20 px-[20px] md:px-[105px]">
       <h2 className="text-center text-4xl pt-20 pb-4 text-white">
         Frequently Asked Question
       </h2>
@@ -48,7 +48,7 @@ export default function Faqs() {
       {dropdownItems.map((item) => (
         <div
           key={item.id}
-          className="flex justify-center pl-[2rem] pr-[2rem] sm:pl-[5rem] sm:pr-[5rem] lg:pl-[5rem] lg:pr-[5rem] mt-[2rem]"
+          className="flex justify-center  mt-[2rem]"
         >
           <div className="bg-white text-black w-full rounded-[15px]">
             <summary

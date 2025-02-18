@@ -20,11 +20,11 @@ const handleMouseLeave = (e: MouseEvent<HTMLButtonElement>) => {
 const ExplorePackagesbutton = () => {
     
   return (
-    <div className="main inline-block">
+    <div className="main flex justify-center md:justify-start inline-block">
       <button
         onMouseEnter={handleMouseEnter}
         onMouseLeave={handleMouseLeave}
-        className="animated-button text-[#8C52FF] text-lg md:text-2xl relative inline-block border-[1px] border-gray-600 hover:bg-[#8C52FF] hover:text-[white] hover:border-[#8C52FF] px-4 py-2 md:px-6 md:py-4 rounded-s-full rounded-e-full m-2 transition-all duration-300 overflow-hidden"
+        className=" animated-button text-[#8C52FF] text-lg md:text-2xl relative inline-block border-[1px] border-gray-600 hover:bg-[#8C52FF] hover:text-[white] hover:border-[#8C52FF] px-4 py-2 md:px-6 md:py-4 rounded-s-full rounded-e-full m-2 transition-all duration-300 overflow-hidden"
       >
         <span className="ripple absolute w-16 h-12 bg-white/30 rounded-full -translate-x-1/2 -translate-y-1/2"></span>
        Explore Package →

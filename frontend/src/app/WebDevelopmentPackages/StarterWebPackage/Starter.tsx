@@ -9,21 +9,21 @@ export default function Starter() {
       <Header />
       <div>
         <section className="container">
-          <div className="flex-item test">
+          <div className="flex-item test mt-16">
             <Image src="/images/starter.png" alt="starter-img" className="image md:h-[auto] md:w-[100%]" width={400} height={400} />
           </div>
           <div className="flex-item test1">
-            <h1 className="head-1">
+            <h1 className="head-1 text-center md:text-left text-[16px] md:text-lg">
               Home/Websitedevelopment/Starter Website Development Package
             </h1>
-            <h2 className="head-2">Website development</h2>
+            <h2 className="head-2 text-center md:text-left text-[16px] md:text-lg">Website development</h2>
 
-            <h3 className="head-3">Starter Web Package</h3>
-            <div className="amt">
+            <h3 className="head-3 text-center md:text-left text-[40px] md:text-5xl">Starter Web Package</h3>
+            <div className="amt text-center md:text-left">
               <p className="price1">&#8377; 9,999.00.</p>
               <p className="price">&#8377; 7,999.00.</p>
             </div>
-            <p className="para">
+            <p className="para text-center md:text-left">
               Embark on your online journey with simplicity and impact. Our
               Starter Web Package is perfect for personal portfolios and small
               businesses venturing into the digital space. For just &#8377;

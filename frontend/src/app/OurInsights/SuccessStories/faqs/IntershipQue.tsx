@@ -12,14 +12,14 @@ export default function IntershipQue() {
   };
 
   return (
-    <div>
-      <h1 className="text-center text-5xl pt-20 font-bold">Frequently Asked Questions</h1>
+    <div className="px-[20px] md:px-[105px] mt-16">
+      <h1 className="text-center text-[40px] md:text-5xl pt-20 font-bold">Frequently Asked Questions</h1>
       <p className="text-center pt-8 text-xl text-gray-500">Answer to your most common queries</p>
 
-      <h2 className="text-center text-4xl pt-20 pb-4">Internship</h2>
+      <h2 className="text-center text-[32px] md:text-4xl pt-20 pb-4">Internship</h2>
 
       {/* DIV1 */}
-      <div className="flex justify-center pl-[2rem] pr-[2rem] sm:pl-[5rem] sm:pr-[5rem] lg:pl-[5rem] lg:pr-[5rem] mt-[2rem]">
+      <div className="flex justify-center  lg:pl-[5rem] lg:pr-[5rem] mt-[2rem]">
         <div className="bg-white text-black w-full rounded-[15px]">
           <summary
             className="flex justify-between items-center pl-4 pr-4 cursor-pointer"
@@ -55,7 +55,7 @@ export default function IntershipQue() {
       </div>
 
       {/* DIV2 */}
-      <div className="flex justify-center pl-[2rem] pr-[2rem] sm:pl-[5rem] sm:pr-[5rem] lg:pl-[5rem] lg:pr-[5rem] mt-[2rem]">
+      <div className="flex justify-center  lg:pl-[5rem] lg:pr-[5rem] mt-[2rem]">
         <div className="bg-white text-black w-full rounded-[15px]">
           <summary
             className="flex justify-between items-center pl-4 pr-4 cursor-pointer"
@@ -91,7 +91,7 @@ export default function IntershipQue() {
       </div>
 
       {/* DIV3 */}
-      <div className="flex justify-center pl-[2rem] pr-[2rem] sm:pl-[5rem] sm:pr-[5rem] lg:pl-[5rem] lg:pr-[5rem] mt-[2rem]">
+      <div className="flex justify-center  lg:pl-[5rem] lg:pr-[5rem] mt-[2rem]">
         <div className="bg-white text-black w-full rounded-[15px]">
           <summary
             className="flex justify-between items-center pl-4 pr-4 cursor-pointer"
@@ -128,7 +128,7 @@ export default function IntershipQue() {
       </div>
 
       {/* DIV4*/}
-      <div className="flex justify-center pl-[2rem] pr-[2rem] sm:pl-[5rem] sm:pr-[5rem] lg:pl-[5rem] lg:pr-[5rem] mt-[2rem]">
+      <div className="flex justify-center  lg:pl-[5rem] lg:pr-[5rem] mt-[2rem]">
         <div className="bg-white text-black w-full rounded-[15px]">
           <summary
             className="flex justify-between items-center pl-4 pr-4 cursor-pointer"
@@ -164,7 +164,7 @@ export default function IntershipQue() {
       </div>
 
       {/* DIV5 */}
-      <div className="flex justify-center pl-[2rem] pr-[2rem] sm:pl-[5rem] sm:pr-[5rem] lg:pl-[5rem] lg:pr-[5rem] mt-[2rem]">
+      <div className="flex justify-center  lg:pl-[5rem] lg:pr-[5rem] mt-[2rem]">
         <div className="bg-white text-black w-full rounded-[15px]">
           <summary
             className="flex justify-between items-center pl-4 pr-4 cursor-pointer"

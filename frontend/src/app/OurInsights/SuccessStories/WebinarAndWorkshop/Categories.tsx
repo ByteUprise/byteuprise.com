@@ -49,12 +49,12 @@ export default function Categories() {
   ];
 
   return (
-    <div className="bg-black ">
+    <div className="bg-black px-[20px] md:px-[105px] mt-16">
       <h1 className="text-center font-bold text-3xl pt-[25rem] sm:pt-5 text-white"> 
         Upcoming Webinars and Workshops
       </h1>
 
-      <div className="flex sm:justify-end sm:pr-[5rem] sm:mt-10 sm:pb-10 justify-center mt-[3rem] ">
+      <div className="flex sm:justify-end  sm:mt-10 sm:pb-10 justify-center mt-[3rem] ">
         <div className="bg-white h-[50px] w-[200px] ">
           <div className="flex justify-between pl-2 pr-2 items-center">
             <p className="pt-3 text-black text-2xl font-bold hover:cursor-pointer">Categories</p>

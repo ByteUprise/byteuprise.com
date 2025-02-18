@@ -32,17 +32,17 @@ export default function Hero() {
   return (
     <div className="bg-black text-white ">
       <div className="md:h-[700px]">
-        <div className=" relative  lg:left-24 pr-16 sm:pr-0 mt-4">
+        <div className=" relative  lg:left-24 pr-16 sm:pr-0 mt-16 md:mt-24">
           <Image
             src="/images/circle.png"
-            className="h-[auto] md:h-[700] w-full  mr-16 lg:h-[600px]"
+            className="h-[auto] md:h-[700] w-full  md:mr-16 lg:h-[600px]"
             alt="Circle"
             height={700}
             width={1500}
           />
           <div className="absolute sm:top-1/4">
-            <h1 className="font-bold  lg:pl-2 pt-10 sm:pl-0 text-4xl text-center">
-              Learn , Upskills , and Network
+            <h1 className="font-bold  lg:pl-2 pt-10 sm:pl-0 text-[40px] md:text-5xl text-center">
+              Learn, Upskills, and Network
               <br /> with ByteUprise Webinars
               <br /> and workshops
             </h1>

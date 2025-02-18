@@ -13,7 +13,7 @@ const AboutByteUprise: React.FC = () => {
       <Header />
       {/* Header Section */}
       <div className="text-center py-10">
-        <h1 className="lg:text-[90px] font-bold text-[32px]">About ByteUprise</h1>
+        <h1 className="lg:text-[60px] font-bold text-[32px] mt-24">About ByteUprise</h1>
       </div>
 
       {/* About Section */}
@@ -66,11 +66,11 @@ const AboutByteUprise: React.FC = () => {
           </div>
 
           {/* Bottom Left Image */}
-          <div className="absolute bottom-[34%] left-[140] md:left-[-40]">
+          <div className="absolute bottom-[34%] left-[170] md:left-[-40]">
             <Image
               src="/images/aboutusimg4.gif"
               alt="webimage 4"
-              className="w-28 h-24 md:w-72 h-40 object-cover rounded-lg"
+              className="w-20 h-16 md:w-72 h-40 object-cover rounded-lg"
               width={288} // Added width
               height={160} // Added height
             />

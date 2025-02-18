@@ -243,7 +243,7 @@ const FullStackCoursePage: React.FC = () => {
         <h2 className="text-[32px] md:text-4xl font-bold text-center text-white p-4">
           Full Stack Web Development Course
         </h2>
-        <p className="mt-4 text-white text-left max-w-7xl mx-auto text-[16px]  md:text-2xl mb-20">
+        <p className="mt-4 text-white text-center md:text-left max-w-7xl mx-auto text-[16px]  md:text-2xl mb-20">
           A comprehensive program that covers both frontend and backend web
           development. Learn modern technologies including HTML, CSS,
           JavaScript, React, Node.js, Express, and MongoDB. This course is
