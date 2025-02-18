@@ -26,7 +26,7 @@ export default function Journey() {
 
   return (
     <div className="bg-black text-white lg:pl-32 lg:pr-32 pb-10 h-[1300px] md:pl-16 md:pr-16 pl-[10px] pr-[10px]">
-      <h1 className="text-center font-bold lg:text-[50px] text-[32px] pb-20 pt-10">
+      <h1 className="text-center font-bold lg:text-[50px] text-[40px] pb-20 pt-10">
         Our Journey
       </h1>
 
@@ -38,7 +38,7 @@ export default function Journey() {
             <div className="relative h-[300px] w-full border border-white rounded-[10px] overflow-hidden">
               {/* Left side Content */}
               <div className="flex h-full">
-                <div className="flex-1 p-4 z-20">
+                <div className="flex-1 p-4 z-20 lg:z-0 md:z-0 sm:z-0">
                   <h1 className="lg:text-[40px] text-[32px] font-bold">
                     {item.Title}
                   </h1>
@@ -51,7 +51,7 @@ export default function Journey() {
                 <div className="flex-1 p-4 flex justify-center mt-2">
                   <img
                     src={item.image}
-                    className="lg:h-[250px] lg:w-[400px] h-[200px] z-10"
+                    className="lg:h-[250px] lg:w-[400px] h-[200px] z-10 "
                     alt="Journey"
                   />
                 </div>
