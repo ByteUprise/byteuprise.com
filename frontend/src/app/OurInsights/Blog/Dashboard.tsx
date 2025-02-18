@@ -39,7 +39,7 @@ export default function Dashboard() {
           <div key={idx} className=" md:h-[350px] md:w-[100%] md:mt-14 lg:w-[550px] ">
             <p className="text-center sm:text-start">{item.Title}</p>
             <div className="">
-              <Image src={item.image} alt="Industry" className="w-[100%] h-[90%] pt-8 lg:h-[350px]" />
+              <Image src={item.image} alt="Industry" className="w-[100%] h-[90%] pt-8 lg:h-[350px] " height={350} width={550} />
             </div>
           </div>
         ))}

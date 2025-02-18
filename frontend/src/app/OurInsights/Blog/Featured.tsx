@@ -81,6 +81,8 @@ export default function Featured() {
                   src={item.img}
                   className="md:h-[480px] md:w-[750px] p-2 rounded-[20px]"
                   alt="image"
+                  height={480}
+                  width={750}
                 />
               </div>
               <div className="flex gap-4 pl-4 pt-4">
@@ -114,6 +116,8 @@ export default function Featured() {
                   src={item.img}
                   className="h-[170px] w-[100%]"
                   alt="image"
+                  height={170}
+                  width={375}
                 />
               </div>
               <div className="flex gap-4">

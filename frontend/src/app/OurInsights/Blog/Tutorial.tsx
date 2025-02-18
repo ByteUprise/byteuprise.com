@@ -103,7 +103,7 @@ export default function Tutorial() {
             className="md:h-[400px] md:w-[360px] bg-custom-gradient-2 hover:bg-custom-gradient mt-20 lg:h-[380px] lg:w-[350px] "
           >
             <div>
-              <Image src={item.Image} alt={item.Title} />
+              <Image src={item.Image} alt={item.Title}  height={380} width={380}/>
             </div>
             <div className="flex gap-2 pt-2 items-center">
               <p

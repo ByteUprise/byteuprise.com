@@ -119,7 +119,7 @@ export default function Article() {
             className=" lg:w-[350px] lg:h-[400px]  sm:w-[370px] h-[400px] w-[400px] bg-custom-gradient-2 hover:bg-custom-gradient  mt-10"
           >
             <div>
-              <Image src={item.Image} alt={item.Title} />
+              <Image src={item.Image} alt={item.Title} height={400} width={350} />
             </div>
             <div className="">
             <div className="flex gap-2 pt-2 items-center ">

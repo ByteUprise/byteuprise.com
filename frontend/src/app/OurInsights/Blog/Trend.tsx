@@ -108,7 +108,7 @@ export default function Trend () {
             className="md:w-[360px] md:h-[400px] bg-custom-gradient-2 hover:bg-custom-gradient md:mt-20 mt-10 "
           >
             <div>
-              <Image src={item.Image} alt={item.Title} />
+              <Image src={item.Image} alt={item.Title} height={20} width={360} className="h-[200px] w-[360px]"/>
             </div>
             <div className="flex gap-2 pt-2 items-center">
               <p
@@ -127,7 +127,7 @@ export default function Trend () {
 
             <div className="flex">
               <div className={`${idx === 1 || idx === 2 ? 'mt-8' : 'mt-3'} ml-4`}>
-                <Image src={item.userImage}className={` h-[30px] w-[30px]`} alt="image" />
+                <Image src={item.userImage}className={` h-[30px] w-[30px]`} height={30} width={30} alt="image" />
               </div>
               <div className={`${idx === 1 || idx === 2 ? 'pt-8' : 'pt-3'}`}>
                 <p className="pl-2 text-[12px]">{item.userName}</p>

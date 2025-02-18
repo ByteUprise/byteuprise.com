@@ -43,7 +43,7 @@ export default function Categories () {
         {data.map((item, idx) => (
           <div className="flex  mt-4 " key={idx} >
             <div>
-              <Image src={item.image} className="h-12 w-12 pt-1" alt="image" />
+              <Image src={item.image} className="h-12 w-12 pt-1" alt="image"  height={48} width={48}/>
             </div>
             <div>
               <p className="md:pl-3 font-medium ">{item.title}</p>

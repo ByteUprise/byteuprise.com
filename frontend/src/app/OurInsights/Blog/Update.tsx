@@ -50,7 +50,7 @@ export default function Update() {
         <h1 className="bg-black text-white sm:pl-20 text-xl font-bold sm:pt-10 text-center sm:text-start pt-5 pb-5">
         Latest Updates
       </h1>
-      <div className="flex  flex-wrap bg-black pb-5 gap-10  px-2 md:px-16   ">
+      <div className="flex  flex-wrap bg-black pb-5 gap-10  px-2 md:px-16 justify-center lg:justify-start md:justify-start sm:justify-start  ">
         {Data.map((item, idx) => (
           <div key={idx} className="pt-4  md:h-[350px] md:w-[100%] lg:w-[350px] relative overflow-hidden">
             {" "}
@@ -59,6 +59,8 @@ export default function Update() {
               src={item.img}
               alt="Update Image"
               className="sm:h-[100%] sm:w-[100%]"
+              height={350}
+              width={350}
             />
             <div className="flex gap-4 mt-2">
               {/* Date and title with proper position */}
@@ -70,7 +72,7 @@ export default function Update() {
               </p>
             </div>
             {/* Description */}
-            <p className="sm:mt-2 text-white relative bottom-[70px] sm:left-4 text-sm font-bold">
+            <p className="sm:mt-2 text-white relative bottom-[70px] sm:left-4 text-sm font-bold ">
               {item.description}<span><FaArrowRight className="inline ml-[2px]"/></span>
             </p>
           </div>
