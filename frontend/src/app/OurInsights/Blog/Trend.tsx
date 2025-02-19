@@ -101,14 +101,14 @@ export default function Trend () {
       </div>
 
       {/* CARD PART */}
-      <div className="    mt-10 lg:pl-16 lg:pr-16 flex flex-wrap gap-5 pl-2 pr-2 ">
+      <div className="    mt-10 lg:pl-16 lg:pr-16 flex flex-wrap gap-5 pl-2 pr-2 md:pl-16 md:pr-16 sm:pl-16 sm:pr-16 ">
         {data.map((item, idx) => (
           <div
             key={idx}
-            className="md:w-[360px] md:h-[400px] bg-custom-gradient-2 hover:bg-custom-gradient md:mt-20 mt-10 "
+            className="h-[400px] lg:h-[400px] lg:w-[360px] bg-custom-gradient-2 hover:bg-custom-gradient md:mt-20 mt-10 sm:w-[100%] w-[100%] "
           >
             <div>
-              <Image src={item.Image} alt={item.Title} />
+              <Image src={item.Image} alt={item.Title} height={20} width={360} className="lg:h-[200px] lg:w-[360px] h-[200px] sm:w-[100%] md:w-[100%] w-[100%]"/>
             </div>
             <div className="flex gap-2 pt-2 items-center">
               <p
@@ -127,7 +127,7 @@ export default function Trend () {
 
             <div className="flex">
               <div className={`${idx === 1 || idx === 2 ? 'mt-8' : 'mt-3'} ml-4`}>
-                <Image src={item.userImage}className={` h-[30px] w-[30px]`} alt="image" />
+                <Image src={item.userImage}className={` h-[30px] w-[30px]`} height={30} width={30} alt="image" />
               </div>
               <div className={`${idx === 1 || idx === 2 ? 'pt-8' : 'pt-3'}`}>
                 <p className="pl-2 text-[12px]">{item.userName}</p>

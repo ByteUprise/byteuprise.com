@@ -89,7 +89,7 @@ export default function Tutorial() {
   };
 
   return (
-    <div className="bg-black text-white pb-20  justify-center pl-4 pr-4 lg:pl-16 lg:pr-16 ">
+    <div className="bg-black text-white pb-20  justify-center pl-4 pr-4 lg:pl-16 lg:pr-16  md:pl-16 md:pr-16 sm:pl-16 sm:pr-16">
       {/* HEADING */}
       <h1 className="text-center font-bold text-white text-3xl pt-20">
         Top Rated Tutorial
@@ -100,10 +100,10 @@ export default function Tutorial() {
         {data.map((item, idx) => (
           <div
             key={idx}
-            className="md:h-[400px] md:w-[360px] bg-custom-gradient-2 hover:bg-custom-gradient mt-20 lg:h-[380px] lg:w-[350px] "
+            className="md:h-[400px]   bg-custom-gradient-2 hover:bg-custom-gradient mt-20 lg:h-[400px] lg:w-[350px] w-[100%] "
           >
             <div>
-              <Image src={item.Image} alt={item.Title} />
+              <Image src={item.Image} alt={item.Title}  height={380} width={380} className="lg:h-[200] w-[100%] md:w-[100%] sm:w-[100%] h-[200px]"/>
             </div>
             <div className="flex gap-2 pt-2 items-center">
               <p
