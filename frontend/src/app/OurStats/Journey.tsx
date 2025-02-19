@@ -54,6 +54,8 @@ export default function Journey() {
                     src={item.image}
                     className="lg:h-[250px] lg:w-[400px] h-[200px] z-10 "
                     alt="Journey"
+                    width={400}
+                    height={250}
                   />
                 </div>
               </div>

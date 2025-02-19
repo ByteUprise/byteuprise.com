@@ -6,7 +6,7 @@ export const navSections= [
   {
     title: "Search for jobs",
     items: [
-      { label: "Search Jobs", link: "/search-jobs" }, // Example link
+      { label: "Search Jobs", link: "/Careers/SearchJob" }, // Example link
     ],
   },
   {
@@ -43,9 +43,11 @@ const Navbar5: React.FC = () => {
         height={24}
       />
       <div className="absolute w-full left-0 top-[100%] min-h-[70vh] border-b-[1px] border-t-[1px] border-[#8C52FF] roboto-regular bg-[#202020] hidden group-hover:block hover:block text-[#bbbb] px-4 md:px-12">
-        <h2 className="py-5 font-bold text-2xl md:text-3xl text-white">
-          Who We Are
+       <a href="/Careers">
+        <h2 className="py-5 font-bold text-2xl md:text-3xl text-[#8C52FF]">
+          Careers
         </h2>
+        </a>
         <div className="flex flex-col md:flex-row justify-start w-full gap-4 md:gap-8">
           {navSections.map((section, sectionIndex) => (
             <div key={sectionIndex} className="w-full md:w-1/3 pe-4 md:pe-16">

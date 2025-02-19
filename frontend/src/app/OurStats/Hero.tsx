@@ -28,6 +28,8 @@ export default function Hero() {
           <Image
             src="/images/statsAnimation.png"
             alt="statsAnimation"
+            width={1200}
+            height={600}
             className="w-full h-auto lg:h-[600px] lg:w-[1200px] sm:h-[400px] sm:w-full pr-32 sm:pr-0 md:pr-0 lg:pr-0"
           />
 

@@ -8,7 +8,7 @@ export const aboutUsItems= [
   { label: "About ByteUprise", link: "/aboutByteUprise" },
   { label: "Why ByteUprise Internship", link: "/whyByteUpriseInternship" }, //Link Added
   { label: "Our Team", link: "/OurTeam" },
-  { label: "Our Stats", link: "/our-stats" },
+  { label: "Our Stats", link: "/OurStats" },
 ];
 
 export const teamItems = [
