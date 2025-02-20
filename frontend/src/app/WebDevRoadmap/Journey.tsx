@@ -5,8 +5,7 @@ import { FaArrowRightLong } from "react-icons/fa6";
 import { MouseEvent } from "react";
 import "../../components/Buttons/Button.css"
 import "./Bullets.css"
-
-
+import Image from "next/image";
 
 
 export default function Journey() {
@@ -137,7 +136,7 @@ export default function Journey() {
           </h1>
         </div>
         <div  className="pr-4">
-          <img
+          <Image
             src="/images/R-2.png"
             height={40}
             width={40}
@@ -149,7 +148,7 @@ export default function Journey() {
 
       <p className="text-center">
         Start your journey from zero to hero with our interactive roadmap. Join
-        <br /> thousands of successful developers who've followed this path!
+        <br /> thousands of successful developers who&apos;ve followed this path!
         <IoStar className="text-yellow-400 inline-block text-xl ml-1 mb-1" />
       </p>
 
@@ -172,7 +171,7 @@ export default function Journey() {
             </div>
 
             <div className="mt-4">
-              <img
+              <Image
                 src={item.image}
                 height={100}
                 width={100}
