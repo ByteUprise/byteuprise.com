@@ -9,19 +9,19 @@ export default function Journey() {
       Description:
         "Started our journey with a vision to transform the digital landscape",
       Year: "2019",
-      image: "/images/s-9.png/",
+      image: "/images/s-9.png",
     },
     {
       Title: "First 50 Clients",
       Description: "Achieved our first milestone of 50 satisfied clients",
       Year: "2020",
-      image: "/images/s-9.png/",
+      image: "/images/s-9.png",
     },
     {
       Title: "Global Expansion",
       Description: "Extended our services to international markets.",
       Year: "2021",
-      image: "/images/s-9.png/",
+      image: "/images/s-9.png",
     },
   ];
 
