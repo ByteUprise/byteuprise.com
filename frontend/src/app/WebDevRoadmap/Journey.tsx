@@ -114,8 +114,8 @@ export default function Journey() {
       const ripple = button.querySelector('.ripple') as HTMLElement;
       
       // Center the ripple effect on the button
-      ripple.style.left = '-5%';
-      ripple.style.top = '50%';
+      ripple.style.left = '10%';
+      ripple.style.top = '20%';
       ripple.classList.add('animate-ripple');
     };
   
@@ -154,7 +154,7 @@ export default function Journey() {
       </p>
 
       {/* CARD PART */}
-      <div className="lg:pl-16 lg:pr-16 mt-20 flex flex-wrap  justify-center lg:justify-start gap-4  ">
+      <div className="lg:pl-16 lg:pr-16 mt-20 md:pl-16 md:pr-16 sm:pl-16 sm:pr-16 flex flex-wrap  justify-center lg:justify-start gap-4  ">
         {data.map((item, index) => (
           <div
             key={index}
@@ -196,7 +196,7 @@ export default function Journey() {
                     onMouseLeave={handleMouseLeave}
                     className="group relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] px-10 py-2 rounded-s-full rounded-e-full m-2 transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white"
                   >
-                    <span className="ripple absolute w-[100%] h-full bg-white/20 rounded-full -translate-x-[40%] -translate-y-[70%]  hover:opacity-0 transition-all duration-300"></span>
+                    <span className="ripple absolute w-[100%] h-full bg-white/20 rounded-full -translate-x-[60%] -translate-y-[20%]  hover:opacity-0 transition-all duration-300"></span>
 
                     {item.buttonText}
                     <FaArrowRightLong className="inline-block pl-1 text-[#8C52FF] group-hover:text-white transition-colors duration-200" />
