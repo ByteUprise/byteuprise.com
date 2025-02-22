@@ -3,7 +3,7 @@ import React from "react";
 import { MouseEvent } from "react";
 import { FaDownload } from "react-icons/fa6";
 import { IoIosPlay } from "react-icons/io";
-
+import Image from "next/image";
 export default function Card() {
   const data = [
     {
@@ -65,7 +65,7 @@ export default function Card() {
               className="h-auto bg-custom-gradient-2 hover:bg-custom-gradient border border-[#8C52FF]  w-full lg:w-[350px]"
             >
               <div className="flex justify-center">
-                <img
+                <Image
                   src={item.image}
                   height={200}
                   width={350}

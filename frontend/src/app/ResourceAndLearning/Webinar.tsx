@@ -1,5 +1,5 @@
 import React from "react";
-
+import Image from "next/image";
 export default function Webinar() {
   const data = [
     {
@@ -39,7 +39,7 @@ export default function Webinar() {
               <div className="flex flex-wrap p-[10px]"> {/* Reduced padding here */}
                 {/* Image Section */}
                 <div className="w-full sm:w-[300px] sm:h-[300px] flex-shrink-0 mb-4 sm:mb-0">
-                  <img
+                  <Image
                     src={item.image}
                     height={300}
                     width={300}
@@ -59,7 +59,7 @@ export default function Webinar() {
 
                   <div className="flex items-center gap-4 mt-10">
                     <div className="flex items-center gap-2">
-                      <img
+                      <Image
                         src={item.userImage}
                         alt={item.username}
                         className="w-8 h- rounded-full object-cover "

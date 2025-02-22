@@ -1,5 +1,5 @@
 import React from "react";
-
+import Image from "next/image";
 export default function Library() {
   const data = [
     {
@@ -48,7 +48,7 @@ export default function Library() {
           {data.map((item, index) => (
             <div className="h-[300px] w-[160px] " key={index}>
               <div>
-                <img src={item.image} />
+                <Image src={item.image} alt="" width={30} height={30}/>
               </div>
               <div>
                 <p className="text-[12px] pl-2 font-bold">{item.bookName}</p>

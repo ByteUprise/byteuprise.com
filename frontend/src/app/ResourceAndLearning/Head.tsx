@@ -5,7 +5,7 @@ import { FaDownload } from "react-icons/fa6";
 import { IoIosPlayCircle } from "react-icons/io";
 import { FaBell } from "react-icons/fa";
 import { IoSettingsSharp } from "react-icons/io5";
-
+import Image from "next/image";
 export default function Head() {
   const handleMouseEnter = (e: MouseEvent<HTMLButtonElement>) => {
     const button = e.currentTarget;
@@ -29,18 +29,19 @@ export default function Head() {
 
       <div className="flex flex-wrap justify-evenly items-center ">
         <div>
-          <img
+          <Image
             src="/images/i-1.png"
             height={50}
             width={50}
             className="h-[150px] w-[150px]"
+            alt='image'
           />
         </div>
         <div>
           <h1 className=" lg:text-[80px] text-[32px] font-bold">
-            <span className="text-[#8C52FF]">"</span>One Byte At A
+            <span className="text-[#8C52FF]">&quot;</span>One Byte At A
             <span className="text-[#8C52FF] pl-1">Time</span>
-            <span className="text-[#8C52FF]">"</span>
+            <span className="text-[#8C52FF]">&quot;</span>
           </h1>
         </div>
       </div>
@@ -67,7 +68,7 @@ export default function Head() {
         {/* Profile Info Section */}
         <div className="flex items-center gap-4">
           <div>
-            <img
+            <Image
               src="/images/i-2.png"
               alt="Profile"
               className="rounded-full w-16 h-16"
