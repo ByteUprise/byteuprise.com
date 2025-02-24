@@ -298,7 +298,7 @@ const Internship: React.FC = () => {
 
       <div className="grid grid-cols-1 md:grid-cols-2 py-8 px-[20px] md:px-[105px] py-8">
         <GraduateScroll />
-        <div className="md:pl-4 flex flex-col gap-4 pl-[50px]">
+        <div className=" flex flex-col gap-4 md:pl-[70px]">
           <p className="text-[#8C52FF] text-center md:text-left text-[32px] md:text-[31.7px] font-bold">Achievements</p>
           <h1 className="text-white text-center md:text-left text-[32px] md:text-5xl font-bold">
             ByteUprise graduates Powering Top Tech Giants

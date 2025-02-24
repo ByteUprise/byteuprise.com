@@ -21,7 +21,7 @@ export default function SignIn() {
         {/* Testimonial Cards */}
         <div className=" hidden md:block space-y-4 h-[749px]">
           {['Lana Bernier', 'Mr. Van Hartmann', 'Philip Dechow'].map((name, index) => (
-            <div key={index} className="bg-gradient-to-br from-purple-700 to-purple-900 p-4 rounded-2xl shadow-lg w-[515px] h-[180px]">
+            <div key={index} className="bg-gradient-to-br from-[#8C52FF4A] to-[#8C52FF4A] p-4 rounded-2xl shadow-lg w-[515px] h-[180px]">
               <div className="flex items-center mb-6">
                 <div className="w-10 h-10 rounded-full bg-gray-300 mr-2 overflow-hidden">
                   <Image src="/stud4.jpeg" alt="Avatar" width={40} height={40} />
