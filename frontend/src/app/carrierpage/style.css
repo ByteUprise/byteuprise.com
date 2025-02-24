@@ -1,0 +1,237 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #000000; 
+  --foreground: #ededed; 
+}
+
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #000000;
+    --foreground: #ededed;
+  }
+}
+
+
+body {
+  color: var(--foreground);
+  background-color: black !important; 
+  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh; 
+}
+
+
+.outer-container {
+  background-color: black; /* Black background */
+  min-height: 100vh; /* Full height */
+  min-width: 100vh;
+ 
+}
+
+
+/* .firstbox{
+width: 100vh;
+height: 500px;
+} */
+
+.textwhite{
+  color: white;
+  margin-left: 70px;
+}
+.textblue{
+  color: blue;
+}
+.flaxxx{
+  display: flex;
+}
+
+
+/* css in all first box */
+.firstboxx{
+  margin-top: 100px;
+  margin-bottom: 30px;
+}
+.imgbox1{
+  width: 500px;
+  height: 500px;
+  top: 59px;
+  left: 907px;
+  margin-left: 143px;
+  margin-top: 40px;
+
+ 
+}
+
+.build{
+width: 213.13966369628906px;
+/* height: 150px; */
+top: 275.68px;
+left: 38.52px;
+color: blueviolet;
+font-size: 3rem;
+}
+.byte{
+  color: rgb(10, 10, 10);
+}
+.build2{
+width: 213.13966369628906px;
+/* height: 150px; */
+top: 275.68px;
+left: 38.52px;
+color: #ffffff;
+font-size:3rem;
+}
+
+.Search{
+
+/* color: #8C52FF; */
+border-image-source: linear-gradient(90deg, #FFFFFF 0%, #8C52FF 50%, #FFFFFF 100%);
+border: 1px solid;
+
+
+
+
+
+}
+
+.searchhbox{
+width: 650px;
+height: 79.45476531982422;
+top: 547.76px;
+left: 38.52px;
+border-width: 1.2px;
+border: 1.2px solid #374151;
+box-shadow: 0px 1.2px 2.41px 0px #0000000D;
+border-radius: 10px;
+
+
+}
+
+.imgfirst{
+  margin-left: -73px;
+  margin-top: 56px;
+}
+
+
+/* second box teams */
+
+
+
+.TEAMS{
+color: #8C52FF;
+
+}
+
+/* .teamsbox{
+width: 650.4694213867188;
+height: 600.5952758789062;
+margin-bottom: 50px;
+margin-left:30px;
+padding: 60px;
+}
+.teamsimg{
+  width: 650px;
+  height: 550.208251953125px;
+margin-top: 10px;
+}
+
+.outerboxteams{
+  padding: 50px;
+  height: 580px;
+} */
+
+
+.outerboxteams {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  padding: 40px;
+}
+
+@media (min-width: 768px) {
+  .outerboxteams {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.teamsimg img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  margin-top: -77px;
+}
+.teamsbox{
+  margin-top: 50px;
+}
+
+
+
+
+.sixbox{
+
+
+
+background: linear-gradient(127.46deg, #000000 2.36%, #421b81 74.42%, rgba(0, 0, 0, 0) 104.87%) ;
+
+
+border-image-source: linear-gradient(90deg, #313131 0%, #333333 63.1%, rgba(140, 82, 255, 0.4) 100%);
+
+border: 1px solid rgb(176, 176, 176);
+
+}
+
+
+.viewbuttone{
+  height: 100px;
+}
+
+.learnpart{
+  font-size: 50px;
+}
+.learnbox{
+  height: 50px;
+  margin-top: 100px;
+}
+
+.fourimage{
+  display: flex;
+  float: left;
+}
+
+
+.bindu{
+  margin-left: 600px;
+  margin-bottom: -400px;
+}
+
+
+/* .buttons{
+  background: linear-gradient(143.71deg, #000000 55.67%, #8c52ff68 99.16%);
+
+  border: 1px solid rgba(255, 255, 255, 1);
+
+  
+
+
+
+} */
+
+.buttons {
+  background: linear-gradient(143.71deg, #000000 55.67%, #8c52ff68 99.16%);
+  border: 1px solid rgba(255, 255, 255, 1);
+  color: white;
+ 
+
+}
+
+.buttons:hover {
+  background: linear-gradient(143.71deg, #000000 55.67%, #9b5fff 99.16%);
+  box-shadow: 0px 4px 10px rgba(140, 82, 255, 0.3);
+}
+
+.buttons:active {
+  transform: translateY(0px);
+}

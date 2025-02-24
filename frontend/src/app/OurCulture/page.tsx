@@ -57,8 +57,11 @@ const values = [
   
 const Culture = () => {
   return ( 
+   <>
+    
     <div className='relative min-h-screen bg-black text-white'>
-      <Header/>
+    <Header/>
+    
         <section className='relative md:px-16 mt-16'>
         <Image src={'/Rectangle.png'} alt='' width={1400} height={500} className='pl-[10px] pr-[10px]'></Image>
         <div className='relative flex flex-col md:flex-row gap-8 top-[-150px] md:top-[-500px]'>
@@ -167,6 +170,7 @@ const Culture = () => {
               </section>
               <Footer/>
     </div>
+   </>
   )
 }
 
