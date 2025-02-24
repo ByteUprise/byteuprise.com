@@ -72,6 +72,8 @@ export default function Head() {
               src="/images/i-2.png"
               alt="Profile"
               className="rounded-full w-16 h-16"
+              height={64}
+              width={64}
             />
           </div>
           <div>

@@ -48,7 +48,7 @@ export default function Library() {
           {data.map((item, index) => (
             <div className="h-[300px] w-[160px] " key={index}>
               <div>
-                <Image src={item.image} alt="" width={30} height={30}/>
+                <Image src={item.image} alt="" width={150} height={200} className="h-[250px] w-[150px]"/>
               </div>
               <div>
                 <p className="text-[12px] pl-2 font-bold">{item.bookName}</p>
@@ -61,3 +61,9 @@ export default function Library() {
     </div>
   );
 }
+
+
+
+
+
+
