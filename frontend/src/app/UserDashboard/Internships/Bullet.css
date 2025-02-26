@@ -1,0 +1,7 @@
+/* Add this in your Button.css or any other global CSS file */
+.custom-bullets li::marker {
+    color: #8C52FF; /* Change this to any color you want for the bullet */
+    font-size: 15px;
+    
+  }
+  
