@@ -69,7 +69,7 @@ export default function Dashboard() {
           </Card>
         </div>
 
-        {/* Progress & Deadlines */}
+      {/* Progress & Deadlines */}
         <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-2 w-full">
           <Card className="md:col-span-2 h-50">
             <CardContent className="px-1">

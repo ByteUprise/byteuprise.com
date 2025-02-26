@@ -24,7 +24,6 @@ const programs: Program[] = [
     status: "Active",
   },
 ];
-
 const Progress: React.FC = () => {
   return (
     <div className="bg-gray-900 p-6 rounded-lg shadow-lg w-full max-w-2xl mx-auto">
