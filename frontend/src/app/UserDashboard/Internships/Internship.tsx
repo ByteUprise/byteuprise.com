@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 
 export default function Internship() {
   const Data = [
@@ -61,7 +62,7 @@ export default function Internship() {
           >
             {/* Internship Column */}
             <div className="flex gap-4 mb-4 w-full sm:w-1/4 lg:ml-5">
-              <img
+              <Image
                 src={item.Image}
                 alt={item.Title}
                 className="h-[40px] w-[40px] rounded-[5px]"

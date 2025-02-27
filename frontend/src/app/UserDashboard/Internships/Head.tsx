@@ -4,7 +4,6 @@ import { MouseEvent } from "react";
 import { IoSearch } from "react-icons/io5";
 import { FaBell } from "react-icons/fa";
 import { IoSettingsSharp } from "react-icons/io5";
-import { MdOutlineContentPaste } from "react-icons/md";
 import Image from "next/image";
 
 export default function Head() {
@@ -98,7 +97,7 @@ export default function Head() {
           {/*View Invoices*/}
           <div className="flex justify-center items-center">
   <button className="flex items-center rounded-full border border-[#8C52FF] px-8 py-2 text-white hover:bg-[black] transition-colors duration-300 bg-[#8C52FF]">
-    <img src="/images/im-9.png" height={25} width={20} className="h-[25px] w-[20px] mr-2" />
+    <Image src="/images/im-9.png" height={25} width={20} className="h-[25px] w-[20px] mr-2" alt="image" />
     View Applied
   </button>
 </div>

@@ -3,7 +3,7 @@ import React from "react";
 import { IoIosArrowDown } from "react-icons/io";
 import { FaArrowRightLong } from "react-icons/fa6";
 import { MouseEvent } from "react";
-import '../../../../components/Buttons/Button.css'
+import "../../../../components/Buttons/Button.css";
 import Image from "next/image";
 
 export default function Categories() {
@@ -49,15 +49,17 @@ export default function Categories() {
   ];
 
   return (
-    <div className="bg-black px-[20px] md:px-[105px] mt-16">
-      <h1 className="text-center font-bold text-3xl pt-[25rem] sm:pt-5 text-white"> 
+    <div className="bg-black px-[20px] md:px-[105px]">
+      <h1 className="text-center font-bold text-3xl pt-[25rem] sm:pt-5 text-white">
         Upcoming Webinars and Workshops
       </h1>
 
       <div className="flex sm:justify-end  sm:mt-10 sm:pb-10 justify-center mt-[3rem] ">
         <div className="bg-white h-[50px] w-[200px] ">
           <div className="flex justify-between pl-2 pr-2 items-center">
-            <p className="pt-3 text-black text-2xl font-bold hover:cursor-pointer">Categories</p>
+            <p className="pt-3 text-black text-2xl font-bold hover:cursor-pointer">
+              Categories
+            </p>
             <IoIosArrowDown className="block mt-4 text-2xl text-[#8C52FF]" />
           </div>
         </div>
@@ -65,11 +67,11 @@ export default function Categories() {
 
       {/* CARD PORTION */}
 
-      <div className="relative flex flex-col lg:flex-row gap-[4rem] px-2 md:px-24 items-center justify-center mt-4 md:mt-0">
+      <div className="relative flex flex-col lg:flex-row gap-[4rem] px-2 md:px-50 items-center justify-center mt-4 md:mt-0">
         {webinars.map((webinar) => (
           <div
             key={webinar.id}
-            className="relative border border-white rounded-[10px] md:w-[550px] sm:h-[40rem]"
+            className=" h-auto w-full lg:w-[550px] border border-white rounded-[10px] "
           >
             <h1 className="pl-2 md:pl-8 text-[45px] font-bold text-[#8C52FF] pt-4">
               {webinar.title}
@@ -85,24 +87,33 @@ export default function Categories() {
                   {webinar.speaker}
                 </p>
 
-                <p className="text-white sm:pt-5 pt-8">
-                  {webinar.date.split(" ")[0]}{" "}
-                  <span className="text-3xl text-white font-bold">
+                <p className="text-white sm:pt-5 pt-8 flex md:mt-10 ">
+                  <span className="pt-2">{webinar.date.split(" ")[0]}</span>
+                  <span className="text-3xl text-white font-bold ">
                     {webinar.date.split(" ")[1]}
                   </span>
-                  <span className="text-3xl text-white font-bold">
+                  <span className="text-3xl text-white font-bold ">
                     {webinar.date.split(" ")[2]}
                   </span>
                 </p>
-               
-                <p className="bg-[#8C52FF] px-1 text-center  mb-2 w-full">{webinar.time}</p>
+
+                <div className="w-full  flex justify-start mb-10">
+                  <div className="bg-[#8C52FF] px-1 text-center  mb-2 text-[16px] w-[auto] h-[20px]">
+                    {webinar.time}
+                  </div>
+                </div>
               </div>
               <div className="px-4 md:px-8">
-                
                 <div className=" bg-[#8C52FF]  w-[115px] md:w-[245px] h-[145px] md:h-[305px]  relative  rounded-tl-[30px] rounded-br-[30px] md:rounded-tl-[40px] md:rounded-br-[35px]  ">
-                  <Image src={webinar.image} alt={webinar.title} className="md:w-[235px] md:h-[290px] rounded-tl-[30px] rounded-br-[30px]  animate-zoomInOut transition-all duration-1000" height={145}  width={115}/>
+                  <Image
+                    src={webinar.image}
+                    alt={webinar.title}
+                    className="md:w-[235px] md:h-[290px] rounded-tl-[30px] rounded-br-[30px]  animate-zoomInOut transition-all duration-1000"
+                    height={145}
+                    width={115}
+                  />
                 </div>
-                <div className="main mt-[130px] md:mt-[130px] md:px-6">
+                <div className="main md:mt-10  md:px-6 sm:mt-14 mt-40 lg:mt-48">
                   <button
                     onMouseEnter={handleMouseEnter}
                     onMouseLeave={handleMouseLeave}

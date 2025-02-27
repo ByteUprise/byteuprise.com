@@ -34,7 +34,7 @@ const interns=[
 ]
 const Interns = () => {
   return (
-      <div className='relative'>
+      <div className='relative lg:pl-16'>
             <div className='flex flex-row items-center overflow-x-auto scrollbar-hide gap-6'>
                {interns.map((item,index)=>(
                 <div className='flex flex-row flex-shrink-0  gap-4 bg-white rounded-2xl  w-[400px] md:w-[600px]  px-4 relative overflow-hidden' key={index}>

@@ -3,6 +3,7 @@ import React from "react";
 import "./Bullet.css";
 import { MouseEvent } from "react";
 import "../../../components/Buttons/Button.css";
+import Image from "next/image";
 export default function Card() {
   const Data = [
     {
@@ -163,14 +164,14 @@ export default function Card() {
         {Data.map((item, index) => (
           <div
             key={index}
-            className="h-[600px] lg:w-[350px] md:w-[350px] w-full bg-custom-gradient-2 hover:bg-custom-gradient border border-[#8C52FF] relative"
+            className="h-[650px] lg:w-[350px] md:w-[350px] w-full bg-custom-gradient-2 hover:bg-custom-gradient border border-[#8C52FF] relative"
           >
             <div>
               <img
                 src={item.image}
                 width={1200}
-                height={150}
-                className="h-[150px] w-full"
+                height={200}
+                className="h-[200px] w-full"
               />
             </div>
 
@@ -201,7 +202,7 @@ export default function Card() {
 
             <div className="flex mt-4 ml-3 gap-2">
               <div>
-                <img
+                <Image
                   src={item.firstIconImg}
                   alt="Icon 1"
                   height={20}
@@ -216,7 +217,7 @@ export default function Card() {
 
             <div className="flex mt-2 ml-3 gap-2">
               <div>
-                <img
+                <Image
                   src={item.secIconImg}
                   alt="Icon 2"
                   height={20}

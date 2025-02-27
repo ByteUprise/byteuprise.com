@@ -61,7 +61,7 @@ export default function CaseStudies() {
     <div className="bg-black text-white">
         <Header/>
       {/* Header Section */}
-      <div className="relative md:h-[600px] flex flex-col md:flex-row items-center px-[20px] md:px-[105px] py-4 md:py-20">
+      <div className="relative md:h-[600px] flex flex-col md:flex-row items-center px-[20px] md:px-[105px] py-4 md:py-20 sm:pt-60">
         <Image
           src="/images/notebook.png"
           alt="Header Image"

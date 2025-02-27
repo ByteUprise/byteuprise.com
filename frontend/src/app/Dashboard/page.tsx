@@ -16,7 +16,7 @@ export default function Dashboard() {
         <div className="flex items-center justify-between w-full p-4 sm:p-6 md:p-8 lg:p-10 xl:p-12 bg-black text-white">
       {/* Left Section - User Info */}
       <div className="flex items-center gap-4">
-        <img
+        <Image
           src="/images/i-2.png"
           alt="User Profile"
           className="w-10 h-10 rounded-full"

@@ -109,7 +109,7 @@ export default function Hero() {
 
       {/* Hero Section */}
       <div className="container   px-[20px] md:px-[95px] ">
-        <div className="flex flex-col flex-col-reverse md:grid md:grid-cols-2 gap-4 items-center">
+        <div className="flex  flex-col-reverse md:grid md:grid-cols-2 gap-4 items-center">
         {/* Left Column */}
         <section className="md:relative md:left-[-30px] pt-2 lg:pt-0 pb-14 md:w-[1134px]">
             <h1 className="uppercase text-[40px] text-center sm:text-left leading-tight lg:text-[70px] font-bold inter-800 text-white italic  pt-2">
@@ -188,7 +188,7 @@ export default function Hero() {
             ))}
           </section>
         
-          <section className="block md:hidden  relative md:h-[500px] block pb-6 md:mb-[100px] md:mr-[100px] mt-36">
+          <section className="block md:hidden  relative md:h-[500px]  pb-6 md:mb-[100px] md:mr-[100px] mt-36">
             <h1 className="relative top-[-100px] text-white text-center font-bold text-[42px]">We Offers</h1>
             <button
               onClick={() => setIsInternship(!isInternship)}
