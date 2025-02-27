@@ -26,11 +26,11 @@ const programs: Program[] = [
 ];
 const Progress: React.FC = () => {
   return (
-    <div className="bg-gray-900 p-6 rounded-lg shadow-lg w-full max-w-2xl mx-auto">
-      <h2 className="text-white text-lg font-semibold mb-4">Active Programs</h2>
+    <div className=" p-6 rounded-lg shadow-lg w-full max-w-2xl mx-auto  h-auto bg-custom-gradient-2 hover:bg-custom-gradient border border-[#8C52FF]">
+      <h2 className="text-white text-lg font-semibold mb-4 ">Active Programs</h2>
       <div className="space-y-4">
         {programs.map((program, index) => (
-          <div key={index} className="bg-gray-800 p-4 rounded-lg shadow-md">
+          <div key={index} className=" p-4 rounded-lg shadow-md h-auto bg-custom-gradient-2 hover:bg-custom-gradient border border-[#8C52FF]">
             <div className="flex justify-between items-center mb-2">
               <div>
                 <h3 className="text-white text-md font-medium">{program.title}</h3>
