@@ -19,7 +19,7 @@ export default function IntershipQue() {
       <h2 className="text-center text-[32px] md:text-4xl pt-20 pb-4">Internship</h2>
 
       {/* DIV1 */}
-      <div className="flex justify-center  lg:pl-[5rem] lg:pr-[5rem] mt-[2rem]">
+      <div className="flex justify-center   mt-[2rem]">
         <div className="bg-white text-black w-full rounded-[15px]">
           <summary
             className="flex justify-between items-center pl-4 pr-4 cursor-pointer"
@@ -55,7 +55,7 @@ export default function IntershipQue() {
       </div>
 
       {/* DIV2 */}
-      <div className="flex justify-center  lg:pl-[5rem] lg:pr-[5rem] mt-[2rem]">
+      <div className="flex justify-center   mt-[2rem]">
         <div className="bg-white text-black w-full rounded-[15px]">
           <summary
             className="flex justify-between items-center pl-4 pr-4 cursor-pointer"
@@ -91,7 +91,7 @@ export default function IntershipQue() {
       </div>
 
       {/* DIV3 */}
-      <div className="flex justify-center  lg:pl-[5rem] lg:pr-[5rem] mt-[2rem]">
+      <div className="flex justify-center   mt-[2rem]">
         <div className="bg-white text-black w-full rounded-[15px]">
           <summary
             className="flex justify-between items-center pl-4 pr-4 cursor-pointer"
@@ -128,7 +128,7 @@ export default function IntershipQue() {
       </div>
 
       {/* DIV4*/}
-      <div className="flex justify-center  lg:pl-[5rem] lg:pr-[5rem] mt-[2rem]">
+      <div className="flex justify-center   mt-[2rem]">
         <div className="bg-white text-black w-full rounded-[15px]">
           <summary
             className="flex justify-between items-center pl-4 pr-4 cursor-pointer"
@@ -164,7 +164,7 @@ export default function IntershipQue() {
       </div>
 
       {/* DIV5 */}
-      <div className="flex justify-center  lg:pl-[5rem] lg:pr-[5rem] mt-[2rem]">
+      <div className="flex justify-center   mt-[2rem]">
         <div className="bg-white text-black w-full rounded-[15px]">
           <summary
             className="flex justify-between items-center pl-4 pr-4 cursor-pointer"

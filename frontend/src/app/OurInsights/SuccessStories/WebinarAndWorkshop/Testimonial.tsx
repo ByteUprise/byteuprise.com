@@ -86,12 +86,12 @@ const Testimonial = () => {
       <h1 className="text-white text-center text-4xl font-bold mb-16">
         Testimonials
       </h1>
-      <div className="relative overflow-y-hidden">
+      <div className="relative ">
         <div className="flex gap-6 overflow-x-hidden" ref={scrollContainerRef}>
           {[...data, ...data].map((item, index) => (
             <div
               key={index}
-              className=" flex-shrink-0 w-[350px] h-[400px] gap-6 border border-[white]  rounded-[30px] bg-custom-gradient-2 hover:bg-custom-gradient"
+              className=" flex-shrink-0 w-[350px] h-[400px] gap-6 border border-[white]  rounded-[30px] bg-custom-gradient-2 hover:bg-custom-gradient overflow-y-hidden"
             >
               <div className="flex pt-5 gap-5">
                 <div className=" ml-5 ">

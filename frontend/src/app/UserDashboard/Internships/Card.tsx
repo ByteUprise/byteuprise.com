@@ -163,14 +163,14 @@ export default function Card() {
         {Data.map((item, index) => (
           <div
             key={index}
-            className="h-[600px] lg:w-[350px] md:w-[350px] w-full bg-custom-gradient-2 hover:bg-custom-gradient border border-[#8C52FF] relative"
+            className="h-[650px] lg:w-[350px] md:w-[350px] w-full bg-custom-gradient-2 hover:bg-custom-gradient border border-[#8C52FF] relative"
           >
             <div>
               <img
                 src={item.image}
                 width={1200}
-                height={150}
-                className="h-[150px] w-full"
+                height={200}
+                className="h-[200px] w-full"
               />
             </div>
 
