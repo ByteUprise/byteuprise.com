@@ -19,4 +19,12 @@ interface CardContentProps {
   
   export function CardContent({ className, children }: CardContentProps) {
     return <div className={className}>{children}</div>;
-  } 
+  }type MyComponentProps = {
+  children: React.ReactNode;
+  variant: string; // Ensure this is defined
+  className?: string;
+};
+
+const MyComponent: React.FC<MyComponentProps> = ({ children, variant, className }) => {
+  return <div className={`${className} ${variant}`}>{children}</div>;
+};
