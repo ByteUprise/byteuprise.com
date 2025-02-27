@@ -5,6 +5,7 @@ import { FaCode, FaHeadset, FaUsers, FaMobile, FaBullhorn, FaFlask } from "react
 import "./style.css"
 import Header from "@/components/Header/Header";
 import Footer from "@/components/footer";
+import Image from "next/image";
 // Team Categories Data
 const categories = [
   { icon: <FaCode size={24} />, title: "Engineering & Tech", description: "Develop the products and tools of the future for billions of users worldwide. Join our innovative engineering teams." },
@@ -56,7 +57,7 @@ export default function Home() {
  
          {/* Hero Image */}
          <div className="flex-1 relative">
-           <img src="/imagesss.png" alt="Job Search" className="w-full h-auto object-cover rounded-xl" />
+           <Image src="/imagesss.png" alt="Job Search" className="w-full h-auto object-cover rounded-xl" width={50} height={50} />
            <div className="absolute top-10 left-10 w-6 h-6 border border-purple-500 rounded-full -ml-[60px]"></div>
            <div className="absolute bottom-10 right-10 w-6 h-6 border border-yellow-500 rounded-full -mb-[100px]"></div>
          </div>
@@ -66,7 +67,7 @@ export default function Home() {
        <div className="text-center text-white text-2xl pt-8 TEAMS">TEAMS</div>
        <div className="flex flex-col md:flex-row gap-6 max-w-6xl mx-auto py-12">
          <div className="flex-1">
-           <img src="/imagesss 63.png" alt="Team" className="w-full rounded-lg" />
+           <Image src="/imagesss 63.png" alt="Team" className="w-full rounded-lg" width={50} height={50} />
          </div>
          <div className="flex-1 text-white mt-6">
            <h2 className="text-2xl font-bold">Find your team</h2>
@@ -107,10 +108,10 @@ export default function Home() {
  
        {/* ============================== Image Grid Section ============================== */}
        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-4 max-w-6xl mx-auto mt-8">
-         <img src="/Gr (8).png" alt="" className="w-full rounded-lg shadow-lg" />
-         <img src="/Gr (9).png" alt="" className="w-full rounded-lg shadow-lg" />
-         <img src="/Gr (10).png" alt="" className="w-full rounded-lg shadow-lg" />
-         <img src="/Gr (11).png" alt="" className="w-full rounded-lg shadow-lg" />
+         <Image src="/Gr (8).png" alt="" className="w-full rounded-lg shadow-lg" width={20} height={20} />
+         <Image src="/Gr (9).png" alt="" className="w-full rounded-lg shadow-lg" width={20} height={20} />
+         <Image src="/Gr (10).png" alt="" className="w-full rounded-lg shadow-lg"  width={20} height={20}/>
+         <Image src="/Gr (11).png" alt="" className="w-full rounded-lg shadow-lg" width={20} height={20}/>
        </div>
 
      </div>

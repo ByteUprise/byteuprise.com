@@ -3,6 +3,7 @@ import React from "react";
 import "./Bullet.css";
 import { MouseEvent } from "react";
 import "../../../components/Buttons/Button.css";
+import Image from "next/image";
 export default function Card() {
   const Data = [
     {
@@ -201,7 +202,7 @@ export default function Card() {
 
             <div className="flex mt-4 ml-3 gap-2">
               <div>
-                <img
+                <Image
                   src={item.firstIconImg}
                   alt="Icon 1"
                   height={20}
@@ -216,7 +217,7 @@ export default function Card() {
 
             <div className="flex mt-2 ml-3 gap-2">
               <div>
-                <img
+                <Image
                   src={item.secIconImg}
                   alt="Icon 2"
                   height={20}
