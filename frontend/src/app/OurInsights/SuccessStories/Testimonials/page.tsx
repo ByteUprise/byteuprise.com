@@ -178,7 +178,7 @@ const Testimonals = () => {
           {Reviews.map((card, index) => (
             <div
               key={index}
-              className="border border-gray-600 text-white rounded-xl p-6  shadow-lg bg-gradient-to-br bg-[length:150%] hover:bg-[length:110%] from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out   md:h-[400px]  lg:h-auto md:h-auto"
+              className="border border-gray-600 text-white rounded-xl p-6  shadow-lg bg-gradient-to-br bg-[length:150%] hover:bg-[length:110%] from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out    lg:h-auto md:h-auto"
             >
               {/* Details */}
               <div className="mb-4 mt-[50px]">
@@ -246,7 +246,7 @@ const Testimonals = () => {
           </svg>
 
           <div>
-            <h1 className="text-white text-5xl md:text-7xl font-bold ml-2 ml-[40px] mt-[50px]">
+            <h1 className="text-white text-5xl md:text-7xl font-bold  ml-[40px] mt-[50px]">
               5k+
             </h1>
             <p className=" ml-2 md:ml-[40px]">Hours spent on craft</p>
