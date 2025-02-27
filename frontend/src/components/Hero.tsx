@@ -196,7 +196,7 @@ export default function Hero() {
             >
               {isInternship ? "Internships" : "Services"}
             </button>
-           <div className="flex flex-wrap flex-shrink-0 justify-center gap-2">
+           <div className="flex flex-wrap flex-shrink-0 justify-center gap-2 ">
             {(isInternship ? internshipButtons : serviceButtons).map((button, index) => (
               <button
                 key={index}

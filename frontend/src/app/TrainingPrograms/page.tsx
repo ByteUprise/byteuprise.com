@@ -24,7 +24,7 @@ const Training = () => {
             real-world projects.
           </p>
           <div className="flex flex-col md:flex-row gap-6">
-            <button className="dm-sans px-5 py-2 rounded-s-full rounded-e-full bg-[#8C52FF] border-[1px] border-[#8C52FF] hover:bg-transparent hover:border-white transition-all duration-300 m-2">
+            <button className="dm-sans px-5 py-4 rounded-s-full rounded-e-full bg-[#8C52FF] border-[1px] border-[#8C52FF] hover:bg-transparent hover:border-white transition-all duration-300 m-2">
               Explore Programs
             </button>
             <ViewCurriculumButton />
