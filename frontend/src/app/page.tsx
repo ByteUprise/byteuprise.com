@@ -296,7 +296,7 @@ const Internship: React.FC = () => {
         </div>
       </section>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 py-8 px-[20px] md:px-[105px] py-8">
+      <div className="grid grid-cols-1 md:grid-cols-2 py-8 px-[20px] md:px-[105px] ">
         <GraduateScroll />
         <div className=" flex flex-col gap-4 md:pl-[70px]">
           <p className="text-[#8C52FF] text-center md:text-left text-[32px] md:text-[31.7px] font-bold">Achievements</p>
