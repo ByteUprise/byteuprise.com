@@ -4,17 +4,8 @@ import Footer from "@/components/footer";
 import { Card, CardContent } from "./card";
 import Progress from "./progress";
 import { Button } from "./button";
-import { FaBell } from "react-icons/fa";
-
-
-import { IoSettingsSharp } from "react-icons/io5";
-import {  Bell, Settings,Briefcase, GraduationCap, Clock, FileText, Calendar, User } from "lucide-react";
-
-
-
-// import { Briefcase, GraduationCap, Clock } from "lucide-react";
-
-
+import { Bell, Settings, Clock, GraduationCap, UserCheck } from "lucide-react";
+import { FaFileAlt, FaCalendarAlt, FaUser } from "react-icons/fa";
 
 export default function Dashboard() {
   return (
@@ -24,23 +15,22 @@ export default function Dashboard() {
         {/* Header Section */}
         <div className="flex items-center justify-between w-full p-4 sm:p-6 md:p-8 lg:p-10 xl:p-12 bg-black text-white">
       {/* Left Section - User Info */}
-                <div className="flex items-center gap-4 border border-gray-600 rounded-lg p-4">
-                <img
-                    src="/images/i-2.png"
-                    alt="User Profile"
-                    className="w-10 h-10 rounded-full"
-                />
-               <div>
-              <h2 className="text-lg font-semibold">Welcome back, Sarah Johnson</h2>
-              <p className="text-sm text-gray-400">Student ID: STU2024789</p>
-            </div>
-          </div>
-
+      <div className="flex items-center gap-4">
+        <Image
+          src="/images/i-2.png"
+          alt="User Profile"
+          className="w-10 h-10 rounded-full"
+        />
+        <div>
+          <h2 className="text-lg font-semibold">Welcome back, Sarah Johnson</h2>
+          <p className="text-sm text-gray-400">Student ID: STU2024789</p>
+        </div>
+      </div>
 
       {/* Right Section - Actions */}
        <div className="flex items-center gap-4">
         {/* New Application Button */}
-        <button className="flex items-center gap-2 px-4 py-2 text-white border border-gray-500 rounded-full hover:border-white ">
+        <button className="flex items-center gap-2 px-4 py-2 text-white border border-gray-500 rounded-full hover:border-white">
           <span className="text-sm">+ New Application</span>
         </button>
 
@@ -51,12 +41,7 @@ export default function Dashboard() {
       </div>
 
 
-        
-        
-     {/* Profile Info Section */}
-     
-        {/* {icon} */}
-        
+
         {/* Dashboard Cards */}
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 mt-6 w-full">
       <Card>

@@ -27,6 +27,7 @@ const programs: Program[] = [
 
 const Progress: React.FC = () => {
   return (
+<<<<<<< HEAD
     <div className="p-6 rounded-lg shadow-lg w-full max-w-2xl mx-auto h-auto bg-custom-gradient-2 hover:bg-custom-gradient border border-[#8C52FF]">
       <h2 className="text-white text-lg font-semibold mb-4">Active Programs</h2>
       <div className="space-y-4">
@@ -35,6 +36,13 @@ const Progress: React.FC = () => {
             key={index}
             className="p-4 rounded-lg shadow-md h-auto bg-custom-gradient-2 hover:bg-custom-gradient border border-[#8C52FF]"
           >
+=======
+    <div className=" p-6 rounded-lg shadow-lg w-full max-w-2xl mx-auto  h-auto bg-custom-gradient-2 hover:bg-custom-gradient border border-[#8C52FF]">
+      <h2 className="text-white text-lg font-semibold mb-4 ">Active Programs</h2>
+      <div className="space-y-4">
+        {programs.map((program, index) => (
+          <div key={index} className=" p-4 rounded-lg shadow-md h-auto bg-custom-gradient-2 hover:bg-custom-gradient border border-[#8C52FF]">
+>>>>>>> 57c84433347e6a51490dafc213a5a4d54cacf9c0
             <div className="flex justify-between items-center mb-2">
               <div>
                 <h3 className="text-white text-md font-medium">{program.title}</h3>
