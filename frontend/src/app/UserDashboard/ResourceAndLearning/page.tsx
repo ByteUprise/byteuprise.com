@@ -3,7 +3,7 @@ import Head from "./Head";
 import Card from "./Card";
 import Library from "./Library";
 import Webinar from "./Webinar";
-import Footer from "@/components/footer";
+
 
 export default function page() {
   return (
@@ -12,7 +12,7 @@ export default function page() {
       <Card />
       <Library />
       <Webinar />
-      <Footer />
+
     </div>
   );
 }

@@ -2,7 +2,7 @@ import React from "react";
 import Card from "./Card";
 import Invoice from "./Invoice";
 import Subscription from "./Subscription";
-import Footer from "@/components/footer";
+
 
 export default function page() {
   return (
@@ -10,7 +10,6 @@ export default function page() {
       <Card />
       <Invoice />
       <Subscription />
-      <Footer/>
     </div>
   );
 }

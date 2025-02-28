@@ -2,7 +2,7 @@ import React from "react";
 import Head from "./Head";
 import Card from "./Card";
 import Internship from "./Internship";
-import Footer from "@/components/footer";
+
 
 export default function page() {
   return (
@@ -10,7 +10,7 @@ export default function page() {
       <Head />
       <Card />
       <Internship />
-      <Footer/>
+
     </div>
   );
 }

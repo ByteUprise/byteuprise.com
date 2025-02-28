@@ -82,7 +82,7 @@ export default function JobCard() {
         {data.map((item, jobIndex) => (
           <div
             key={jobIndex}
-            className="h-auto w-full bg-custom-gradient-2 hover:bg-custom-gradient border border-gray-500 lg:w-[360px] flex flex-col items-center p-4 rounded-[10px]"
+            className="h-auto w-full bg-custom-gradient-2 hover:bg-custom-gradient border border-gray-500 lg:w-[360px] flex flex-col items-center p-4 py-8 rounded-[10px]"
           >
             <div className="mb-4">
               <img
