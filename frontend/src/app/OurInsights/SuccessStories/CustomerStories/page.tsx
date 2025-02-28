@@ -27,24 +27,24 @@ export default function Home() {
       <div>
         <Header/>
       </div>
-      <div className="mt-16 border border-[#8C52FF] my-4 w-1/2 mx-40 ">
+      <div className=" border border-[#8C52FF]  w-1/2 mx-40 ">
         <hr />
       </div>
       {/* Back Navigation */}
       <nav className="mt-6 mx-16 p-6">
         <Link href="#" className="flex items-center gap-2 text-[#8C25FF] hover:text-purple-300 transition-colors w-fit">
-          <ArrowLeft className="w-4 h-4" />
-          <span>Back to Customer Stories</span>
+          <ArrowLeft className="w-4 h-4 mt-16" />
+          <span className="mt-16">Back to Customer Stories</span>
         </Link>
       </nav>
 
       {/* Hero Section */}
       <div className="pl-9 pr-6 md:pl-24">
         <div className="max-w-4xl">
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-light leading-tight mb-4 ">
+          <h1 className="text-[40px] text-center md:text-left md:text-5xl lg:text-6xl font-light leading-tight mb-4 ">
             Design agency Nietzsche manages clients and projects in one place with ByteUprise
           </h1>
-          <p className="text-white mb-8 space-y-3 pt-3">Updated on: January 6, 2025</p>
+          <p className="text-white mb-8 space-y-3 pt-3 text-center md:text-left">Updated on: January 6, 2025</p>
 
           {/* Company Info Card */}
           <div className="bg-black rounded-xl p-6 mb-12  border border-[#8C25FF] outline-2">

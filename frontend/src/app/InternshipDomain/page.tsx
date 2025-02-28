@@ -193,12 +193,12 @@ const Domain: React.FC = () => {
       {cards.map((card, index) => (
         <div
           key={index}
-          className="border border-gray-600 text-white rounded-xl p-6 md:w-[400px] shadow-lg bg-gradient-to-br bg-[length:150%] hover:bg-[length:110%] from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out  mt-[50px] md:h-[350px]  "
+          className="border border-gray-600 text-white rounded-xl p-6 md:w-[350px] shadow-lg bg-gradient-to-br bg-[length:150%] hover:bg-[length:110%] from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out  mt-[50px] md:h-[360px]  "
         >
           
             
           {/* Icon and Title */}
-          <div className="flex items-center mb-4 mt-[20px] ">
+          <div className="flex items-center mb-4">
             <div className="bg-purple-500 p-6 rounded-2xl">{card.icon}</div>
             <div className="ml-4">
               <h3 className="text-2xl font-semibold">{card.title}</h3>

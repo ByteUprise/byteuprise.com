@@ -24,7 +24,7 @@ const ExplorePackagesbutton = () => {
     <button
       onMouseEnter={handleMouseEnter}
       onMouseLeave={handleMouseLeave}
-      className="group relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] md:text-2xl px-8 py-[13px] rounded-full transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white"
+      className="group relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] md:text-2xl px-8 py-[10px] md:py-[13px] rounded-full transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white"
     >
       <span className="ripple absolute w-[100%] h-full   bg-white/20 rounded-full -translate-x-[60%] -translate-y-[20%] hover:opacity-0 transition-all duration-300"></span>
       Explore Package →

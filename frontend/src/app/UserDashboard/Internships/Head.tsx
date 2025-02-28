@@ -62,7 +62,7 @@ export default function Head() {
         </div>
       </div>
 
-      <div className="flex flex-wrap mt-10 items-center justify-center lg:gap-[14rem] gap-[5rem]">
+      <div className="flex flex-wrap mt-10 items-center justify-center md:justify-between mx-[20px]">
         {/* Profile Info Section */}
         <div className="flex items-center gap-4">
           <div>

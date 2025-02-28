@@ -87,9 +87,9 @@ export default function ArticleCards() {
   const [selectedCategory, setSelectedCategory] = useState("All");
 
   return (
-    <div className="bg-black min-h-screen p-10 flex flex-col items-center gap-8">
+    <div className="bg-black min-h-screen py-10 flex flex-col items-center gap-8">
       {/* Search and Filter Section */}
-      <div className="bg-black p-4 w-full max-w-6xl flex flex-col gap-4">
+      <div className="bg-black p-4 w-full max-w-7xl flex flex-col gap-4">
         <div className="flex items-center gap-2 w-full bg-gray-900 text-white border border-gray-700 p-2 rounded-md">
           <Search className="text-gray-400" size={20} />
           <input
@@ -112,14 +112,14 @@ export default function ArticleCards() {
               {category}
             </Button>
           ))}
-          <Button className="px-4 py-2 text-sm bg-gray-800 text-gray-300 hover:bg-gray-700 ml-auto md:ml-[418px]">
+          <Button className="px-4 py-2 text-sm bg-gray-800 text-gray-300 hover:bg-gray-700 ml-auto md:ml-[450px]">
             Most Recent
           </Button>
         </div>
       </div>
 
       {/* Article Cards Section */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 w-full max-w-6xl">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mx-[20px] md:mx-[80px]">
         {articles.map((article, index) => (
           <div
             key={index}
@@ -146,7 +146,7 @@ export default function ArticleCards() {
                 <div className="flex flex-col text-sm text-gray-300 mt-4">
                   <span className="font-medium">{article.author}</span>
                   <span className="text-xs">Posted on {article.date}</span>
-                  <button className="group relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] mx-2 my-2  rounded-s-full rounded-e-full transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white ml-[180px] -mt-[36px] w-[120px] h-[40px]">
+                  <button className="inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] md:mx-2 my-2  rounded-full transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white ml-[140px] md:ml-[180px] -mt-[36px] w-[120px] h-[40px]">
                 Read More →
               </button>
                 </div>

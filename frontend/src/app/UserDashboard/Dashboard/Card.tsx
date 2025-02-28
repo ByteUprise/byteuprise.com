@@ -2,7 +2,7 @@
 import React from "react";
 import { MouseEvent } from "react";
 import "../../../components/Buttons/Button.css";
-
+import Image from "next/image";
 export default function Card() {
   const data = [
     {
@@ -132,7 +132,8 @@ export default function Card() {
                   <p className="text-[40px] font-bold">{item.count}</p>
                 </div>
                 <div className="bg-[#8C52FF] h-[80px] w-[80px] rounded-full flex justify-center items-center">
-                  <img
+                  <Image
+                  alt='image'
                     src={item.image}
                     height={30}
                     width={30}
@@ -169,7 +170,8 @@ export default function Card() {
                         <div className="flex flex-nowrap gap-2 justify-center items-center">
                           <div className="flex flex-nowrap gap-2 justify-center items-center pt-3">
                             <div>
-                              <img
+                              <Image
+                              alt="image"
                                 src={item.bookmarkImg}
                                 height={15}
                                 width={15}
@@ -181,7 +183,8 @@ export default function Card() {
 
                           <div className="flex flex-nowrap gap-2 justify-center items-center pt-3">
                             <div>
-                              <img
+                              <Image
+                              alt="image"
                                 src={item.calenderImg}
                                 height={15}
                                 width={15}
@@ -224,7 +227,8 @@ export default function Card() {
                   <div key={index}>
                     <div className="flex mt-2 gap-3 item-center ">
                       <div className="mt-1">
-                        <img
+                        <Image
+                        alt='image'
                           src={item.image}
                           height={20}
                           width={20}
@@ -295,7 +299,7 @@ export default function Card() {
                   >
                     <span className="ripple absolute w-[100%] h-full bg-white/20 rounded-full -translate-x-[60%] -translate-y-[0%] hover:opacity-0 transition-all duration-300"></span>
                     {/* Image and Text aligned horizontally */}
-                    <img
+                    <Image
                       src={item.image}
                       className="h-5 w-5"
                       alt="button icon"

@@ -9,9 +9,9 @@ export default function JobPosting() {
   return (
     <section className="bg-black text-white">
     <Header/>
-    <main className="min-h-screen flex justify-center items-center bg-black p-6 mt-[100px] mb-[100px]">
+    <main className="min-h-screen flex justify-center items-center bg-black p-6  mb-[100px]">
        
-      <div className="max-w-6xl w-full text-white p-6 rounded-lg border border-gray-700">
+      <div className="max-w-6xl w-full text-white p-6 rounded-lg border border-gray-700  mt-[100px]">
         <div className="flex justify-between items-center">
           <h1 className="text-4xl font-bold">Senior UX Designer, Byteuprise Ads</h1>
           <div className="flex gap-4 text-gray-400">

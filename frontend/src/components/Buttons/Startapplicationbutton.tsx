@@ -24,7 +24,7 @@ const Startapplicationbutton = () => {
                     <button
                       onMouseEnter={handleMouseEnter}
                       onMouseLeave={handleMouseLeave}
-                      className="group relative inline-block border-[1px] border-gray-700 hover:bg-[#8C52FF] px-8 py-2 rounded-full transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white"
+                      className="group relative inline-block border-[1px] border-gray-700 hover:bg-[#8C52FF] px-8  md:py-2 rounded-full transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white"
                     >
                       <span className="ripple absolute w-[30%] h-full bg-white/20 rounded-full -translate-x-[60%] -translate-y-[20%] hover:opacity-0 transition-all duration-300"></span>
                       

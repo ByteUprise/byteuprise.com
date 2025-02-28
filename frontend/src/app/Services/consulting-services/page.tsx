@@ -15,8 +15,8 @@ const EcommerceSolutionsPage: React.FC = () => {
         {/* Header Section */}
         <div className=" flex flex-col md:flex-row items-center justify-between px-[20px] md:px-[105px]">
           {/* Left Side: Text Content */}
-          <div className="md:w-1/2 text-center md:text-left text-top  mt-16 md:mt-24">
-            <h1 className="text-[32px] md:text-7xl md:text-7xl font-bold mb-8">
+          <div className="md:w-1/2 text-center md:text-left text-top  mt-16">
+            <h1 className="text-[32px] md:text-7xl font-bold mb-8">
               Consulting
             </h1>
             <p className="mt-4 mb-4 md:text-2xl text-[16px]  text-gray-300">
@@ -25,7 +25,7 @@ const EcommerceSolutionsPage: React.FC = () => {
           </div>
 
           {/* Right Side: Image Placeholder */}
-          <div className="md:w-1/2 flex justify-center md:mt-8 md:mt-0">
+          <div className="md:w-1/2 flex justify-center md:mt-4 md:mt-0">
             <div className="md:w-[860px] md:h-[860px] rounded-lg flex items-center justify-center">
               {/* Replace the div below with your actual image */}
               <Image

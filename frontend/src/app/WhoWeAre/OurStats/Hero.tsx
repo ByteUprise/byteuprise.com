@@ -1,6 +1,6 @@
 "use client";
 import React, { MouseEvent } from "react";
-import "../../components/Buttons/Button.css";
+import '../../../components/Buttons/Button.css'
 import Image from "next/image";
 
 export default function Hero() {

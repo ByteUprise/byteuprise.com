@@ -1,8 +1,5 @@
 "use client";
 import React from "react";
-import { MouseEvent } from "react";
-import { TiArrowSync } from "react-icons/ti";
-import { FaFileAlt } from "react-icons/fa";
 import { FaBell } from "react-icons/fa";
 import { IoSettingsSharp } from "react-icons/io5";
 import Image from "next/image";
@@ -10,21 +7,7 @@ import Image from "next/image";
 
 
 export default function Head() {
-  const handleMouseEnter = (e: MouseEvent<HTMLButtonElement>) => {
-    const button = e.currentTarget;
-    const ripple = button.querySelector(".ripple") as HTMLElement;
-
-    // Center the ripple effect on the button
-    ripple.style.left = "10%";
-    ripple.style.top = "20%";
-    ripple.classList.add("animate-ripple");
-  };
-
-  const handleMouseLeave = (e: MouseEvent<HTMLButtonElement>) => {
-    const button = e.currentTarget;
-    const ripple = button.querySelector(".ripple") as HTMLElement;
-    ripple.classList.remove("animate-ripple");
-  };
+  
 
   return (
     <div className="bg-black text-white lg:pl-16 lg:pr-16 lg:pt-20 pt-20 md:pt-40 sm:pt-40 overflow-x-hidden pb-10">
@@ -67,7 +50,7 @@ export default function Head() {
         </div>
       </div>
 
-      <div className="flex flex-wrap mt-10 items-center justify-center lg:gap-[14rem] gap-[5rem]">
+      <div className="flex flex-wrap mt-10 items-center justify-between max-w-7xl md:ml-8">
         {/* Profile Info Section */}
         <div className="flex items-center gap-4">
           <div>
@@ -88,25 +71,7 @@ export default function Head() {
         {/*  Buttons */}
 
         <div className="flex gap-8 flex-wrap justify-center">
-          <div>
-            <button
-              onMouseEnter={handleMouseEnter}
-              onMouseLeave={handleMouseLeave}
-              className="group relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] px-4 py-2 rounded-s-full rounded-e-full transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white"
-            >
-              <span className="ripple absolute w-full h-full bg-white/20 rounded-full -translate-x-[80%] -translate-y-[20%] hover:opacity-0 transition-all duration-300"></span>
-              <TiArrowSync className="inline-block mb-1" /> Manage Subscription
-            </button>
-          </div>
-
-          {/*View Invoices*/}
-          <div>
-            <button className="rounded-full border border-[#8C52FF] px-8 py-2 text-start hover:bg-[black] transition-colors duration-300 bg-[#8C52FF]">
-              <FaFileAlt className="inline-block mb-1 text-white" /> View
-              Invoices
-            </button>
-          </div>
-
+          
           {/* ICONS  */}
           <div className="flex gap-8">
             <FaBell className="text-[#8C52FF] text-[40px] hover:cursor-pointer" />

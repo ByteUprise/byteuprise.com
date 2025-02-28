@@ -5,15 +5,15 @@ import Image from "next/image";
 
 
 export const aboutUsItems= [
-  { label: "About ByteUprise", link: "/aboutByteUprise" },
-  { label: "Why ByteUprise Internship", link: "/whyByteUpriseInternship" }, //Link Added
-  { label: "Our Team", link: "/OurTeam" },
-  { label: "Our Stats", link: "/OurStats" },
+  { label: "About ByteUprise", link: "/WhoWeAre/aboutByteUprise" },
+  { label: "Why ByteUprise Internship", link: "/WhoWeAre/whyByteUpriseInternship" }, //Link Added
+  { label: "Our Team", link: "/WhoWeAre/OurTeam" },
+  { label: "Our Stats", link: "/WhoWeAre/OurStats" },
 ];
 
 export const teamItems = [
   { label: "Team", link: "/team" },
-  { label: "Culture", link: "/OurCulture" },
+  { label: "Culture", link: "/WhoWeAre/OurCulture" },
 ];
 
 const Navbar4: React.FC = () => {

@@ -3,11 +3,11 @@ import "./style.css";
 
 export default function Description() {
   return (
-    <div>
+    <div className="md:px-[40px]">
       <section className="desc-container">
         <hr className="cutom-hr" />
         <h1 className="desc text-[32px] md:text-4xl">Description</h1>
-        <p className="desc-para ">
+        <p className="desc-para text-center md:text-left ">
           Embark on your online journey with simplicity and impact. Our Starter
           Web Package is perfect for personal portfolios and small businesses
           venturing into the digital space. For just &#8377; 7,999 (discounted

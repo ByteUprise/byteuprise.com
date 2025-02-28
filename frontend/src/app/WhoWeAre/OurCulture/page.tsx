@@ -62,8 +62,8 @@ const Culture = () => {
     <div className='relative min-h-screen bg-black text-white'>
     <Header/>
     
-        <section className='relative md:px-16 mt-16'>
-        <Image src={'/Rectangle.png'} alt='' width={1400} height={500} className='pl-[10px] pr-[10px]'></Image>
+        <section className='relative md:px-16 '>
+        <Image src={'/Rectangle.png'} alt='' width={1400} height={500} className='pl-[10px] pr-[10px] py-16'></Image>
         <div className='relative flex flex-col md:flex-row gap-8 top-[-150px] md:top-[-500px]'>
           <div className='px-8'>
           <h1 className='lg:text-6xl text-[32px] text-white font-bold lg:mt-14 md:mt-[10rem]'>Our Culture</h1>
