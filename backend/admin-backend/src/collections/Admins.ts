@@ -1,7 +1,8 @@
+// Admins.ts
 import type { CollectionConfig } from 'payload'
 
-export const Users: CollectionConfig = {
-  slug: 'users',
+export const Admins: CollectionConfig = {
+  slug: 'admins',  // Changed from 'users' to 'admins'
   admin: {
     useAsTitle: 'email',
   },
