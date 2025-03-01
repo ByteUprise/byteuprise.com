@@ -27,7 +27,7 @@ function HeroSection() {
   return (
     <section className="max-w-7xl mx-auto text-center mb-16 px-[20px] md:px-[105px]">
       <h1 className="text-[32px] md:text-5xl font-bold mb-6">Services and Technologies</h1>
-      <div className="relative max-w-3xl mx-auto">
+      <div className="relative">
         {showSearch ? (
           <div className="relative ">
             <Input
@@ -103,13 +103,13 @@ const services = [
 
 function ServicesGrid() {
   return (
-    <div className="max-w-7xl mx-auto grid md:grid-cols-2 lg:grid-cols-4 gap-8"> {/* Adjusted grid columns and gap */}
+    <div className=" grid md:grid-cols-2 lg:grid-cols-4 gap-8"> {/* Adjusted grid columns and gap */}
       {services.map((service) => (
         <Link
           key={service.title}
           href={service.href}
-          className="group flex flex-col  p-6 bg-[#111] rounded-xl transition-all duration-300 ease-in-out hover:bg-[#8c52FF]"
-          style={{ width: '300px', height: '220px' }} // Increased width and height
+          className="group flex flex-col  p-6 bg-[#111] rounded-xl transition-all duration-300 ease-in-out hover:bg-[#8c52FF] md:w-[270px] h-[220px]"
+ // Increased width and height
         >
           <div className="flex-grow flex flex-col">
             <h3 className="text-lg font-medium text-purple-500 mb-4 group-hover:opacity-0 group-hover:h-0 group-hover:mb-0 transition-all duration-300 ease-in-out group-hover:text-white">
@@ -203,7 +203,7 @@ export default function Page() {
   };
 
   return (
-    <main className="min-h-screen bg-black text-white px-[20px] py-12 m-6  md:px-[105px]">
+    <main className="min-h-screen bg-black text-white px-[20px] md:py-12 my-6  md:px-[105px]">
       <HeroSection />
 
       <ServicesGrid />

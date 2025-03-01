@@ -80,7 +80,7 @@ function page() {
               Technologies offers affordable website development packages for
               small businesses, and provide great features to make your website
               unique and attractive to your industry <br className="hidden md:block"/>
-              competitors. <br className="hidden md:block"/> We understand the benefits of a website for
+              competitors. <br className="hidden md:block"/> We understand the benefits of a website for
               any business thus we offer affordable website development pricing
               packages to serve every single business no matter small, big or
               startup.
@@ -95,14 +95,14 @@ function page() {
         </h1>
         <p className="text-center text-[16px] md:text-xl">
           Website development packages are affordable and affordable for Indian
-          web development companies. It’s always a good decision to outsource
-          website development to India to reduce the cost of website
+          web development companies. It&apos;s always a good decision to outsource
+          website development to India to reduce the cost of website
           development. We at RankON Technologies understand the guidelines
-          and features that make a website great so we don’t waste time on
+          and features that make a website great so we don&apos;t waste time on
           experiments and we always work to save the cost of website development
-          for our clients so they don’t have to invest more in website
-          development packages. We also offer affordable website maintenance
-          packages to our clients so they can easily run their website with a
+          for our clients so they don&apos;t have to invest more in website
+          development packages. We also offer affordable website maintenance
+          packages to our clients so they can easily run their website with a
           small investment.
         </p>
       </div>

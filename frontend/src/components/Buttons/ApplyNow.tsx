@@ -8,8 +8,8 @@ const Startapplicationbutton = () => {
         const ripple = button.querySelector('.ripple') as HTMLElement;
         
         // Center the ripple effect on the button
-        ripple.style.left = '-5%';
-        ripple.style.top = '50%';
+        ripple.style.left = '10%';
+        ripple.style.top = '20%';
         ripple.classList.add('animate-ripple');
       };
     
@@ -20,13 +20,13 @@ const Startapplicationbutton = () => {
       };
 
   return (
-    <div className="main inline-block mt-[30px] ">
+    <div className="main inline-block mt-[20px] ">
       <button
         onMouseEnter={handleMouseEnter}
         onMouseLeave={handleMouseLeave}
-        className="animated-button text-[#8C52FF] text-xs md:text-xl relative inline-block border-[1px] border-gray-600 hover:bg-[#8C52FF] hover:text-[white] hover:border-[#8C52FF] px-2 py-1 md:px-[100px] md:py-1 rounded-s-full rounded-e-full  transition-all duration-300 overflow-hidden"
+        className="group text-[#8C52FF] text-xs md:text-xl relative w-full inline-block border-[1px] border-gray-600 hover:bg-[#8C52FF] hover:text-[white] hover:border-[#8C52FF] px-8 py-2  rounded-full  transition-all duration-300 overflow-hidden"
       >
-        <span className="ripple absolute w-16 h-12 bg-white/30 rounded-full -translate-x-1/2 -translate-y-1/2"></span>
+        <span className="ripple absolute w-[100%] h-full bg-white/20 rounded-full -translate-x-[60%] -translate-y-[20%] hover:opacity-0 transition-all duration-300"></span>
         Apply Now
       </button>
     </div>

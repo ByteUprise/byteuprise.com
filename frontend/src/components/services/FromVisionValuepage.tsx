@@ -15,9 +15,9 @@ const ValuePage: React.FC = () => {
   };
 
   return (
-    <div className="flex items-center justify-center min-h-screen bg-black px-[20px] md:px-[105px] py-4 md:py-8">
+    <div className="flex items-center justify-center min-h-screen bg-black px-[20px] md:px-[105px] md:py-8">
       <div
-        className="relative w-[90vw]  md:h-[75vh] bg-black p-4 md:p-28 rounded-[30px] shadow-xl text-center border border-purple-500 overflow-hidden"
+        className="relative w-[90vw]  md:h-[80vh] bg-black p-4 md:p-28 rounded-[30px] shadow-xl text-center border border-purple-500 overflow-hidden"
         onMouseMove={handleMouseMove}
         onMouseLeave={handleMouseLeave}
       >
@@ -48,7 +48,7 @@ const ValuePage: React.FC = () => {
             your ideas or a customer seeking tailored products and services, we provide the
             perfect platform to connect, grow, and succeed together.
           </p>
-          <div className="flex justify-center space-x-6 ">
+          <div className="flex justify-center space-x-6">
             <button className="bg-purple-600 text-white text-[16px] md:text-lg font-medium py-1 md:py-4 px-1 md:px-8 rounded-full hover:bg-purple-800 hover:scale-105 transition duration-300">
               Join The Platform
             </button>

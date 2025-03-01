@@ -25,29 +25,31 @@ export default function Hero() {
       label: "Join now",
       onClick: handleMouseEnter,
     },
-
-
   ];
 
   return (
-    <div className="bg-black text-white ">
-      <div className="md:h-[700px]">
-        <div className=" relative  lg:left-24 pr-16 sm:pr-0 mt-16 md:mt-24">
+    <div className="bg-black text-white">
+      <div className="pt-20">
+        {/* Image Container */}
+        <div className="relative w-full">
           <Image
             src="/images/circle.png"
-            className="h-[auto] md:h-[700] w-full  md:mr-16 lg:h-[600px]"
+            className="h-auto w-full"
             alt="Circle"
             height={700}
             width={1500}
           />
-          <div className="absolute sm:top-1/4">
-            <h1 className="font-bold  lg:pl-2 pt-10 sm:pl-0 text-[40px] md:text-5xl text-center">
-              Learn, Upskills, and Network
+
+          {/* Content Section for Larger Screens */}
+          <div className="absolute top-[15rem] left-0 lg:top-[25%] md:top-[30%] sm:top-[35%] lg:left-[4%] md:left-[15%] sm:left-[10%] w-full sm:w-auto pl-4 sm:pl-8 z-10 text-center sm:text-left">
+            <h1 className="font-bold text-[32px] sm:text-[36px] md:text-5xl lg:text-[40px] leading-tight sm:leading-normal">
+              Learn, Upskill, and Network
               <br /> with ByteUprise Webinars
-              <br /> and workshops
+              <br /> and Workshops
             </h1>
 
-            <div className="main sm:absolute top-1/6  mt-8 md:pl-[1rem] sm:pl-0 flex justify-center">
+            {/* Buttons Container */}
+            <div className="mt-8 flex justify-center sm:justify-start">
               {buttonData.map((button, index) => (
                 <button
                   key={index}

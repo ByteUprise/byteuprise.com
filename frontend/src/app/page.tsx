@@ -219,28 +219,28 @@ const Internship: React.FC = () => {
                 <p className="text-gray-300 py-4">
                   I constantly try to improve
                 </p>
-                <h1 className="text-white font-bold text-3xl md:text-4xl">My tech stack</h1>
+                <h1 className="text-white font-bold text-[32px] md:text-4xl">My tech stack</h1>
               </div>
-              <div className="flex flex-col  md:flex-row gap-2 ml-auto md:p-0">
-                <div className="flex flex-col gap-6 m-8">
-                  <span className="bg-gray-900 text-white text-center p-2 rounded-xl">
+              <div className="flex flex-col-2  md:flex-row gap-2 ml-auto md:p-0">
+                <div className="flex flex-col gap-2 md:gap-6 m-2 md:m-8">
+                  <span className="bg-gray-900 text-white text-[16px] text-center p-2 rounded-xl">
                     MongoDb
                   </span>
-                  <span className="bg-gray-900 text-white text-center p-2 rounded-xl">
+                  <span className="bg-gray-900 text-white text-[16px] text-center p-2 rounded-xl">
                     Express
                   </span>
-                  <span className="bg-gray-900 text-white text-center p-2 rounded-xl">
+                  <span className="bg-gray-900 text-white text-[16px] text-center p-2 rounded-xl">
                     React Js
                   </span>
                 </div>
-                <div className="flex flex-col gap-6 m-8">
-                  <span className="bg-gray-900 text-white text-center p-2 rounded-xl">
+                <div className="flex flex-col gap-2 md:gap-6 md:m-8">
+                  <span className="bg-gray-900 text-white text-[16px] text-center p-2 rounded-xl">
                     web-3
                   </span>
-                  <span className="bg-gray-900 text-white text-center p-2 rounded-xl">
+                  <span className="bg-gray-900 text-white text-[16px] text-center p-2 rounded-xl">
                     Foundary
                   </span>
-                  <span className="bg-gray-900 text-white text-center p-2 rounded-xl">
+                  <span className="bg-gray-900 text-white text-[16px] text-center p-2 rounded-xl">
                     solidatary
                   </span>
                 </div>
@@ -296,17 +296,17 @@ const Internship: React.FC = () => {
         </div>
       </section>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 py-8 px-[20px] md:px-[105px] py-8">
+      <div className="grid grid-cols-1 md:grid-cols-2 py-8 px-[20px] md:px-[105px] ">
         <GraduateScroll />
-        <div className=" flex flex-col gap-4 md:pl-[70px]">
-          <p className="text-[#8C52FF] text-center md:text-left text-[32px] md:text-[31.7px] font-bold">Achievements</p>
-          <h1 className="text-white text-center md:text-left text-[32px] md:text-5xl font-bold">
+        <div className=" flex flex-col md:justify-start justify-center gap-4 md:pl-[70px]">
+          <p className="text-[#8C52FF] text-center md:text-left text-[32px] md:text-[31.7px] font-bold mt-16 md:mt-0">Achievements</p>
+          <h1 className="text-white text-center md:text-left text-[32px] md:text-4xl font-bold">
             ByteUprise graduates Powering Top Tech Giants
           </h1>
-          <h2 className="text-gray-400 text-center md:text-left text-[24px] md:text-2xl">
+          <h2 className="text-gray-400 text-center md:text-left text-[20px] md:text-2xl">
             Empowering the next generation of tech leaders
           </h2>
-          <p className="text-white text-center md:text-left text-[20px]">
+          <p className="text-white text-center justify-center md:text-left text-[16px] md:text-[20px]">
             At ByteUprise, we’re a dedicated team with a passion for innovation,
             providing expert solutions in [core areas/services, e.g., UX/UI
             design, software development]. We work closely with clients to bring
@@ -326,8 +326,7 @@ const Internship: React.FC = () => {
       <Benefits />
       <Faq />
       <ByteupriseNews />
-      <SpecificQue />
-
+      <SpecificQue /> 
       <Footer />
     </main>
   );

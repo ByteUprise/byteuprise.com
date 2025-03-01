@@ -146,17 +146,17 @@ const GraduateScroll = () => {
         <div className='h-[430px]'>
         <div className="my-marquee-animateS middle gap-2 md:gap-4">
             {graduates.map((item, idx) => (
-              <div key={idx} className="flex flex-col gap-2 w-[160px] bg-[#8C52FF] rounded-2xl  h-[310.02px]">
+              <div key={idx} className="flex flex-col gap-2  bg-[#8C52FF] rounded-2xl  h-[310.02px]">
                 <Image
                   src={'/graduate1.png'}
                   alt={item.name}
                   width={160}
                   height={140}
-                ></Image>
-                <div className='flex flex-col items-center gap-2'>
+                 className='w-full'></Image>
+                <div className='flex flex-col items-center justify-center gap-2'>
                   <h1 className='text-white font-bold'>{item.name}</h1>
                   <p className='text-white'>{item.profession}</p>
-                  <p className='text-white items-center'>{item.description}</p>
+                  <p className='text-white text-center items-center'>{item.description}</p>
                 </div>
               </div>
             ))}
@@ -167,17 +167,17 @@ const GraduateScroll = () => {
         <div className='h-[430px]'>
         <div className="my-marquee-animateS gap-2 md:gap-4">
             {graduates.map((item, idx) => (
-              <div key={idx} className="flex flex-col gap-2 w-[160px] bg-[#8C52FF] rounded-2xl  h-[310.02px]">
+              <div key={idx} className="flex flex-col gap-2  bg-[#8C52FF] rounded-2xl  h-[310.02px]">
                 <Image
                   src={'/graduate2.png'}
                   alt={item.name}
                   width={160}
                   height={140}
-                ></Image>
+                className='w-full'></Image>
                 <div className='flex flex-col items-center gap-2'>
                   <h1 className='text-white font-bold'>{item.name}</h1>
                   <p className='text-white'>{item.profession}</p>
-                  <p className='text-white items-center'>{item.description}</p>
+                  <p className='text-white text-center items-center'>{item.description}</p>
                 </div>
               </div>
             ))}

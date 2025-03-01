@@ -8,7 +8,7 @@ const specificQuestion = [
       que: "Send us your inquiries",
       ans: (
         <div className="text-white">
-          <p className="text-white text-xl pb-8">
+          <p className="text-white text-[16px] md:text-xl pb-8">
             Thank you for your interest in Accentures services. Please provide
             the following information about your business needs to help us serve
             you better. This information will enable us to route your request to
@@ -17,7 +17,7 @@ const specificQuestion = [
           </p>
           <div className="flex flex-col gap-4">
             <div>
-              <label className="text-white text-2xl" htmlFor="fname">
+              <label className="text-white text-[20px] md:text-2xl" htmlFor="fname">
                 {" "}
                 First name
               </label>
@@ -28,7 +28,7 @@ const specificQuestion = [
               ></input>
             </div>
             <div>
-              <label className="text-white text-2xl" htmlFor="lname">
+              <label className="text-white text-[20px] md:text-2xl" htmlFor="lname">
                 {" "}
                 Last name
               </label>
@@ -39,7 +39,7 @@ const specificQuestion = [
               ></input>
             </div>
             <div>
-              <label className="text-white text-2xl" htmlFor="email">
+              <label className="text-white text-[20px]  md:text-2xl" htmlFor="email">
                 Email address
               </label>
               <input
@@ -49,7 +49,7 @@ const specificQuestion = [
               ></input>
             </div>
             <div>
-              <label className="text-white text-2xl" htmlFor="country">
+              <label className="text-white text-[20px] md:text-2xl" htmlFor="country">
                 Country region
               </label>
               <input
@@ -59,7 +59,7 @@ const specificQuestion = [
               ></input>
             </div>
             <div>
-              <label className="text-white text-2xl" htmlFor="help">
+              <label className="text-white text-[20px]  md:text-2xl" htmlFor="help">
                 How can help you?
               </label>
               <input
@@ -76,7 +76,7 @@ const specificQuestion = [
       que: "Explore Internship Domains",
       ans: (
         <div className="pr-20">
-          <h1 className="text-white font-bold text-[30px]">
+          <h1 className="text-white font-bold text-[20px] md:text-[30px]">
             want to look at current job listings
           </h1>
           <Link href="" className="">
@@ -84,18 +84,18 @@ const specificQuestion = [
               SEARCH JOB AND SUBMIT YOUR RESUME
             </span>
           </Link>
-          <p className="text-white text-xl">
+          <p className="text-white text-[16px] md:text-xl">
             Accenture seeks a diverse range of proffesnols to delivar
             specialized capabulities and solutions to clients across all
             industries.
           </p>
-          <h1 className="text-white font-bold text-[30px]">Send us an Email</h1>
+          <h1 className="text-white font-bold text-[16px] md:text-[30px]">Send us an Email</h1>
           <p className="text-white">
             Please complete all fields below so that we are respond to enqery
           </p>
           <div className="flex flex-col gap-4">
             <div>
-              <label className="text-white text-2xl" htmlFor="fname">
+              <label className="text-white text-[20px]  md:text-2xl" htmlFor="fname">
                 {" "}
                 First name
               </label>
@@ -106,7 +106,7 @@ const specificQuestion = [
               ></input>
             </div>
             <div>
-              <label className="text-white text-2xl" htmlFor="lname">
+              <label className="text-white text-[20px]  md:text-2xl" htmlFor="lname">
                 {" "}
                 Last name
               </label>
@@ -117,7 +117,7 @@ const specificQuestion = [
               ></input>
             </div>
             <div>
-              <label className="text-white text-2xl" htmlFor="email">
+              <label className="text-white text-[20px]  md:text-2xl" htmlFor="email">
                 Email address
               </label>
               <input
@@ -127,7 +127,7 @@ const specificQuestion = [
               ></input>
             </div>
             <div>
-              <label className="text-white text-2xl" htmlFor="country">
+              <label className="text-white text-[20px] md:text-2xl" htmlFor="country">
                 Country region
               </label>
               <input
@@ -137,7 +137,7 @@ const specificQuestion = [
               ></input>
             </div>
             <div>
-              <label className="text-white text-2xl" htmlFor="help">
+              <label className="text-white text-[20px] md:text-2xl" htmlFor="help">
                 How can help you?
               </label>
               <input
@@ -154,7 +154,7 @@ const specificQuestion = [
       que: "For Job Seekers",
       ans: (
         <div className="pr-20">
-          <h1 className="text-white font-bold text-[30px]">
+          <h1 className="text-white font-bold text-[24px] md:text-[30px]">
             want to look at current job listings
           </h1>
           <Link href="" className="">
@@ -162,18 +162,18 @@ const specificQuestion = [
               SEARCH JOB AND SUBMIT YOUR RESUME
             </span>
           </Link>
-          <p className="text-white text-xl">
+          <p className="text-white text-[16px] md:text-xl">
             Accenture seeks a diverse range of proffesnols to delivar
             specialized capabulities and solutions to clients across all
             industries.
           </p>
-          <h1 className="text-white font-bold text-[30px]">Send us an Email</h1>
-          <p className="text-white">
+          <h1 className="text-white font-bold text-[16px] md:text-[30px]">Send us an Email</h1>
+          <p className="text-white text-[16px]">
             Please complete all fields below so that we are respond to enqery
           </p>
           <div className="flex flex-col gap-4">
             <div>
-              <label className="text-white text-2xl" htmlFor="fname">
+              <label className="text-white text-[20px] md:text-2xl" htmlFor="fname">
                 First name
               </label>
               <input
@@ -183,7 +183,7 @@ const specificQuestion = [
               ></input>
             </div>
             <div>
-              <label className="text-white text-2xl" htmlFor="lname">
+              <label className="text-white text-[20px] md:text-2xl" htmlFor="lname">
                 Last name
               </label>
               <input
@@ -193,7 +193,7 @@ const specificQuestion = [
               ></input>
             </div>
             <div>
-              <label className="text-white text-2xl" htmlFor="email">
+              <label className="text-white text-[20px] md:text-2xl" htmlFor="email">
                 Email address
               </label>
               <input
@@ -203,7 +203,7 @@ const specificQuestion = [
               ></input>
             </div>
             <div>
-              <label className="text-white text-2xl" htmlFor="country">
+              <label className="text-white text-[20px]  md:text-2xl" htmlFor="country">
                 Country region
               </label>
               <input
@@ -213,7 +213,7 @@ const specificQuestion = [
               ></input>
             </div>
             <div>
-              <label className="text-white text-2xl" htmlFor="help">
+              <label className="text-white text-[20px] md:text-2xl" htmlFor="help">
                 How can help you?
               </label>
               <input
@@ -230,30 +230,30 @@ const specificQuestion = [
       que: "News and Media Updates",
       ans: (
         <div>
-          <h1 className="text-white font-bold text-3xl pb-6 border-b-2 border-solid border-white">
+          <h1 className="text-white font-bold text-[24px] md:text-3xl pb-6 border-b-2 border-solid border-white">
             Media Contacts
           </h1>
           <div className="flex flex-col lg:flex-row gap-6">
             <div className="">
-              <h2 className="text-white font-bold text-[30px] p-6">
+              <h2 className="text-white font-bold text-[24px] md:text-[30px] p-6">
                 ByteUprise corporate communications and media relations
               </h2>
               <div className="flex flex-col md:flex-row gap-4">
                 <div className="border-2 border-white p-4 rounded-xl">
-                  <h1 className="text-white text-xl font-bold">Pratik Dahat</h1>
-                  <p className="text-white text-xl">pratikdahat01@gmail.com</p>
+                  <h1 className="text-white text-[16px] md:text-xl font-bold">Pratik Dahat</h1>
+                  <p className="text-white text-[16px] md:text-xl">pratikdahat01@gmail.com</p>
                 </div>
                 <div className="border-2 border-white p-4 rounded-xl">
-                  <h1 className="text-white text-xl font-bold">Pratik Dahat</h1>
-                  <p className="text-white text-xl">pratikdahat01@gmail.com</p>
+                  <h1 className="text-white text-[16px] md:text-xl font-bold">Pratik Dahat</h1>
+                  <p className="text-white text-[16px] md:text-xl">pratikdahat01@gmail.com</p>
                 </div>
               </div>
             </div>
             <div>
-              <h2 className="text-white font-bold text-[30px]">New Queries</h2>
+              <h2 className="text-white font-bold text-[24px] md:text-[30px]">New Queries</h2>
               <div className="border-2 border-white p-4 rounded-xl">
-                <h1 className="text-white text-xl font-bold">Pratik Dahat</h1>
-                <p className="text-white text-xl">pratikdahat01@gmail.com</p>
+                <h1 className="text-white text-[16px] md:text-xl font-bold">Pratik Dahat</h1>
+                <p className="text-white text-[16px] md:text-xl">pratikdahat01@gmail.com</p>
               </div>
             </div>
           </div>
@@ -273,14 +273,14 @@ const SpecificQue=()=>{
    };
     return(
       <section className="px-[20px] md:px-[105px] py-20">
-      <h1 className="text-white text-center text-4xl  font-bold mb-16">
+      <h1 className="text-white text-center text-[32px] md:text-4xl  font-bold mb-16">
         For specific questions, get in touch below
       </h1>
       {specificQuestion.map((item, index) => (
         <div key={index} className="mb-6">
           <details className="group border-2 border-[#8C52FF] bg-black">
-            <summary className="flex justify-between items-center w-full p-6 cursor-pointer list-none bg-gray" onClick={()=>handleClick(index)}>
-              <span className={` font-[FK Grotesk Neue Trial] font-semibold text-xl ml-6 ${rotations[index]?'text-[#8C52FF]': 'text-white'}`}>
+            <summary className="flex justify-between items-center w-full p-4 md:p-6 cursor-pointer list-none bg-gray" onClick={()=>handleClick(index)}>
+              <span className={` font-[FK Grotesk Neue Trial] font-semibold text-[16px] md:text-xl ml-6 ${rotations[index]?'text-[#8C52FF]': 'text-white'}`}>
                 {item.que}
               </span>
               <svg

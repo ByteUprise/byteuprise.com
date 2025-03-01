@@ -8,8 +8,8 @@ const ViewCurriculumbutton = () => {
         const ripple = button.querySelector('.ripple') as HTMLElement;
         
         // Center the ripple effect on the button
-        ripple.style.left = '-5%';
-        ripple.style.top = '50%';
+        ripple.style.left = '10%';
+        ripple.style.top = '20%';
         ripple.classList.add('animate-ripple');
       };
     
@@ -20,16 +20,17 @@ const ViewCurriculumbutton = () => {
       };
 
   return (
-    <div className="main inline-block">
-      <button
-        onMouseEnter={handleMouseEnter}
-        onMouseLeave={handleMouseLeave}
-        className="animated-button text-[#8C52FF] relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] hover:text-[white] px-8 py-2 w-full md:w-auto md:py-4 rounded-s-full rounded-e-full m-2 transition-all duration-300 overflow-hidden"
-      >
-        <span className="ripple absolute w-full h-full bg-white/30 rounded-full -translate-x-1/2 -translate-y-1/2"></span>
-        View Curriculum →
-      </button>
-    </div>
+    <div className="flex justify-center md:justify-start mt-2 mb-2">
+    <button
+      onMouseEnter={handleMouseEnter}
+      onMouseLeave={handleMouseLeave}
+      className="group relative inline-block border-[1px] text-xl border-[#8C52FF] hover:bg-[#8C52FF] px-8 py-2 rounded-full transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white"
+    >
+      <span className="ripple absolute w-[100%] h-full bg-white/20 rounded-full -translate-x-[60%] -translate-y-[20%] hover:opacity-0 transition-all duration-300"></span>
+      
+     View Curriculum →
+    </button>
+  </div>
   )
 }
 

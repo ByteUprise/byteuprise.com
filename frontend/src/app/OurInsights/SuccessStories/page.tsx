@@ -6,6 +6,7 @@ import Image from 'next/image'
 import Byteuprisemorquee from '@/components/byteuprisemorquee'
 import ReadMorebutton from '@/components/Buttons/ReadMorebutton'
 import Interns from '@/components/Interns'
+import Link from 'next/link'
 const successStories=[
     {
         name:'MoKeriy',
@@ -152,11 +153,9 @@ const Success = () => {
             <div className='bg-[#909090] flex flex-row items-center overflow-x-auto scrollbar-hide gap-6'>
             {successStories.map((item,index)=>(
                 <div key={index} className={`flex flex-row flex-shrink-0 gap-24 w-[700] h-[300] px-10 pt-10 ${item.color}`}>
-                    <div className='relative  overflow-hidden'>
+                    <div className='relative  overflow-hidden '>
                     <Image src={item.image} alt='success' width={300} height={270} className=' relative'></Image>
-                    {/* <svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg" className='p-4 hover:stroke-white  stroke-[#8C52FF] hover:bg-[#8C52FF] rounded-full bg-white top-[-215px]  relative' >
-                     <path d="M10.417 36.1118V13.8895C10.417 12.0571 10.417 11.1399 10.8026 10.5977C11.1392 10.1245 11.6579 9.81384 12.2338 9.73956C12.8934 9.65449 13.7024 10.086 15.3181 10.9477L36.1514 22.0588L36.159 22.0621C37.9446 23.0144 38.8377 23.4908 39.1307 24.1257C39.3863 24.6796 39.3863 25.3189 39.1307 25.8728C38.8373 26.5086 37.942 26.9869 36.1514 27.9419L15.3181 39.053C13.7013 39.9153 12.8937 40.3451 12.2338 40.26C11.6579 40.1857 11.1392 39.8751 10.8026 39.4019C10.417 38.8597 10.417 37.9442 10.417 36.1118Z"  strokeWidth="6" strokeLinecap="round" strokeLinejoin="round"/>
-                    </svg>   */}
+
                     <a href='/video.mp4' target='-blank'>
                         <Image src={'/images/Play-1.svg'} alt='play' width={60} height={60} className='p-4   rounded-full bg-white top-[-120px]  relative'></Image>
                     </a>
@@ -179,35 +178,35 @@ const Success = () => {
                 impactful digital products</p>
         <Interns/>
        </section>
-       <section className='px-[20px] lg:px-[75px] mb-16'>
-        <h1 className='text-white font-bold text-[32px] md:text-5xl text-center mb-16'>Read stories from teams like yours</h1>
-        <div className='grid grid-cols-1 md:grid-cols-2 gap-16'>
-        {Stories.map((item,index)=>(
-            <div key={index} className='flex flex-col'>
-                <div key={index} className='flex flex-row  rounded-2xl  mb-6'>
+       <section className='px-[20px] lg:px-[75px] mb-16 '>
+    <h1 className='text-white font-bold text-[32px] md:text-5xl text-center mb-16'>Read stories from teams like yours</h1>
+    <div className='grid grid-cols-1 md:grid-cols-2 gap-16 '>
+        {Stories.map((item, index) => (
+            <div key={index} className='flex flex-col '> {/* Added px-16 here */}
+                <div key={index} className='flex flex-row rounded-2xl mb-6'>
                     <div className='relative overflow-hidden rounded-l-2xl bg-[#BFBFBF] px-4 pt-4 md:px-10'>
-                    <Image src={'/successstories.png'} alt='success' width={350} height={270} className=''></Image>
+                        <Image src={'/successstories.png'} alt='success' width={350} height={270} className=''></Image>
                     </div>
-                    <div className={`flex flex-col lg:flex-row items-center justify-center rounded-r-2xl lg:w-[300px] lg:gap-6  ${item.color}`}>
+                    <div className={`flex flex-col lg:flex-row items-center justify-center rounded-r-2xl lg:w-[300px] lg:gap-6 ${item.color}`}>
                         <Image src={item.logo} alt='logo' width={30} height={30} className='w-[30px] h-[30px]' ></Image>
-                        <h1 className={` text-[20px]  lg:text-2xl font-bold   ${item.textColor}`}>{item.company}</h1>
+                        <h1 className={`text-[20px] lg:text-2xl font-bold ${item.textColor}`}>{item.company}</h1>
                     </div>
-                   
                 </div>
                 <div className='flex-1'>
                     <h2 className='text-white font-bold text-center md:text-left text-[20px] md:text-xl mb-4'>Design agency Nietzsche manages clients and projects in one place with ByteUprise</h2>
                     <p className='text-gray-600 md:text-lg mb-4 text-center md:text-left text-[16px]'>Nietzsche is a design agency founded in 2017. We spoke with their co-founders, Bobby Barrett and Jillian McTigue, about how they manage clients and projects in one place with ByteUprise.</p>
-                    <ReadMorebutton/>
+                    <Link href={'/OurInsights/SuccessStories/CustomerStories'}><ReadMorebutton/></Link>
                 </div>
             </div>
-            ))}
-        </div>
-       </section>
-       <section className='mb-16 px-[20px] lg:px-[105px]'>
+        ))}
+    </div>
+</section>
+
+       <section className='mb-16 px-[20px] '>
        <h1 className='text-white font-bold text-[32px] md:text-4xl text-center mb-16'>We’ve built  partnerships <br/>with the ambitious brands across the globe</h1>
-       <div className='grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 md:px-20 gap-6 md:gap-16'>
+       <div className='grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 md:px-20 gap-6 lg:gap-14 md:gap-16'>
         {companies.map((item,index)=>(
-            <div key={index} className='flex items-center gap-4'>
+            <div key={index} className='flex items-center gap-4 '>
                 <Image src={item.logo} alt='logo' width={30} height={30} className='w-[30px] h-[30px]'></Image>
                 <h1 className='text-white font-bold text-[16px] md:text-xl hover:text-[#8C52FF]'>{item.name}</h1>
             </div>

@@ -24,7 +24,7 @@ const Training = () => {
             real-world projects.
           </p>
           <div className="flex flex-col md:flex-row gap-6">
-            <button className="dm-sans px-5 py-2 rounded-s-full rounded-e-full bg-[#8C52FF] border-[1px] border-[#8C52FF] hover:bg-transparent hover:border-white transition-all duration-300 m-2">
+            <button className="dm-sans px-5 py-4 rounded-s-full rounded-e-full bg-[#8C52FF] border-[1px] border-[#8C52FF] hover:bg-transparent hover:border-white transition-all duration-300 m-2">
               Explore Programs
             </button>
             <ViewCurriculumButton />
@@ -35,8 +35,8 @@ const Training = () => {
             src="/images/desktop.gif"
             alt="Tech workspace"
             width={1024}
-            height={500}
-            className="rounded-lg w-full h-80 md:h-[500px] object-cover"
+            height={400}
+            className="rounded-lg w-full h-80 md:h-[400px] object-cover"
           />
         </div>
       </section>
@@ -112,7 +112,7 @@ const Training = () => {
       </section>
 
       {/* Features Section */}
-      <section className="px-[20px] md:px-[160px] py-20 md:py-40 bg-black">
+      <section className="px-[20px] md:px-[105px] py-20 md:py-40 bg-black">
         <div className="text-center mb-12 md:mb-24">
           <h2 className="text-purple-500 text-[16px] md:text-2xl md:text-4xl mb-6">
             Features

@@ -61,7 +61,7 @@ const Faq = () => {
           <div key={index} className="mb-6">
             <details className="group border-2 border-[#8C52FF] rounded-xl bg-black px-4">
               <summary className="flex justify-between items-center w-full p-4  cursor-pointer list-none bg-black" onClick={()=>handleClick(index)}>
-                <span className={`font-[FK Grotesk Neue Trial] font-semibold text-xl ml-6 ${rotations[index]?'text-[#8C52FF]': 'text-white'}`}>
+                <span className={`font-[FK Grotesk Neue Trial] font-semibold text-[16px] md:text-xl ml-6 ${rotations[index]?'text-[#8C52FF]': 'text-white'}`}>
                   {item.question}
                 </span>
                 <svg
@@ -81,8 +81,8 @@ const Faq = () => {
                 </svg>
               </summary>
               <div className="bg-black border-t-2 border-[#8C52FF] p-4">
-                <p className="text-white text-xl mb-6">{item.ans}</p>
-                <button className="bg-[#8C52FF] text-white text-xl font-bold p-4 rounded-full">
+                <p className="text-white text-[16px] md:text-xl mb-6">{item.ans}</p>
+                <button className="bg-[#8C52FF] text-white text-[16px] md:text-xl font-bold p-2 md:p-4 rounded-full">
                   Learn More
                 </button>
               </div>

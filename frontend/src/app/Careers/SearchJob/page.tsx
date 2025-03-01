@@ -5,6 +5,7 @@ import { FaMapMarkerAlt, FaBuilding, FaShareAlt, FaHeart, FaBookmark } from 'rea
 import Footer from "@/components/footer";
 import Header from "@/components/Header/Header";
 import ApplyNow from '@/components/Buttons/ApplyNow'
+import Link from 'next/link';
 
 const jobListings = [
   {
@@ -136,7 +137,7 @@ export default function SearchJob(){
               ))}
             </div>
             <p className="text-white text-[20px]">{job.description}</p>
-           <ApplyNow/>
+            <Link href={'/Careers/ApplyNow'}><ApplyNow/></Link>
           </div>
         </div>
       ))}
