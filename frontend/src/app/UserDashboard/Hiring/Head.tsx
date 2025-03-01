@@ -7,22 +7,23 @@ import Image from "next/image";
 
 export default function Head() {
   return (
-    <div className="bg-black text-white lg:pl-16 lg:pr-16 overflow-x-hidden pb-10">
-      <div className="flex flex-wrap justify-between items-center h-auto w-full px-4 md:px-8">
-        <div className="flex justify-center md:justify-start w-full md:w-auto">
+    <div className="bg-black text-white lg:px-6 overflow-x-hidden pb-10">
+      <div className="flex flex-wrap justify-between items-center h-auto w-full  md:px-8 ">
+        <div className="flex justify-center md:justify-start w-full md:w-auto ">
           <Image
             src="/images/i-1.png"
-            height={100}
+            height={90}
             width={100}
-            className="h-[100px] w-[100px]"
+            className="h-[90px] w-[100px]"
             alt="image"
+            priority
           />
         </div>
         <div className="flex flex-wrap gap-4 justify-center items-center w-full md:w-auto">
           <div className="relative">
             <input
               placeholder="Search anything...."
-              className="px-40 py-3 rounded-[10px] w-full md:w-auto text-[12px]"
+              className="py-3 rounded-[10px] lg:w-[500px] w-[400px] text-[12px] text-gray-500 text-center"
             />
             {/* Positioned the icon inside the input box */}
             <div className="h-[30px] w-[30px] rounded-[10px] border border-[#8C52FF] absolute right-2 top-1 flex justify-center items-center">
@@ -32,26 +33,27 @@ export default function Head() {
 
           <div className="flex gap-8 flex-wrap justify-center md:justify-start items-center md:pb-4 sm:pb-4 pb-4">
             {/* ICONS */}
-            <div className="flex gap-8">
+            <div className="flex gap-8 mt-1">
               <FaBell className="text-[#8C52FF] text-[30px] hover:cursor-pointer mt-2" />
               <IoSettingsSharp className="text-[#8C52FF] text-[30px] hover:cursor-pointer mt-2" />
             </div>
           </div>
-          <div className="mt-2 md:mb-4 sm:mb-4 mb-4">
+          <div className="mt-3 md:mb-4 sm:mb-4 mb-4 ">
             <Image
               src="/images/i-2.png"
               alt="Profile"
               className="rounded-full w-12 h-12"
               height={48}
               width={48}
+              priority
             />
           </div>
         </div>
       </div>
 
       {/* NAVBAR */}
-      <div className="pl-4 pr-4">
-        <div className="w-[100%] lg:h-[40px] bg-[#3D3D3D] rounded-[20px] mt-10">
+      <div className="pl-4 pr-4 lg:px-10">
+        <div className="w-[100%] h-auto bg-[#3D3D3D] rounded-[20px] mt-10">
           <ul className="flex flex-wrap justify-center gap-4 p-2">
             <li>DASHBOARD</li>
             <li>INTERNSHIP</li>
@@ -64,7 +66,7 @@ export default function Head() {
         </div>
       </div>
 
-      <div className="flex flex-wrap mt-10 items-center justify-center lg:justify-between gap-[5rem]">
+      <div className="flex flex-wrap mt-10 items-center justify-center lg:justify-between gap-[5rem] lg:px-10">
         {/* Profile Info Section */}
         <div className="flex items-center gap-2">
           <div>
