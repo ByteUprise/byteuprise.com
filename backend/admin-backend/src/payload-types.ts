@@ -67,6 +67,7 @@ export interface Config {
   blocks: {};
   collections: {
     admins: Admin;
+    internships: Internship;
     'payload-locked-documents': PayloadLockedDocument;
     'payload-preferences': PayloadPreference;
     'payload-migrations': PayloadMigration;
@@ -74,6 +75,7 @@ export interface Config {
   collectionsJoins: {};
   collectionsSelect: {
     admins: AdminsSelect<false> | AdminsSelect<true>;
+    internships: InternshipsSelect<false> | InternshipsSelect<true>;
     'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
     'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
     'payload-migrations': PayloadMigrationsSelect<false> | PayloadMigrationsSelect<true>;
@@ -129,14 +131,50 @@ export interface Admin {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "internships".
+ */
+export interface Internship {
+  id: string;
+  title: string;
+  type: 'bytestart' | 'byteboost' | 'bytepro';
+  subType: 'software' | 'android' | 'data-science' | 'ui-ux' | 'ai' | 'web';
+  isPaid?: boolean | null;
+  price?: number | null;
+  /**
+   * Duration in months
+   */
+  duration: number;
+  skillsDeveloped?:
+    | {
+        skill: string;
+        id?: string | null;
+      }[]
+    | null;
+  /**
+   * Users assigned to this internship
+   */
+  assignedTo?: (string | Admin)[] | null;
+  startDate: string;
+  endDate: string;
+  status?: ('active' | 'completed' | 'pending') | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "payload-locked-documents".
  */
 export interface PayloadLockedDocument {
   id: string;
-  document?: {
-    relationTo: 'admins';
-    value: string | Admin;
-  } | null;
+  document?:
+    | ({
+        relationTo: 'admins';
+        value: string | Admin;
+      } | null)
+    | ({
+        relationTo: 'internships';
+        value: string | Internship;
+      } | null);
   globalSlug?: string | null;
   user: {
     relationTo: 'admins';
@@ -193,6 +231,30 @@ export interface AdminsSelect<T extends boolean = true> {
   hash?: T;
   loginAttempts?: T;
   lockUntil?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "internships_select".
+ */
+export interface InternshipsSelect<T extends boolean = true> {
+  title?: T;
+  type?: T;
+  subType?: T;
+  isPaid?: T;
+  price?: T;
+  duration?: T;
+  skillsDeveloped?:
+    | T
+    | {
+        skill?: T;
+        id?: T;
+      };
+  assignedTo?: T;
+  startDate?: T;
+  endDate?: T;
+  status?: T;
+  updatedAt?: T;
+  createdAt?: T;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
