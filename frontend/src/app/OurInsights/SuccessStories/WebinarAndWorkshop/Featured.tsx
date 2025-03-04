@@ -13,7 +13,7 @@ const Featured = () => {
       description:
         "Discover the latest digital marketing trends and strategies in our featured past webinar. Click on the 'Watch Replay' button to watch the webinar.",
       speaker: "Michael Smith",
-      date: "mon 12 March",
+      date: "Mon 12 March",
       time: "01:00 PM - 03:00 PM",
       imageUrl: "/images/marketing.png",
       buttonText: "Watch Replay",
@@ -23,7 +23,7 @@ const Featured = () => {
       description:
         "Discover the latest digital marketing trends and strategies in our featured past webinar. Click on the 'Watch Replay' button to watch the webinar.",
       speaker: "Michael Smith",
-      date: "mon 12 March",
+      date: "Mon 12 March",
       time: "01:00 PM - 03:00 PM",
       imageUrl: "/images/marketing.png",
       buttonText: "Watch Replay ",
@@ -128,26 +128,36 @@ const Featured = () => {
         {webinars.map((webinar) => (
           <div
             key={webinar.id}
-            className="flex-shrink-0 w-[900px] h-[300px] rounded-lg flex items-center justify-center  snap-center shadow-md hover:shadow-lg transition-shadow bg-black text-white border border-white"
+          className="flex p-2 m-8  "
+
           >
-            <div className="flex">
+            <div className="  h-auto w-full lg:w-[550px] flex-shrink-0 w-full sm:w-[600px] md:w-[750px] lg:w-[900px]
+           h-[200px] sm:h-[250px] md:h-[300px] rounded-lg flex items-center justify-center snap-center shadow-md
+            hover:shadow-lg transition-shadow bg-black text-white border border-white" >
               <div className="h-[100%] w-[50%]">
-                <p className="pl-8 pt-3 text-lg">{webinar.description}</p>
+                <p className=" pl-8 pt-5 text-sm sm:text-base md:text-xl">{webinar.description}</p>
                 <p className="pl-8 pt-5">Guest speaker</p>
                 <p className="pl-8 text-[#8C52FF] text-xl font-bold">
                   {webinar.speaker}
                 </p>
 
                 <div className="flex item-center mt-7 gap-5">
-                  <div className="">
-                    <p className="pl-8">
-                      {webinar.date.split(" ")[0]}{" "}
-                      <span className="text-3xl text-white font-bold">{webinar.date.split(" ")[1]}</span>
-                      <span className="text-3xl text-white font-bold" >{webinar.date.split(" ")[2]}</span>
+                <div className="">
+                    <p className="pl-8 flex items-center gap-2">
+                      {webinar.date.split(" ")[0]} {/* "Mon" */}
+                      <span className="text-3xl text-white font-bold">
+                        {webinar.date.split(" ")[1]} {/* "12" */}
+                      </span>
+                      <span className="text-3xl text-white font-bold">
+                        {webinar.date.split(" ")[2]} {/* "March" */}
+                      </span>
                     </p>
 
-                    <p className="ml-8 bg-[#8C52FF]">{webinar.time}</p>
+                    <p className="ml-8 bg-[#8C52FF] px-4 py-1 text-white rounded-md">
+                      {webinar.time}
+                    </p>
                   </div>
+
                   <div className="mt-2">
                     <button
                       onMouseEnter={handleMouseEnter}
@@ -161,13 +171,13 @@ const Featured = () => {
                   </div>
                 </div>
               </div>
-              <div>
+              <div className="flex justify-center sm:justify-start p-2 sm:p-2 h-100 w-100 ">
                 <Image
                   src={webinar.imageUrl}
                   alt="marketingImg"
                   height={300}
                   width={420}
-                  className="pl-10 pt-1"
+                  className="pl-10 pt-1  "
                 />
               </div>
             </div>
