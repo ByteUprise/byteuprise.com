@@ -73,7 +73,7 @@ export default function CaseStudies() {
           <h1 className="md:text-6xl text-[40px] text-center md:text-left  font-bold mt-8">Case Studies</h1>
           <h1 className="md:text-2xl text-[24px] font-bold text-[#8C52FF] text-center md:text-left  mt-4">Our Work in Action</h1>
 
-          <p className="md:text-2xl text-[20px] text-center md:text-left  text-gray-300 mt-4">
+          <p className="md:text-2xl text-[20px] text-center font-inter md:text-left  text-gray-300 mt-4">
             Explore our web design case studies to see how we craft experiences that look great, perform well, 
             and drive serious results.
           </p>
@@ -95,7 +95,7 @@ export default function CaseStudies() {
               />
               {/* Text Overlay in Center */}
               <div className="absolute inset-0 flex justify-center items-center">
-                <h2 className="text-3xl font-extrabold text-white px-6 py-3 rounded-lg">
+                <h2 className="text-3xl font-inter text-white px-6 py-3 rounded-lg">
                   {study.title}
                 </h2>
               </div>

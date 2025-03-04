@@ -185,7 +185,8 @@ const Featured = () => {
         ))}
       </div>
 
-      {/* Buttons Container */}
+      {/* Buttons Container 
+      */}
       <div className="w-full flex justify-end gap-4">
         {showLeftButton && (
           <button

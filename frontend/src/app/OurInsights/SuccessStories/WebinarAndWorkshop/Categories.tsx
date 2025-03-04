@@ -65,7 +65,8 @@ export default function Categories() {
         </div>
       </div>
 
-      {/* CARD PORTION */}
+      {/* CARD PORTION
+       */}
 
       <div className="relative flex flex-col lg:flex-row gap-[4rem] px-2 md:px-50 items-center justify-center mt-4 md:mt-0">
         {webinars.map((webinar) => (
