@@ -13,9 +13,9 @@ interface CardProps {
 
 const Card: React.FC<CardProps> = ({ cardData }) => {
   return (
-    <div className="flex justify-center items-center flex-col rounded-3xl h-96 w-[18.1rem] my-4 mx-5 py-[0.05rem] bg-gradient-to-r from-[#4C4C4C] to-[#8C52FF] relative">
+    <div className="flex justify-center items-center  flex-col rounded-3xl h-96 md:w-[18.1rem] my-4 md:mx-6  py-[0.05rem] bg-gradient-to-r from-[#4C4C4C] to-[#8C52FF] relative">
       <div
-        className="flex justify-center items-center flex-col px-5 rounded-3xl h-96 w-72 bg-custom-gradient"
+        className="flex justify-center items-center flex-col px-5 rounded-3xl h-96 md:w-72 bg-custom-gradient"
       >
         <div className="flex flex-col space-y-3 justify-center items-center px-5">
           <div className='bg-[#8C52FF] rounded-full h-16 w-16 flex justify-center items-center'>

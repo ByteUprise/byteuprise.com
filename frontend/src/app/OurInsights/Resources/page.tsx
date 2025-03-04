@@ -8,6 +8,7 @@ import Card from "@/app/UserDashboard/Internships/Card";
 import Learning from "./Learning";
 import Library from "@/app/UserDashboard/ResourceAndLearning/Library";
 import { FaArrowRightLong } from "react-icons/fa6";
+import Image from "next/image";
 
 const Domain: React.FC = () => {
   const roadmaps = [
@@ -56,14 +57,17 @@ const Domain: React.FC = () => {
 
       <Header />
 
-      <div className=" md:max-w-6xl max-w-xl h-[300px] md:h-[700px] md:mx-auto  bg-[url('/ResourcesBg.png')] bg-cover bg-center">
-        <button className=" text-lg dm-sans px-5 py-1 rounded-s-full rounded-e-full bg-[#8C52FF] border-[1px] border-[#8C52FF] hover:bg-transparent hover:border-[#8C52FF] transition-all duration-300 mt-[600px] md:ml-[100px] ml-[20px] lg:ml-[14rem]">
+      <div className="relative">
+      <Image src={'/ResourcesBg.png'} alt="" width={1300} height={700} className=" w-full h-[500px] md:h-[700px] py-24"></Image>
+      <div className="relative top-[-160px] md:top-[-200px]">
+        <button className=" text-lg dm-sans px-5 py-1 rounded-s-full rounded-e-full bg-[#8C52FF] border-[1px] border-[#8C52FF] hover:bg-transparent hover:border-[#8C52FF] transition-all duration-300 md:ml-[150px] ml-[20px] lg:ml-[20rem]">
           Get Started
         </button>
         <BrowseCourses />
       </div>
+      </div>
       <section>
-        <div className=" bg-black text-white px-2  py-12">
+        <div className=" bg-black text-white px-2  md:mt-24">
           <h1 className="text-3xl font-bold text-center">
             Internship Programs
           </h1>
@@ -92,7 +96,8 @@ const Domain: React.FC = () => {
                 className="h-[400px] bg-custom-gradient-2 hover:bg-custom-gradient border border-[#8C52FF] w-full lg:w-[350px] relative"
               >
                 <div>
-                  <img
+                  <Image
+                    alt='image'
                     src={item.image}
                     height={200}
                     width={200}

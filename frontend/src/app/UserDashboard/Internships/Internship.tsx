@@ -86,7 +86,7 @@ export default function Internship() {
                     : "#F80404",
                 width: item.status === "Under Review" ? "80px" : "60px",
               }}
-              className="h-[20px] flex justify-center items-center rounded-full mb-4 w-full sm:w-1/4 lg:mr-4"
+              className="h-auto  flex justify-center items-center rounded-full mb-4 w-full sm:w-1/4 lg:mr-4"
             >
               <p className="text-[10px] ">{item.status}</p>
             </div>

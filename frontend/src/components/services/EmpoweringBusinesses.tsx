@@ -22,10 +22,11 @@ const Empowering: React.FC = () => {
 
   const images = [
     "/images/1.png",
-    "/images/image2.jpg",
-    "/images/image3.jpg",
-    "/images/image4.jpg",
-    "/images/image5.jpg",
+    "/images/1.png",
+    "/images/1.png",
+    "/images/1.png",
+    "/images/1.png",
+   
   ];
 
   React.useEffect(() => {

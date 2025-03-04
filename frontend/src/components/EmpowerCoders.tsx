@@ -28,10 +28,10 @@ const EmpowerCoders = () => {
       >
         {/* Top Section */}
         <div className="mb-10 px-4 py-4">
-          <h3 className="text-purple-400 text-[28px] md:text-2xl  m-2 md:m-0 md:mb-6 uppercase font-bold">
+          <h3 className="text-purple-400 text-[28px] md:text-left text-center md:text-2xl  m-2 md:m-0 md:mb-6 uppercase font-bold">
             Who are We
           </h3>
-          <h1 className="text-white text-[28px] md:text-4xl lg:text-5xl mb-10 font-bold mt-2">
+          <h1 className="text-white md:text-left text-center text-[28px] md:text-4xl lg:text-5xl mb-10 font-bold mt-2">
             Inspiring Innovation, <br /> Transforming Futures
           </h1>
           <p className="text-gray-300 text-[16px] lg:text-lg mt-4 mb-2">
@@ -40,7 +40,7 @@ const EmpowerCoders = () => {
             we are and how we’re shaping the future of coding education.
           </p>
           <button
-            className="border-[1.5px] border-[#8357DA] border-solid  rounded-full text-white px-5 text-lg md:text-xl font-bold py-2 mr-6  mt-12 hover:bg-[#8357DA] hover:text-white transition-all duration-300  bg-[#8357DA]"
+            className="border-[1.5px] border-[#8357DA] border-solid  ml-16 md:ml-0 rounded-full text-white px-5 text-lg md:text-xl font-bold py-2 mr-6  mt-12 hover:bg-[#8357DA] hover:text-white transition-all duration-300  bg-[#8357DA]"
             onMouseEnter={() => setHover(true)} 
             onMouseLeave={() => setHover(false)}
           >

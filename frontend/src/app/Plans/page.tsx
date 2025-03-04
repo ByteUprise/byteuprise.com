@@ -97,12 +97,12 @@ const InternshipPackages = () => {
                  />
         </div> 
         </section>
-     <section className='mt-24 px-[20px] md:px-[105px]'>
+     <section className='mt-24 px-[20px] md:px-[80px]'>
       <h1 className='text-4xl text-white font-bold text-center mb-2'>Internship Programs</h1>
       <p className='text-center text-xl mb-16'>Choose the perfect plan for your learning journey</p>
-        <div className=" grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-[9.45px] mx-auto">
+        <div className=" grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-[9.45px]">
         {programs.map((program, index) => (
-          <div key={index} className="border-[1.42px] border-[#313131] rounded-[23.62px] md:w-[308.77px]   shadow-sm p-6 md:p-4  bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out transition-transform  hover:-translate-y-2 hover:shadow-lg">
+          <div key={index} className="border-[1.42px] border-[#313131] rounded-[23.62px] md:w-[290px]   shadow-sm p-6 md:p-4  bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out transition-transform  hover:-translate-y-2 hover:shadow-lg">
             <div className="flex flex-col gap-4">
               <p className="text-white font-bold text-md">{program.name}</p>
               <p className='text-white text-[16px]'>{program.description}</p>

@@ -8,12 +8,12 @@ export default function Starter() {
     <main className="bg-black text-white">
       <Header />
       <div>
-        <section className="container">
-          <div className="flex-item test mt-16">
+        <section className="container px-[80px]">
+          <div className="flex-item test mt-24">
             <Image src="/images/starter.png" alt="starter-img" className="image md:h-[auto] md:w-[100%]" width={400} height={400} />
           </div>
           <div className="flex-item test1">
-            <h1 className="head-1 text-center md:text-left text-[16px] md:text-lg">
+            <h1 className="head-1 text-center md:text-left text-[16px] md:text-lg mt-24">
               Home/Websitedevelopment/Starter Website Development Package
             </h1>
             <h2 className="head-2 text-center md:text-left text-[16px] md:text-lg">Website development</h2>

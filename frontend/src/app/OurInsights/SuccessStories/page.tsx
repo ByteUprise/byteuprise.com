@@ -6,6 +6,7 @@ import Image from 'next/image'
 import Byteuprisemorquee from '@/components/byteuprisemorquee'
 import ReadMorebutton from '@/components/Buttons/ReadMorebutton'
 import Interns from '@/components/Interns'
+import Link from 'next/link'
 const successStories=[
     {
         name:'MoKeriy',
@@ -194,7 +195,7 @@ const Success = () => {
                 <div className='flex-1'>
                     <h2 className='text-white font-bold text-center md:text-left text-[20px] md:text-xl mb-4'>Design agency Nietzsche manages clients and projects in one place with ByteUprise</h2>
                     <p className='text-gray-600 md:text-lg mb-4 text-center md:text-left text-[16px]'>Nietzsche is a design agency founded in 2017. We spoke with their co-founders, Bobby Barrett and Jillian McTigue, about how they manage clients and projects in one place with ByteUprise.</p>
-                    <ReadMorebutton/>
+                    <Link href={'/OurInsights/SuccessStories/CustomerStories'}><ReadMorebutton/></Link>
                 </div>
             </div>
         ))}

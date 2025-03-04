@@ -5,7 +5,7 @@ import Image from "next/image";
 
 export default function RelatedProduct() {
   return (
-    <div className="px-[20px] md:px-[105px]">
+    <div className=" md:px-[50px]">
       <h2 className="prod-head ">Related Product</h2>
       <section className="product mt-16">
         <div className="card">

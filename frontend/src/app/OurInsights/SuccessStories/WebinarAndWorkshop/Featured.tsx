@@ -159,16 +159,19 @@ const Featured = () => {
                   </div>
 
                   <div className="mt-2">
-                    <button
-                      onMouseEnter={handleMouseEnter}
-                      onMouseLeave={handleMouseLeave}
-                      className="group relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] px-5 py-2 rounded-s-full rounded-e-full m-2 transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white"
-                    >
-                      <span className="ripple absolute w-3 h-3 bg-white/20 rounded-full -translate-x-1/2 -translate-y-1/2"></span>
-                      {webinar.buttonText}
-                      <FaArrowRightLong className="inline-block pl-1 text-[#8C52FF] group-hover:text-white transition-colors duration-200" />
-                    </button>
-                  </div>
+                      <button
+                        onMouseEnter={handleMouseEnter}
+                        onMouseLeave={handleMouseLeave}
+                        className="group relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] 
+                        px-5 py-2 rounded-s-full rounded-e-full m-2 transition-all duration-300 overflow-hidden 
+                        text-[#8C52FF] hover:text-white sm:px-3 sm:py-1 sm:text-sm"
+                      >
+                        <span className="ripple absolute w-3 h-3 bg-white/20 rounded-full -translate-x-1/2 -translate-y-1/2"></span>
+                        {webinar.buttonText}
+                        <FaArrowRightLong className="inline-block pl-1 text-[#8C52FF] group-hover:text-white transition-colors duration-200 sm:text-xs sm:pl-0.5" />
+                      </button>
+                    </div>
+
                 </div>
               </div>
               <div className="flex justify-center sm:justify-start p-2 sm:p-2 h-100 w-100 ">
