@@ -10,7 +10,8 @@ import sharp from 'sharp'
 
 import { Admins } from './collections/Admins'
 import { Internships } from './collections/Internships'
-import { Resources } from './collections/Resources'  // Add this import
+import { Resources } from './collections/Resources'
+ 
 
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
@@ -22,7 +23,7 @@ export default buildConfig({
       baseDir: path.resolve(dirname),
     },
   },
-  collections: [Admins, Internships, Resources],  // Add Resources here
+  collections: [Admins, Internships, Resources],  
   editor: lexicalEditor(),
   secret: process.env.PAYLOAD_SECRET || '',
   typescript: {
