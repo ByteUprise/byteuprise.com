@@ -8,20 +8,21 @@ import { buildConfig } from 'payload'
 import { fileURLToPath } from 'url'
 import sharp from 'sharp'
 
-import { Admins } from './collections/Admins'  // Changed from Users to Admins
+import { Admins } from './collections/Admins'
 import { Internships } from './collections/Internships'
+import { Resources } from './collections/Resources'  // Add this import
 
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
 
 export default buildConfig({
   admin: {
-    user: Admins.slug,  // Now points to 'admins' slug
+    user: Admins.slug,
     importMap: {
       baseDir: path.resolve(dirname),
     },
   },
-  collections: [Admins, Internships],  
+  collections: [Admins, Internships, Resources],  // Add Resources here
   editor: lexicalEditor(),
   secret: process.env.PAYLOAD_SECRET || '',
   typescript: {

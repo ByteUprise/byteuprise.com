@@ -68,6 +68,7 @@ export interface Config {
   collections: {
     admins: Admin;
     internships: Internship;
+    resources: Resource;
     'payload-locked-documents': PayloadLockedDocument;
     'payload-preferences': PayloadPreference;
     'payload-migrations': PayloadMigration;
@@ -76,6 +77,7 @@ export interface Config {
   collectionsSelect: {
     admins: AdminsSelect<false> | AdminsSelect<true>;
     internships: InternshipsSelect<false> | InternshipsSelect<true>;
+    resources: ResourcesSelect<false> | ResourcesSelect<true>;
     'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
     'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
     'payload-migrations': PayloadMigrationsSelect<false> | PayloadMigrationsSelect<true>;
@@ -118,6 +120,10 @@ export interface AdminAuthOperations {
  */
 export interface Admin {
   id: string;
+  /**
+   * User role for access control
+   */
+  role: 'admin';
   updatedAt: string;
   createdAt: string;
   email: string;
@@ -161,6 +167,20 @@ export interface Internship {
   createdAt: string;
 }
 /**
+ * Manage resources like roadmaps and guides
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "resources".
+ */
+export interface Resource {
+  id: string;
+  title: string;
+  type: 'Roadmap' | 'Guide' | 'Tutorial';
+  link: string;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "payload-locked-documents".
  */
@@ -174,6 +194,10 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'internships';
         value: string | Internship;
+      } | null)
+    | ({
+        relationTo: 'resources';
+        value: string | Resource;
       } | null);
   globalSlug?: string | null;
   user: {
@@ -222,6 +246,7 @@ export interface PayloadMigration {
  * via the `definition` "admins_select".
  */
 export interface AdminsSelect<T extends boolean = true> {
+  role?: T;
   updatedAt?: T;
   createdAt?: T;
   email?: T;
@@ -253,6 +278,17 @@ export interface InternshipsSelect<T extends boolean = true> {
   startDate?: T;
   endDate?: T;
   status?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "resources_select".
+ */
+export interface ResourcesSelect<T extends boolean = true> {
+  title?: T;
+  type?: T;
+  link?: T;
   updatedAt?: T;
   createdAt?: T;
 }
