@@ -31,7 +31,7 @@ export default function Categories() {
       description:
         "Discover the latest digital marketing trends and strategies in our upcoming webinar. Register now to learn from expert speakers on social media marketing.",
       speaker: "Michael Smith",
-      date: "Mon 12March",
+      date: "Mon 12 March",
       time: "01:00PM - 03:00PM",
       image: "/images/marketingImg.png",
     },
@@ -42,7 +42,7 @@ export default function Categories() {
       description:
         "Discover the latest digital marketing trends and strategies in our upcoming webinar. Register now to learn from expert speakers on social media marketing.",
       speaker: "Michael Smith",
-      date: "Mon 12March",
+      date: "Mon 12 March ",
       time: "01:00PM - 03:00PM",
       image: "/images/marketingImg.png",
     },
@@ -87,7 +87,7 @@ export default function Categories() {
                   {webinar.speaker}
                 </p>
 
-                <p className="text-white sm:pt-5 pt-8 flex md:mt-10 ">
+                <p className="text-white sm:pt-5 pt-8 flex md:mt-10 gap-2 ">
                   <span className="pt-2">{webinar.date.split(" ")[0]}</span>
                   <span className="text-3xl text-white font-bold ">
                     {webinar.date.split(" ")[1]}
@@ -113,13 +113,13 @@ export default function Categories() {
                     width={115}
                   />
                 </div>
-                <div className="main md:mt-10  md:px-6 sm:mt-14 mt-40 lg:mt-48">
+                <div className="main md:mt-10  md:px-6 sm:mt-14 mt-40 lg:mt-48 ">
                   <button
                     onMouseEnter={handleMouseEnter}
                     onMouseLeave={handleMouseLeave}
                     className="group relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] px-5 sm:py-2  rounded-s-full rounded-e-full m-2 transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white text-[14px] sm:text-[12px] "
                   >
-                    <span className="ripple absolute w-3 h-3 bg-white/20 rounded-full -translate-x-1/2 -translate-y-1/2  "></span>
+                    <span className="ripple absolute w-3 h-3 bg-white/20 rounded-full -translate-x-1/2 -translate-y-1/2  " ></span>
                     Register now
                     <FaArrowRightLong className="inline-block pl-1 text-[#8C52FF] group-hover:text-white transition-colors duration-200" />
                   </button>
