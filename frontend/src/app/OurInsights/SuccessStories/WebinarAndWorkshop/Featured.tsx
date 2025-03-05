@@ -6,14 +6,13 @@ import { MdOutlineKeyboardArrowLeft } from "react-icons/md";
 import Image from "next/image";
 
 const Featured = () => {
-
   const webinars = [
     {
       id: 1,
       description:
         "Discover the latest digital marketing trends and strategies in our featured past webinar. Click on the 'Watch Replay' button to watch the webinar.",
       speaker: "Michael Smith",
-      date: "mon 12 March",
+      date: "Mon 12 March",
       time: "01:00 PM - 03:00 PM",
       imageUrl: "/images/marketing.png",
       buttonText: "Watch Replay",
@@ -23,7 +22,7 @@ const Featured = () => {
       description:
         "Discover the latest digital marketing trends and strategies in our featured past webinar. Click on the 'Watch Replay' button to watch the webinar.",
       speaker: "Michael Smith",
-      date: "mon 12 March",
+      date: "Mon 12 March",
       time: "01:00 PM - 03:00 PM",
       imageUrl: "/images/marketing.png",
       buttonText: "Watch Replay ",
@@ -62,8 +61,6 @@ const Featured = () => {
       buttonText: "Watch Replay ",
     },
   ];
-
-  
 
   const handleMouseEnter = (e: MouseEvent<HTMLButtonElement>) => {
     const button = e.currentTarget;
@@ -123,51 +120,63 @@ const Featured = () => {
       {/* Scroll Container */}
       <div
         ref={scrollRef}
-        className="flex overflow-x-auto gap-4 scrollbar-hide scroll-smooth flex-nowrap snap-x w-full h-[400px] sm:pl-16 "
+        className="flex overflow-x-auto gap-4 scrollbar-hide scroll-smooth flex-nowrap snap-x w-full h-[auto] sm:pl-16 "
       >
         {webinars.map((webinar) => (
-          <div
-            key={webinar.id}
-            className="flex-shrink-0 w-[900px] h-[300px] rounded-lg flex items-center justify-center  snap-center shadow-md hover:shadow-lg transition-shadow bg-black text-white border border-white"
-          >
-            <div className="flex">
+          <div key={webinar.id} className="flex p-2 m-8  ">
+            <div
+              className="  h-auto w-full  flex-shrink-0  sm:w-[600px] md:w-[750px] lg:w-[900px]
+            rounded-lg flex items-center justify-center snap-center shadow-md
+            hover:shadow-lg transition-shadow bg-black text-white border border-white pb-5"
+            >
               <div className="h-[100%] w-[50%]">
-                <p className="pl-8 pt-3 text-lg">{webinar.description}</p>
+                <p className=" pl-8 pt-5 text-sm sm:text-base md:text-xl">
+                  {webinar.description}
+                </p>
                 <p className="pl-8 pt-5">Guest speaker</p>
                 <p className="pl-8 text-[#8C52FF] text-xl font-bold">
                   {webinar.speaker}
                 </p>
 
-                <div className="flex item-center mt-7 gap-5">
+                <div className="flex item-center mt-7 gap-5  ">
                   <div className="">
-                    <p className="pl-8">
-                      {webinar.date.split(" ")[0]}{" "}
-                      <span className="text-3xl text-white font-bold">{webinar.date.split(" ")[1]}</span>
-                      <span className="text-3xl text-white font-bold" >{webinar.date.split(" ")[2]}</span>
+                    <p className="pl-8 flex items-center gap-2">
+                      {webinar.date.split(" ")[0]} {/* "Mon" */}
+                      <span className="text-3xl text-white font-bold">
+                        {webinar.date.split(" ")[1]} {/* "12" */}
+                      </span>
+                      <span className="text-3xl text-white font-bold">
+                        {webinar.date.split(" ")[2]} {/* "March" */}
+                      </span>
                     </p>
 
-                    <p className="ml-8 bg-[#8C52FF]">{webinar.time}</p>
+                    <p className="ml-8 bg-[#8C52FF] px-4 py-1 text-white rounded-md">
+                      {webinar.time}
+                    </p>
                   </div>
+
                   <div className="mt-2">
                     <button
                       onMouseEnter={handleMouseEnter}
                       onMouseLeave={handleMouseLeave}
-                      className="group relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] px-5 py-2 rounded-s-full rounded-e-full m-2 transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white"
+                      className="group relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] 
+                        px-5 py-2 rounded-s-full rounded-e-full m-2 transition-all duration-300 overflow-hidden 
+                        text-[#8C52FF] hover:text-white sm:px-3 sm:py-1 sm:text-sm text-[10px]"
                     >
                       <span className="ripple absolute w-3 h-3 bg-white/20 rounded-full -translate-x-1/2 -translate-y-1/2"></span>
                       {webinar.buttonText}
-                      <FaArrowRightLong className="inline-block pl-1 text-[#8C52FF] group-hover:text-white transition-colors duration-200" />
+                      <FaArrowRightLong className="inline-block pl-1 text-[#8C52FF] group-hover:text-white transition-colors duration-200 sm:text-xs sm:pl-0.5 " />
                     </button>
                   </div>
                 </div>
               </div>
-              <div>
+              <div className="flex justify-center sm:justify-start p-2 sm:p-2 h-100 w-100 ">
                 <Image
                   src={webinar.imageUrl}
                   alt="marketingImg"
                   height={300}
                   width={420}
-                  className="pl-10 pt-1"
+                  className="pl-10 pt-1  "
                 />
               </div>
             </div>
@@ -175,7 +184,8 @@ const Featured = () => {
         ))}
       </div>
 
-      {/* Buttons Container */}
+      {/* Buttons Container
+       */}
       <div className="w-full flex justify-end gap-4">
         {showLeftButton && (
           <button
