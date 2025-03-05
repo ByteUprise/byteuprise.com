@@ -52,7 +52,15 @@ export default function DashboardPage() {
   return (
     <div className="min-h-screen bg-black text-white p-6 md:p-10">
       {/* Navigation Bar */}
-      
+      <nav className="flex space-x-6 bg-gray-900 p-3 rounded-lg text-gray-300">
+        <button className="bg-purple-600 text-white px-4 py-2 rounded-lg">DASHBOARD</button>
+        <span>Services</span>
+        <span>Hiring</span>
+        <span>ERP Details</span>
+        <span>Resources</span>
+        <span>Blogs</span>
+        <span>Payments</span>
+      </nav>
 
       {/* Top Cards */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-6">
