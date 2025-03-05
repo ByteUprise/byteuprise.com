@@ -1,13 +1,11 @@
 "use client";
 import React from "react";
 import { MouseEvent } from "react";
-import { TiArrowSync } from "react-icons/ti";
-import { FaFileAlt } from "react-icons/fa";
+import { FiPlus } from "react-icons/fi";
 import { FaBell } from "react-icons/fa";
 import { IoSettingsSharp } from "react-icons/io5";
 import Image from "next/image";
-// import Cardss from "./Cardss"; 
-
+import { IoSearch } from "react-icons/io5";
 
 export default function Head() {
   const handleMouseEnter = (e: MouseEvent<HTMLButtonElement>) => {
@@ -27,49 +25,92 @@ export default function Head() {
   };
 
   return (
-    <div className="bg-black text-white lg:pl-16 lg:pr-16 lg:pt-20 pt-20 md:pt-40 sm:pt-40 overflow-x-hidden pb-10">
-      {/* LOGO & BRANDNAME */}
-
-      <div className="flex flex-wrap justify-evenly items-center ">
-        <div>
+    <div className="bg-black text-white  overflow-x-hidden pb-10">
+      <div className="flex flex-wrap justify-between items-center h-auto w-full  md:px-8 bg-[#292727]  ">
+        <div className="flex justify-center md:justify-start w-full md:w-auto h-auto px-6 ">
           <Image
-            src="/images/i-1.png"
-            height={50}
-            width={50}
-            className="h-[150px] w-[150px]"
+            src="/images/newLogo.png"
+            height={90}
+            width={100}
+            className="h-[90px] w-[100px]"
             alt="image"
+            priority
           />
         </div>
-        <div>
-          <h1 className=" lg:text-[80px] text-[32px] font-bold">
-            <span className="text-[#8C52FF]">&quot;</span>One Byte At A
-            <span className="text-[#8C52FF] pl-1">Time</span>
-            <span className="text-[#8C52FF]">&quot;</span>
-          </h1>
+        <div className="flex flex-wrap gap-4 justify-center items-center w-full md:w-auto px-6">
+          <div className="relative lg:mt-0 mt-2">
+            <input
+              placeholder="Search anything...."
+              className="py-3 rounded-[10px] lg:w-[500px] w-[300px] md:w-[400px] sm:w-[400px] text-[12px] text-gray-500 text-center focus:border-none focus:outline-none"
+            />
+            {/* Positioned the icon inside the input box */}
+            <div className="h-[30px] w-[30px] rounded-[10px] border border-[#8C52FF] absolute right-2 top-1 flex justify-center items-center">
+              <IoSearch className="text-[#8C52FF]" />
+            </div>
+          </div>
+
+          <div className="flex gap-8 flex-wrap justify-center md:justify-start items-center md:pb-4 sm:pb-4 pb-4">
+            {/* ICONS */}
+            <div className="flex gap-8 mt-1">
+              <FaBell className="text-[#8C52FF] text-[30px] hover:cursor-pointer mt-2" />
+              <IoSettingsSharp className="text-[#8C52FF] text-[30px] hover:cursor-pointer mt-2" />
+            </div>
+          </div>
+          <div className="mt-3 md:mb-4 sm:mb-4 mb-4 ">
+            <Image
+              src="/images/i-2.png"
+              alt="Profile"
+              className="rounded-full w-12 h-12"
+              height={48}
+              width={48}
+              priority
+            />
+          </div>
         </div>
       </div>
 
       {/* NAVBAR */}
 
-      <div className="pl-4 pr-4">
-        <div className=" w-[100%] lg:h-[40px] bg-[#3D3D3D] rounded-[20px]">
-          <ul className="flex flex-wrap justify-center gap-4 p-2">
-            <li>DASHBOARD</li>
-            <li>INTERNSHIP</li>
-            <li>HIRING</li>
-            <li>TRAINING & SKILLS</li>
-            <li >
-              RESOURCES & LEARNING
-            </li>
-            <li>BLOG & INSIGHTS</li>
-            <li className="bg-[#8C52FF] rounded-full px-3 ">PAYMENT & SUBSCRIPTION</li>
-          </ul>
-        </div>
-      </div>
+      <div className="pl-4 pr-4 mt-20 lg:mx-16 mx-2">
+  <div className="w-full h-auto bg-[#3D3D3D]">
+    <ul className="flex flex-wrap item-center lg:p-0 p-2 md:gap-4 sm:gap-4 gap-6 lg:gap-0 justify-between">
+      <li className="lg:w-[20%] md:w-[30%] sm:w-[45%]  text-center">
+        <div className="bg-[#8C52FF]  text-white py-2 h-auto w-full px-2">DASHBOARD</div>
+      </li>
+      <li className="lg:w-[20%] md:w-[30%] sm:w-[45%] pt-2 text-center">
+        <div >USER MANAGEMENT</div>
+      </li>
+      <li className="lg:w-[20%] md:w-[30%] sm:w-[45%] pt-2 text-center">
+        <div>INTERNSHIP & JOB</div>
+      </li>
+      <li className="lg:w-[20%] md:w-[30%] sm:w-[45%] pt-2 text-center">
+        <div >SERVICES</div>
+      </li>
+      <li className="lg:w-[20%] md:w-[30%] sm:w-[45%] pt-2 text-center">
+        <div>TRAINING & SKILLS</div>
+      </li>
+      <li className="lg:w-[20%] md:w-[30%] sm:w-[45%] pt-2 text-center">
+        <div >RESOURCES</div>
+      </li>
+      <li className="lg:w-[20%] md:w-[30%] sm:w-[45%] pt-2 text-center">
+        <div >PAYMENTS</div>
+      </li>
+      <li className="lg:w-[20%] md:w-[30%] sm:w-[45%] pt-2 text-center">
+        <div >ANALYTICS</div>
+      </li>
+      <li className="lg:w-[20%] md:w-[30%] sm:w-[45%] pt-2 text-center">
+        <div>SUPPORT</div>
+      </li>
+      <li className="lg:w-[20%] md:w-[30%] sm:w-[45%] pt-2 text-center">
+        <div >SETTINGS</div>
+      </li>
+    </ul>
+  </div>
+</div>
 
-      <div className="flex flex-wrap mt-10 items-center justify-center lg:gap-[14rem] gap-[5rem]">
+      <div className="flex flex-wrap mt-10 items-center justify-center lg:justify-between lg:gap-[5rem] md:gap-[5rem] sm:gap-[5rem] gap-4 lg:px-20 px-1 ">
         {/* Profile Info Section */}
-        <div className="flex items-center gap-4">
+        <div className="flex items-center gap-2">
           <div>
             <Image
               src="/images/i-2.png"
@@ -77,6 +118,7 @@ export default function Head() {
               className="rounded-full w-16 h-16"
               height={64}
               width={64}
+              priority
             />
           </div>
           <div>
@@ -88,35 +130,15 @@ export default function Head() {
         {/*  Buttons */}
 
         <div className="flex gap-8 flex-wrap justify-center">
-          <div>
-            <button
-              onMouseEnter={handleMouseEnter}
-              onMouseLeave={handleMouseLeave}
-              className="group relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] px-4 py-2 rounded-s-full rounded-e-full transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white"
-            >
-              <span className="ripple absolute w-full h-full bg-white/20 rounded-full -translate-x-[80%] -translate-y-[20%] hover:opacity-0 transition-all duration-300"></span>
-              <TiArrowSync className="inline-block mb-1" /> Manage Subscription
-            </button>
-          </div>
 
-          {/*View Invoices*/}
-          <div>
-            <button className="rounded-full border border-[#8C52FF] px-8 py-2 text-start hover:bg-[black] transition-colors duration-300 bg-[#8C52FF]">
-              <FaFileAlt className="inline-block mb-1 text-white" /> View
-              Invoices
-            </button>
-          </div>
 
           {/* ICONS  */}
           <div className="flex gap-8">
-            <FaBell className="text-[#8C52FF] text-[40px] hover:cursor-pointer" />
-            <IoSettingsSharp className="text-[#8C52FF] text-[40px] hover:cursor-pointer" />
+            <FaBell className="text-[#8C52FF] text-[30px] hover:cursor-pointer mt-2" />
+            <IoSettingsSharp className="text-[#8C52FF] text-[30px] hover:cursor-pointer mt-2" />
           </div>
         </div>
       </div>
-
-     {/* <Cardss/> */}
-
     </div>
   );
 }
