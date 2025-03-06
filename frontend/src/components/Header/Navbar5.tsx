@@ -12,7 +12,7 @@ export const navSections= [
   {
     title: "Life at ByteUprise",
     items: [
-      { label: "Your Journey Here", link: "/Careers/journey" },
+      { label: "Your Journey Here", link: "/Careers/YourJourney" },
       { label: "Perks & Benefits", link: "/Careers/PerksBenefits" },
       { label: "Our Community", link: "/Careers/Community" },
       { label: "Work Culture", link: "/Careers/WorkCulture" },

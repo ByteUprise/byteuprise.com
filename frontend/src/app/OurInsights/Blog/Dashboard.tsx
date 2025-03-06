@@ -34,7 +34,7 @@ export default function Dashboard() {
       </div>
 
       {/* Flex container for two divs */}
-      <div className="flex flex-wrap  gap-8 ">
+      <div className="flex flex-wrap justify-center  gap-8 ">
         {data.map((item, idx) => (
           <div key={idx} className=" h-[350px] md:w-[100%] lg:w-[550px] mt-14 ">
             <p className="text-center sm:text-start">{item.Title}</p>
