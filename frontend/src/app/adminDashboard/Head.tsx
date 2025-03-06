@@ -6,15 +6,25 @@ import { FaFileAlt } from "react-icons/fa";
 import { FaBell } from "react-icons/fa";
 import { IoSettingsSharp } from "react-icons/io5";
 import Image from "next/image";
-// import Cardss from "./Cardss"; 
+import { Bell, Settings , Search} from "lucide-react";
 
+const menuItems = [
+  "DASHBOARD",
+  "USER MANAGEMENT",
+  "INTERNSHIP & JOB",
+  "SERVICES",
+  "TRAINING & SKILLS",
+  "RESOURCES",
+  "PAYMENTS",
+  "ANALYTICS",
+  "SUPPORT",
+  "SETTINGS",
+];
 
 export default function Head() {
   const handleMouseEnter = (e: MouseEvent<HTMLButtonElement>) => {
     const button = e.currentTarget;
     const ripple = button.querySelector(".ripple") as HTMLElement;
-
-    // Center the ripple effect on the button
     ripple.style.left = "10%";
     ripple.style.top = "20%";
     ripple.classList.add("animate-ripple");
@@ -27,95 +37,90 @@ export default function Head() {
   };
 
   return (
-    <div className="bg-black text-white lg:pl-16 lg:pr-16 lg:pt-20 pt-20 md:pt-40 sm:pt-40 overflow-x-hidden pb-10">
+    <div className="bg-black text-white lg:px-16 px-4 pt-20 overflow-x-hidden pb-10 space-y-10">
       {/* LOGO & BRANDNAME */}
+      <nav className="bg-[#292727] text-white px-6   flex flex-wrap items-center justify-between rounded-lg py-3 -mt-20">
+  {/* Logo Section */}
+  <div className="flex items-center">
+    <Image src="/blogs&user (15).png" alt="Byte Uprise Logo" width={95} height={60} className="p-2" />
+  </div>
 
-      <div className="flex flex-wrap justify-evenly items-center ">
-        <div>
-          <Image
-            src="/images/i-1.png"
-            height={50}
-            width={50}
-            className="h-[150px] w-[150px]"
-            alt="image"
-          />
-        </div>
-        <div>
-          <h1 className=" lg:text-[80px] text-[32px] font-bold">
-            <span className="text-[#8C52FF]">&quot;</span>One Byte At A
-            <span className="text-[#8C52FF] pl-1">Time</span>
-            <span className="text-[#8C52FF]">&quot;</span>
-          </h1>
-        </div>
-      </div>
+  {/* Search Bar */}
+  <div className="relative flex-1 max-w-lg mx-auto lg:ml-80 md:ml-20 sm:ml-10 w-full">
+    <input
+      type="text"
+      placeholder="Search anything...."
+      className="w-full px-4 py-2 pr-10 rounded-full bg-white text-gray-900 focus:outline-none"
+    />
+    <Search className="absolute right-3 top-2.5 text-gray-500" size={20} />
+  </div>
+
+  {/* Icons Section */}
+  <div className="flex items-center space-x-4 mt-2 lg:mt-0">
+    <Bell className="text-purple-600 cursor-pointer" />
+    <Settings className="text-purple-600 cursor-pointer" />
+    <Image src="/blogs&user (12).jpg" alt="User Profile" width={40} height={40} className="rounded-full" />
+  </div>
+</nav>
+
 
       {/* NAVBAR */}
-
-      <div className="pl-4 pr-4">
-        <div className=" w-[100%] lg:h-[40px] bg-[#3D3D3D] rounded-[20px]">
-          <ul className="flex flex-wrap justify-center gap-4 p-2">
-            <li>DASHBOARD</li>
-            <li>INTERNSHIP</li>
-            <li>HIRING</li>
-            <li>TRAINING & SKILLS</li>
-            <li >
-              RESOURCES & LEARNING
-            </li>
-            <li>BLOG & INSIGHTS</li>
-            <li className="bg-[#8C52FF] rounded-full px-3 ">PAYMENT & SUBSCRIPTION</li>
-          </ul>
-        </div>
+      <div className="w-full max-w-6xl mx-auto bg-[#37393A]  p-2 space-y-1">
+      {/* Upper Row */}
+      <div className="flex flex-wrap justify-center sm:justify-between gap-1">
+        {menuItems.slice(0, 5).map((item, index) => (
+          <div
+            key={index}
+            className={`px-8 py-2 rounded-md text-white text-sm sm:text-lg font-semibold ${
+              index === 0 ? "bg-purple-600" : " hover:bg-gray-700"
+            }`}
+          >
+            {item}
+          </div>
+        ))}
       </div>
 
-      <div className="flex flex-wrap mt-10 items-center justify-center lg:gap-[14rem] gap-[5rem]">
-        {/* Profile Info Section */}
-        <div className="flex items-center gap-4">
-          <div>
-            <Image
-              src="/images/i-2.png"
-              alt="Profile"
-              className="rounded-full w-16 h-16"
-              height={64}
-              width={64}
-            />
+      {/* Lower Row */}
+      <div className="flex flex-wrap justify-center sm:justify-between gap-1">
+        {menuItems.slice(5).map((item, index) => (
+          <div
+            key={index}
+            className="px-4 py-2  text-white text-sm sm:text-lg font-semibold  hover:bg-gray-700"
+          >
+            {item}
           </div>
-          <div>
-            <p className="font-semibold">Sarah Johnson</p>
-            <p>Student ID: STU2024789</p>
-          </div>
-        </div>
-
-        {/*  Buttons */}
-
-        <div className="flex gap-8 flex-wrap justify-center">
-          <div>
-            <button
-              onMouseEnter={handleMouseEnter}
-              onMouseLeave={handleMouseLeave}
-              className="group relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] px-4 py-2 rounded-s-full rounded-e-full transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white"
-            >
-              <span className="ripple absolute w-full h-full bg-white/20 rounded-full -translate-x-[80%] -translate-y-[20%] hover:opacity-0 transition-all duration-300"></span>
-              <TiArrowSync className="inline-block mb-1" /> Manage Subscription
-            </button>
-          </div>
-
-          {/*View Invoices*/}
-          <div>
-            <button className="rounded-full border border-[#8C52FF] px-8 py-2 text-start hover:bg-[black] transition-colors duration-300 bg-[#8C52FF]">
-              <FaFileAlt className="inline-block mb-1 text-white" /> View
-              Invoices
-            </button>
-          </div>
-
-          {/* ICONS  */}
-          <div className="flex gap-8">
-            <FaBell className="text-[#8C52FF] text-[40px] hover:cursor-pointer" />
-            <IoSettingsSharp className="text-[#8C52FF] text-[40px] hover:cursor-pointer" />
-          </div>
-        </div>
+        ))}
       </div>
+    </div>
 
-     {/* <Cardss/> */}
+      {/* MAIN CONTENT */}
+      <div className="flex flex-wrap mt-10 items-center justify-center w-full px-4">
+  {/* Container for Profile & Icons, spread out to both ends */}
+  <div className="flex items-center justify-between w-full px-4">
+    
+    {/* Profile Info Section (Left Aligned) */}
+    <div className="flex items-center gap-4 text-left">
+      <Image
+        src="/images/i-2.png"
+        alt="Profile"
+        className="rounded-full w-16 h-16"
+        height={64}
+        width={64}
+      />
+      <div>
+        <p className="font-semibold text-lg">Welcome Back, Sarah Johnson</p>
+        <p className="text-gray-400">Admin ID: STU2024789</p>
+      </div>
+    </div>
+
+    {/* Icons Section (Right Aligned) */}
+    <div className="flex gap-6 sm:gap-8 items-center">
+      <FaBell className="text-[#8C52FF] text-[32px] sm:text-[40px] hover:cursor-pointer" />
+      <IoSettingsSharp className="text-[#8C52FF] text-[32px] sm:text-[40px] hover:cursor-pointer" />
+    </div>
+
+  </div>
+</div>
 
     </div>
   );

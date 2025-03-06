@@ -6,11 +6,14 @@ import Footer from "@/components/footer";
 
 export default function Page() {
   return (
+      //  update
+
     <div className="bg-black text-white overflow-x-hidden">
-      <Header />
+      
+      {/* <Header /> */}
       <Card />
       <Blogsuser />
-      <Footer />
+      {/* <Footer /> */}
     </div>
   );
 }
