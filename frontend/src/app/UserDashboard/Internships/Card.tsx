@@ -160,11 +160,11 @@ export default function Card() {
 
   return (
     <div className="bg-black text-white pb-20 ">
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mx-[20px] md:mx-[80px]">
+      <div className="flex flex-wrap justify-center item-center lg:px-10 md:px-10 sm:px-10 px-4 gap-4">
         {Data.map((item, index) => (
           <div
             key={index}
-            className="h-[650px]   bg-custom-gradient-2 hover:bg-custom-gradient border border-[#8C52FF] relative"
+            className="h-auto w-full lg:w-[32%]   bg-custom-gradient-2 hover:bg-custom-gradient border border-[#8C52FF] relative pb-20"
           >
             <div>
               <Image
@@ -266,7 +266,7 @@ export default function Card() {
               <button
                 onMouseEnter={handleMouseEnter}
                 onMouseLeave={handleMouseLeave}
-                className="group relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] px-16 md:px-28 md:py-2 rounded-full transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white"
+                className="group relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] px-16  py-2 rounded-full transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white lg:px-20 "
               >
                 <span className="ripple absolute w-[100%] h-full bg-white/20 rounded-full -translate-x-[60%] -translate-y-[20%] hover:opacity-0 transition-all duration-300"></span>
                 Apply Now

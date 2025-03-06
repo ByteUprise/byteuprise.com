@@ -51,7 +51,7 @@ export default function Card() {
       </section>
       <div className="w-full h-auto border border-gray-500 mt-5 rounded-[10px] relative">
         <input
-          className="w-full h-auto bg-[#1F2937] text-white-500 px-8 py-2 rounded-[10px] "
+          className="w-full h-auto bg-[#1F2937] text-white-500 px-8 py-2 rounded-[10px] focus:border-none focus:outline-none "
           placeholder="Seach job,companies or locations"
         />
         <IoSearch className="absolute left-2 top-3 text-white" />

@@ -37,7 +37,7 @@ export default function Dashboard() {
           <div key={index} className="bg-[#111315] text-white p-4 rounded-2xl shadow-lg flex flex-col gap-2 h-[140px]">
             <div className="flex justify-between items-center">
               <h3 className="text-sm">{stat.title}</h3>
-              <div className="bg-purple-600 p-2 rounded-full">
+              <div className="bg-[#8C52FF] p-2 rounded-full">
                 <stat.icon className="text-white w-5 h-5" />
               </div>
             </div>
@@ -53,12 +53,12 @@ export default function Dashboard() {
 <div className="flex flex-wrap justify-center gap-4  w-full ">
   {actions.map((action, index) => (
     <div key={index} className="bg-[#111315] text-white p-6 rounded-2xl shadow-lg flex flex-col items-center text-center w-full  lg:w-[32%] pb-10">
-      <div className="bg-purple-600 p-3 rounded-full">
+      <div className="bg-[#8C52FF] p-3 rounded-full">
         <action.icon className="text-white w-6 h-6" />
       </div>
       <h3 className="text-lg font-semibold py-1">{action.title}</h3>
       <p className="text-sm text-gray-400 py-1">{action.description}</p>
-      <button className="bg-purple-600 px-4 py-2 rounded-lg text-white text-sm hover:bg-purple-700 transition">
+      <button className="bg-[#8C52FF] px-4 py-2 rounded-lg text-white text-sm hover:[bg-purple-700] transition">
         {action.button}
       </button>
     </div>
@@ -73,10 +73,10 @@ export default function Dashboard() {
         <div className="bg-[#111315] text-white p-6 rounded-2xl shadow-lg w-full">
           <div className="flex justify-between items-center mb-4">
             <h3 className="text-lg font-semibold">Recent Activities</h3>
-            <a href="#" className="text-purple-500 text-sm">View All</a>
+            <a href="#" className="text-[#8C52FF] text-sm">View All</a>
           </div>
           {recentActivities.map((activity, index) => (
-            <div key={index} className="flex items-center gap-3 bg-gray-800 p-3 rounded-xl mb-2">
+            <div key={index} className="flex items-center gap-3 bg-[#202123] p-3 rounded-xl mb-2">
               <div className={`${activity.color} p-2 rounded-full`}>
                 <activity.icon className="text-white w-5 h-5" />
               </div>
@@ -93,10 +93,10 @@ export default function Dashboard() {
         <div className="bg-[#111315] text-white p-6 rounded-2xl shadow-lg w-full">
           <div className="flex justify-between items-center mb-4">
             <h3 className="text-lg font-semibold">Support Tickets</h3>
-            <a href="#" className="text-purple-500 text-sm">View All</a>
+            <a href="#" className="text-[#8C52FF] text-sm">View All</a>
           </div>
           {supportTickets.map((ticket, index) => (
-            <div key={index} className="flex items-center gap-3 bg-gray-800 p-3 rounded-xl mb-2">
+            <div key={index} className="flex items-center gap-3 bg-[#202123] p-3 rounded-xl mb-2">
               <div className={`${ticket.color} p-2 rounded-full`}>
                 <ticket.icon className="text-white w-5 h-5" />
               </div>
