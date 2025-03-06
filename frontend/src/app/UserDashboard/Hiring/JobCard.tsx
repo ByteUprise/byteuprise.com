@@ -3,6 +3,7 @@ import React from "react";
 import { MouseEvent } from "react";
 import { IoLocation } from "react-icons/io5";
 import "../../../components/Buttons/Button.css";
+import Image from "next/image";
 
 export default function JobCard() {
   const data = [
@@ -85,7 +86,7 @@ export default function JobCard() {
             className="h-auto w-full bg-custom-gradient-2 hover:bg-custom-gradient border border-gray-500 lg:w-[370px] flex flex-col items-center p-4 py-8 rounded-[10px]"
           >
             <div className="mb-4">
-              <img
+              <Image
                 src={item.image}
                 alt="job-image"
                 className="h-[80px] w-[80px]"
