@@ -23,7 +23,7 @@ export default function TopCard() {
   ];
 
   return (
-    <div className="bg-black text-white lg:px-4 pb-5 ">
+    <div className="bg-black text-white lg:px-4 pb-5 pt-10">
       <section>
         <div className=" flex flex-wrap justify-center gap-4 items-center ">
           {data.map((item, index) => (
