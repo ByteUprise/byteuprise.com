@@ -2,13 +2,13 @@ import React from 'react'
 
 function Refundpage() {
   return (
-    <div className="min-h-screen bg-black flex justify-center pt-20">
-      <div className="w-full max-w-4xl bg-black text-white shadow-lg rounded-lg overflow-hidden">
-        <div className="bg-[#8c52ff] text-white text-center py-4 w-full">
-          <h1 className="text-2xl font-bold">Refund & Cancellation Policy</h1>
+    <div className="min-h-screen bg-black flex justify-center pt-16 h-460">
+      <div className="w-full  bg-black text-white shadow-lg rounded-lg overflow-hidden h-460">
+        <div className="bg-[#8c52ff] text-white text-center py-4  h-460 ">
+          <h1 className="text-2xl font-bold p-12">Refund & Cancellation Policy</h1>
         </div>
-        <div className="p-6">
-          <h2 className="text-xl font-semibold">ByteUprise - Non-Refundable Refund & Cancellation Policy</h2>
+        <div className="p-12">
+          <h2 className="text-xl font-semibold ">ByteUprise - Non-Refundable Refund & Cancellation Policy</h2>
           <p className="text-sm text-gray-300">Last Updated: January 01, 2024</p>
           
           <div className="mt-4">

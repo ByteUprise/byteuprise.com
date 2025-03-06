@@ -2,14 +2,14 @@ import React from 'react'
 
 function TermsCondition() {
   return (
-    <div className="min-h-screen bg-black flex justify-center pt-20">
-    <div className="w-full max-w-4xl bg-black text-white shadow-lg rounded-lg">
+    <div className="min-h-screen bg-black flex justify-center pt-16">
+    <div className="w-full  bg-black text-white shadow-lg rounded-lg">
       {/* Header Section */}
       <div className="bg-[#8c52ff] text-white text-center py-4 rounded-t-lg">
-        <h1 className="text-2xl font-bold">Terms and Conditions</h1>
+        <h1 className="text-2xl font-bold p-12">Terms and Conditions</h1>
       </div>
 
-      <div className="p-6">
+      <div className="p-12">
         {/* Terms and Conditions Section */}
         <h2 className="text-xl font-bold">Terms and Conditions</h2>
         <p className="mt-2 text-gray-300">Welcome to <span className="font-semibold">ByteUprise!</span></p>
