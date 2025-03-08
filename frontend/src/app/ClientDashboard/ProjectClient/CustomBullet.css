@@ -1,0 +1,6 @@
+/* Custom style for bullets */
+.custom-bullets::marker {
+    color: #4ADE80; /* Change this to any color you want for the bullet */
+    font-size: 30px; /* Adjust the bullet size */
+   
+}
