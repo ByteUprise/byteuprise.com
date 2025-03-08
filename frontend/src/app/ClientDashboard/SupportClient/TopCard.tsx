@@ -72,6 +72,21 @@ export default function TopCard() {
     },
   ];
 
+  const RecentTasks = [
+    {
+      Task: "Update user interface components",
+      Status: "In Progress",
+    },
+    {
+      Task: "Implement authentication System",
+      Status: "Completed",
+    },
+    {
+      Task: "Design database schema",
+      Status: "High Priority",
+    },
+  ];
+
   return (
     <div className="bg-black text-white lg:px-14 pb-20 px-4 ">
       <section>
@@ -217,6 +232,42 @@ export default function TopCard() {
           </div>
         </div>
       </section>
+
+      {/* Recent Task Section */}
+
+      <section>
+        <div className="flex justify-center mt-20">
+      <div className=" hover:bg-custom-gradient  rounded-[10px] lg:w-[68%] w-full h-auto px-5 lg:h-[300px] lg:py-5 md:py-5 sm:py-5 py-10">
+            <div className="flex flex-col w-full">
+              <h2 className="text-xl font-semibold mb-4 ">
+                Recent Tasks
+              </h2>
+              {RecentTasks.map((task, index) => (
+                <div key={index} className="flex justify-between items-center mb-4">
+                  <div className="text-[16px] w-[70%]">{task.Task}</div>
+                  <div
+                    style={{
+                      backgroundColor:
+                        index === 0
+                          ? "#EAB308"
+                          : index === 1
+                          ? "#22C55E"
+                          : index === 2
+                          ? "#EF1C1C"
+                          : "#8C52FF",
+                    }}
+                    className="text-white text-center text-[10px] rounded-[5px] w-[80px] h-auto py-1"
+                  >
+                    {task.Status}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+          </div>
+      </section>
+
+
     </div>
   );
 }
