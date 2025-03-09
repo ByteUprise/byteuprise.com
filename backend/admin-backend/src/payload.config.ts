@@ -9,6 +9,7 @@ import sharp from 'sharp'
 import { Admins } from './collections/Admins'
 import { Internships } from './collections/Internships'
 import { Resources } from './collections/Resources'
+
 import mongoose from 'mongoose'
 
 
@@ -21,6 +22,8 @@ userDB.on('connected', async () => {
   await userDB.collection('users').createIndex({ userId: 1 }, { unique: true });
   await userDB.collection('applications').createIndex({ userId: 1, jobId: 1 }, { unique: true });
 });
+import { SEO } from './collections/SEO' // Add this import
+
 
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
@@ -32,7 +35,13 @@ export default buildConfig({
       baseDir: path.resolve(dirname),
     },
   },
-  collections: [Admins, Internships, Resources],
+
+
+
+
+  collections: [Admins, Internships, Resources, SEO],
+
+
   editor: lexicalEditor(),
   secret: process.env.PAYLOAD_SECRET || '',
   typescript: {

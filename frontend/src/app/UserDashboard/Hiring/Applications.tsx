@@ -28,7 +28,7 @@ export default function Applications() {
   ];
 
   return (
-    <div className="bg-black text-white lg:px-[72px] md:px-16 sm:px-16  px-5 pb-20">
+    <div className="bg-black text-white lg:px-14 md:px-16 sm:px-16  px-5 pb-20">
       <div className="bg-custom-gradient-2 hover:bg-custom-gradient h-auto w-full flex flex-wrap justify-center items-center border border-gray-500 rounded-[10px]">
         {data.map((item, index) => (
           <div key={index} className="w-full sm:w-1/2 lg:w-1/4 p-4">

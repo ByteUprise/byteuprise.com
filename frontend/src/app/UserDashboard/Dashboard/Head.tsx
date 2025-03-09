@@ -37,11 +37,11 @@ export default function Head() {
             priority
           />
         </div>
-        <div className="flex flex-wrap gap-4 justify-center items-center w-full md:w-auto">
+        <div className="flex flex-wrap gap-4 justify-center items-center w-full md:w-auto px-6">
           <div className="relative">
             <input
               placeholder="Search anything...."
-              className="py-3 rounded-[10px] lg:w-[500px] w-[400px] text-[12px] text-gray-500 text-center"
+              className="py-3 rounded-[10px] lg:w-[500px] md:w-[400px] w-[300px] text-[12px] text-gray-500 text-center focus:border-none focus:outline-none"
             />
             {/* Positioned the icon inside the input box */}
             <div className="h-[30px] w-[30px] rounded-[10px] border border-[#8C52FF] absolute right-2 top-1 flex justify-center items-center">
@@ -72,7 +72,7 @@ export default function Head() {
       {/* NAVBAR */}
 
       <div className="pl-4 pr-4 lg:px-14">
-        <div className=" w-[100%] h-auto bg-[#3D3D3D] rounded-[20px] mt-10">
+        <div className=" w-full h-auto bg-[#3D3D3D] rounded-[20px] mt-10">
           <ul className="flex flex-wrap justify-center gap-4 p-2 ">
             <li className="bg-[#8C52FF] rounded-full px-3 ">DASHBOARD</li>
             <li>INTERNSHIP</li>

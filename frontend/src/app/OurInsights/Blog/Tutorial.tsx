@@ -96,7 +96,7 @@ export default function Tutorial() {
       </h1>
 
       {/* CARD PART */}
-      <div className="flex flex-wrap gap-6 ">
+      <div className="flex flex-wrap justify-center  gap-6 ">
         {data.map((item, idx) => (
           <div
             key={idx}

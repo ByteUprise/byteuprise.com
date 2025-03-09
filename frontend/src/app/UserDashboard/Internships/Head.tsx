@@ -27,7 +27,7 @@ export default function Head() {
     <div className="bg-black text-white lg:px-6  overflow-x-hidden pb-10">
       {/* LOGO & BRANDNAME */}
 
- <div className="flex flex-wrap justify-between items-center h-auto w-full  md:px-8 ">
+ <div className="flex flex-wrap justify-between items-center h-auto w-full  md:px-8  ">
         <div className="flex justify-center md:justify-start w-full md:w-auto ">
           <Image
             src="/images/i-1.png"
@@ -38,11 +38,11 @@ export default function Head() {
             priority
           />
         </div>
-        <div className="flex flex-wrap gap-4 justify-center items-center w-full md:w-auto">
+        <div className="flex flex-wrap gap-4 justify-center items-center w-full md:w-auto pl-10 lg:pl-0 md:pl-0 sm:pl-0 px-6">
           <div className="relative">
             <input
               placeholder="Search anything...."
-              className="py-3 rounded-[10px] lg:w-[500px] w-[400px] text-[12px] text-gray-500 text-center"
+              className="py-3 rounded-[10px] lg:w-[500px] md:w-[400px] w-[300px] text-[12px] text-gray-500 text-center focus:border-none focus:outline-none"
             />
             {/* Positioned the icon inside the input box */}
             <div className="h-[30px] w-[30px] rounded-[10px] border border-[#8C52FF] absolute right-2 top-1 flex justify-center items-center">
@@ -73,9 +73,9 @@ export default function Head() {
       {/* NAVBAR */}
 
       <div className="pl-4 pr-4 lg:px-10">
-        <div className=" w-[100%] lg:h-[40px] bg-[#3D3D3D] rounded-[20px] mt-10">
-          <ul className="flex flex-wrap justify-center gap-4 p-2">
-            <li>DASHBOARD</li>
+        <div className=" w-full h-auto bg-[#3D3D3D] rounded-[20px] mt-10">
+          <ul className="flex flex-wrap justify-center gap-4 p-2 ">
+            <li >DASHBOARD</li>
             <li className="bg-[#8C52FF] rounded-full px-3 ">INTERNSHIP</li>
             <li>HIRING</li>
             <li>TRAINING & SKILLS</li>
@@ -86,9 +86,9 @@ export default function Head() {
         </div>
       </div>
 
-      <div className="flex flex-wrap mt-10 items-center justify-center md:justify-between mx-[20px] lg:px-10">
+      <div className="flex flex-wrap mt-10 items-center  lg:justify-between justify-center lg:gap-[5rem] gap-[3rem] lg:px-10">
         {/* Profile Info Section */}
-        <div className="flex items-center gap-4">
+        <div className="flex items-center gap-2">
           <div>
             <Image
               src="/images/i-2.png"
@@ -106,7 +106,7 @@ export default function Head() {
 
         {/*  Buttons */}
 
-        <div className="flex gap-8 flex-wrap justify-center">
+        <div className="flex gap-2 flex-wrap justify-center sm:mt-6 lg:mt-0  mt-6">
           <div>
             <button
               onMouseEnter={handleMouseEnter}
@@ -119,7 +119,7 @@ export default function Head() {
           </div>
 
           {/*View Invoices*/}
-          <div className="flex justify-center items-center">
+          <div className="flex   justify-center items-center">
   <button className="flex items-center rounded-full border border-[#8C52FF] px-8 py-2 text-white hover:bg-[black] transition-colors duration-300 bg-[#8C52FF]">
     <Image src="/images/im-9.png" height={25} width={20} className="h-[25px] w-[20px] mr-2" alt="image" />
     View Applied
