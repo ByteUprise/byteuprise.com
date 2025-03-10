@@ -67,7 +67,10 @@ const Culture = () => {
         <div className='relative flex flex-col md:flex-row gap-8 top-[-150px] md:top-[-500px]'>
           <div className='px-8'>
           <h1 className='lg:text-6xl text-[32px] text-white font-bold lg:mt-14 md:mt-[10rem]'>Our Culture</h1>
-          <p className='text-white lg:text-2xl text-[16px] mt-4'>ByteUprsie’s culture centers on determination, collaboration, continuous improvement, and bravery. These behaviors radiate from everybody who works here, and they’re the foundations on which we boldly adventure into the future.</p>
+          <p className=' text-justify text-white lg:text-2xl text-[16px] mt-4'>Our ByteUprise culture is very determined in the bold that they lead. 
+            We wear the focus of innovation, cooperation, and constant progress, saying that we are the ones who will not just walk in the shadow and stand out.
+             Our vision of the future where we help companies to prosper in a 
+            digital world that does not stop changing is now coming to life.</p>
           </div>
           <Image  src={'/Group 24590.jpg'} alt='group' width={550} height={600} className='relative md:right-[50px] rounded-2xl pl-[10px] pr-[10px] lg:mt-16 md:mt-[10rem]'></Image>
         </div>

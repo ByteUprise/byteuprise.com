@@ -90,25 +90,28 @@ const AboutByteUprise: React.FC = () => {
 
         {/* Right Side: Text Content */}
         <div className="lg:w-[600px] lg:h-[600px]">
-          <h2 className="lg:text-[40px] text-center md:text-left text-[24px] font-bold ">
-            Welcome to ByteUprise where innovation fuels Aspiration!
+          <h2 className="lg:text-[40px] text-justify text-[24px] font-bold tracking-tight ">
+          At ByteUprise, innovation fuels success and propels your aspirations.
           </h2>
-          <p className="mt-4 text-white-400 text-center md:text-left leading-relaxed text-[16px] lg:text-[20px]">
-            Welcome to ByteUprise, your ultimate destination for innovation tech
-            education. At ByteUprise, we are dedicated to reshaping teh learning
-            experience by seamlessly integrating cutting-edge e-learning with
-            practical internships, creating a dynamic environment where dreams
-            evolve into tangible skills. Our carefully crafted courses,
-            developed by industry experts, propel learners to the forefront of
-            technological advancement, ensuring they stay ahead in the
-            ever-changing digital landscape.
+          <p className="mt-4 text-white-400 text-justify  leading-relaxed text-[16px] lg:text-[20px] tracking-tight">
+          Welcome to ByteUprise, the ultimate tech innovation educational center.
+
+          At ByteUprise, we focus on changing integration of advanced e-learning 
+          with real-life internships to build an environment in which dreams are 
+          transformed into skills. Our courses are tailored by professionals in the 
+          industry who ensure that learners remain proactively within the tackle box 
+          of technology and that they are not too far ahead in the race. 
+          At ByteUprise, we ensure to incorporate the best of resources and facilities 
+          that constructs a safe and motivational workspace for the learners.
+
+
           </p>
-          <p className="mt-4 mb-6 text-white-400 text-center md:text-left leading-relaxed lg:text-[20px] text-[16px]">
-            ByteUprise isn’t just an educational platform, Its a vibrant global
-            community where the enthusiasts converge, collaborate, and innovate.
-            Through our exclusive real-world internships, we bridge the gap
-            between theory and practice, preparing learners for the challenges
-            of the professional world.
+          <p className="mt-4 mb-6 text-white-400 text-justify  leading-relaxed lg:text-[20px] text-[16px]">
+          ByteUprise is a worldwide community where everyone has the right to learn, 
+           work together, and create it's not only an educational platform. We consider
+          obtaining practical experience to be a basic right rather than a privilege.
+          We make sure that every student has the chance to transform their knowledge
+           into useful skills through ours practical internships, preparing them for a brighter future.
           </p>
           <ReadMoreButton />
         </div>
