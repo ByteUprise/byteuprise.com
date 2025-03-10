@@ -4,6 +4,30 @@ import Image from "next/image";
 
 const Internship = () => {
   return (
+<<<<<<< HEAD
+    <>
+      <h1 className="head">Why ByteUprise Internship</h1>
+      <section className="container">
+        <div className="item div1">
+          <h2 className="heading" style={{fontSize:"50px" , fontWeight:"700"}}>Why ByteUprise</h2>
+          <p className="p1 md:text-left" style={{ textAlign: "justify", fontSize: "20px" }}>
+                A ByteUprise internship is your platform to real-world experience in tech, innovation,
+                and business growth. Whatever your frame as a developer, designer,
+                or marketer, this program is built around the skills and opportunities you need
+                to become a professional. Skill acquisition, extensive training in the latest
+                technologies, and brainstorming with professionals in a vibrant environment sums
+                up the byteUprise internship.
+          </p>
+
+          <p className="p2   md:text-left"style={{ textAlign: "justify",fontSize:"20px"}}>
+                 ByteUprise's goal is to make technology people
+                successful in their real life and to give apprentices an idea of career. 
+                This provides students with the chance to work on real industry projects, 
+                thus they get the opportunity to build a solid case study and one with the 
+                solution to the problem. Include, thus, the completed project in your resume 
+                and thus, demonstrate your ability to do a task well. 
+                Take part in ByteUprise and soar beyond your rivals!
+=======
     <div className="container mx-auto px-4">
       <h1 className="text-center text-4xl font-bold my-8">Why ByteUprise Internship</h1>
 
@@ -24,6 +48,7 @@ const Internship = () => {
             theory and practice, and join a supportive environment dedicated to shaping
             <br className="hidden md:block" />
             the tech leaders of tomorrow.
+>>>>>>> b2db1446083dba7c7d7913fb284503f87b4de59b
           </p>
 
           {/* Why ByteUprise List */}

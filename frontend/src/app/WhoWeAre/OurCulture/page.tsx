@@ -61,6 +61,39 @@ const Culture = () => {
     
     <div className='relative min-h-screen bg-black text-white'>
     <Header/>
+<<<<<<< HEAD
+    
+        <section className='relative md:px-16 '>
+        <Image src={'/Rectangle.png'} alt='' width={1400} height={500} className='pl-[10px] pr-[10px] py-16'></Image>
+        <div className='relative flex flex-col md:flex-row gap-8 top-[-150px] md:top-[-500px]'>
+          <div className='px-8'>
+          <h1 className='lg:text-6xl text-[32px] text-white font-bold lg:mt-14 md:mt-[10rem]'>Our Culture</h1>
+          <p className=' text-justify text-white lg:text-2xl text-[16px] mt-4'>Our ByteUprise culture is very determined in the bold that they lead. 
+            We wear the focus of innovation, cooperation, and constant progress, saying that we are the ones who will not just walk in the shadow and stand out.
+             Our vision of the future where we help companies to prosper in a 
+            digital world that does not stop changing is now coming to life.</p>
+          </div>
+          <Image  src={'/Group 24590.jpg'} alt='group' width={550} height={600} className='relative md:right-[50px] rounded-2xl pl-[10px] pr-[10px] lg:mt-16 md:mt-[10rem]'></Image>
+        </div>
+        </section>
+        <section className='relative md:px-16 md:top-[-200px]'>
+        <h1 className='lg:text-6xl text-white text-center font-bold text-[32px]'>Pillars of Strength</h1>
+        <p className='text-white lg:text-2xl text-[24px] text-center mt-4 pl-[10px] pr-[10px]'>Our pillars are the reason we’re shaping the industry. Our pillars are the reason we’re unstoppable.</p>
+        <div className='flex flex-wrap justify-between gap-4 md:gap-0 mt-10 pl-8 md:pl-0 '>
+        {pillars.map((pillar, index) => (
+                <div
+                  key={index}
+                  className="flex flex-col items-center  lg:w-[260px] lg:h-[350px] rounded-2xl bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out  border-2 border-solid border-gray-400 h-[400px] w-[95%] mt-4 "
+                >
+                  <div className="text-8xl w-[80px] h-[80px] mb-4 text-[#8C52FF] flex justify-center icones pt-6 ">
+                    {/* Icon */}
+                    {pillar.icon}
+                  </div>
+                  <h3 className="text-xl font-semibold mb-2 pt-14">{pillar.title}</h3>
+                  <p className='text-center pt-12 text-[16px]'>{pillar.description}</p>
+                </div>
+              ))}
+=======
     <section className="relative md:px-16 pb-16">
   {/* Background Image */}
   <div className="relative w-full">
@@ -71,6 +104,7 @@ const Culture = () => {
       height={500} 
       className="w-full object-cover md:h-[900px] h-[700px]"
     />
+>>>>>>> b2db1446083dba7c7d7913fb284503f87b4de59b
 
     {/* Content Section */}
     <div className="absolute inset-0 flex flex-col items-center justify-center text-center md:flex-row md:text-left">

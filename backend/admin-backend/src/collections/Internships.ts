@@ -1,6 +1,6 @@
 // collections/Internships.ts
 import type { CollectionConfig } from 'payload'
-
+import { clientDB, userDB } from '../payload.config';
 export const Internships: CollectionConfig = {
   slug: 'internships',
   admin: {
@@ -101,14 +101,52 @@ export const Internships: CollectionConfig = {
   hooks: {
     afterChange: [
       async ({ doc, req }) => {
-        // This hook can notify users or update their dashboards
-        if (doc.assignedTo && doc.status === 'active') {
-          // Here you could add logic to update user dashboards
-          // or send notifications to assigned users
-          // This would require additional custom code or plugins
+        try {
+          if (!clientDB) throw new Error('clientDB connection failed');
+          await clientDB.collection('jobs').createIndex({ internshipId: 1 }, { unique: true });
+          const clientJob = {
+            internshipId: doc.id,
+            title: doc.title,
+            type: doc.type,
+            subType: doc.subType,
+            isPaid: doc.isPaid,
+            price: doc.price || 0,
+            duration: doc.duration,
+            skillsDeveloped: doc.skillsDeveloped,
+            assignedTo: doc.assignedTo,
+            startDate: doc.startDate,
+            endDate: doc.endDate,
+            status: doc.status,
+            createdAt: new Date(),
+          };
+          await clientDB.collection('jobs').insertOne(clientJob);
+          console.log('Internship synced to clientDB successfully');
+          if (!userDB) throw new Error('userDB connection failed');
+          await userDB.collection('jobs').createIndex({ internshipId: 1 }, { unique: true });
+
+          const userJob = {
+            internshipId: doc.id, // Reference to the internship in mainDB
+            title: doc.title,
+            type: doc.type,
+            subType: doc.subType,
+            isPaid: doc.isPaid,
+            price: doc.price || 0,
+            duration: doc.duration,
+            skillsDeveloped: doc.skillsDeveloped,
+            startDate: doc.startDate,
+            endDate: doc.endDate,
+            status: doc.status,
+            createdAt: new Date(),
+          };
+          await userDB.collection('jobs').insertOne(userJob);
+          console.log('Internship synced to userDB successfully');
+
+        } catch (error) {
+          console.error('Failed to sync internship:', error);
         }
         return doc;
-      },
+      }
+
     ],
   },
 }
