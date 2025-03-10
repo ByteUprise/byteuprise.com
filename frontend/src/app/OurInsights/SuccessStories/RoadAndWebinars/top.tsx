@@ -9,7 +9,7 @@ const WebinarPage = () => {
       {/* Content Section */}
       <div className="w-full flex flex-col items-center text-center px-8 py-12">
         <div className="max-w-5xl">
-          <h1 className="text-3xl font-bold">Digital Marketing Trends - Past Webinar Recording</h1>
+          <h1 className="text-3xl font-bold mt-24">Digital Marketing Trends - Past Webinar Recording</h1>
           <p className="mt-2 text-gray-400">
             Learn how businesses are leveraging AI, personalization, and omnichannel 
             approaches to stay ahead in the competitive digital landscape.
