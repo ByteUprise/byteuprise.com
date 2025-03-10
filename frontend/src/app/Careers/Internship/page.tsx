@@ -4,7 +4,7 @@ import Image from "next/image";
 import Header from "@/components/Header/Header";
 import { useState, MouseEvent } from "react";
 import Link from 'next/link';
-import InternshipCard from "../../../components/Paidinternship/InternshipCard";
+// import InternshipCard from "../../../components/Paidinternship/InternshipCard";
 import Footer from "@/components/footer";
 
 export default function InternshipSection() {
@@ -150,7 +150,7 @@ export default function InternshipSection() {
           </div>
         </section>
 
-        <InternshipCard />
+        {/* <InternshipCard /> */}
       </div>
 
       <div className="w-full">
