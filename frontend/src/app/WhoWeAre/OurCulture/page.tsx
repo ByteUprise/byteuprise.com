@@ -61,6 +61,7 @@ const Culture = () => {
     
     <div className='relative min-h-screen bg-black text-white'>
     <Header/>
+<<<<<<< HEAD
     
         <section className='relative md:px-16 '>
         <Image src={'/Rectangle.png'} alt='' width={1400} height={500} className='pl-[10px] pr-[10px] py-16'></Image>
@@ -92,9 +93,74 @@ const Culture = () => {
                   <p className='text-center pt-12 text-[16px]'>{pillar.description}</p>
                 </div>
               ))}
+=======
+    <section className="relative md:px-16 pb-16">
+  {/* Background Image */}
+  <div className="relative w-full">
+    <Image 
+      src={'/Rectangle.png'} 
+      alt="" 
+      width={1700} 
+      height={500} 
+      className="w-full object-cover md:h-[900px] h-[700px]"
+    />
+>>>>>>> b2db1446083dba7c7d7913fb284503f87b4de59b
 
+    {/* Content Section */}
+    <div className="absolute inset-0 flex flex-col items-center justify-center text-center md:flex-row md:text-left">
+      
+      {/* Text Section */}
+      <div className="px-8 md:w-1/2 order-2 md:order-1 mt-6 md:mt-0">
+        <h1 className="lg:text-6xl text-[32px] text-white font-bold">
+          Our Culture
+        </h1>
+        <p className="text-white lg:text-2xl text-[16px] mt-4">
+          ByteUprise’s culture centers on determination, collaboration, continuous improvement, and bravery. 
+          These behaviors radiate from everybody who works here, and they’re the foundations on which we boldly 
+          adventure into the future.
+        </p>
+      </div>
+
+
+      <div className="md:w-1/2 flex justify-center order-1 md:order-2 mt-[-20px] md:mt-0">
+        <Image  
+          src={'/Group 24590.jpg'} 
+          alt="group" 
+          width={180} 
+          height={180} 
+          className="rounded-2xl shadow-lg md:w-[500px] md:h-[550px] md:scale-110 md:translate-x-6 md:translate-y-6"
+        />
+      </div>
+    </div>
+  </div>
+</section>
+{/* ⬆ Extra Gap Between Sections */}
+<div className="h-[5px] md:h-[200px]"></div> 
+
+<section className='relative md:px-16 mt-12 md:mt-[-80px] pb-16'>
+  <h1 className='lg:text-6xl text-white text-center font-bold text-[32px]'>Pillars of Strength</h1>
+  <p className='text-white lg:text-2xl text-[18px] text-center mt-4 px-4'>
+    Our pillars are the reason we’re shaping the industry. Our pillars are the reason we’re unstoppable.
+  </p>
+  
+  {/* 🔹 Responsive Grid with Spacing */}
+  <div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-12 px-4 md:px-0'>
+    {pillars.map((pillar, index) => (
+      <div
+        key={index}
+        className="flex flex-col items-center w-full max-w-[340px] h-[400px] rounded-2xl bg-gradient-to-br from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out border-2 border-gray-400 mx-auto"
+      >
+        <div className="text-7xl w-[80px] h-[80px] mb-3 text-[#8C52FF] flex justify-center items-center pt-6">
+          {pillar.icon}
         </div>
-        </section>
+        <h3 className="text-lg font-semibold mb-2 pt-6">{pillar.title}</h3>
+        <p className='text-center pt-4 text-[14px] px-4'>{pillar.description}</p>
+      </div>
+    ))}
+  </div>
+</section>
+
+
          <section className="p-8 md:p-16">
                 <div className="flex flex-col items-center gap-2">
                   <h1 className="text-white lg:text-[50px]  text-[32px] font-bold mb-4">
@@ -178,6 +244,7 @@ const Culture = () => {
 }
 
 export default Culture
+
 
 
 

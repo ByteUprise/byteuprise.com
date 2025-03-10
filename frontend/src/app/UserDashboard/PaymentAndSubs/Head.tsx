@@ -61,11 +61,11 @@ export default function Head() {
             priority
           />
         </div>
-        <div className="flex flex-wrap gap-4 justify-center items-center w-full md:w-auto">
+        <div className="flex flex-wrap gap-4 justify-center items-center w-full md:w-auto px-6">
           <div className="relative">
             <input
               placeholder="Search anything...."
-              className="py-3 rounded-[10px] lg:w-[500px] w-[400px] text-[12px] text-gray-500 text-center"
+              className="py-3 rounded-[10px] lg:w-[500px] md:w-[400px] w-[300px] text-[12px] text-gray-500 text-center focus:border-none focus:outline-none"
             />
             {/* Positioned the icon inside the input box */}
             <div className="h-[30px] w-[30px] rounded-[10px] border border-[#8C52FF] absolute right-2 top-1 flex justify-center items-center">
@@ -159,9 +159,9 @@ export default function Head() {
         </div>
       </div>
 
-      <div className="flex gap-4 mt-10 flex-wrap justify-center">
+      <div className="flex gap-4 mt-10 flex-wrap justify-center px-4">
   {Data.map((item, index) => (
-    <div key={index} className="h-[100px] w-[360px] bg-custom-gradient-2 hover:bg-custom-gradient border border-[#8C52FF] rounded-[10px]">
+    <div key={index} className="h-auto w-full lg:w-[32%] bg-custom-gradient-2 hover:bg-custom-gradient border border-[#8C52FF] rounded-[10px]">
       <div className="flex justify-between pt-5 pl-6 pr-6">
         <div>
           <p>{item.totalAmt}</p>

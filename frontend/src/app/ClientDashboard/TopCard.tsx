@@ -1,5 +1,5 @@
 import React from "react";
-import { IoSearch } from "react-icons/io5";
+import Image from "next/image";
 
 export default function TopCard() {
   const data = [
@@ -23,7 +23,7 @@ export default function TopCard() {
   ];
 
   return (
-    <div className="bg-black text-white lg:px-4 pb-5 ">
+    <div className="bg-black text-white lg:px-4 pb-5 pt-10">
       <section>
         <div className=" flex flex-wrap justify-center gap-4 items-center ">
           {data.map((item, index) => (
@@ -43,7 +43,7 @@ export default function TopCard() {
                         : "#8C52FF",
                   }}
                 >
-                  <img
+                  <Image
                     src={item.image}
                     height={40}
                     width={40}
@@ -51,6 +51,7 @@ export default function TopCard() {
                     style={{
                       width: index === 2 ? "30px" : "40px",
                     }}
+                    alt="Image"
                   />
                 </div>
                 <div>

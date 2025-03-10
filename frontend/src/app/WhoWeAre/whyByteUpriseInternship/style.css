@@ -307,3 +307,27 @@ body {
 }
 
 
+
+.first-div {
+  max-width: 600px;
+  margin: auto;
+  padding: 2px;
+  background-color: black; /* Change to match your theme */
+}
+
+
+
+
+@media (min-width: 640px) {
+  .diff-card p {
+    font-size: 14px;
+  }
+}
+
+@media (min-width: 768px) {
+  .diff-card p {
+    font-size: 16px;
+  }
+}
+
+

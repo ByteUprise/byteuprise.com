@@ -1,5 +1,6 @@
 import React from "react";
 import { IoSearch } from "react-icons/io5";
+import Image from "next/image";
 
 export default function Card() {
   const data = [
@@ -33,11 +34,12 @@ export default function Card() {
             >
               <div className="flex lg:justify-start justify-center item-center   px-4 py-4 gap-2">
                 <div className="h-[60px] w-[60px] rounded-full flex justify-center items-center">
-                  <img
+                  <Image
                     src={item.image}
                     height={40}
                     width={40}
                     className="h-[40px] w-[40px]"
+                    alt="image"
                   />
                 </div>
                 <div>
@@ -51,7 +53,7 @@ export default function Card() {
       </section>
       <div className="w-full h-auto border border-gray-500 mt-5 rounded-[10px] relative">
         <input
-          className="w-full h-auto bg-[#1F2937] text-white-500 px-8 py-2 rounded-[10px] "
+          className="w-full h-auto bg-[#1F2937] text-white-500 px-8 py-2 rounded-[10px] focus:border-none focus:outline-none "
           placeholder="Seach job,companies or locations"
         />
         <IoSearch className="absolute left-2 top-3 text-white" />
@@ -72,11 +74,12 @@ export default function Card() {
 
         <div className="flex gap-2 h-auto w-[150px] px-4 py-2 rounded-[5px]  justify-center items-center bg-[#8C52FF]">
           <div>
-            <img
+            <Image
               src="/images/D16.png"
               height={20}
               width={20}
               className="h-[20px] w-[20px]"
+              alt="image"
             />
           </div>
           <p>All Filter</p>

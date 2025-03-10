@@ -68,7 +68,7 @@ export default function SearchJob(){
     <main className='bg-black text-white'>
          <Header />
         <div className='md:flex md:flex-row px-4 md:px-20 py-10 md:py-0'>
-          <div className="w-full md:w-[300px] bg-gray-500 rounded-2xl p-6 mb-6 border border-gray-800 border-r-[#8357DA] bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out shadow-lg overflow-hidden md:mt-[150px]">
+          <div className="w-full md:w-[300px] bg-gray-500 rounded-2xl p-6 mb-6 border border-gray-800 border-r-[#8357DA] bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out shadow-lg overflow-hidden mt-[70px] md:mt-[150px]">
             <div className="z-10 text-white mt-5 ml-5">
               <p className='flex flex-row'>
                 <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">

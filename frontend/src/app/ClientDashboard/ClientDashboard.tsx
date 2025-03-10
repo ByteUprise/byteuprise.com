@@ -5,9 +5,9 @@ import { IoPinSharp } from "react-icons/io5";
 import { IoSearchOutline } from "react-icons/io5";
 import TopCard from "./TopCard";
 
+import "../../components/Buttons/Button.css";
+
 export default function ClientDashboard() {
-
-
   const Activities = [
     {
       Title: "UI/UX Design Service Request",
@@ -128,7 +128,6 @@ export default function ClientDashboard() {
                           />
                         </div>
 
-                       
                         <div>
                           <h3 className="text-[12px]">{item.Title}</h3>
                           <p className="text-[10px]">{item.Description}</p>

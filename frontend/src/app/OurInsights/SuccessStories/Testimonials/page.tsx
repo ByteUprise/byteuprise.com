@@ -146,7 +146,7 @@ const Testimonals = () => {
               </div>
 
               {/* Details */}
-              <div className="mb-4 mt-[50px]">
+              <div className="mb-4 md:mt-[50px]">
                 <p className="flex  md:text-2xl sm:text-xl items-center text-center font-bold text-black">
                   {card.text}
                 </p>
