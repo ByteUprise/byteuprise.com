@@ -103,7 +103,7 @@ const OurTeam = () => {
         <section className='mb-24 px-[20px] md:px-[105px]'>
             <h1  className='text-white lg:text-5xl text-center font-bold mb-4 mt-40 pl-4 pr-4 lg:p-0 text-[32px]'>Meet our beautiful team</h1>
             <p className='text-center lg:text-xl text-[16px] mb-8 pl-4 pr-4 lg:p-0 '>Our philosophy is simple; hire great people and give them the resources and support to do their best work.</p>
-            <div className='relative overflow-hidden lg:pl-16 lg:pr-16'>
+            <div className='relative overflow-hidden'>
             <div className='flex gap-16 overflow-x-hidden' ref={scrollContainerRef}>
                 {
                     team.map((member,index)=>(
@@ -119,15 +119,15 @@ const OurTeam = () => {
             </div>
             </div>
         </section>
-        <section className=' relative md:pl-64 mb-24 px-[20px] md:px-[105px]'>
-            <div className='flex flex-col md:flex-row items-center justify-between'>
-                <div className='flex flex-col gap-20 md:w-1/3'>
+        <section className=' relative md:pl-[250px]  mb-24 px-[20px] md:px-[105px]'>
+            <div className='flex flex-col  md:flex-row items-center  justify-between'>
+                <div className='flex flex-col gap-20 md:w-1/3 md:mr-16'>
                     <Image src={'/team3.png'} alt='team' width={200} height={200} className='team' id='team1'></Image>
                     <Image src={'/team2.png'} alt='team' width={200} height={200} className='team' id='team2'></Image>
                 </div>
                 <div className=' md:w-1/3 relative md:left-[-70px] mb-20 mt-20 md:mb-0 md:mt-0 px-2'>
-                    <h1 className='text-white text-justify font-bold lg:text-4xl text-[32px] md:text-4xl mb-4'>Where Creativity meets cutting edge technology</h1>
-                    <p className='lg:text-xl text-[16px] text-justify'>We believe in the power of creativity to transform ideas into impactful digital experiences. Founded with a passion for innovation, we are a team of visionary creators. Strategic thinkers and tech professionals dedicated to bringing your trend’s story to</p>
+                    <h1 className='text-white  font-bold lg:text-4xl text-[32px] md:text-4xl mb-4 text-center'>Where Creativity meets cutting edge technology</h1>
+                    <p className='lg:text-xl text-[16px] text-center'>We believe in the power of creativity to transform ideas into impactful digital experiences. Founded with a passion for innovation, we are a team of visionary creators. Strategic thinkers and tech professionals dedicated to bringing your trend’s story to</p>
                 </div>
                 <div className='flex flex-col gap-20  md:w-1/3'>
                     <Image src={'/team2.png'} alt='team' width={200} height={200} className='team' id='team2'></Image>

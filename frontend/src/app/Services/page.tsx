@@ -141,22 +141,22 @@ export default function Services() {
       </section>
 
       {/* Services Grid */}
-      <section className="container mx-auto py-8 px-[20px]  mt-[100px] mb-[100px]">
+      <section className="container mx-auto  py-8 px-[20px] md:px-[90px]  mt-[100px] mb-[100px]">
         <h1 className="text-4xl font-bold text-center mb-4 text-white">
           Our Popular Courses
         </h1>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
           {cards.map((service, index) => (
             <div
               key={index}
-              className="bg-gray-800  rounded-2xl overflow-hidden shadow-lg  transition-transform mt-[60px]  md:h-[510px] md:w-[400px]"
+              className="bg-gray-800  rounded-2xl overflow-hidden shadow-lg  transition-transform mt-[60px]  md:h-[460px] md:w-[350px]"
             >
               <Image
                 src={service.image}
                 alt={service.title}
                 width={500}
                 height={80}
-                className="w-full h-[300px] object-cover"
+                className="w-full h-[250px] object-cover"
               />
               <div className="p-4 bg-white text-black h-[210px]">
                 <h2 className="text-xl font-bold">{service.title}</h2>
