@@ -56,11 +56,11 @@ export default function Head() {
         <div className="w-full h-auto bg-[#3D3D3D] rounded-[20px] mt-10 py-2 lg:py-0 px-1">
           <ul className="flex flex-wrap  lg:justify-between justify-center md:justify-between  gap-4 ">
             <li>
-              <div className="bg-[#8C52FF] rounded-full px-2 py-1">
+              <div className=" py-1">
                 DASHBOARD
               </div>
             </li>
-            <li className="pt-1">
+            <li className="bg-[#8C52FF] rounded-full px-2 pt-1">
               <div>SERVICES</div>
             </li>
             <li className="pt-1">
