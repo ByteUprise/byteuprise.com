@@ -203,14 +203,14 @@ const Page = () => {
           {internships.map((internship) => (
             <div 
               key={internship.id}
-              className="card relative bg-[#0A0A0A] flex flex-col p-4"
+              className=" relative  flex flex-col p-4 group  rounded-lg border-[1.7px] border-transparent bg-[linear-gradient(127.46deg,#000000_2.36%,#000000_74.42%,rgba(140,82,255,0)_104.87%)] before:absolute before:inset-0 before:-z-10 before:rounded-lg before:border-[1.7px] before:border-transparent before:bg-[linear-gradient(90deg,#313131_0%,#262626_63.1%,rgba(140,82,255,0.4)_100%)] before:[mask-composite:exclude] before:[-webkit-mask-composite:destination-out] transition-all duration-500 ease-in-out hover:bg-[#8C52FF] hover:before:opacity-0"
             >
               <div className="relative flex-grow">
                 <div className="absolute bottom-0 right-0 w-[50%] h-[50%] bg-[#A77BFF] blur-[100px] opacity-30 rounded-tl-full"></div>
                 
                 <div className="relative z-10">
                   <div className="flex items-center mb-4">
-                    <div className="w-10 h-10 bg-[#8C52FF] rounded-full flex items-center justify-center mr-3 text-white text-lg">
+                    <div className="w-10 h-10  bg-[#8C52FF] rounded-full flex items-center justify-center mr-3 text-white text-lg">
                       {internship.id}
                     </div>
                     <h2 className="text-lg md:text-xl text-white">{internship.title}</h2>

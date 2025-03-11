@@ -150,7 +150,7 @@ export default function InternshipSection() {
           </div>
         </section>
 
-        <InternshipCard />
+        <InternshipCard/>
       </div>
 
       <div className="w-full">
