@@ -4,13 +4,13 @@ import Image from "next/image";
 
 const Internship = () => {
   return (
-    <div className="container mx-auto px-4">
-      <h1 className="text-center text-4xl font-bold my-8">Why ByteUprise Internship</h1>
+    <div className="container ">
+      <h1 className="text-center text-4xl font-bold my-16">Why ByteUprise Internship</h1>
 
-      <section className="flex flex-col md:flex-row items-center gap-8">
+      <section className="flex flex-col md:flex-row items-center gap-16 mx-[20px] md:mx-[80px]">
         {/* Left Content */}
         <div className="md:w-1/2">
-          <h2 className="text-3xl font-bold mb-4">Why ByteUprise</h2>
+          <h2 className="text-3xl text-center md:text-left font-bold mb-4">Why ByteUprise</h2>
           <p className="text-lg text-center md:text-left">
             Fueling futures, empowering students—choose excellence, choose ByteUprise.
             <br className="hidden md:block" />
@@ -27,7 +27,7 @@ const Internship = () => {
           </p>
 
           {/* Why ByteUprise List */}
-          <div className="mt-6">
+          <div className="mt-6 text-center md:text-left">
             <h3 className="text-2xl font-semibold">Why ByteUprise?</h3>
             <div className="mt-4 space-y-2">
               {[
@@ -39,7 +39,7 @@ const Internship = () => {
                 "Placements",
                 "Live Projects",
               ].map((item, index) => (
-                <div key={index} className="flex items-center space-x-2">
+                <div key={index} className="flex items-center ju space-x-2">
                   <FaCheck className="text-purple-600 mt-1" />
                   <p>{item}</p>
                 </div>

@@ -22,7 +22,7 @@ const UIUXDesignPage: React.FC = () => {
         {/* Header Section */}
         <div className="flex flex-col md:flex-row items-center justify-between px-[20px] md:px-[105px]">
           {/* Left Side: Text Content */}
-          <div className="md:w-1/2 text-center md:text-left mt-16 md:mt-[-146px] p-8">
+          <div className="md:w-1/2 text-center md:text-left mt-16 md:mt-[-146px] py-8">
             <h1 className=" text-[32px] md:text-7xl font-bold mb-6">UI/UX Design</h1>
             <p className="mt-4 mb-4 text-[16px] md:text-2xl text-gray-300">
               Shaping your ideas and molding them to look <br  className="hidden md:block"/> effectively appealing

@@ -69,7 +69,7 @@ const Culture = () => {
       alt="" 
       width={1700} 
       height={500} 
-      className="w-full object-cover md:h-[900px] h-[700px]"
+      className="w-full object-cover  md:h-[900px] h-[700px]"
     />
 
     {/* Content Section */}

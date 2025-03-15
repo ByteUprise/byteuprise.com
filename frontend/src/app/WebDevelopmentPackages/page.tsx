@@ -11,7 +11,7 @@ function page() {
     <div className="bg-black text-white">
       <Header />
       {/* Hero section start */}
-      <div>
+      <div className="mx-[20px] md:mx-[105px]">
         <div className=" flex flex-col sm:flex-row  justify-center sm:justify-between space-x-0  items-center max-w-7xl mx-auto mb-20 md:mb-44 flex-wrap relative ">
           {/* left */}
           <div className="space-y-4 order-2  md:order-1 mt-28 md:mt-0 flex flex-col py-36">
@@ -29,7 +29,7 @@ function page() {
           </div>
 
           {/* right images */}
-          <div className="relative order-1 md:order-2 w-96 h-96 md:right-10 top-32 md:top-24">
+          <div className="relative order-1 md:order-2 w-96 h-96 top-32 md:top-24">
             <Image
               className="h-[26rem] w-[18rem] absolute left-16 md:left-14 bottom-8"
               src="/images/Vector.png"

@@ -80,7 +80,7 @@ const AboutByteUprise: React.FC = () => {
       </div>
 
       {/* Features Section */}
-      <div className="bg-gray-900 py-16 px-8 md:px-16 lg:px-24">
+      <div className=" py-16 px-8 md:px-16 lg:px-24">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {/* Left: Text Section */}
           <div>
@@ -123,7 +123,7 @@ const AboutByteUprise: React.FC = () => {
       </div>
 
       {/* Certification Section */}
-      <div className="py-20 px-8 md:px-16 text-center">
+      <div className="py-20 px-[20px]  md:px-[105px] relative text-center">
         <h2 className="lg:text-[50px] font-bold text-[32px]">
           ByteUprise Certification
         </h2>
@@ -137,7 +137,7 @@ const AboutByteUprise: React.FC = () => {
                 width={300}
                 height={352}
               />
-              <div className="bg-white text-black text-center py-2">MSME</div>
+              <div className="bg-white relative top-[-20px]  text-black text-center py-6">MSME</div>
             </div>
           ))}
         </div>
