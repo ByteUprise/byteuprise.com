@@ -14,7 +14,7 @@ export const GET = async (req: any) => {
 
     const mainInternships = await payload.find({ collection: 'internships' });
     const userJobs = await userDB.collection('jobs').find({}).toArray();
-
+    
     let applications: any = [];
     if (userId) {
       applications = await userDB.collection('applications').find({ userId }).toArray();

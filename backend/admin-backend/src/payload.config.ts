@@ -5,13 +5,14 @@ import path from 'path'
 import { buildConfig } from 'payload'
 import { fileURLToPath } from 'url'
 import sharp from 'sharp'
+require('dotenv').config();
 
 import { Admins } from './collections/Admins'
 import { Internships } from './collections/Internships'
 import { Resources } from './collections/Resources'
 
 import mongoose from 'mongoose'
-
+// resources - Client
 
 export const mainDB = mongoose.createConnection(process.env.MAIN_DB_URI || '');
 export const clientDB = mongoose.createConnection(process.env.CLIENT_DB_URI || '');
@@ -22,7 +23,7 @@ userDB.on('connected', async () => {
   await userDB.collection('users').createIndex({ userId: 1 }, { unique: true });
   await userDB.collection('applications').createIndex({ userId: 1, jobId: 1 }, { unique: true });
 });
-import { SEO } from './collections/SEO' // Add this import
+import { SEO } from './collections/SEO'
 
 
 const filename = fileURLToPath(import.meta.url)
