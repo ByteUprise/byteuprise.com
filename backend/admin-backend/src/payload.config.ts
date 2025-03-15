@@ -12,7 +12,7 @@ import { Internships } from './collections/Internships'
 import { Resources } from './collections/Resources'
 
 import mongoose from 'mongoose'
-// resources - Client
+
 
 export const mainDB = mongoose.createConnection(process.env.MAIN_DB_URI || '');
 export const clientDB = mongoose.createConnection(process.env.CLIENT_DB_URI || '');
