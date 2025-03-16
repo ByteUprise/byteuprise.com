@@ -4,33 +4,37 @@ import React from "react";
 import { IoSearch } from "react-icons/io5";
 import Image from "next/image";
 import { useState } from "react";
-import { Pencil, Trash, Plus,Search,DollarSign} from "lucide-react";
-import { handleMouseEnter } from "../serviceclient/mouseEvents";
+import {  Trash, Plus,Search} from "lucide-react";
 
-function MyComponent() {
-  const handleMouseEnter = (event: React.MouseEvent<HTMLButtonElement>) => {
-    // Handle mouse enter
-  };
 
-  const handleMouseLeave = (event: React.MouseEvent<HTMLButtonElement>) => {
-    // Handle mouse leave
-  };
+// function MyComponent() {
+//   const handleMouseEnter = (event: React.MouseEvent<HTMLButtonElement>) => {
+//     // Handle mouse enter
+//   };
 
-  return (
-    <button
-      onMouseEnter={handleMouseEnter}
-      onMouseLeave={handleMouseLeave}
-    >
-      Hover me
-    </button>
-  );
-}
+//   const handleMouseLeave = (event: React.MouseEvent<HTMLButtonElement>) => {
+//     // Handle mouse leave
+//   };
+
+//   return (
+//     <button
+//       onMouseEnter={handleMouseEnter}
+//       onMouseLeave={handleMouseLeave}
+//     >
+//       Hover me
+//     </button>
+//   );
+// }
 
 
 export default function JobListingsTable() {
   const handleMouseLeave = (event: React.MouseEvent<HTMLButtonElement>) => {
     console.log("Mouse left button", event);
   };
+  const handleMouseEnter = (event: React.MouseEvent<HTMLButtonElement>) => {
+    console.log("Mouse entered", event.target);
+  };
+  
   const [currentPage, setCurrentPage] = useState(1);
   const totalPages = 3;
   const jobs = [

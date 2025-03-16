@@ -1,6 +1,6 @@
 import React from "react";
 import { FaDownload } from "react-icons/fa6";
-
+import Image from "next/image";
 export default function TopCard() {
   const data = [
     {
@@ -160,7 +160,7 @@ export default function TopCard() {
               {TeamMembers.map((member, index) => (
                 <div key={index} className="flex justify-start items-center mb-4">
                   <div className="">
-                    <img
+                    <Image
                       src={member.image}
                       alt={member.Name}
                       className="w-[60px] h-[40px]"
@@ -186,7 +186,7 @@ export default function TopCard() {
           <div className="bg-custom-gradient-2 hover:bg-custom-gradient border border-gray-500 rounded-[10px] lg:w-[68%] w-full px-5 lg:py-5 md:py-5 sm:py-5 py-10">
             <h3 className="pl-10 font-semibold text-[16px]">Project Timeline</h3>
             <div>
-              <img
+              <Image
                 src="/images/p-5.png"
                 alt="timeline-img"
                 height={1200}
@@ -205,7 +205,7 @@ export default function TopCard() {
   {RecentDocuments.map((doc, index) => (
     <div key={index} className="flex justify-start items-center mb-4 mt-8">
       <div className="mr-4">
-        <img
+        <Image
           src={doc.Image}
           alt={doc.Title}
           className="w-[20px] h-[20px] object-cover"
