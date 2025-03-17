@@ -86,7 +86,7 @@ export default function FreelancerProfiles() {
         {freelancers.map((freelancer, index) => (
           <div
             key={index}
-            className="h-auto w-full lg:w-[32%] md:w-[45%] flex flex-col items-start p-4 py-8 bg-custom-gradient-2 border-t-[#8C52FF]  border border-gray-500 hover:bg-custom-gradient"
+            className="h-auto w-full lg:w-[32%] md:w-[45%] flex flex-col items-start p-4 py-10 px-6 bg-custom-gradient-2 border-t-[#8C52FF]  border border-gray-500 hover:bg-custom-gradient relative"
           >
             <div className="flex items-center gap-4">
               <Image
@@ -123,11 +123,11 @@ export default function FreelancerProfiles() {
 
               {/* Apply Now Button */}
               <div className="mt-4 flex flex-col items-start gap-2 w-fit mx-auto">
-                <div className="w-full flex justify-center">
+                <div className="w-full flex justify-center absolute bottom-2 left-0">
                   <button
                     onMouseEnter={handleMouseEnter}
                     onMouseLeave={handleMouseLeave}
-                    className="group relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] px-28 py-2 rounded-full transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white"
+                    className="group relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] px-28 lg:px-32 py-2 rounded-full transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white"
                   >
                     <span className="ripple absolute w-[100%] h-full bg-white/20 rounded-full -translate-x-[60%] -translate-y-[20%] hover:opacity-0 transition-all duration-300"></span>
                     Hire Now
