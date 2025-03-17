@@ -36,8 +36,8 @@ const handleMouseLeave = () => setHover(false);
                     <h1 className="text-[40px] text-center md:text-left md:text-6xl font-bold mb-8">
                         Become a  <span className="text-purple-600"><br />Web Developer</span>
                     </h1>
-                    <p className="mt-4 mb-4 text-[20px]  text-center md:text-lef md::text-xl text-gray-300">
-                        Dive into the world of web development and learn to build interactive and dynamic websites. Gain expertise in both frontend and backend technologies to create full-fledged applications.
+                    <p className="mt-4 mb-4 text-[20px]  text-center md:text-lef md::text-xl text-gray-300 text-justify">
+                    Explore the world of web development and create visually stunning, high-performing websites. Master both front-end and back-end technologies to bring your ideas to life and achieve your goals!
                     </p>
                     <EnrollNowButton />
                 </div>

@@ -73,10 +73,8 @@ const AndroidDevelopment = () => {
             Launch Your Career in{" "}
             <span className="text-[#8C52FF]">Android Development</span>
           </h1>
-          <p className="text-white text-center md:text-left text-[24px] md:text-2xl">
-            Join our internship program and work on real projects with
-            experienced designers.Learn modern tools and methodologies while
-            building your portfilio.
+          <p className="text-white  text-justify md:text-left text-[24px] md:text-2xl">
+          Join our Android Development Internship Program and work on real projects with experienced developers. Learn modern tools and methodologies while building your portfolio.
           </p>
           <Startapplicationbutton />
         </div>

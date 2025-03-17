@@ -32,7 +32,7 @@ export default function plan() {
         Mastery Plan
       </h1>
       <p className="text-center text-xl pt-5 pl-5 pr-5 ">
-        Master web development fundamentals in just 1 month with our intensive,
+        Master web development fundamentals in just 6 month with our intensive,
         <br /> hands-on program designed for beginners
       </p>
 
