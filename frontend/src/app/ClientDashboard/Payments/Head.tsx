@@ -79,10 +79,10 @@ export default function Head() {
             <li>DASHBOARD</li>
             <li>SERVICE</li>
             <li>HIRING</li>
-            <li className="bg-[#8C52FF] rounded-full px-3 py-1">PROJECT</li>
+            <li >PROJECT</li>
             <li>RESOURCES</li>
             <li>BLOG </li>
-            <li>PAYMENTS</li>
+            <li className="bg-[#8C52FF] rounded-full px-3 py-1">PAYMENTS</li>
             <li>SUPPORT</li>
           </ul>
         </div>
