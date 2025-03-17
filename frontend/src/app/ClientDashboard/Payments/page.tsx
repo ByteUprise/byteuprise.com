@@ -1,7 +1,7 @@
 import React from 'react'
-import Head from '../ProjectClient/Head'
-import Invoice from '@/app/UserDashboard/PaymentAndSubs/Invoice'
-import Subscription from '@/app/UserDashboard/PaymentAndSubs/Subscription'
+import Head from './Head';
+import Invoice from './Invoice';
+import Subscription from './Subscription';
 const Data = [
     {
       totalAmt: "Total Paid",
@@ -25,7 +25,7 @@ const Payments = () => {
   return (
     <div className='bg-black text-white'>
         <Head/>
-        <div className="flex gap-4 mt-10 flex-wrap justify-center px-4 mx-[20px] md:mx-[70px]">
+        <div className="flex gap-4  lg:mt-0 mt-10 flex-wrap justify-center px-4 lg:px-16 ">
   {Data.map((item, index) => (
     <div key={index} className="h-auto w-full lg:w-[32%] bg-custom-gradient-2 hover:bg-custom-gradient border border-[#8C52FF] rounded-[10px]">
       <div className="flex justify-between pt-5 pl-6 pr-6">
