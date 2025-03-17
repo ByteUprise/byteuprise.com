@@ -1,5 +1,5 @@
 import React from 'react'
-import Head from '../Head'
+import Head from '../ProjectClient/Head'
 import Invoice from '@/app/UserDashboard/PaymentAndSubs/Invoice'
 import Subscription from '@/app/UserDashboard/PaymentAndSubs/Subscription'
 const Data = [

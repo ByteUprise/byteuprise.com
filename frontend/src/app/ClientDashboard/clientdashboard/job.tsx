@@ -1,8 +1,8 @@
 "use client";
-import React from "react";
-import { MouseEvent } from "react";
+import React, { MouseEvent } from "react";
 import "../../../components/Buttons/Button.css";
 import Image from "next/image";
+
 export default function FreelancerProfiles() {
   const freelancers = [
     {
@@ -62,29 +62,13 @@ export default function FreelancerProfiles() {
   ];
 
   const skillColors = [
-    'bg-red-500',
-    'bg-green-500',
-    'bg-blue-500',
-    'bg-yellow-500',
-   
-    
+    "#EF1C1C", "#22C55E", "#8C52FF", "#3B82F6", "#EAB308", "#F601F2"
   ];
-  
-// function getColorForSkill(skillColors) {
-//   let hash = 0;
-//   for (let i = 0; i < skillColors.length; i++) {
-//     hash = skillColors.charCodeAt(i) + ((hash << 5) - hash);
-//   }
-//   const index = Math.abs(hash) % skillColors.length;
-//   return skillColors[index];
-// }
-
 
   const handleMouseEnter = (e: MouseEvent<HTMLButtonElement>) => {
     const button = e.currentTarget;
     const ripple = button.querySelector(".ripple") as HTMLElement;
 
-    // Center the ripple effect on the button
     ripple.style.left = "30%";
     ripple.style.top = "20%";
     ripple.classList.add("animate-ripple");
@@ -97,18 +81,14 @@ export default function FreelancerProfiles() {
   };
 
   return (
-    
-    
     <div className="bg-black text-white lg:px-12 pb-5 md:px-16 sm:px-16 px-[20px]">
-     
-      <div className="grid w-full grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div className="flex flex-wrap justify-center gap-4">
         {freelancers.map((freelancer, index) => (
-          
           <div
             key={index}
-            className="h-auto bg-custom-gradient-2 border-t-[#8C52FF] border-r-[#8C52FF] border-l-[#1F2937] border-b-[#1F2937]
-             hover:bg-custom-gradient border lg:w-[450px] flex flex-col items-start p-4 py-8 ">
-            <div className="flex items-center  gap-4">
+            className="h-auto w-full lg:w-[32%] md:w-[45%] flex flex-col items-start p-4 py-8 bg-custom-gradient-2 border-t-[#8C52FF]  border border-gray-500 hover:bg-custom-gradient"
+          >
+            <div className="flex items-center gap-4">
               <Image
                 src={freelancer.image}
                 alt={freelancer.name}
@@ -123,36 +103,38 @@ export default function FreelancerProfiles() {
             </div>
             <div className="mt-5 flex flex-wrap gap-2">
               {freelancer.skills.map((skill, i) => (
-                <span key={i} className={`px-3 py-1 text-sm rounded-full text-white ${skillColors}`}>
+                <span
+                  key={i}
+                  className={`px-3 py-1 text-[10px] rounded-full text-white`}
+                  style={{
+                    backgroundColor: skillColors[index % skillColors.length], // Apply color from skillColors based on freelancer index
+                  }}
+                >
                   {skill}
                 </span>
               ))}
             </div>
-
             <p className="mt-3 m-3 text-gray-300 text-x1">{freelancer.description}</p>
             <div className="mt-4 flex flex-col items-start gap-2">
-  {/* Rate (Salary) */}
-  <span className="text-lg items-start font-bold text-purple-700">
-    {freelancer.rate}
-  </span>
+              {/* Rate (Salary) */}
+              <span className="text-lg font-bold text-purple-700">
+                {freelancer.rate}
+              </span>
 
-  {/* Apply Now Button */}
-  <div className="mt-4 flex flex-col items-start gap-2 w-fit mx-auto">
-  {/* Apply Now Button Wrapper (Ensures Centering) */}
-  <div className="w-full flex justify-center">
-    <button
-      onMouseEnter={handleMouseEnter}
-      onMouseLeave={handleMouseLeave}
-      className="group relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] px-28 py-2 rounded-full transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white"
-    >
-      <span className="ripple absolute w-[100%] h-full bg-white/20 rounded-full -translate-x-[60%] -translate-y-[20%] hover:opacity-0 transition-all duration-300"></span>
-      Apply Now
-    </button>
-  </div>
-</div>
-
-</div>
-
+              {/* Apply Now Button */}
+              <div className="mt-4 flex flex-col items-start gap-2 w-fit mx-auto">
+                <div className="w-full flex justify-center">
+                  <button
+                    onMouseEnter={handleMouseEnter}
+                    onMouseLeave={handleMouseLeave}
+                    className="group relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] px-28 py-2 rounded-full transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white"
+                  >
+                    <span className="ripple absolute w-[100%] h-full bg-white/20 rounded-full -translate-x-[60%] -translate-y-[20%] hover:opacity-0 transition-all duration-300"></span>
+                    Hire Now
+                  </button>
+                </div>
+              </div>
+            </div>
           </div>
         ))}
       </div>
