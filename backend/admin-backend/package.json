@@ -19,8 +19,11 @@
     "@payloadcms/next": "latest",
     "@payloadcms/payload-cloud": "latest",
     "@payloadcms/richtext-lexical": "latest",
+<<<<<<< HEAD
     "cross-env": "^7.0.3",
     "dotenv": "^16.4.7",
+=======
+>>>>>>> 603be2bbb741fa5707c0487d398b8f44c785ac76
     "graphql": "^16.8.1",
     "next": "15.1.5",
     "payload": "latest",
@@ -33,6 +36,7 @@
     "@types/node": "^22.5.4",
     "@types/react": "19.0.7",
     "@types/react-dom": "19.0.3",
+    "cross-env": "^7.0.3",
     "eslint": "^9.16.0",
     "eslint-config-next": "15.1.5",
     "prettier": "^3.4.2",
