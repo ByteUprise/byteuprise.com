@@ -17,7 +17,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
     const newUser = new User({ name, email, password: hashedPassword });
     await newUser.save();
 
-    return res.status(201).json({ message: "User registered successfully" });
+    return res.status(201).json({ message: "User registered successfully", clientId: newUser.clientId });
   } catch (error: any) {
     return res.status(500).json({ error: error.message });
   }
