@@ -2,7 +2,7 @@
 import React from "react";
 import { MouseEvent } from "react";
 import "../../../components/Buttons/Button.css";
-
+import Image from "next/image";
 export default function FreelancerProfiles() {
   const freelancers = [
     {
@@ -70,14 +70,14 @@ export default function FreelancerProfiles() {
     
   ];
   
-function getColorForSkill(skillColors) {
-  let hash = 0;
-  for (let i = 0; i < skillColors.length; i++) {
-    hash = skillColors.charCodeAt(i) + ((hash << 5) - hash);
-  }
-  const index = Math.abs(hash) % skillColors.length;
-  return skillColors[index];
-}
+// function getColorForSkill(skillColors) {
+//   let hash = 0;
+//   for (let i = 0; i < skillColors.length; i++) {
+//     hash = skillColors.charCodeAt(i) + ((hash << 5) - hash);
+//   }
+//   const index = Math.abs(hash) % skillColors.length;
+//   return skillColors[index];
+// }
 
 
   const handleMouseEnter = (e: MouseEvent<HTMLButtonElement>) => {
@@ -109,10 +109,12 @@ function getColorForSkill(skillColors) {
             className="h-auto bg-custom-gradient-2 border-t-[#8C52FF] border-r-[#8C52FF] border-l-[#1F2937] border-b-[#1F2937]
              hover:bg-custom-gradient border lg:w-[450px] flex flex-col items-start p-4 py-8 ">
             <div className="flex items-center  gap-4">
-              <img
+              <Image
                 src={freelancer.image}
                 alt={freelancer.name}
                 className="w-16 h-16 rounded-full border-2 border-black"
+                width={64}
+                height={64}
               />
               <div>
                 <h2 className="text-xl font-semibold">{freelancer.name}</h2>

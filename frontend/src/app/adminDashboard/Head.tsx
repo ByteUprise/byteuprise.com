@@ -19,21 +19,21 @@ const menuItems = [
 ];
 
 export default function Head() {
-  const handleMouseEnter = (e: MouseEvent<HTMLButtonElement>) => {
-    const button = e.currentTarget;
-    const ripple = button.querySelector(".ripple") as HTMLElement;
+  // const handleMouseEnter = (e: MouseEvent<HTMLButtonElement>) => {
+  //   const button = e.currentTarget;
+  //   const ripple = button.querySelector(".ripple") as HTMLElement;
 
-    // Center the ripple effect on the button
-    ripple.style.left = "10%";
-    ripple.style.top = "20%";
-    ripple.classList.add("animate-ripple");
-  };
+  //   // Center the ripple effect on the button
+  //   ripple.style.left = "10%";
+  //   ripple.style.top = "20%";
+  //   ripple.classList.add("animate-ripple");
+  // };
 
-  const handleMouseLeave = (e: MouseEvent<HTMLButtonElement>) => {
-    const button = e.currentTarget;
-    const ripple = button.querySelector(".ripple") as HTMLElement;
-    ripple.classList.remove("animate-ripple");
-  };
+  // const handleMouseLeave = (e: MouseEvent<HTMLButtonElement>) => {
+  //   const button = e.currentTarget;
+  //   const ripple = button.querySelector(".ripple") as HTMLElement;
+  //   ripple.classList.remove("animate-ripple");
+  // };
 
   return (
     <div className="bg-black text-white lg:px-16 px-4 pt-20 overflow-x-hidden pb-10 space-y-10">
