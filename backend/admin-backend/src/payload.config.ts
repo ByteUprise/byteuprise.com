@@ -1,59 +1,55 @@
-import { mongooseAdapter } from '@payloadcms/db-mongodb'
-import { payloadCloudPlugin } from '@payloadcms/payload-cloud'
-import { lexicalEditor } from '@payloadcms/richtext-lexical'
-import path from 'path'
-import { buildConfig } from 'payload'
-import { fileURLToPath } from 'url'
-import sharp from 'sharp'
-require('dotenv').config();
+// src/payload.config.ts
+import { mongooseAdapter } from '@payloadcms/db-mongodb';
+import { payloadCloudPlugin } from '@payloadcms/payload-cloud';
+import { lexicalEditor } from '@payloadcms/richtext-lexical';
+import path from 'path';
+import { buildConfig } from 'payload';
+import { fileURLToPath } from 'url';
+import sharp from 'sharp';
+import mongoose from 'mongoose';
+import 'dotenv/config';
 
-import { Admins } from './collections/Admins'
-import { Internships } from './collections/Internships'
-import { Resources } from './collections/Resources'
+import { Admins } from './collections/Admins';
+import { Internships } from './collections/Internships';
+import { Resources } from './collections/Resources';
+import { SEO } from './collections/SEO';
 
-import mongoose from 'mongoose'
+export const mainDB = mongoose.createConnection(process.env.MAIN_DB_URI || '', { autoIndex: false });
+export const clientDB = mongoose.createConnection(process.env.CLIENT_DB_URI || '', { autoIndex: false });
+export const userDB = mongoose.createConnection(process.env.USER_DB_URI || '', { autoIndex: false });
 
+export const ensureUserDBConnected = () =>
+  new Promise<void>((resolve, reject) => {
+    if (userDB.readyState === 1) resolve();
+    else {
+      userDB.once('connected', resolve);
+      userDB.once('error', reject);
+    }
+  });
 
-export const mainDB = mongoose.createConnection(process.env.MAIN_DB_URI || '');
-export const clientDB = mongoose.createConnection(process.env.CLIENT_DB_URI || '');
-export const userDB = mongoose.createConnection(process.env.USER_DB_URI || '');
-
-userDB.on('connected', async () => {
+// Run synchronously at startup
+(async () => {
+  await ensureUserDBConnected();
   console.log('Connected to userDB');
   await userDB.collection('users').createIndex({ userId: 1 }, { unique: true });
   await userDB.collection('applications').createIndex({ userId: 1, jobId: 1 }, { unique: true });
-});
-import { SEO } from './collections/SEO'
+  console.log('Indexes created successfully on userDB');
+})();
 
+userDB.on('error', (error) => console.error('userDB connection error:', error));
+userDB.on('disconnected', () => console.log('userDB disconnected'));
+userDB.on('reconnected', () => console.log('userDB reconnected'));
 
-const filename = fileURLToPath(import.meta.url)
-const dirname = path.dirname(filename)
+const filename = fileURLToPath(import.meta.url);
+const dirname = path.dirname(filename);
 
 export default buildConfig({
-  admin: {
-    user: Admins.slug,
-    importMap: {
-      baseDir: path.resolve(dirname),
-    },
-  },
-
-
-
-
+  admin: { user: Admins.slug, importMap: { baseDir: path.resolve(dirname) } },
   collections: [Admins, Internships, Resources, SEO],
-
-
   editor: lexicalEditor(),
   secret: process.env.PAYLOAD_SECRET || '',
-  typescript: {
-    outputFile: path.resolve(dirname, 'payload-types.ts'),
-  },
-  db: mongooseAdapter({
-    url: process.env.MAIN_DB_URI || '',
-  }),
+  typescript: { outputFile: path.resolve(dirname, 'payload-types.ts') },
+  db: mongooseAdapter({ url: process.env.MAIN_DB_URI || '' }),
   sharp,
-  plugins: [
-    payloadCloudPlugin(),
-    // storage-adapter-placeholder
-  ],
-})
+  plugins: [payloadCloudPlugin()],
+});
