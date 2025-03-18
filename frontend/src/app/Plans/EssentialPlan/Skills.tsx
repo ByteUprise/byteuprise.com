@@ -34,9 +34,9 @@ export default function Skills() {
               <h1 className="font-medium mt-5 text-[20px] text-center">
                 Technical Skills
               </h1>
-              <p className="text-[16px] pt-4 pb-4 text-center">
+              <p className="text-[16px] pt-4 pb-4 text-center ">
                 Master cutting-edge technologies and tools
-                <br /> essential for modern software development. From <br />
+                <br /> essential for modern software development. <br/>From 
                 programming languages to development
                 <br />
                 frameworks, build a strong technical foundation.

@@ -201,7 +201,7 @@ export default function TopCard() {
 
             <div className="flex justify-center items-center">
               <div className="h-auto w-full lg:w-[90%] py-2 px-2 bg-[#8C52FF] mt-5 rounded-[15px]">
-                <p className="text-[14px]"> I'm having a issues with the API Integration</p>
+                <p className="text-[14px]"> I&apos;m having a issues with the API Integration</p>
                 <p className="text-[12px]">10:31 AM</p>
               </div>
             </div>
@@ -219,7 +219,7 @@ export default function TopCard() {
   
   {/* Send Button */}
   <div className="h-[40px] w-[40px] bg-[#8C52FF] flex justify-center items-center rounded-[10px] mr-2 ">
-    <img
+    <Image
       src="/images/sp-5.png"
       className="h-[20px] w-5"
       height={20}

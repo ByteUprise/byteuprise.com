@@ -1,17 +1,18 @@
+'use client'
 import { GraduationCap, Briefcase, DollarSign, Ticket, Users, Plus, CheckCircle, AlertCircle, HelpCircle, Bug } from "lucide-react";
-
+import { MouseEvent } from "react";
 export default function Dashboard() {
   const stats = [
-    { title: "Active Internships", value: "24", percentage: "12%", increase: true, icon: GraduationCap },
-    { title: "Active Projects", value: "15", percentage: "8%", increase: true, icon: Briefcase },
-    { title: "Total Revenue", value: "$52,000", percentage: "15%", increase: true, icon: DollarSign },
-    { title: "Support Tickets", value: "8", percentage: "3%", increase: false, icon: Ticket },
+    { title: "Active Internships", value: "24", percentage: "12%", increase: true, image : "/images/C-4.png" },
+    { title: "Active Projects", value: "15", percentage: "8%", increase: true, image : "/images/C-5.png" },
+    { title: "Total Revenue", value: "$52,000", percentage: "15%", increase: true, image : "/images/C-6.png"},
+    { title: "Support Tickets", value: "8", percentage: "3%", increase: false, image : "/images/C-7.png" },
   ];
 
   const actions = [
-    { title: "Manage Users", description: "View and manage user accounts", button: "Open Manager", icon: Users },
-    { title: "Create Internship", description: "Post new internship opportunities", button: "Create New", icon: Plus },
-    { title: "Support Tickets", description: "View and respond to tickets", button: "View Tickets", icon: Ticket },
+    { title: "Manage Users", description: "View and manage user accounts", button: "Open Manager", image: "/images/C-1.png" },
+    { title: "Create Internship", description: "Post new internship opportunities", button: "Create New", image: "/images/C-2.png"  },
+    { title: "Support Tickets", description: "View and respond to tickets", button: "View Tickets",  image: "/images/C-3.png" },
   ];
 
   const recentActivities = [
@@ -28,42 +29,75 @@ export default function Dashboard() {
     { title: "Payment Issue", description: "Invoice processing delay", status: "Resolved", icon: CheckCircle, color: "bg-green-500", badgeColor: "bg-green-600" },
   ];
 
+    const handleMouseEnter = (e: MouseEvent<HTMLButtonElement>) => {
+      const button = e.currentTarget;
+      const ripple = button.querySelector(".ripple") as HTMLElement;
+  
+      // Center the ripple effect on the button
+      ripple.style.left = "30%";
+      ripple.style.top = "20%";
+      ripple.classList.add("animate-ripple");
+    };
+  
+    const handleMouseLeave = (e: MouseEvent<HTMLButtonElement>) => {
+      const button = e.currentTarget;
+      const ripple = button.querySelector(".ripple") as HTMLElement;
+      ripple.classList.remove("animate-ripple");
+    };
+
   return (
     <div className="bg-black p-10 min-h-screen flex flex-col items-center gap-10">
       
-      {/* First Section - Stats Cards */}
-      <div className="grid grid-cols-1 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 w-full max-w-6xl mb-10">
-        {stats.map((stat, index) => (
-          <div key={index} className="bg-[#111315] text-white p-4 rounded-2xl shadow-lg flex flex-col gap-2 h-[140px]">
-            <div className="flex justify-between items-center">
-              <h3 className="text-sm">{stat.title}</h3>
-              <div className="bg-[#8C52FF] p-2 rounded-full">
-                <stat.icon className="text-white w-5 h-5" />
-              </div>
-            </div>
-            <h2 className="text-2xl font-bold">{stat.value}</h2>
-            <p className={`text-sm ${stat.increase ? "text-green-400" : "text-red-400"}`}>
-              {stat.increase ? "↑" : "↓"} {stat.percentage} from last month
-            </p>
-          </div>
-        ))}
-      </div>
+{/* First Section - Stats Cards */}
+<div className="grid grid-cols-1 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 w-full max-w-6xl mb-10">
+  {stats.map((stat, index) => (
+    <div key={index} className="bg-custom-gradient-2 hover:bg-custom-gradient border border-gray-500 text-white p-4 rounded-2xl shadow-lg flex flex-col gap-2 h-auto">
+      <div className="flex justify-between items-center">
+        <h3 className="text-sm">{stat.title}</h3>
+        {/* Image Section instead of icon */}
+        <div className="bg-[#8C52FF] p-4 rounded-full flex justify-between items-center">
+  <img 
+    src={stat.image} 
+    alt={stat.title} 
+    className={`w-6 h-6 ${index === 2 || index === 3 ? 'p-0 '  : ''}`} 
+  />
+</div>
 
-      {/* Second Section - Actions Cards */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-8 w-full max-w-7xl justify-center mb-6 mx-auto">
-  {actions.map((action, index) => (
-    <div key={index} className="bg-gray-900 text-white p-8 rounded-2xl shadow-lg flex flex-col items-center gap-2 text-center w-full max-w-[400px] h-[250px] mx-auto">
-      <div className="bg-purple-600 p-4 rounded-full flex items-center justify-center">
-        <action.icon className="text-white w-8 h-8" />
       </div>
-      <h3 className="text-xl font-semibold">{action.title}</h3>
-      <p className="text-base text-gray-400">{action.description}</p>
-      <button className="bg-purple-600 px-6 py-3 rounded-lg text-white text-base hover:bg-purple-700 transition">
-        {action.button}
-      </button>
+      <h2 className="text-2xl font-bold">{stat.value}</h2>
+      <p className={`text-sm ${stat.increase ? "text-green-400" : "text-red-400"}`}>
+        {stat.increase ? "↑" : "↓"} {stat.percentage} from last month
+      </p>
     </div>
   ))}
 </div>
+
+
+   
+{/* Second Section - Actions Cards */}
+<div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-8 w-full max-w-7xl justify-center mb-6 lg:px-4">
+  {actions.map((action, index) => (
+    <div key={index} className="bg-custom-gradient-2 hover:bg-custom-gradient border border-gray-500 text-white p-8 rounded-2xl shadow-lg flex flex-col items-center gap-2 text-center w-full max-w-[400px] h-[250px] mx-auto py-4">
+      
+      {/* Image Section */}
+      <div className="p-4 rounded-full flex items-center justify-center">
+        <img src={action.image} alt={action.title} className="w-14 h-14 object-contain" />
+      </div>
+      
+      <h3 className="text-xl font-semibold">{action.title}</h3>
+      <p className="text-base text-white">{action.description}</p>
+      <button
+                onMouseEnter={handleMouseEnter}
+                onMouseLeave={handleMouseLeave}
+                className="group relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] px-16  py-2 rounded-full transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white lg:px-20 "
+              >
+                <span className="ripple absolute w-[100%] h-full bg-white/20 rounded-full -translate-x-[60%] -translate-y-[20%] hover:opacity-0 transition-all duration-300"></span>
+                {action.button}
+              </button>
+    </div>
+  ))}
+</div>
+
 
 
       {/* Third Section - Recent Activities & Support Tickets */}
@@ -75,7 +109,7 @@ export default function Dashboard() {
             <a href="#" className="text-[#8C52FF] text-sm">View All</a>
           </div>
           {recentActivities.map((activity, index) => (
-            <div key={index} className="flex items-center gap-3 bg-[#202123] p-3 rounded-xl mb-2">
+            <div key={index} className="flex items-center gap-3 bg-custom-gradient-2 hover:bg-custom-gradient p-3 rounded-xl mb-2">
               <div className={`${activity.color} p-2 rounded-full`}>
                 <activity.icon className="text-white w-5 h-5" />
               </div>
@@ -95,7 +129,7 @@ export default function Dashboard() {
             <a href="#" className="text-[#8C52FF] text-sm">View All</a>
           </div>
           {supportTickets.map((ticket, index) => (
-            <div key={index} className="flex items-center gap-3 bg-[#202123] p-3 rounded-xl mb-2">
+            <div key={index} className="flex items-center gap-3 bg-custom-gradient-2 hover:bg-custom-gradient p-3 rounded-xl mb-2">
               <div className={`${ticket.color} p-2 rounded-full`}>
                 <ticket.icon className="text-white w-5 h-5" />
               </div>

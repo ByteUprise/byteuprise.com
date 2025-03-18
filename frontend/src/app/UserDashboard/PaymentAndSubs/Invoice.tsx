@@ -21,42 +21,41 @@ const invoiceData = [
 export default function Invoice() {
   return (
     <div className="bg-black text-white pt-1 lg:pl-16 lg:pr-16 pb-20 md:pl-16 md:pr-16">
-      <h2 className="text-[32px] font-bold text-center">
-        Recent Invoices
-      </h2>
+      <h2 className="text-[32px] font-bold text-center">Recent Invoices</h2>
 
-      {/* Flex Container that will display Data horizontally on sm and below, vertically on md and lg */}
-      <div className="flex sm:flex-row sm:gap-6 gap-4 mt-6 pl-2 pr-2 md:flex-col lg:flex-col">
-        {/* Red Box */}
-        <div className="bg-[#374151] w-full h-[200px] mt-1 lg:h-[30px] md:h-[30px]">
-          <div className="flex lg:justify-around md:justify-around flex-col lg:flex-row md:flex-row text-center">
-            <p className="mt-3 lg:mt-0 md:mt-0 text-[16px]">Invoice ID</p>
-            <p className="lg:pl-14 mt-3 lg:mt-0 md:mt-0 text-[16px]">Date</p>
-            <p className="lg:pl-14 mt-3 lg:mt-0 md:mt-0 text-[16px]">Amount</p>
-            <p className="lg:pl-14 mt-3 lg:mt-0 md:mt-0 text-[16px]">Status</p>
-            <p className="lg:pl-14 mt-3 lg:mt-0 md:mt-0 text-[16px]">Action</p>
-          </div>
-        </div>
-
-        {/* Map through invoices */}
-        {invoiceData.map((invoice, index) => (
-          <div key={index} className="w-full h-[200px] mt-1 lg:h-[30px] md:h-[30px]">
-            <div className="flex lg:justify-around md:justify-around flex-col lg:flex-row md:flex-row text-center">
-              <p className="mt-5 lg:mt-0 md:mt-0 text-[12px]">{invoice.id}</p>
-              <p className="mt-5 lg:mt-0 md:mt-0 text-[12px]">{invoice.date}</p>
-              <p className="mt-5 lg:mt-0 md:mt-0 text-[12px]">{invoice.amount}</p>
-              <div
-                className="mt-3 lg:mt-0 md:mt-0 md:pl-0 rounded-full text-[12px] md:px-10 sm:px-5 w-[50px] h-[20px] ml-8 sm:ml-16 md:ml-0 md:mr-10"
-                style={{ backgroundColor: invoice.statusColor }}
-              >
-                <p className="md:pl-3 text-[12px]">{invoice.status}</p>
-              </div>
-              <p className="mt-5 lg:mt-0 md:mt-0 md:pl-0 text-center">
-                <FaDownload className="text-[#8C52FF] hover:cursor-pointer text-[12px] sm:ml-20 ml-14 lg:ml-0 md:ml-0" />
-              </p>
-            </div>
-          </div>
-        ))}
+      {/* Table Container */}
+      <div className="overflow-x-auto mt-6 pl-2 pr-2">
+        <table className="min-w-full table-auto text-sm">
+          <thead className="bg-[#374151]"> 
+            <tr className="text-center text-white">
+              <th className="px-4 py-2">Invoice ID</th>
+              <th className="px-4 py-2">Date</th>
+              <th className="px-4 py-2">Amount</th>
+              <th className="px-4 py-2">Status</th>
+              <th className="px-4 py-2">Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            {invoiceData.map((invoice, index) => (
+              <tr key={index} className="text-center text-white border-t border-[#2d2d2d]">
+                <td className="px-4 py-2">{invoice.id}</td>
+                <td className="px-4 py-2">{invoice.date}</td>
+                <td className="px-4 py-2">{invoice.amount}</td>
+                <td className="px-4 py-2">
+                  <div
+                    className="inline-block rounded-full text-[12px] px-4 py-1"
+                    style={{ backgroundColor: invoice.statusColor }}
+                  >
+                    {invoice.status}
+                  </div>
+                </td>
+                <td className="px-4 py-2 flex justify-center items-center">
+                  <FaDownload className="text-[#8C52FF] hover:cursor-pointer text-[18px]" />
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
       </div>
     </div>
   );

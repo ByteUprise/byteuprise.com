@@ -1,6 +1,5 @@
 "use client"
 import Header from '@/components/Header/Header'
-import { span } from 'framer-motion/client';
 import React from 'react'
 import { MouseEvent } from 'react';
 const steps=[
