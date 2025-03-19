@@ -1,7 +1,5 @@
 "use client";
 import React from "react";
-import { FaBell } from "react-icons/fa";
-import { IoSettingsSharp } from "react-icons/io5";
 import Image from "next/image";
 
 
@@ -100,11 +98,7 @@ export default function Head() {
       </div>
     </div>
 
-    {/* Icons Section (Right Aligned) */}
-    <div className="flex gap-6 sm:gap-8 items-center">
-      <FaBell className="text-[#8C52FF] text-[32px] sm:text-[40px] hover:cursor-pointer" />
-      <IoSettingsSharp className="text-[#8C52FF] text-[32px] sm:text-[40px] hover:cursor-pointer" />
-    </div>
+
 
   </div>
 </div>

@@ -138,11 +138,7 @@ export default function Head() {
 </div>
 
 
-          {/* ICONS  */}
-          <div className="flex gap-8">
-            <FaBell className="text-[#8C52FF] text-[30px] hover:cursor-pointer mt-2" />
-            <IoSettingsSharp className="text-[#8C52FF] text-[30px] hover:cursor-pointer mt-2" />
-          </div>
+        
         </div>
       </div>
     </div>

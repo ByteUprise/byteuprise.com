@@ -7,10 +7,10 @@ const Transcript = () => {
   const [expanded, setExpanded] = useState(false);
 
   return (
-    <div className="w-full px-6 md:px-12 lg:px-20 xl:px-32 pt-24">
+    <div className="px-[20px] md:px-[105px] pt-24">
       {/* Heading */}
       <h2 
-        className="text-xl font-bold text-white mb-4 flex items-center justify-start"
+        className="text-[32px] md:text-5xl font-bold text-white mb-4 flex items-center justify-start"
         style={{
           width: "253px",
           height: "61px",
@@ -26,16 +26,12 @@ const Transcript = () => {
 
       {/* Transcript Box */}
       <div 
-        className="w-full border p-6 rounded-lg relative"
-        style={{
-          borderColor: "#FFFFFF",
-          background: "linear-gradient(to right, #8C52FF, #000000)"
-        }}
+        className="w-full border border-[#FFFFFF] border-b-4 border-r-4 py-8 px-4 md:px-12  relative bg-custom-gradient-2"
       >
         {/* Expandable Text */}
-        <div className={`overflow-hidden transition-all ${expanded ? "max-h-full" : "max-h-24"}`}>
+        <div className={`overflow-hidden transition-all ${expanded ? "max-h-full" : "max-h-40"}`}>
           <p 
-            className="bg-gradient-to-r from-white via-gray-300 to-gray-400 bg-clip-text text-transparent"
+            className="text-[20px] md:text-2xl"
           >
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
             incididunt labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
@@ -45,7 +41,7 @@ const Transcript = () => {
             mollit anim id est laborum.
           </p>
           <p 
-            className="mt-2 bg-gradient-to-r from-white via-gray-300 to-gray-400 bg-clip-text text-transparent"
+            className="mt-2 text-[20px] md:text-2xl"
           >
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
             incididunt labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
