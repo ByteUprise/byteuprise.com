@@ -209,8 +209,7 @@ export default function TopCard() {
           src={doc.Image}
           alt={doc.Title}
           className="w-[20px] h-[20px] object-cover"
-          width={20}
-          height={20}
+          height={20} width={20}
         />
       </div>
       <div className="flex justify-between items-center w-full">

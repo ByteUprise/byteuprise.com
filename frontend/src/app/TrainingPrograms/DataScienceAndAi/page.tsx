@@ -34,10 +34,10 @@ const handleMouseLeave = () => setHover(false);
                 {/* Left Side: Text Content */}
                 <div className="md:w-1/2  text-top  mt-16 md:mt-[-128] md:ml-12">
                     <h1 className="text-[32px] md:text-6xl text-center md:text-left font-bold mb-8">
-                        Become a Data Scientist <span className="text-purple-600"><br />& AI Expert</span>
+                    Start Your Career in <span className="text-purple-600">Data Science & AI</span>
                     </h1>
-                    <p className="mt-4 mb-4 text-center md:text-left text-[20px] md:text-xl text-gray-300">
-                        Dive into the world of data science and artificial intelligence. Learn the skills to process data, create predictive models, and deploy AI solutions across industries.
+                    <p className="mt-4 mb-4 text-justify md:text-left text-[20px] md:text-xl text-gray-300">
+                    Discover the fascinating world of Data Science and AI, Get practical experience with data processing, machine learning, and AI model deployment to build real-world solutions.
                     </p>
                     <EnrollNowButton />
                 </div>
