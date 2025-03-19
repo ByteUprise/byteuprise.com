@@ -4,13 +4,13 @@ import Image from "next/image";
 import Header from "@/components/Header/Header";
 import { useState, MouseEvent } from "react";
 import Link from 'next/link';
-import InternshipCard from "../paid-internship/InternshipCard";
+import InternshipCard from "../../Careers/paid-internship/InternshipCard";
 import Footer from "@/components/footer";
 
 export default function InternshipSection() {
   const [currentSlide, setCurrentSlide] = useState(0);
 
-  const images = ["/images/Rectangle 8.png"];
+  const images = ["/images/Rectangle 8 (3).png"];
 
   return (
     <div className="bg-black min-h-screen flex flex-col w-full text-white">
@@ -41,16 +41,16 @@ export default function InternshipSection() {
           <div className="max-w-[80rem] mx-auto flex flex-col md:flex-row items-center gap-10">
             {/* Text Content */}
             <div className="md:w-1/2 text-center md:text-left">
-              <h2 className="text-4xl md:text-6xl font-bold text-[#8C52FF]">Internships</h2>
+              <h2 className="text-4xl md:text-6xl font-bold text-[#8C52FF]">Free Internship</h2>
               <p className="text-[#8C52FF] mt-6 text-2xl md:text-3xl">
-                Internships in business, engineering <br /> and technology, and more
+                Internships in business, engineering <br className="hidden md:block" /> and technology, and more
               </p>
               <p className="text-lg md:text-xl text-white mt-4">
-                You can explore all open internships on the Google <br /> Careers site.
+                You can explore all open internships on the Google <br className="hidden md:block" /> Careers site.
               </p>
               <Link href="/internships/all" className="block mt-4">
                 <button
-                  className="group text-[#8C52FF] text-lg md:text-xl relative inline-flex items-center justify-between bg-[#0A0A0A] hover:bg-[#8C52FF] hover:text-white border border-white hover:border-[#8C52FF] px-8 py-3 rounded-full transition-all duration-300 w-[320px] overflow-hidden"
+                  className="group text-[#8C52FF] text-lg md:text-xl relative inline-flex items-center justify-between bg-[#0A0A0A] hover:bg-[#8C52FF] hover:text-white border border-white hover:border-[#8C52FF] px-4 md:px-6 py-3 rounded-full transition-all duration-300 w-full md:w-auto lg:w-auto whitespace-nowrap overflow-hidden"
                   onMouseEnter={(e: MouseEvent<HTMLButtonElement>) => {
                     const ripple = e.currentTarget.querySelector('.ripple') as HTMLElement;
                     ripple.style.left = '10%';
@@ -78,7 +78,7 @@ export default function InternshipSection() {
                 {/* Top Image */}
                 <div className="absolute top-0 left-6 w-40 h-40 md:w-48 md:h-48 rounded-full overflow-hidden -ml-[30px]">
                   <Image 
-                    src="/images/Ellipse 1.png" 
+                    src="/images/e1.png" 
                     alt="Interns" 
                     width={192} 
                     height={192} 
@@ -89,7 +89,7 @@ export default function InternshipSection() {
                 {/* Bottom Image */}
                 <div className="absolute bottom-0 left-12 w-40 h-40 md:w-48 md:h-48 rounded-full overflow-hidden -ml-[90px] -mb-12">
                   <Image 
-                    src="/images/Ellipse 3.png" 
+                    src="/images/e2.png" 
                     alt="Interns" 
                     width={192} 
                     height={192} 
@@ -100,7 +100,7 @@ export default function InternshipSection() {
                 {/* Center Image */}
                 <div className="absolute bottom-6 right-0 w-36 h-36 md:w-44 md:h-44 rounded-full overflow-hidden -mr-[20px]">
                   <Image 
-                    src="/images/Ellipse 2.png" 
+                    src="/images/e3.png" 
                     alt="Interns" 
                     width={176} 
                     height={176} 
@@ -142,9 +142,9 @@ export default function InternshipSection() {
 
           {/* Text Section */}
           <div className="w-full md:w-1/2 text-center md:text-left">
-            <h2 className="text-4xl md:text-6xl font-bold text-[#8C52FF]">Our interns</h2>
+            <h2 className="text-4xl md:text-6xl font-bold text-[#8C52FF]">Our Paid interns</h2>
             <p className="text-gray-300 mt-4 text-xl md:text-2xl leading-relaxed">
-              Our benefits support your well-being at work and <br /> at home, so you can achieve your aspirations <br /> personally
+              Our benefits support your well-being at work and <br className="hidden md:block" /> at home, so you can achieve your aspirations <br className="hidden md:block" /> personally
               and professionally.
             </p>
           </div>

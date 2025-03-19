@@ -74,14 +74,25 @@ export default function Head() {
 
       <div className="pl-4 pr-4 lg:px-10">
         <div className=" w-full h-auto bg-[#3D3D3D] rounded-[20px] mt-10">
-          <ul className="flex flex-wrap justify-center gap-4 p-2 ">
-            <li >DASHBOARD</li>
-            <li className="bg-[#8C52FF] rounded-full px-3 ">INTERNSHIP</li>
-            <li>HIRING</li>
+        <ul className="flex flex-wrap justify-center gap-4 p-2 ">
+            <a href="/UserDashboard/Dashboard">
+            <li>DASHBOARD</li></a>
+            <a href="/UserDashboard/Internships">
+            <li className="bg-[#8C52FF] rounded-full px-3 ">INTERNSHIP</li></a>
+            <a href="/UserDashboard/Hiring">
+            <li>HIRING</li></a>
+            <a href="/UserDashboard/Training&skills">
             <li>TRAINING & SKILLS</li>
+            </a>
+            <a href="/UserDashboard/ResourceAndLearning">
             <li>RESOURCES & LEARNING</li>
+            </a>
+            <a href="/UserDashboard/BlogsAndInsights">
             <li>BLOG & INSIGHTS</li>
+            </a>
+            <a href="PaymentsAndSubs">
             <li>PAYMENT & SUBSCRIPTION</li>
+            </a>
           </ul>
         </div>
       </div>
