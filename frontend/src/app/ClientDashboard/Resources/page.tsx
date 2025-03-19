@@ -1,8 +1,8 @@
 "use client"
 import React from 'react'
-import Head from '../Head'
+import Head from "../Payments/Head"
 import Webinar from '@/app/UserDashboard/ResourceAndLearning/Webinar'
-import Card from '@/app/UserDashboard/ResourceAndLearning/Card'
+import Card from "./Card"
 import { FaDownload } from 'react-icons/fa'
 import { MouseEvent } from "react";
 const Resources = () => {

@@ -21,7 +21,7 @@ const invoiceData = [
 export default function Invoice() {
   return (
     <div className="bg-black text-white pt-1 lg:pl-16 lg:pr-16 pb-20 md:pl-16 md:pr-16">
-      <h2 className="text-[32px] font-bold text-center">Recent Invoices</h2>
+      <h2 className="text-[32px] font-bold text-start">Recent Invoices</h2>
 
       {/* Table Container */}
       <div className="overflow-x-auto mt-6 pl-2 pr-2">
