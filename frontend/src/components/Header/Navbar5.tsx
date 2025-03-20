@@ -22,9 +22,9 @@ export const navSections= [
   {
     title: "Jobs and Internships",
     items: [
-      { label: "Paid Internship", link: "/paid-internship" },
-      { label: "Stipend Internship", link: "/stipend-internship" },
-      { label: "Free Internship", link: "/free-internship" },
+      { label: "Paid Internship", link: "/Careers/paid-internship" },
+      { label: "Stipend Internship", link: "/Careers/Stipend-Internship" },
+      { label: "Free Internship", link: "/Careers/Free-Internship" },
     ],
   },
 ];

@@ -19,11 +19,11 @@ export default function Head() {
             priority
           />
         </div>
-        <div className="flex flex-wrap gap-4 justify-center items-center w-full md:w-auto px-5 lg:px-0 md:px-0 sm:px-0">
+        <div className="flex flex-wrap gap-4 justify-center items-center w-full md:w-auto px-6">
           <div className="relative">
             <input
               placeholder="Search anything...."
-              className="py-3 rounded-[10px] lg:w-[500px] w-[300px] md:w-[400px] sm:w-[400px] text-[12px] text-gray-500 text-center focus:border-none focus:outline-none "
+              className="py-3 rounded-[10px] lg:w-[500px] md:w-[400px] w-[300px] text-[12px] text-gray-500 text-center focus:border-none focus:outline-none"
             />
             {/* Positioned the icon inside the input box */}
             <div className="h-[30px] w-[30px] rounded-[10px] border border-[#8C52FF] absolute right-2 top-1 flex justify-center items-center">
@@ -53,38 +53,21 @@ export default function Head() {
 
       {/* NAVBAR */}
       <div className="pl-4 pr-4 lg:px-10">
-        <div className="w-full h-auto bg-[#3D3D3D] rounded-[20px] mt-10 py-2 lg:py-0 px-1">
-          <ul className="flex flex-wrap  lg:justify-between justify-center md:justify-between  gap-4 ">
-            <li>
-              <div className=" py-1">
-                DASHBOARD
-              </div>
-            </li>
-            <li className="bg-[#8C52FF] rounded-full px-2 pt-1">
-              <div>SERVICES</div>
-            </li>
-            <li className="pt-1">
-              <div>HIRING</div>
-            </li>
-            <li className="pt-1">
-              <div>PROJECT</div>
-            </li>
-            <li className="pt-1">
-              <div>RESOURCES</div>
-            </li>
-            <li className="pt-1">
-              <div>BLOGS</div>
-            </li>
-            <li className="pt-1">
-              <div>PAYMENTS</div>
-            </li>
-
-            <li className="pt-1">
-              <div>SUPPORT</div>
-            </li>
+        <div className="w-[100%] h-auto bg-[#3D3D3D] rounded-[20px] mt-10">
+          <ul className="flex flex-wrap justify-evenly gap-4 p-2">
+            <li>DASHBOARD</li>
+            <li>SERVICES</li>
+            <li className="bg-[#8C52FF] rounded-full px-3">HIRING</li>
+            <li>PROJECT</li>
+            <li>RESOURCES </li>
+            <li>BLOGS </li>
+            <li>PAYMENTS</li>
+            <li>SUPPORT</li>
           </ul>
         </div>
       </div>
+
+
     </div>
   );
 }

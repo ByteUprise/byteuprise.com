@@ -29,7 +29,8 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
     return res.status(401).json({ message: "Invalid credentials" });
   }
 
-  const token = jwt.sign({ id: user._id, name: user.name }, process.env.JWT_SECRET!, { expiresIn: "1h" });
+  // Use clientId instead of _id
+  const token = jwt.sign({ clientId: user.clientId, name: user.name }, process.env.JWT_SECRET!, { expiresIn: "1h" });
 
-  return res.status(200).json({ clientId: user._id, name: user.name, token });
+  return res.status(200).json({ clientId: user.clientId, name: user.name, token });
 }

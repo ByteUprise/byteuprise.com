@@ -66,7 +66,7 @@ const Python: React.FC  = () => {
         <section className='px-[20px] md:px-[105px]  grid drid-cols-1 md:grid-cols-2 '>
           <div className=' mt-20 md:mt-36 flex flex-col gap-8'>
             <h1 className='text-white font-bold text-[40px] text-center md:text-left  md:text-5xl md:text-6xl'>Launch Your Career in <span className='text-[#8C52FF]'>Python Programming</span></h1>
-            <p className='text-white text-[24px] text-center md:text-left md:text-2xl'>Join our internship program and work on realprojects with experienced designers.Learn modern tools and methodologies while building your portfilio.</p>
+            <p className='text-white text-[24px] text-justify md:text-left md:text-2xl'>Join our Python Programming internship program and work on real projects with experienced professionals.Learn modern tools and methodologies while building your portfolio.</p>
              <Startapplicationbutton/> 
           </div>
           <div className='mx-auto mt-16 md:mt-36'>

@@ -21,13 +21,13 @@ export default function Subscription() {
 
   const Data = [
     {
-      plan: "Mastery Plan",
+      plan: "Business Web Package",
       amt: "$899.00/month", // Full amount including the 'month' text
       renewal: "Next Renewal on March 28, 2024",
     },
 
     {
-      plan: "Essential Plan",
+      plan: "Enterprise Web Package",
       amt: "$299.00/month",
       renewal: "Next Renewal on March 15, 2024",
     },
@@ -50,7 +50,9 @@ export default function Subscription() {
                   /{item.amt.split("/")[1]}
                 </span>
               </p>
-              <p className="lg:text-[20px] text-[#8C52FF] mt-4">{item.renewal}</p>
+              <p className="lg:text-[20px] text-[#8C52FF] mt-4">
+                {item.renewal}
+              </p>
             </div>
             <div>
               <button

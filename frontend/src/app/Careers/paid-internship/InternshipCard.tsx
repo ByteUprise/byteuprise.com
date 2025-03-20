@@ -2,6 +2,7 @@
 
 import React, { MouseEvent } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 
 // Custom Button Component
 interface RippleButtonProps {
@@ -217,10 +218,12 @@ const Page = () => {
                   </div>
 
                   <div className="h-32 md:h-40 bg-[#0F1115] rounded-lg mb-4 flex items-center justify-center overflow-hidden">
-                    <img 
+                    <Image
                       src={internship.image} 
                       alt={internship.title} 
                       className="w-full h-full object-cover rounded-lg" 
+                      width={100}
+                      height={100}
                     />
                   </div>
 

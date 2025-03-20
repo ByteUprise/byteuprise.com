@@ -1,8 +1,8 @@
 "use client"
 import React from 'react'
-import Head from '../Head'
+import Head from './Head'
 import Webinar from '@/app/UserDashboard/ResourceAndLearning/Webinar'
-import Card from '@/app/UserDashboard/ResourceAndLearning/Card'
+import Card from "./Card"
 import { FaDownload } from 'react-icons/fa'
 import { MouseEvent } from "react";
 const Resources = () => {
@@ -41,8 +41,8 @@ const Resources = () => {
                         </button>
                     </div>
                     <button className='bg-[#8C52FF] px-6 h-[45px] rounded-full'>View Webinars</button>
-                    <input type='text' placeholder='search resources...' className='bg-[#374151] text-white px-4 h-[45px]'></input>
-                    <button className='bg-[#374151] px-4 h-[45px]'>All Types</button>
+                    <input type='text' placeholder='search resources...' className='bg-[#252628] text-white px-4 h-[45px]'></input>
+                    <button className='bg-[#252628] px-4 h-[45px]'>All Types</button>
                 </div>
                 
             </div>

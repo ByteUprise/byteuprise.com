@@ -4,7 +4,7 @@ import Image from "next/image";
 import Header from "@/components/Header/Header";
 import { useState, MouseEvent } from "react";
 import Link from 'next/link';
-import InternshipCard from "../paid-internship/InternshipCard";
+import InternshipCard from "./InternshipCard";
 import Footer from "@/components/footer";
 
 export default function InternshipSection() {

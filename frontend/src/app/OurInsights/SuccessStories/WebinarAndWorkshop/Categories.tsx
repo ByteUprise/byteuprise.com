@@ -5,7 +5,7 @@ import { FaArrowRightLong } from "react-icons/fa6";
 import { MouseEvent } from "react";
 import "../../../../components/Buttons/Button.css";
 import Image from "next/image";
-
+import Link from "next/link";
 export default function Categories() {
   const handleMouseEnter = (e: MouseEvent<HTMLButtonElement>) => {
     const button = e.currentTarget;
@@ -115,6 +115,7 @@ export default function Categories() {
                   />
                 </div>
                 <div className="main md:mt-10  md:px-6 sm:mt-14 mt-40 lg:mt-48 ">
+                  <Link href='/OurInsights/SuccessStories/WebinarRegistration'>
                   <button
                     onMouseEnter={handleMouseEnter}
                     onMouseLeave={handleMouseLeave}
@@ -124,6 +125,7 @@ export default function Categories() {
                     Register now
                     <FaArrowRightLong className="inline-block pl-1 text-[#8C52FF] group-hover:text-white transition-colors duration-200" />
                   </button>
+                  </Link>
                 </div>
               </div>
             </div>

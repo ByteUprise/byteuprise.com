@@ -1,9 +1,8 @@
 'use client'
 
-import Head from '../Head';
+import Head from '../Blogs/Head';
 import Image from 'next/image';
-import { useState } from 'react';
-import { Download, PinIcon, Plus } from "lucide-react";
+import { Plus } from "lucide-react";
 import "../../../components/Buttons/Button.css";
 import { MouseEvent } from "react";
 
@@ -47,14 +46,14 @@ const projects = [
 
 
 export default function Home() {
-  const [activeMenu, setActiveMenu] = useState('HIRING');
+  
  
 
   return (
-    <div className="min-h-screen bg-black text-white">
-     <Head>
-        <title>Dashboard</title>
-      </Head>
+    <div>
+       <Head/>
+    <div className="min-h-screen bg-black text-white px-10">
+   
 
       {/* Active Services Section */}
       <main className="p-6">
@@ -227,7 +226,7 @@ export default function Home() {
       hover:before:bg-black/50 
       transition-all duration-500"
     >
-      <img src={service.image} alt={service.title} className="w-full h-48 object-cover" />
+      <Image src={service.image} alt={service.title} className="w-full h-48 object-cover" width={190} height={192} />
       <div className="p-6 text-white">
         {/* Title with Larger Text and Fixed Height for Alignment */}
         <h3 className="text-2xl font-semibold leading-snug h-[60px] flex items-center text-white">
@@ -249,6 +248,7 @@ export default function Home() {
   ))}
 </div>
 
+    </div>
     </div>
   );
 }

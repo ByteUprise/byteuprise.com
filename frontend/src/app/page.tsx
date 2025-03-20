@@ -310,7 +310,7 @@ const Internship: React.FC = () => {
              At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert 
               solutions[core areas/services, e.g.,
               UX/UI design, software development]. We put in the hard work to
-               understand the clients' goals and effectively get there.
+               understand the clients&apos; goals and effectively get there.
                 Some of our alumni have worked in some of the best tech 
                 companies in the world and even played an active role in 
                 that respect. Our goal is to induce leaders to rise up and
