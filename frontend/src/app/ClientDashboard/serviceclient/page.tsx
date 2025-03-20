@@ -1,6 +1,6 @@
 'use client'
 
-import Head from '../Head';
+import Head from '../Blogs/Head';
 import Image from 'next/image';
 import { Plus } from "lucide-react";
 import "../../../components/Buttons/Button.css";
@@ -50,8 +50,10 @@ export default function Home() {
  
 
   return (
-    <div className="min-h-screen bg-black text-white">
-    <Head/>
+    <div>
+       <Head/>
+    <div className="min-h-screen bg-black text-white px-10">
+   
 
       {/* Active Services Section */}
       <main className="p-6">
@@ -246,6 +248,7 @@ export default function Home() {
   ))}
 </div>
 
+    </div>
     </div>
   );
 }

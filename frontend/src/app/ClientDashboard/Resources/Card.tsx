@@ -3,6 +3,7 @@ import React from "react";
 import { MouseEvent } from "react";
 import { FaDownload } from "react-icons/fa6";
 import { IoIosPlay } from "react-icons/io";
+
 import Image from "next/image";
 export default function Card() {
   const data = [
@@ -28,7 +29,7 @@ export default function Card() {
       topic: "Webinar",
       title: "Digital Marketing Class",
       description: "Advance Marketing startegies webinar.",
-      buttonText: "Download",
+      buttonText: "Watch Now",
     },
   ];
 
@@ -86,7 +87,7 @@ export default function Card() {
                 <p className="pl-6 text-[16px]">{item.description}</p>
               </div>
 
-              <div className="flex justify-center mt-2 mb-4">
+              <div className="flex justify-center mt-5 mb-4">
                 <button
                   onMouseEnter={handleMouseEnter}
                   onMouseLeave={handleMouseLeave}
