@@ -1,17 +1,14 @@
-import React from "react";
-import Card from "./Card";
-import Blogsuser from "./Blogsuser"; 
+import React from 'react'
+import Head from './Head'
+import ArticleCards from "./ArticleCards"
 
-export default function Page() {
+const Blogs = () => {
   return (
-      //  update
-
-    <div className="bg-black text-white overflow-x-hidden">
-      
-      {/* <Header /> */}
-      <Card />
-      <Blogsuser />
-      {/* <Footer /> */}
+    <div>
+        <Head/>
+        <ArticleCards/>
     </div>
-  );
+  )
 }
+
+export default Blogs
