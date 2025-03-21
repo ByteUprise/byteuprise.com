@@ -65,6 +65,94 @@ const socialmedia=[
     'Google','Facebook','Instagram','Twitter','LinkedIn']
 const contact=['By email: byteuprise@gmail.com','By visiting this page on our website: https://byteuprise.com','By phone number: 7263020556']
 const personalData=['Email address','Phone number','Address, State, Province, ZIP/Postal code, City','Usage Data']
+const PurposeOfPersonalData={
+   'list1':[
+    {
+        title:'To provide and maintain our service,',
+        des:'including to monitor the usage of our service.'
+    },
+    {
+        title:'To manage your account:',
+        des:'To manage your registration as a user of the service. The personal data you provide can give you access to different functionalities of the service that are available to you as a registered user. '
+    },
+   {
+    title:'For the performance of a contract:',
+    des:'The development, compliance and undertaking of the purchase contract for the products, items or services you have purchased or of any other contract with Us through the service.'
+  }, 
+  {
+    title:'To contact you:', 
+    des:'To contact you by email, telephone calls, SMS, or other equivalent forms of electronic communication, such as a mobile applications push notifications regarding updates or informative communications related to the functionality, products or contracted services, including the security updates, when necessary or reasonable for their implementation. '
+  }, 
+  {
+    title:'To provide you ',
+    des:'with news, special, offers and general information about other goals, services and events which we offer that are similar to those that you have already purchased or enquired about unless. You have opted not to receive such information.'
+  }, 
+  {
+    title:'To manage your requests: ',
+    des:'To attend and manage your requests to Us.'
+  }, 
+  {
+    title:'For business transfers: ',
+    des:'We may use your information to evaluate or conduct a merger, divestiture, restructuring, reorganization, dissolution, or other sale or transfer of some or all of Our assets, whether as a going concern or as part of bankruptcy, liquidation, or similar proceeding in which personal data help by Us about our service users is among the assets transferred.'
+  }, 
+  {
+    title:'For other purpose: ',
+    des:'We may use your information for other purposes, such as data analysis, identifying usage trends, determining the effectiveness of our promotional campaigns and to evaluate and improve Our Service, products, services, marketing and your experience.'
+  },
+    ], 
+  'list2':[
+  {
+    title:'With service providers: ',
+    des:'We may share your personal information with service providers to monitor and analyze the use of our service, to contact you.'
+  },
+  {
+    title:'For business transfers: ',
+    des:'We may share or transfer your personal information in connection with, or during negotiations of, any merger, sale of company assets, financing, or acquisition of all or a portion of our business to another company.'
+  },
+  {
+    title:'With Affiliates: ',
+    des:'We may share your information with our affiliates, in which case we will require those affiliates to honor this Privacy Policy. Affiliates include Our parent company and any other subsidiaries, joint venture partners or other companies that we control or that are under common control with Us.'
+  },
+  {
+    title:'With business partners: ',
+    des:'We may share your information with Our business partners to offer you certain products, services or promotions.'
+  },
+  {
+    title:'With other users: ',
+    des:'when you share personal information or otherwise interact in the public areas with other users, such information may be viewed by all users and may be publicly distributed outside. If you interact with other users or register through a Third-Party Social Media Service, your contacts on the Third-Party Social Media Service may see your name, profile, pictures and description of your activity. Similarly, other users will be able to view descriptions of your activity, communicate with you and view your profile.'
+  },
+  {
+    title:'With your consent:', 
+    des:'We may disclose your personal information for any other purpose with your consent.'
+  }
+  ]
+}
+const cookies={
+    'list1':[
+        {
+            title:'Cookies or Browser Cookies:', 
+            des:'A cookie is a small file placed on your device. You can instruct your browser to refuse all cookies or to indicate when a cookie is being sent. However, if you do not accept cookies, you may not be ble to use some parts of our service. Unless you have adjusted your browser setting so that it will refuse cookies, our service may use cookies.'
+        },
+        {
+            title:'Web Beacons: ',
+            des:'Certain sections of our service and our emails may contain small electronic files known as web beacons (also referred to as clear gifs, pixels tags, and single-pixel gifs) that permit the company, for example, to count users who have visited those pages or opened an email and for other related website statistics (for example, recording the popularity of a certain section and verifying system and server integrity).'
+        }
+    ],
+    'list2':[
+        {
+        title:'Necessary / Essential Cookies',
+        des:'Purpose: These cookies are essential to provide you with services available through the website and to enable you to use some of its features. They help to authenticate users and prevent fraudulent use of user accounts. Without these cookies, the services that you have asked for cannot be provided, and we only use these cookies to provide you with those services.'
+        },
+        {
+            title:'Cookies Policy / Notice Acceptance Cookies',
+            des:'Purpose: These Cookies identify if users have accepted the use of cookies on the website.'
+        },
+        {
+            title:'Functionality Cookies',
+            des:'Purpose: These Cookies allow us to remember choices you make when you use the website, such as remembering your login  details or language preference. The purpose of these Cookies is to provide you with a more personal experience and to avoid you having to re-center your preferences every time you use the website.'
+        }
+    ]
+}
 const legalrequirements=['Comply with a legal obligation','Protect and defend the rights or property of the company','Prevent or investigate possible wrongdoing in connection with the service','Protect the personal safety of Users of the Service or the public','Protect against legal liability']
 const PrivacyPolicy = () => {
   return (
@@ -129,6 +217,76 @@ const PrivacyPolicy = () => {
         <p className='mb-6 text-[20px]'>If you decide to register through or otherwise grant us access to a Third-Party Social Media Service, We may collect personal data that is already associated with your Third-Party Social Media  Service’s account, such as your name, your activities or your contact list associated with that account.</p>
         <p className='mb-6 text-[20px]'>You may also have the option of sharing additional information with the company through your Third-Party Social Media Service’s account. If you choose to provide such information and personal data, during registration or otherwise, You are giving the company permission to use, share and store it in a manner consistent with this Privacy Policy. </p>
        </div>
+       <div className='mx-[20px] md:mx-[90px]'>
+        <h1 className='font-bold text-3xl mb-6'>Tracking Technologies and Cookies</h1>
+        <p className='mb-6 text-[20px]'>We use cookies and similar tracking technologies to track the activity on Our Service and store certain information. Tracking technologies used are beacons, tags and script to collect and track information and to improve and analyze Our Service. The technologies we use may include:</p>
+        <ul className='ml-8 md:ml-16'>
+            {
+                cookies.list1.map((item,index)=>(
+                    <li className='list-disc mb-4' key={index}><span className='font-bold'>{item.title}</span>{item.des}</li>
+                ))
+            }
+        </ul>
+        <p className='mb-6 text-[20px]'>Cookies can be “Persistent” or “Session” cookies. Persistent cookies remain on your personal computer or mobile device when you go offline, while session cookies are deleted as soon as you close your web browser. You can learn more about cookies on TermsFeed website article.</p>
+        <p className='mb-6 text-[20px]'>We use both Session and Persistent cookies for the purposes set our below:</p>
+        <ul className='ml-8 md:ml-16'>
+            {
+                cookies.list2.map((item,index)=>(
+                    <li className='list-disc mb-4' key={index}><span className='font-bold'>{item.title}</span>
+                    <p className='mb-6 text-[20px] mt-4'>Type: Persistent Cookies</p>
+                    <p className='mb-6 text-[20px]'>Administered by: Us</p>
+                    <p className='mb-6 text-[20px]'>{item.des}</p>
+                    </li>
+                    
+                ))
+            }
+        </ul>
+       <p className='mb-6 text-[20px]'>For more information about the cookies we use and your choices regarding cookies, please visit our cookies policy or the cookies section of our Privacy Policy.</p>
+       </div>
+       <div className='mx-[20px] md:mx-[90px]'>
+        <h2 className='font-bold text-3xl mb-6'>Use of Your Personal Data</h2>
+        <p className='mb-6 text-[20px]'>The company may use Personal Data for the following purposes:</p>
+        <ul className='ml-8 md:ml-16'>
+            {
+                PurposeOfPersonalData.list1.map((item,index)=>(
+                    <li className='list-disc mb-4' key={index}><span className='font-bold'>{item.title}</span>{item.des}</li>
+                ))
+            }
+        </ul>
+        <p className='mb-6 text-[20px]'>We may share your personal information in the following situations:</p>
+        <ul className='ml-8 md:ml-16'>
+            {
+                PurposeOfPersonalData.list2.map((item,index)=>(
+                    <li className='list-disc mb-4' key={index}><span className='font-bold'>{item.title}</span>{item.des}</li>
+                ))
+            }
+        </ul>
+        </div>
+        <div className='mx-[20px] md:mx-[90px]'>
+            <h1 className='font-bold text-3xl mb-6'>Retention of your Personal Data</h1>
+            <p className='mb-6 text-[20px]'>The company will retain your personal data only for as long as is necessary for the purpose set out on this Privacy Policy. We will retain and use your personal data to the extent necessary to comply with our legal obligations (for example, if we are required to retain  your data to comply with applicable laws.) resolve disputes, and enforce our legal agreements and policies.</p>
+            <p className='mb-6 text-[20px]'>The company will also retain usage data for internal analysis purpose. Usage data is generally retained for a shorter period of time, except when this data is used to strengthen the security or to improve the functionality of Our Service, or We are legally obligated to retain this data for longer time periods.</p>
+        </div>
+        <div className='mx-[20px] md:mx-[90px]'>
+            <h1 className='font-bold text-3xl mb-6'>Transfer of your Personal Data</h1>
+            <p className='mb-6 text-[20px]'>Your information, including personal data, is processed at the company’s operating offices and in any other places where the parties involved in the processing are located. It means that this information may be transferred to -  and maintained on - computers located outside of your state, province, country or other governmental jurisdiction laws may differ than those from  your jurisdiction.</p>
+            <p className='mb-6 text-[20px]'>Your consent to this Privacy Policy followed by your submission of such information represents your agreement to that transfer.</p>
+            <p className='mb-6 text-[20px]'>The company will take all steps reasonable necessary to ensure that your data is treated securely and in accordance with this Privacy Policy and no transfer of your personal data will take place to an organization or a country unless there are adequate controls in place including the security of your data and other personal information.</p>
+        </div>
+        <div className='mx-[20px] md:mx-[90px]'>
+            <h1 className='font-bold text-3xl mb-6'>Delete your Personal Data</h1>
+            <p className='mb-6 text-[20px]'>You have the right to delete or request that we assist in deleting the personal data that we have collected about you.</p>
+            <p className='mb-6 text-[20px]'>Our Service may give you the ability to delete certain information about you from within the service.</p>
+            <p className='mb-6 text-[20px]'>You may update, amend, or delete your information at any time by singing in to your account, if you have one, and visiting the account setting section that allows you to manage your personal information. You may also contact Us to request access to, correct, or delete any personal information that you have provide to Us.</p>
+            <p className='mb-6 text-[20px]'>Please note, however, that we may need to retain certain information when we have a legal obligation or lawful basis to do so.</p>
+        </div>
+        <div className='mx-[20px] md:mx-[90px]'>
+            <h1 className='font-bold text-3xl mb-6'>Disclosure of Your Personal Data</h1>
+            <h2 className='font-bold text-2xl mb-6'>Business Transactions</h2>
+            <p className='mb-6 text-[20px]'>If the company is involved in a merger, acquisition or asset sale, your personal data may be transferred. We will provide notice before your personal data is transferred and becomes subject to a different Privacy Policy.</p>
+            <h2 className='font-bold text-2xl mb-6'>Law enforcement</h2>
+            <p className='mb-6 text-[20px]'>Under certain circumstances, the company may be required to disclose your personal data if required to do so by law or in response to valid requests by public authorities (e.g. a court or a government agency).</p>
+        </div>
        <div className='mx-[20px] md:mx-[90px]'>
         <h2 className='font-bold text-3xl mb-6'>Other legal requirements</h2>
         <p className='mb-6 text-[20px]'>The company may disclose your personal data in the good faith belief that such action is necessary to:</p>

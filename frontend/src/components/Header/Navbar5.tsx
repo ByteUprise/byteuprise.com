@@ -32,7 +32,7 @@ export const navSections= [
 const Navbar5: React.FC = () => {
   return (
     <div className="inline-block group py-5">
-      <span className="group-hover:text-[#8C52FF] tracking-[-0.23px] cursor-pointer">
+      <span className="group-hover:text-[#8C52FF] text-white tracking-[-0.23px] cursor-pointer">
         Careers
       </span>{" "}
       <Image
