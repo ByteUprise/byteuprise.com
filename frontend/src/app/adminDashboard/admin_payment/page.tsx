@@ -57,7 +57,7 @@ export default function FinancialDashboard() {
   const maxValue = Math.max(...chartData.map((item) => item.value));
 
   // Calculate the height percentage for each data point
-  const calculateHeight = (value) => {
+  const calculateHeight = (value: number) => {
     return (value / maxValue) * 100;
   };
 
