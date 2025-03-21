@@ -4,7 +4,7 @@ import { FaBell } from "react-icons/fa";
 import { IoSettingsSharp } from "react-icons/io5";
 import Image from "next/image";
 import { IoSearch } from "react-icons/io5";
-import { style } from "framer-motion/client";
+
 
 export default function Head() {
   const menuItems = [
