@@ -31,7 +31,7 @@ const RippleButton = ({ text, icon, onClick }: RippleButtonProps) => {
       onClick={onClick}
       onMouseEnter={handleMouseEnter}
       onMouseLeave={handleMouseLeave}
-      className="group flex items-center gap-2 text-[#8C52FF] text-sm md:text-base relative inline-block border border-white hover:bg-[#8C52FF] hover:text-white hover:border-[#8C52FF] px-4 py-2 rounded-full transition-all duration-300 overflow-hidden whitespace-nowrap"
+      className="group flex items-center gap-2 text-[#8C52FF] text-sm md:text-base relative  border border-white hover:bg-[#8C52FF] hover:text-white hover:border-[#8C52FF] px-4 py-2 rounded-full transition-all duration-300 overflow-hidden whitespace-nowrap"
       style={{ width: 'auto', minWidth: '150px' }} // Set a minimum width and allow auto width
     >
       <span className="ripple absolute w-full h-full bg-white/20 rounded-full -translate-x-[60%] -translate-y-[20%] hover:opacity-0 transition-all duration-300"></span>
@@ -69,7 +69,7 @@ export default function FinancialDashboard() {
       {/* Include the Navigation component */}
       <Navigation />
 
-      <main className="p-6">
+      <main className="p-6 lg:px-10">
         {/* Action Buttons */}
         <div className="flex flex-wrap gap-4 mb-8">
           <RippleButton text="View Revenue Reports" icon={<FileText className="h-4 w-4" />} />
@@ -198,20 +198,20 @@ export default function FinancialDashboard() {
                   <td className="py-4 text-sm">#INV-2024-001</td>
                   <td className="py-4 text-sm">$1,200.00</td>
                   <td className="py-4">
-                    <span className="bg-green-500/20 text-green-400 text-xs px-2 py-1 rounded">Paid</span>
+                    <span className="bg-[#FF0000] text-white text-xs px-2 py-1 rounded">Paid</span>
                   </td>
                   <td className="py-4 text-right">
-                    <button className="text-purple-400 hover:text-purple-300 text-sm">View</button>
+                    <button className="text-white hover:text-purple-300 text-sm">View</button>
                   </td>
                 </tr>
                 <tr className="border-b border-zinc-800">
                   <td className="py-4 text-sm">#INV-2024-002</td>
                   <td className="py-4 text-sm">$850.00</td>
                   <td className="py-4">
-                    <span className="bg-red-500/20 text-red-400 text-xs px-2 py-1 rounded">Pending</span>
+                    <span className="bg-[#22C55E] text-white text-xs px-2 py-1 rounded">Pending</span>
                   </td>
                   <td className="py-4 text-right">
-                    <button className="text-purple-400 hover:text-purple-300 text-sm">View</button>
+                    <button className="text-white hover:text-purple-300 text-sm">View</button>
                   </td>
                 </tr>
               </tbody>

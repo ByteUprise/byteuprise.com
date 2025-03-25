@@ -66,52 +66,53 @@ export default function Dashboard() {
       {/* User Activity Table */}
       <div className="bg-[#1E1F22] text-white p-6 rounded-lg w-full max-w-[1150px] mt-6">
         <h1 className="text-xl font-semibold mb-4">User Activity</h1>
-        <div className="overflow-x-auto  w-[1150px] -ml-[25px] ">
-          <table className="w-full border-collapse border-y border-white ">
-            <thead>
-              <tr className="bg-[#2A2B2E] text-left text-sm">
-                <th className="p-3 border-b border-white">User</th>
-                <th className="p-3 border-b border-white">Page</th>
-                <th className="p-3 border-b border-white">Action</th>
-                <th className="p-3 border-b border-white">Time</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr className="border-b border-gray-700">
-                <td className="p-3 flex items-center gap-2">
-                  <img
-                    src="/anylist 74.png"
-                    alt="User"
-                    className="w-8 h-8 rounded-full"
-                  />
-                  <div>
-                    <p className="font-medium">John Smith</p>
-                    <p className="text-xs">john@example.com</p>
-                  </div>
-                </td>
-                <td className="p-3 text-gray-200">/products</td>
-                <td className="p-3 text-gray-200">View</td>
-                <td className="p-3 text-gray-200">2 minutes ago</td>
-              </tr>
-              <tr>
-                <td className="p-3 flex items-center gap-2">
-                  <img
-                    src="/anylist 74.png"
-                    alt="User"
-                    className="w-8 h-8 rounded-full"
-                  />
-                  <div>
-                    <p className="font-medium">Sarah Johnson</p>
-                    <p className="text-xs ">sarah@example.com</p>
-                  </div>
-                </td>
-                <td className="p-3 text-gray-200">/checkout</td>
-                <td className="p-3 text-gray-200">Purchase</td>
-                <td className="p-3 text-gray-200">5 minutes ago</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
+        <div className="overflow-x-auto w-full h-auto">
+  <table className="w-full border-collapse border-y border-white">
+    <thead>
+      <tr className="bg-[#2A2B2E] text-left text-sm">
+        <th className="p-3 border-b border-white">User</th>
+        <th className="p-3 border-b border-white">Page</th>
+        <th className="p-3 border-b border-white">Action</th>
+        <th className="p-3 border-b border-white">Time</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr className="border-b border-gray-700">
+        <td className="p-3 flex items-center gap-2">
+          <img
+            src="/anylist 74.png"
+            alt="User"
+            className="w-8 h-8 rounded-full"
+          />
+          <div>
+            <p className="font-medium">John Smith</p>
+            <p className="text-xs text-gray-400">john@example.com</p>
+          </div>
+        </td>
+        <td className="p-3 text-gray-200">/products</td>
+        <td className="p-3 text-gray-200">View</td>
+        <td className="p-3 text-gray-200">2 minutes ago</td>
+      </tr>
+      <tr className="border-b border-gray-700">
+        <td className="p-3 flex items-center gap-2">
+          <img
+            src="/anylist 74.png"
+            alt="User"
+            className="w-8 h-8 rounded-full"
+          />
+          <div>
+            <p className="font-medium">Sarah Johnson</p>
+            <p className="text-xs text-gray-400">sarah@example.com</p>
+          </div>
+        </td>
+        <td className="p-3 text-gray-200">/checkout</td>
+        <td className="p-3 text-gray-200">Purchase</td>
+        <td className="p-3 text-gray-200">5 minutes ago</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
 
         {/* Pagination */}
         <div className="flex flex-wrap justify-between items-center mt-4 text-sm">

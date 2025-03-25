@@ -34,7 +34,7 @@ const NavigationBar: React.FC = () => {
       width: '95%', // Set width to 95%
       maxWidth: '1400px', // Optional: Set a max width for larger screens
       margin: '0 auto' // Center the section
-    }} className="text-white">
+    }} className="text-white lg:px-16">
       {/* Responsive grid layout for buttons */}
       <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">
         {buttons.map((buttonName) => (

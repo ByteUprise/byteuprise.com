@@ -1,13 +1,11 @@
 "use client";
 import React, { MouseEvent } from "react";
-import { FaBell } from "react-icons/fa";
-import { IoSettingsSharp } from "react-icons/io5";
-import Image from "next/image";
-import { Bell, Settings, Search } from "lucide-react";
+
 import { FaUserPlus } from "react-icons/fa";
+import Header from "./Header"
 
 // ✅ Card Component Import (from the same folder)
-import Card from "./card"; 
+import Card from "./card";
 const menuItems = [
   "DASHBOARD",
   "USER MANAGEMENT",
@@ -37,47 +35,8 @@ export default function Head() {
   };
 
   return (
-    <div className="bg-black text-white lg:px-16 px-4 pt-20 pb-10 space-y-10">
-      {/* Navigation Bar */}
-      <nav className="bg-[#292727] text-white px-6 flex items-center justify-between rounded-lg py-3 -mt-20">
-        {/* Logo Section */}
-        <Image
-          src="/blogs&user (15).png"
-          alt="Byte Uprise Logo"
-          width={95}
-          height={60}
-          className="p-2"
-          priority
-        />
-
-        {/* Search Bar */}
-        <div className="relative flex-1 max-w-lg mx-auto w-full mr-[50px]">
-          <input
-            type="text"
-            placeholder="Search anything...."
-            className="w-full px-4 py-2 pr-10 rounded-full bg-white text-gray-900 focus:outline-none"
-          />
-          <Search
-            className="absolute right-3 top-2.5 text-gray-500"
-            size={20}
-          />
-        </div>
-
-        {/* Icons Section */}
-        <div className="flex items-center space-x-4">
-          <Bell className="text-[#8C52FF] cursor-pointer" />
-          <Settings className="text-[#8C52FF] cursor-pointer" />
-          <Image
-            src="/blogs&user (12).jpg"
-            alt="User Profile"
-            width={40}
-            height={40}
-            className="rounded-full"
-            priority
-          />
-        </div>
-      </nav>
-
+    <div className="bg-black text-white lg:px-16 px-4 pb-10 space-y-10">
+      <Header/>
       {/* Navbar Menu */}
       <div className="w-full max-w-6xl mx-auto bg-[#37393A] p-2 space-y-1">
         <div className="flex flex-wrap justify-center sm:justify-between gap-1">

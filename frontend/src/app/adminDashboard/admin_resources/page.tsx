@@ -1,49 +1,54 @@
-"use client"
+"use client"; // Add this line to specify that this component runs on the client-side
 
-import { ReactNode, ButtonHTMLAttributes } from "react"
-import {
-  ChevronRight,
-  ExternalLink,
-  FileText,
-  Trash2,
-  Upload,
-  // Users,
-  Video,
-} from "lucide-react"
-import Head from '../admin_payment/head'; // Import the Head component
-import Navigation from '../admin_payment/navigation'; // Import the Navigation component
+import { MouseEvent } from "react";
+
+import { FileText, Heading, Video } from "lucide-react";
+import Head from "../admin_payment/head"; // Import the Head component
+import Navigation from "../admin_payment/navigation"; // Import the Navigation component
+import { MdOutlineFileUpload, MdDelete } from "react-icons/md";
+import { FaEdit } from "react-icons/fa";
+import { FaArrowLeftLong, FaArrowRightLong } from "react-icons/fa6";
+
+const handleMouseEnter = (e: MouseEvent<HTMLButtonElement>) => {
+  const button = e.currentTarget;
+  const ripple = button.querySelector(".ripple") as HTMLElement;
+
+  // Center the ripple effect on the button
+  ripple.style.left = "10%";
+  ripple.style.top = "20%";
+  ripple.classList.add("animate-ripple");
+};
+
+const handleMouseLeave = (e: MouseEvent<HTMLButtonElement>) => {
+  const button = e.currentTarget;
+  const ripple = button.querySelector(".ripple") as HTMLElement;
+  ripple.classList.remove("animate-ripple");
+};
 
 // Simplified Button component
-interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
-  className?: string;
-  children: ReactNode;
-  variant?: "default" | "outline" | "ghost";
-  size?: "default" | "sm" | "lg" | "icon";
-}
-
-const Button = ({ className = "", children, variant = "default", size = "default", ...props }: ButtonProps) => {
-  const baseStyles =
-    "inline-flex items-center justify-center rounded-md font-medium transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50"
-  const variants = {
-    default: "bg-primary text-primary-foreground shadow hover:bg-primary/90",
-    outline: "border border-input bg-background shadow-sm hover:bg-accent hover:text-accent-foreground",
-    ghost: "hover:bg-accent hover:text-accent-foreground",
-  }
-  const sizes = {
-    default: "h-9 px-4 py-2",
-    sm: "h-8 rounded-md px-3 text-xs",
-    lg: "h-10 rounded-md px-8",
-    icon: "h-9 w-9",
-  }
-
-  return (
-    <button className={`${baseStyles} ${variants[variant]} ${sizes[size]} ${className}`} {...props}>
-      {children}
-    </button>
-  )
-}
 
 export default function ResourcesDashboard() {
+  const Heading = ["TITLE", "AUTHOR", "STATUS", "ACTION"];
+
+  const blogData = [
+    {
+      Title: "10 Tips for Better UX Design",
+      Author: "Sarah Johnson",
+      Status: "Published",
+      Action: {
+        icon: [<FaEdit />, <MdDelete />],
+      },
+    },
+
+    {
+      Title: "The Future Of Web Development ",
+      Author: "Mike Chen",
+      Status: "Draft",
+      Action: {
+        icon: [<FaEdit />, <MdDelete />],
+      },
+    },
+  ];
   return (
     <div className="min-h-screen bg-black text-white">
       {/* Head and Navigation */}
@@ -51,12 +56,16 @@ export default function ResourcesDashboard() {
       <Navigation />
 
       {/* Main Content */}
-      <main className="p-6">
+      <main className="p-6 lg:px-10">
         {/* Stats Cards */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
           <div className="bg-custom-gradient-2 hover:bg-custom-gradient border border-gray-500 text-white p-4 rounded-2xl shadow-lg flex items-center">
-            <div className=" p-3 rounded-lg mr-4">
-              <img src="/images/resource.png" alt="File Text Icon" className="h-6 w-6" />
+            <div className="p-3 rounded-lg mr-4">
+              <img
+                src="/images/resource.png"
+                alt="File Text Icon"
+                className="h-6 w-6"
+              />
             </div>
             <div>
               <div className="text-sm text-gray-300">Total Resources</div>
@@ -65,8 +74,12 @@ export default function ResourcesDashboard() {
           </div>
 
           <div className="bg-custom-gradient-2 hover:bg-custom-gradient border border-gray-500 text-white p-4 rounded-2xl shadow-lg flex items-center">
-            <div className=" p-3 rounded-lg mr-4">
-              <img src="/images/active.png" alt="Video Icon" className="h-6 w-6" />
+            <div className="p-3 rounded-lg mr-4">
+              <img
+                src="/images/active.png"
+                alt="Video Icon"
+                className="h-6 w-6"
+              />
             </div>
             <div>
               <div className="text-sm text-gray-300">Active Webinars</div>
@@ -75,8 +88,12 @@ export default function ResourcesDashboard() {
           </div>
 
           <div className="bg-custom-gradient-2 hover:bg-custom-gradient border border-gray-500 text-white p-4 rounded-2xl shadow-lg flex items-center">
-            <div className=" p-3 rounded-lg mr-4">
-              <img src="/images/uplo.png" alt="Upload Icon" className="h-6 w-6" />
+            <div className="p-3 rounded-lg mr-4">
+              <img
+                src="/images/uplo.png"
+                alt="Upload Icon"
+                className="h-6 w-6"
+              />
             </div>
             <div>
               <div className="text-sm text-gray-300">Recent Uploads</div>
@@ -85,7 +102,7 @@ export default function ResourcesDashboard() {
           </div>
 
           <div className="bg-custom-gradient-2 hover:bg-custom-gradient border border-gray-500 text-white p-4 rounded-2xl shadow-lg flex items-center">
-            <div className=" p-3 rounded-lg mr-4">
+            <div className="p-3 rounded-lg mr-4">
               <img src="/images/usr.png" alt="Users Icon" className="h-6 w-6" />
             </div>
             <div>
@@ -95,16 +112,36 @@ export default function ResourcesDashboard() {
           </div>
         </div>
 
-        {/* Action Buttons */}
-        <div className="flex gap-4 mb-8">
-          <Button className="bg-purple-900 hover:bg-purple-800 text-white border border-purple-700 rounded-full">
-            <Upload className="h-4 w-4 mr-2" />
-            Upload Resources
-          </Button>
-          <Button variant="outline" className="border-purple-700 text-purple-400 rounded-full hover:bg-purple-900/20">
-            <ExternalLink className="h-4 w-4 mr-2" />
-            Manage Blogs
-          </Button>
+        <div className="flex justify-start gap-4 py-4">
+          <div className="mt-2">
+            <button
+              onMouseEnter={handleMouseEnter}
+              onMouseLeave={handleMouseLeave}
+              className="group relative inline-flex items-center border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] px-8 py-3 rounded-s-full rounded-e-full transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white text-[12px]"
+            >
+              <span className="ripple absolute w-full h-full bg-white/20 rounded-full -translate-x-[80%] -translate-y-[20%] hover:opacity-0 transition-all duration-300"></span>
+              Upload Resources{" "}
+              <MdOutlineFileUpload
+                className="text-[#8C52FF] ml-2 group-hover:text-white"
+                size={20}
+              />
+            </button>
+          </div>
+
+          <div className="mt-2">
+            <button
+              onMouseEnter={handleMouseEnter}
+              onMouseLeave={handleMouseLeave}
+              className="group relative inline-flex items-center border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] px-8 py-3 rounded-s-full rounded-e-full transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white text-[12px]"
+            >
+              <span className="ripple absolute w-full h-full bg-white/20 rounded-full -translate-x-[80%] -translate-y-[20%] hover:opacity-0 transition-all duration-300"></span>
+              Manage Blogs
+              <FaEdit
+                className="text-[#8C52FF] ml-2 group-hover:text-white"
+                size={20}
+              />
+            </button>
+          </div>
         </div>
 
         {/* Resources Table */}
@@ -114,9 +151,15 @@ export default function ResourcesDashboard() {
             <table className="w-full">
               <thead>
                 <tr className="border-b border-zinc-800">
-                  <th className="text-left py-3 text-xs font-medium text-gray-400">TITLE</th>
-                  <th className="text-left py-3 text-xs font-medium text-gray-400">TYPE</th>
-                  <th className="text-right py-3 text-xs font-medium text-gray-400">ACTIONS</th>
+                  <th className="text-left py-3 text-xs font-medium text-gray-400">
+                    TITLE
+                  </th>
+                  <th className="text-left py-3 text-xs font-medium text-gray-400">
+                    TYPE
+                  </th>
+                  <th className="text-right py-3 text-xs font-medium text-gray-400">
+                    ACTIONS
+                  </th>
                 </tr>
               </thead>
               <tbody>
@@ -134,13 +177,9 @@ export default function ResourcesDashboard() {
                   </td>
                   <td className="py-4">E-book</td>
                   <td className="py-4 text-right">
-                    <div className="flex justify-end gap-2">
-                      <Button variant="ghost" size="sm" className="h-8 w-8 p-0">
-                        <ExternalLink className="h-4 w-4" />
-                      </Button>
-                      <Button variant="ghost" size="sm" className="h-8 w-8 p-0 text-red-500">
-                        <Trash2 className="h-4 w-4" />
-                      </Button>
+                    <div className="flex justify-end gap-4">
+                      <FaEdit size={25} />
+                      <MdDelete size={25} className=" text-[#FF0000]" />
                     </div>
                   </td>
                 </tr>
@@ -158,106 +197,123 @@ export default function ResourcesDashboard() {
                   </td>
                   <td className="py-4">Video</td>
                   <td className="py-4 text-right">
-                    <div className="flex justify-end gap-2">
-                      <Button variant="ghost" size="sm" className="h-8 w-8 p-0">
-                        <ExternalLink className="h-4 w-4" />
-                      </Button>
-                      <Button variant="ghost" size="sm" className="h-8 w-8 p-0 text-red-500">
-                        <Trash2 className="h-4 w-4" />
-                      </Button>
+                    <div className="flex justify-end gap-4">
+                      <FaEdit size={25} />
+                      <MdDelete size={25} className=" text-[#FF0000]" />
                     </div>
                   </td>
                 </tr>
               </tbody>
             </table>
           </div>
-          <div className="flex justify-end mt-4 gap-2">
-            <Button
-              variant="outline"
-              size="sm"
-              className="rounded-full border-purple-700 text-purple-400 hover:bg-purple-900/20"
-            >
-              Previous <ChevronRight className="h-4 w-4 ml-1" />
-            </Button>
-            <Button
-              variant="outline"
-              size="sm"
-              className="rounded-full border-purple-700 text-purple-400 hover:bg-purple-900/20"
-            >
-              Next <ChevronRight className="h-4 w-4 ml-1" />
-            </Button>
-          </div>
-        </div>
+          <div className="flex justify-end gap-4 py-4">
+            <div className="mt-2">
+              <button
+                onMouseEnter={handleMouseEnter}
+                onMouseLeave={handleMouseLeave}
+                className="group relative inline-flex items-center border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] px-4 py-2 rounded-s-full rounded-e-full transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white text-[12px]"
+              >
+                <span className="ripple absolute w-full h-full bg-white/20 rounded-full -translate-x-[80%] -translate-y-[20%] hover:opacity-0 transition-all duration-300"></span>
+                <FaArrowLeftLong
+                  className="text-[#8C52FF] ml-2 group-hover:text-white mr-2"
+                  size={15}
+                />
+                Previous
+              </button>
+            </div>
 
-        {/* Blog Posts Table */}
-        <div>
-          <h2 className="text-xl font-bold mb-4">Blog Posts</h2>
-          <div className="overflow-x-auto">
-            <table className="w-full">
-              <thead>
-                <tr className="border-b border-zinc-800">
-                  <th className="text-left py-3 text-xs font-medium text-gray-400">TITLE</th>
-                  <th className="text-left py-3 text-xs font-medium text-gray-400">AUTHOR</th>
-                  <th className="text-left py-3 text-xs font-medium text-gray-400">STATUS</th>
-                  <th className="text-right py-3 text-xs font-medium text-gray-400">ACTIONS</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr className="border-b border-zinc-800">
-                  <td className="py-4">10 Tips for Better UX Design</td>
-                  <td className="py-4">Sarah Johnson</td>
-                  <td className="py-4">
-                    <span className="bg-green-500/20 text-green-400 text-xs px-2 py-1 rounded">Published</span>
-                  </td>
-                  <td className="py-4 text-right">
-                    <div className="flex justify-end gap-2">
-                      <Button variant="ghost" size="sm" className="h-8 w-8 p-0">
-                        <ExternalLink className="h-4 w-4" />
-                      </Button>
-                      <Button variant="ghost" size="sm" className="h-8 w-8 p-0 text-red-500">
-                        <Trash2 className="h-4 w-4" />
-                      </Button>
-                    </div>
-                  </td>
-                </tr>
-                <tr className="border-b border-zinc-800">
-                  <td className="py-4">The Future of Web Development</td>
-                  <td className="py-4">Mike Chen</td>
-                  <td className="py-4">
-                    <span className="bg-yellow-500/20 text-yellow-400 text-xs px-2 py-1 rounded">Draft</span>
-                  </td>
-                  <td className="py-4 text-right">
-                    <div className="flex justify-end gap-2">
-                      <Button variant="ghost" size="sm" className="h-8 w-8 p-0">
-                        <ExternalLink className="h-4 w-4" />
-                      </Button>
-                      <Button variant="ghost" size="sm" className="h-8 w-8 p-0 text-red-500">
-                        <Trash2 className="h-4 w-4" />
-                      </Button>
-                    </div>
-                  </td>
-                </tr>
-              </tbody>
-            </table>
+            <div className="mt-2">
+              <button
+                onMouseEnter={handleMouseEnter}
+                onMouseLeave={handleMouseLeave}
+                className="group relative inline-flex items-center border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] px-4 py-2 rounded-s-full rounded-e-full transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white text-[12px]"
+              >
+                <span className="ripple absolute w-full h-full bg-white/20 rounded-full -translate-x-[80%] -translate-y-[20%] hover:opacity-0 transition-all duration-300"></span>
+                Next
+                <FaArrowRightLong
+                  className="text-[#8C52FF] ml-2 group-hover:text-white"
+                  size={15}
+                />
+              </button>
+            </div>
           </div>
-          <div className="flex justify-end mt-4 gap-2">
-            <Button
-              variant="outline"
-              size="sm"
-              className="rounded-full border-purple-700 text-purple-400 hover:bg-purple-900/20"
-            >
-              Previous <ChevronRight className="h-4 w-4 ml-1" />
-            </Button>
-            <Button
-              variant="outline"
-              size="sm"
-              className="rounded-full border-purple-700 text-purple-400 hover:bg-purple-900/20"
-            >
-              Next <ChevronRight className="h-4 w-4 ml-1" />
-            </Button>
+          <main className="p-6">
+            {/* Blog Table */}
+            <h2 className="text-xl font-bold mb-4">Blog Data</h2>
+            <div className="overflow-x-auto">
+              <table className="w-full border-collapse">
+                <thead>
+                  <tr className="border-b border-zinc-800">
+                    {Heading.map((heading, index) => (
+                      <th
+                        key={index}
+                        className={`py-3 text-xs font-medium text-gray-400 text-left ${
+                          heading === "ACTION" ? "text-right" : ""
+                        }`}
+                      >
+                        {heading}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {blogData.map((blog, index) => (
+                    <tr key={index} className="border-b border-zinc-800">
+                      <td className="py-4">{blog.Title}</td>
+                      <td className="py-4">{blog.Author}</td>
+                      <td className="py-4">{blog.Status}</td>
+                      <td className="py-4 text-right">
+                        <div className="flex justify-end gap-4 ml-2 lg:ml-0 md:ml-0 sm:ml-0 lg:gap-2">
+                          {blog.Action.icon.map((icon, idx) => (
+                            <button
+                              key={idx}
+                              style={{ color: idx === 0 ? "white" : "#FF0000" }} // Apply custom color
+                              className="text-2xl"
+                            >
+                              {icon}
+                            </button>
+                          ))}
+                        </div>
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </main>
+          <div className="flex justify-end gap-4 py-4">
+            <div className="mt-2">
+              <button
+                onMouseEnter={handleMouseEnter}
+                onMouseLeave={handleMouseLeave}
+                className="group relative inline-flex items-center border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] px-4 py-2 rounded-s-full rounded-e-full transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white text-[12px]"
+              >
+                <span className="ripple absolute w-full h-full bg-white/20 rounded-full -translate-x-[80%] -translate-y-[20%] hover:opacity-0 transition-all duration-300"></span>
+                <FaArrowLeftLong
+                  className="text-[#8C52FF] ml-2 group-hover:text-white mr-2"
+                  size={15}
+                />
+                Previous
+              </button>
+            </div>
+
+            <div className="mt-2">
+              <button
+                onMouseEnter={handleMouseEnter}
+                onMouseLeave={handleMouseLeave}
+                className="group relative inline-flex items-center border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] px-4 py-2 rounded-s-full rounded-e-full transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white text-[12px]"
+              >
+                <span className="ripple absolute w-full h-full bg-white/20 rounded-full -translate-x-[80%] -translate-y-[20%] hover:opacity-0 transition-all duration-300"></span>
+                Next
+                <FaArrowRightLong
+                  className="text-[#8C52FF] ml-2 group-hover:text-white"
+                  size={15}
+                />
+              </button>
+            </div>
           </div>
         </div>
       </main>
     </div>
-  )
+  );
 }

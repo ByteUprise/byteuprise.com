@@ -42,7 +42,7 @@ export default function Head() {
           <div className="relative">
             <input
               placeholder="Search anything...."
-              className="py-3 rounded-[10px] lg:w-[500px] md:w-[400px] w-[300px] text-[12px] text-gray-500 text-center focus:border-none focus:outline-none"
+              className="py-3  lg:w-[500px] md:w-[400px] w-[300px] text-[12px] text-gray-500 text-start pl-4 focus:border-none focus:outline-none rounded-full"
             />
             {/* Positioned the icon inside the input box */}
             <div className="h-[30px] w-[30px] rounded-[10px] border border-[#8C52FF] absolute right-2 top-1 flex justify-center items-center">

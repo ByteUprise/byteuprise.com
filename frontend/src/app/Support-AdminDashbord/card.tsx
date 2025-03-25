@@ -54,13 +54,13 @@ export default function TicketTable() {
     <div className="p-4 bg-[#1E1E1E] text-white rounded-lg">
       {/* Filter Section */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4">
-        <select className="bg-[#2A2A2A] p-2 rounded text-white outline-none">
+        <select className="bg-[#4B5563] p-2 rounded text-white outline-none">
           <option>All Status</option>
         </select>
-        <select className="bg-[#2A2A2A] p-2 rounded text-white outline-none">
+        <select className="bg-[#4B5563] p-2 rounded text-white outline-none">
           <option>All Priority</option>
         </select>
-        <div className="flex items-center bg-[#2A2A2A] p-2 rounded">
+        <div className="flex items-center bg-[#4B5563] p-2 rounded">
           <input type="text" placeholder="-/-/-" className="bg-transparent outline-none flex-1" />
           <Calendar className="text-gray-400" size={18} />
         </div>

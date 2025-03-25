@@ -1,34 +1,53 @@
-import { Search, Bell, Settings } from "lucide-react";
+"use client";
+import React from "react";
 
-export default function Header() {
+import { FaBell } from "react-icons/fa";
+import { IoSettingsSharp } from "react-icons/io5";
+import Image from "next/image";
+import { IoSearch } from "react-icons/io5";
+
+export default function head() {
   return (
-    <div className="relative bg-black text-white p-4">
-      <div className="flex flex-col md:flex-row items-center justify-between">
-        {/* Logo Section */}
-        <div className="flex items-center mb-4 md:mb-0">
-          <img
-            src="/images/byte.png"
-            alt="ByteUprise Logo"
-            className="h-16 mr-2" // Increased logo size
+    <div>
+      <div className="flex flex-wrap justify-between items-center h-auto w-full lg:px-4 ">
+        <div className="flex justify-center md:justify-start w-full md:w-auto ">
+          <Image
+            src="/images/i-1.png"
+            height={90}
+            width={100}
+            className="h-[90px] w-[100px]"
+            alt="image"
+            priority
           />
         </div>
+        <div className="flex flex-wrap gap-4 justify-center items-center w-full md:w-auto px-6">
+          <div className="relative">
+            <input
+              placeholder="Search anything...."
+              className="py-3 rounded-full lg:w-[500px] md:w-[400px] w-[300px] text-[12px] text-black text-start focus:border-none focus:outline-none pl-4"
+            />
+            {/* Positioned the icon inside the input box */}
+            <div className="h-[30px] w-[30px] rounded-[10px] border border-[#8C52FF] absolute right-2 top-1 flex justify-center items-center">
+              <IoSearch className="text-[#8C52FF]" />
+            </div>
+          </div>
 
-        {/* Search Bar */}
-        <div className="flex items-center bg-white text-black rounded-full px-4 py-2 w-full md:w-3/4 lg:w-1/2 mr-4">
-          <input
-            type="text"
-            placeholder="Search anything..."
-            className="flex-grow bg-transparent outline-none"
-          />
-          <Search className="text-purple-500 cursor-pointer" />
-        </div>
-
-        {/* Icons Section */}
-        <div className="flex items-center gap-4 mt-4 md:mt-0">
-          <Bell className="text-purple-500 cursor-pointer" />
-          <Settings className="text-purple-500 cursor-pointer" />
-          <div className="w-8 h-8 bg-gray-300 rounded-full overflow-hidden">
-            <img src="/images/profile.png" alt="User Avatar" />
+          <div className="flex gap-8 flex-wrap justify-center md:justify-start items-center md:pb-4 sm:pb-4 pb-4">
+            {/* ICONS */}
+            <div className="flex gap-8 mt-1">
+              <FaBell className="text-[#8C52FF] text-[30px] hover:cursor-pointer mt-2" />
+              <IoSettingsSharp className="text-[#8C52FF] text-[30px] hover:cursor-pointer mt-2" />
+            </div>
+          </div>
+          <div className="mt-3 md:mb-4 sm:mb-4 mb-4 ">
+            <Image
+              src="/images/i-2.png"
+              alt="Profile"
+              className="rounded-full w-12 h-12"
+              height={48}
+              width={48}
+              priority
+            />
           </div>
         </div>
       </div>
