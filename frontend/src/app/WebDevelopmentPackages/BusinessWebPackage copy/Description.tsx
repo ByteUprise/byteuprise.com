@@ -18,30 +18,29 @@ export default function Description() {
 
         <h2 className="feature">Starter Website Development Package Key Features :</h2>
         <div className="feature-cont">
-          <h3>1.Page Website</h3>
+          <h3>1.Multi-Page Website</h3>
           <p>
-            Create a concise at compelling with single-page website that
-            delievers your message effectively
+          Get a well-structured website with separate pages for Home, About, Services, Contact, and more
           </p>
 
-          <h3>2.Responsive Design</h3>
+          <h3>2.Responsive & Modern Design</h3>
           <p>
-            Ensure your website looks stunning and functions seamlessly across various devices providing a great user experience for your visitors
+          Your website will be fully optimized for desktop, tablet, and mobile devices.
           </p>
 
-          <h3>3.Basic SEO Optimization</h3>
+          <h3>3.Advanced SEO Optimization</h3>
           <p>
-            Lay the foundation for online visibility with basic Search Engine Optimization(SEO) to help your website rank better on search engines
+          Improve your search engine rankings and attract more customers.
           </p>
 
-          <h3>4.Contact Form Integration</h3>
+          <h3>4.Lead Generation Forms</h3>
           <p>
-            Enable easy communication with your audience by integrating a contact form allowing visitors to react out to you effortlessly
+          Capture potential customer information through inquiry and contact forms.
           </p>
 
-          <h3>5.Social Media Integration</h3>
+          <h3>5.CMS Integration</h3>
           <p>
-            Leverage the power of social media by seamlessly integrating your social profiles with your website , fostring engagement and expanding your online presence
+          Easily update and manage your website content without coding knowledge.
           </p>
 
           <h3>Limited-Time-offer : &#8377; 7,999(Original Price:&#8377; 9,999)-$99 </h3>
