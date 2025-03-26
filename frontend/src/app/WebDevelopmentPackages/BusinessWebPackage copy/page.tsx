@@ -1,5 +1,5 @@
 import React from "react";
-import "../styles.css";
+import "@/styles.css";
 import Business from "./Business";
 import Description from "./Description";
 import RelatedProduct from "./RelatedProduct";
