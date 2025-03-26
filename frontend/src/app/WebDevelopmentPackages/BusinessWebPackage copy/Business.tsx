@@ -3,7 +3,7 @@ import "./style.css";
 import Header from "@/components/Header/Header";
 import Image from "next/image";
 
-export default function Starter() {
+export default function Business() {
   return (
     <main className="bg-black text-white">
       <Header />
@@ -14,7 +14,7 @@ export default function Starter() {
           </div>
           <div className="flex-item test1">
             <h1 className="head-1 text-center md:text-left text-[16px] md:text-lg mt-24">
-              Home/Websitedevelopment/Starter Website Development Package
+              Home/Websitedevelopment/Business Website Development Package
             </h1>
             <h2 className="head-2 text-center md:text-left text-[16px] md:text-lg">Website development</h2>
 
