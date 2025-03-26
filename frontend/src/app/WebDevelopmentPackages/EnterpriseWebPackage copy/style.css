@@ -1,0 +1,281 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: black;
+  overflow-x: hidden;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: space-around;
+}
+
+.flex-item {
+  padding: 20px;
+  flex: 1 1 30%;
+}
+
+@media (max-width: 600px) {
+  .flex-item {
+    flex: 1 1 100%;
+  }
+
+  .container {
+    padding: 1rem !important;
+  }
+
+  .image {
+    height: auto !important;
+    width: 100% !important;
+  }
+
+  .button {
+    font-size: 8px;
+    margin-top: 0.5rem;
+  }
+}
+
+@media (min-width: 600px) and (max-width: 1030px) {
+  .button {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 900px) {
+  .flex-item {
+    flex: 1 1 45%;
+  }
+}
+
+@media (min-width: 901px) {
+  .flex-item {
+    flex: 1 1 30%;
+  }
+}
+
+/* Starter Style */
+
+.image {
+  width: 100%;
+  max-width: 500px;
+  height: 500px;
+}
+
+.head-1,
+.head-2,
+.head-3 {
+  color: white;
+}
+
+.head-1 {
+  font-size: 0.9rem;
+}
+.head-2 {
+  margin-top: 1rem;
+  color: #8c52ff;
+  font-size: 0.9rem;
+}
+
+.head-3 {
+  font-size: 2rem;
+  margin-top: 1rem;
+}
+
+.para {
+  color: white;
+  font-size: 1rem;
+}
+
+.price,
+.price1 {
+  color: white;
+}
+
+.price1 {
+  text-decoration: line-through;
+  text-decoration-color: #8c52ff;
+  text-decoration-thickness: 2px;
+}
+.amt {
+  display: flex;
+  gap: 1rem;
+  margin: 1rem;
+}
+
+.main-div,
+.inside-div {
+  display: flex;
+}
+
+.inside-div div {
+  background-color: white;
+  height: 2rem;
+  width: 2rem;
+  margin-left: 0.1rem;
+  margin-top: 1.5rem;
+  text-align: center;
+  color: black;
+}
+
+.sub,
+.add:hover {
+  cursor: pointer;
+}
+
+.button button {
+  color: rgba(255, 255, 255, 0.5);
+  margin: 1.4rem 2rem;
+  padding: 10px;
+  border-radius: 25px;
+  border: 1px solid white;
+  font-size: 1rem !important;
+}
+
+.arrow {
+  padding-left: 1rem;
+  display: none;
+}
+
+.button button:hover {
+  cursor: pointer;
+  color: white;
+}
+
+.button:hover .arrow {
+  display: block;
+}
+
+/* DESC SECTION */
+
+.cutom-hr {
+  border: none;
+  height: 1px;
+  margin-bottom: 2rem;
+  background: linear-gradient(to right, #8c52ff 5%, white 5%);
+}
+
+.desc-container {
+  padding: 4rem;
+}
+
+.desc {
+  color: white;
+  margin: 1rem 0 1rem 0;
+  font-size: 1.5rem;
+}
+
+.desc-para {
+  color: white;
+  margin: 1rem 0 1rem 0;
+  font-size: 1.1rem;
+}
+
+.feature {
+  color: white;
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.feature-cont > h3 {
+  color: white;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.feature-cont p {
+  color: white;
+  font-size: 1.2rem;
+  margin: 0.5rem;
+}
+
+/* RELATED PRODUCT */
+
+.card {
+  height: 350px;
+  width:280px;
+  background-color: #D9D9D9;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  margin-bottom: 2rem;
+  border-radius: 10px;
+}
+
+.product {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 0.5rem;
+}
+
+.card > img {
+  padding: 20px;
+}
+
+.read-btn button {
+  color: rgba(0, 0, 0, 0.5);
+  margin: 1rem 2rem;
+  padding: 10px;
+  border-radius: 25px;
+  border: 1px solid black;
+  font-size: 1rem;
+}
+
+.read-btn {
+  display: flex;
+  justify-content: center;
+}
+
+.card-arr {
+  margin-left: 1rem;
+  display: none;
+  transition: 0.5 ease-in;
+}
+
+
+
+.card-arr.show {
+  transform: translateX(0);  /* Move the element to its original position */
+  opacity: 1;                /* Make the element fully visible */
+}
+
+
+.read-btn button:hover .card-arr {
+  display: block;
+}
+
+.read-btn button:hover {
+  color: black;
+}
+
+.card p {
+  font-weight: 500;
+  font-size: 1.2rem;
+}
+
+.prod-head {
+  color: white;
+  margin-left: 8rem;
+  font-size: 2rem;
+  font-weight: 500;
+}
+
+@media (max-width: 900px) {
+  .prod-head {
+    text-align: center;
+    margin: 0;
+  }
+}
+
+.sub-symbol {
+  font-size: 1rem;
+}
+.count {
+  font-size: 1rem;
+  
+}
