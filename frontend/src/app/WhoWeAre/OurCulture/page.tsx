@@ -80,10 +80,8 @@ const Culture = () => {
         <h1 className="lg:text-6xl text-[32px] text-white font-bold">
           Our Culture
         </h1>
-        <p className="text-white lg:text-2xl text-[16px] mt-4">
-          ByteUprise’s culture centers on determination, collaboration, continuous improvement, and bravery. 
-          These behaviors radiate from everybody who works here, and they’re the foundations on which we boldly 
-          adventure into the future.
+        <p className="text-white lg:text-2xl text-[16px] mt-4 text-justify">
+        At ByteUprise, we thrive on determination, collaboration, and continuous growth. Our team embraces challenges with bravery, shaping a bold future together.
         </p>
       </div>
 

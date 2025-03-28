@@ -12,19 +12,14 @@ const Internship = () => {
         <div className="md:w-1/2">
           <h2 className="text-3xl text-center md:text-left font-bold mb-4">Why ByteUprise</h2>
           <p className="text-lg text-center md:text-left">
-            Fueling futures, empowering students—choose excellence, choose ByteUprise.
-            <br className="hidden md:block" />
-            Our platform goes beyond traditional learning, offering
-            real-world internships, expert guidance, and a global community of passionate learners.
+          Why ByteUprise
+
+          Fueling futures, empowering students choose excellence, choose ByteUprise.
+          Our platform goes beyond traditional learning, offering real-world internships, expert guidance, and a global community of passionate learners.
+          With ByteUprise, students get practical experience, close the knowledge gap between theory and practice, and become part of a community committed to developing tomorrow's tech leaders.
           </p>
 
-          <p className="text-lg mt-4 text-center md:text-left">
-            With ByteUprise, students gain hands-on experience, bridge the gap between
-            <br className="hidden md:block" />
-            theory and practice, and join a supportive environment dedicated to shaping
-            <br className="hidden md:block" />
-            the tech leaders of tomorrow.
-          </p>
+          
 
           {/* Why ByteUprise List */}
           <div className="mt-6 text-center md:text-left">

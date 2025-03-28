@@ -29,7 +29,7 @@ export default function Categories() {
       id: 1,
       title: "Digital Marketing",
       description:
-        "Discover the latest digital marketing trends and strategies in our upcoming webinar. Register now to learn from expert speakers on social media marketing.",
+        "Learn how to create  web applications from the ground up. Explore cutting-edge frameworks, best coding practices, and insights from actual projects by attending our expert-led webinar.",
       speaker: "Michael Smith",
       date: "Mon 12 March",
       time: "01:00PM - 03:00PM",
@@ -38,9 +38,9 @@ export default function Categories() {
 
     {
       id: 2,
-      title: "Digital Marketing",
+      title: "FullStack Development",
       description:
-        "Discover the latest digital marketing trends and strategies in our upcoming webinar. Register now to learn from expert speakers on social media marketing.",
+        "Learn how to build powerful web applications from the ground up. In this webinar, industry experts will guide you through modern frameworks, best coding practices.",
       speaker: "Michael Smith",
       date: "Mon 12 March ",
       time: "01:00PM - 03:00PM",

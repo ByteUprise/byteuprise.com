@@ -127,7 +127,7 @@ const OurTeam = () => {
                 </div>
                 <div className=' md:w-1/3 relative md:left-[-70px] mb-20 mt-20 md:mb-0 md:mt-0 px-2'>
                     <h1 className='text-white text-justify font-bold lg:text-4xl text-[32px] md:text-4xl mb-4'>Where Creativity meets cutting edge technology</h1>
-                    <p className='lg:text-xl text-[16px] text-justify'>We believe in the power of creativity to transform ideas into impactful digital experiences. Founded with a passion for innovation, we are a team of visionary creators. Strategic thinkers and tech professionals dedicated to bringing your trend’s story to</p>
+                    <p className='lg:text-xl text-[16px] text-justify'>We believe in the power of creativity to transform ideas into impactful digital experiences. Founded with a passion for innovation, we are a team of visionary creators. Strategic thinkers and tech professionals dedicated to bringing your trend’s story.</p>
                 </div>
                 <div className='flex flex-col gap-20  md:w-1/3'>
                     <Image src={'/team2.png'} alt='team' width={200} height={200} className='team' id='team2'></Image>

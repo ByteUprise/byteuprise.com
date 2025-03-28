@@ -11,44 +11,44 @@ const jobListings = [
   {
     title: 'Product Designer',
     department: 'Design',
-    location: 'San Francisco, CA',
+    location: 'India',
     labels: ['Full-time', 'Hybrid', 'Mid Level'],
-    description: 'Join our design team to create beautiful and intuitive user experiences. You\'ll work closely with product and engineering teams to bring designs to life.'
+    description: 'Work with us to create stunning, intuitive experiences. To make concepts a reality, work together with engineering and product!.'
   },
   {
     title: 'Senior Software Engineer',
     department: 'Engineering',
-    location: 'New York, NY',
+    location: 'India',
+    labels: ['Full-time', 'Remote', 'Senior Level'],
+    description: 'Join our team as a Senior Software Engineer and play a key role in developing core products and scaling infrastructure. Work on impactful projects, collaborate with top talent, and help shape the future of our technology!'
+  },
+  {
+    title: 'Product Manager',
+    department: 'Product',
+    location: 'India',
+    labels: ['Full-time', 'Hybrid', 'Mid Level'],
+    description: 'We are looking for a Product Manager to guide strategy, stimulate creativity, and collaborate with our team to create significant solutions. '
+  },
+  {
+    title: 'Web Developer',
+    department: 'development',
+    location: 'India',
+    labels: ['Full-time', 'Hybrid', 'Mid Level'],
+    description: 'We are hiring a Web Developer to build fast, user-friendly websites and collaborate on innovative digital solutions. Join us!'
+  },
+  {
+    title: 'Senior Software Engineer',
+    department: 'Engineering',
+    location: 'India',
     labels: ['Full-time', 'Remote', 'Senior Level'],
     description: 'We\'re looking for a Senior Software Engineer to join our growing team. You\'ll be working on our core products and helping to scale our infrastructure.'
   },
   {
     title: 'Product Manager',
     department: 'Product',
-    location: 'London, UK',
+    location: 'India',
     labels: ['Full-time', 'Hybrid', 'Mid Level'],
-    description: 'We\'re seeking an experienced Product Manager to lead our product initiatives. You\'ll work with cross-functional teams to define and execute product strategy.'
-  },
-  {
-    title: 'Product Designer',
-    department: 'Design',
-    location: 'San Francisco, CA',
-    labels: ['Full-time', 'Hybrid', 'Mid Level'],
-    description: 'Join our design team to create beautiful and intuitive user experiences. You\'ll work closely with product and engineering teams to bring designs to life.'
-  },
-  {
-    title: 'Senior Software Engineer',
-    department: 'Engineering',
-    location: 'New York, NY',
-    labels: ['Full-time', 'Remote', 'Senior Level'],
-    description: 'We\'re looking for a Senior Software Engineer to join our growing team. You\'ll be working on our core products and helping to scale our infrastructure.'
-  },
-  {
-    title: 'Product Manager',
-    department: 'Product',
-    location: 'London, UK',
-    labels: ['Full-time', 'Hybrid', 'Mid Level'],
-    description: 'We\'re seeking an experienced Product Manager to lead our product initiatives. You\'ll work with cross-functional teams to define and execute product strategy.'
+    description: 'We are looking for a Product Manager to guide strategy, stimulate creativity, and collaborate with our team to create significant solutions.'
   }
 ];
 

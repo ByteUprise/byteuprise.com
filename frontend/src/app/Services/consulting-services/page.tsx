@@ -20,7 +20,7 @@ const EcommerceSolutionsPage: React.FC = () => {
               Consulting
             </h1>
             <p className="mt-4 mb-4 md:text-2xl text-[16px]  text-gray-300">
-            Our consulting services are designed to provide you with the strategic guidance needed to navigate challenges, optimize operations, and accelerate growth. Whether you&apos;re seeking to improve efficiency, implement new technologies, or expand into new markets, we offer expert advice and customized solutions to meet your business needs.
+            Our consulting services are intended to provide you with the strategic direction you need to overcome obstacles, streamline processes, and spur expansion. We provide professional guidance and tailored outcomes to satisfy your business needs, whether you're looking to increase efficiency, implement new technologies, or pursue new opportunities.
             </p>
           </div>
 

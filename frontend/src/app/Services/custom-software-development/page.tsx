@@ -30,9 +30,7 @@ const CustomSoftwareDevelopmentPage: React.FC = () => {
               Custom Software Development
             </h1>
             <p className="mt-4 mb-4 md:text-2xl text-[16px] text-gray-300">
-              Tailored software solutions designed to meet your unique business
-              needs. We specialize in creating scalable, secure, and high-performing
-              software to accelerate your business growth and success.
+            Custom software solutions crafted to fit your unique business requirements.We specialize in creating scalable, secure, and high-performing software to accelerate your business growth and success.
             </p>
           </div>
 

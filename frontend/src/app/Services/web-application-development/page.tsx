@@ -28,8 +28,8 @@ const WebAppDevelopmentPage: React.FC = () => {
             <h1 className="text-[32px] md:text-7xl font-bold mb-8">
               Web Application Development
             </h1>
-            <p className="mt-4 mb-4 md:text-2xl text-[16px] text-gray-300">
-              Building robust, scalable, and interactive web applications that <br className="hidden md:block"/> cater to your business needs and elevate your online presence. <br className="hidden md:block"/> Our web application development services blend modern technology with <br className="hidden md:block" /> user-centric design to provide seamless and efficient solutions.
+            <p className="mt-4 mb-4  text-justify md:text-2xl text-[16px] text-gray-300">
+            We build secure, high-speed web applications tailored specifically for your business. Our dedicated team prioritizes seamless performance, scalability, and an effortless user experience, all aimed at helping you shine online.
             </p>
           </div>
 
