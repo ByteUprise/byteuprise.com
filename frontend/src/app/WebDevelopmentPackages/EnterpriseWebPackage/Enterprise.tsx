@@ -3,7 +3,7 @@ import "./style.css";
 import Header from "@/components/Header/Header";
 import Image from "next/image";
 
-export default function Starter() {
+export default function Enterprise() {
   return (
     <main className="bg-black text-white">
       <Header />
