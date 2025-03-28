@@ -1,5 +1,5 @@
 'use client'
-import { Search, BookText, Users, BarChart } from "lucide-react";
+import { Search } from "lucide-react";
 import { BarChart as ReBarChart, Bar, XAxis, YAxis, CartesianGrid, ResponsiveContainer } from "recharts";
 import "../../../components/Buttons/Button.css";
 import { Card, CardContent } from "@/app/adminDashboard/TraningAndSkill/card";
@@ -30,17 +30,9 @@ const Dashboard = () => {
     { title: "UI/UX Design Fundamentals", duration: "8 weeks", enrollments: 32, status: "Closed" },
   ];
 
-  const analytics = [
-    { title: "Active Programs", value: 12, icon: <BookText size={24} /> },
-    { title: "Total Enrollments", value: 234, icon: <Users size={24} /> },
-    { title: "Completion Rate", value: "78%", icon: <BarChart size={24} /> },
-  ];
+  
 
-  const popularCourses = [
-    { title: "React for Beginners", students: 150 },
-    { title: "Advanced Node.js", students: 120 },
-    { title: "CSS Mastery", students: 100 },
-  ];
+  
 
   const data = [
     { name: "Data Science", students: 20 },
@@ -133,10 +125,10 @@ const Dashboard = () => {
                   </td>
                   <td className="flex gap-3 items-center py-4">
                     <button className="text-blue-400 hover:text-blue-600">
-                      <img src="/G6.png" alt="Edit" className="w-4 h-6 cursor-pointer" />
+                      <Image src="/G6.png" alt="Edit" className="w-4 h-6 cursor-pointer" width={16} height={24} />
                     </button>
                     <button className="text-red-400 hover:text-red-600">
-                      <img src="/G7.png" alt="Delete" className="w-4 h-4 cursor-pointer" />
+                      <Image src="/G7.png" alt="Delete" className="w-4 h-4 cursor-pointer" width={16} height={16}/>
                     </button>
                   </td>
                 </tr>
@@ -168,7 +160,7 @@ const Dashboard = () => {
       { img: "/g1.png", label: "Next.js" },
     ].map((item, index) => (
       <div key={index} className="flex flex-col items-center">
-        <img src={item.img} alt={item.label} className="w-5 h-5 md:w-7 md:h-7 object-contain" />
+        <Image src={item.img} alt={item.label} className="w-5 h-5 md:w-7 md:h-7 object-contain" width={20} height={20}/>
         <span className="text-[10px] md:text-xs">{item.label}</span>
       </div>
     ))}
@@ -191,7 +183,7 @@ const Dashboard = () => {
       { img: "/G4.png", label: "Kubernetes" },
     ].map((item, index) => (
       <div key={index} className="flex flex-col items-center">
-        <img src={item.img} alt={item.label} className="w-5 h-5 md:w-7 md:h-7 object-contain" />
+        <Image src={item.img} alt={item.label} className="w-5 h-5 md:w-7 md:h-7 object-contain" width={20} height={20}/>
         <span className="text-[10px] md:text-xs">{item.label}</span>
       </div>
     ))}
@@ -216,7 +208,7 @@ const Dashboard = () => {
         <p className="text-2xl ">12</p>
       </div>
       <div className="w-12 h-12 flex items-center justify-center bg-gray-500 rounded-full">
-  <img src="/P3.png" alt="Active Users" className="w-5 h-5 object-contain" />
+  <Image src="/P3.png" alt="Active Users" className="w-5 h-5 object-contain" width={20} height={20}/>
 </div>
     </div>
 
@@ -227,7 +219,7 @@ const Dashboard = () => {
         <p className="text-2xl ">234</p>
       </div>
       <div className="w-12 h-12 flex items-center justify-center bg-gray-500 rounded-full">
-  <img src="/P2.png" alt="Active Users" className="w-5 h-5 object-contain" />
+  <Image src="/P2.png" alt="Active Users" className="w-5 h-5 object-contain" width={20} height={20}/>
 </div>
     </div>
 
@@ -238,7 +230,7 @@ const Dashboard = () => {
         <p className="text-2xl ">78%</p>
       </div>
       <div className="w-12 h-12 flex items-center justify-center bg-gray-500 rounded-full">
-  <img src="/P4.png" alt="Active Users" className="w-5 h-5 object-contain" />
+  <Image src="/P4.png" alt="Active Users" className="w-5 h-5 object-contain" width={20} height={20} />
 </div>
     </div>
   </div>

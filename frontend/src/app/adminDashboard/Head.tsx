@@ -83,35 +83,6 @@ export default function Head() {
           </ul>
         </div>
       </div>
-
-      {/* MAIN CONTENT */}
-      <div className="flex flex-wrap mt-10 items-center justify-center w-full px-4">
-        {/* Container for Profile & Icons, spread out to both ends */}
-        <div className="flex items-center justify-between w-full px-4">
-          {/* Profile Info Section (Left Aligned) */}
-          <div className="flex items-center gap-4 text-left">
-            <Image
-              src="/images/i-2.png"
-              alt="Profile"
-              className="rounded-full w-16 h-16"
-              height={64}
-              width={64}
-            />
-            <div>
-              <p className="font-semibold text-lg">
-                Welcome Back, Sarah Johnson
-              </p>
-              <p className="text-gray-400">Admin ID: STU2024789</p>
-            </div>
-          </div>
-
-          {/* Icons Section (Right Aligned) */}
-          <div className="flex gap-6 sm:gap-8 items-center">
-            <FaBell className="text-[#8C52FF] text-[32px] hover:cursor-pointer" />
-            <IoSettingsSharp className="text-[#8C52FF] text-[32px] hover:cursor-pointer" />
-          </div>
-        </div>
-      </div>
     </div>
   );
 }
