@@ -18,7 +18,7 @@ export default function Business() {
             </h1>
             <h2 className="head-2 text-center md:text-left text-[16px] md:text-lg">Website development</h2>
 
-            <h3 className="head-3 text-center md:text-left text-[40px] md:text-5xl">Starter Web Package</h3>
+            <h3 className="head-3 text-center md:text-left text-[40px] md:text-5xl">Business Web Package</h3>
             <div className="amt text-center md:text-left">
               <p className="price1">&#8377; 9,999.00.</p>
               <p className="price">&#8377; 7,999.00.</p>
