@@ -2,11 +2,11 @@ import React from "react";
 
 import "./style.css";
 
-import "./styles.css";
+//import "./styles.css";
 
 import Business from "./Business";
 import Description from "./Description";
-import RelatedProduct from "./RelatedProduct";
+import RelatedProduct from "./RelatedProduct"; //
 
 import Footer from "@/components/footer";
 
