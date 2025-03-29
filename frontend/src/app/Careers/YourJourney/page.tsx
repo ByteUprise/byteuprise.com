@@ -5,19 +5,19 @@ import Footer from '@/components/footer'
 const technologies=[
   {
     image:'/journey1.png',
-    text:"We're building technology that helps each person reach their full potential."
+    text:"Our technology helps people and businesses grow by improving skills and boosting long-term success."
   },
   {
     image:'/journey2.png',
-    text:"We're building technology that helps each person reach their full potential."
+    text:"We create technology that helps people learn, improve, and succeed in their work and personal lives."
   },
   {
     image:'/journey2.png',
-    text:"We're building technology that helps each person reach their full potential."
+    text:"Empowering professionals with cutting-edge digital solutions to unlock their full potential and drive success."
   }
   , {
     image:'/journey2.png',
-    text:"We're building technology that helps each person reach their full potential."
+    text:"Our advanced technology transforms businesses and careers, fostering growth, efficiency, and innovation."
   }
 ]
 const Journey = () => {
@@ -26,8 +26,8 @@ const Journey = () => {
         <Header/>
         <section className='flex flex-col md:flex-row gap-16 items-center  px-[20px] md:px-[105px]'>
                     <div className='mt-32'>
-                        <h1 className='text-[#8C52FF] font-bold lg:text-6xl text-[40px] mb-6 text-center lg:text-start'>Your journey here at Byteuprise</h1>
-                        <p className='text-white font-semi-bold lg:text-2xl text-[16px] text-center lg:text-start'>Our benefits support your well-being at work and at home, so you can achieve your aspirations personally and professionally.</p>
+                        <h1 className='text-[#8C52FF] font-bold lg:text-6xl text-[40px] mb-6 text-center lg:text-start'>Your Career Growth Starts Here at ByteUprise</h1>
+                        <p className='text-white font-semi-bold lg:text-2xl text-[16px] text-center lg:text-start'>Explore rewarding career opportunities at ByteUprise! Our comprehensive benefits enhance your well-being at work and home, empowering you to achieve personal and professional success.</p>
                     </div>
                     <Image src={'/journey.png'} alt='carreers' width={500} height={500} className='mt-32'></Image>
         </section>
@@ -53,7 +53,7 @@ const Journey = () => {
             <Image alt='' width={700} height={500} src={'/journey3.png'} className='rounded-2xl'></Image>
             <div className='my-auto px-12 py-12 md:py-0'>
             <h1 className='text-[#8C52FF] font-bold lg:text-5xl text-[32px] mb-6 text-center lg:text-start'>Your financial well-being</h1>
-            <p className='text-white font-semi-bold lg:text-2xl text-[16px] text-center lg:text-start'>Our benefits support your well-being at work and at home, so you can achieve your aspirations personally and professionally.</p>
+            <p className='text-white font-semi-bold lg:text-2xl text-[16px] text-center lg:text-start'>We enhance your financial wellness by providing you with benefits that enable you to get organized, deposit money, and safeguard your data at the workplace and beyond the office.</p>
             </div>
           </div>
         </section>

@@ -29,10 +29,14 @@ const MobileAppDevPage: React.FC = () => {
             <h1 className="text-[32px] md:text-7xl font-bold mb-8">
               Mobile Application Development
             </h1>
-            <p className="mt-4 mb-4 md:text-2xl text-[16px] text-gray-300">
-              Building innovative and efficient mobile applications <br /> that enhance user experience
-              and provide seamless functionality. Our development process combines <br /> cutting-edge
-              technologies with intuitive design to deliver top-notch mobile apps for your business needs.
+            <p className="mt-4 mb-4 text-justify md:text-2xl text-[16px] text-gray-300">
+                                
+                  Mobile Application Development
+                  Create innovative, high-performance mobile applications designed to
+                  improve the user experience and ensure transparent functionality. 
+                  The development process incorporates the latest technology into
+                  intuitive designs to provide high-quality applications tailored 
+                  to the needs of your business.
             </p>
           </div>
 

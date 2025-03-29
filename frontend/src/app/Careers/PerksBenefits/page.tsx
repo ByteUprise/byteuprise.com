@@ -26,8 +26,7 @@ export default function Perks() {
           Benefits for the whole<br></br> you
         </h2>
         <p className="lg:text-2xl text-[16px] mt-8 pl-8 text-center lg:text-start ">
-          Our benefits support your well-being at work and <br></br>at home, 
-          so you can achieve your aspirations <br></br>personally and professionally.
+        We offer comprehensive benefits that support your health, financial security, and work-life balance.
         </p>
       </div>
 
@@ -41,8 +40,7 @@ export default function Perks() {
           Your financial well-<br></br>being
         </h1>
         <p className="lg:text-2xl text-[16px] mt-8  text-center lg:text-start pl-[4rem] pr-[4rem] lg:p-0 ">
-          Our benefits support your well-being at work and <br></br>at home, so you can
-          achieve your aspirations <br></br>personally and professionally.
+        We enhance your financial wellness by providing you with benefits that enable you to get organized, deposit money, and safeguard your data at the workplace and beyond the office.
         </p>
       </div>
 
@@ -74,10 +72,9 @@ export default function Perks() {
           className="rounded-lg shadow-lg "
         />
         </div>
-        <h1 className="lg:text-4xl text-[32px] font-bold text-[#8357DA] mt-[10px] ml-[30px] md:ml-0 text-center lg:text-start">Paid time off (PTO)</h1>
-        <p className="lg:text-xl text-[16px] mt-4 text-center lg:text-start">
-          Our benefits support your well-being at work and<br></br> at home, so you can
-          achieve your aspirations<br></br> personally and professionally.
+        <h1 className="lg:text-4xl text-[32px] font-bold text-[#8357DA] mt-[10px] ml-[30px] md:ml-0 text-justify lg:text-start">Paid time off (PTO)</h1>
+        <p className="text-justify lg:text-xl text-[16px] mt-4  lg:text-start">
+        We offer flexible paid time off to help you recharge, spend time with loved ones, and focus on what matters most. Prioritizing your well-being both at work and at home ensures you stay productive, motivated, and fulfilled.
         </p>
       </div>
 
@@ -94,8 +91,7 @@ export default function Perks() {
         </div>
         <h1 className="lg:text-4xl text-[32px] font-bold text-[#8357DA] mt-[10px] text-center lg:text-start">Holidays</h1>
         <p className="lg:text-xl text-[16px] mt-4 text-center lg:text-start">
-          Our benefits support your well-being at work and <br></br>at home, so you can
-          achieve your aspirations <br></br>personally and professionally.
+        Our holiday benefits help you recharge, spend time with loved ones, and maintain a healthy work-life balance for personal and professional growth.
         </p>
       </div>
     </div>

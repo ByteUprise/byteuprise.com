@@ -22,13 +22,14 @@ const UIUXDesignPage: React.FC = () => {
         {/* Header Section */}
         <div className="flex flex-col md:flex-row items-center justify-between px-[20px] md:px-[105px]">
           {/* Left Side: Text Content */}
-          <div className="md:w-1/2 text-center md:text-left mt-16 md:mt-[-146px] py-8">
+          <div className="md:w-1/2 text-center md:text-left mt-16 md:mt-[-146px] p-8">
             <h1 className=" text-[32px] md:text-7xl font-bold mb-6">UI/UX Design</h1>
-            <p className="mt-4 mb-4 text-[16px] md:text-2xl text-gray-300">
-              Shaping your ideas and molding them to look <br  className="hidden md:block"/> effectively appealing
-              and easy to navigate <br className="hidden md:block"/> for your users. Our UI/UX design and <br className="hidden md:block"/>
-              development services strike the perfect <br className="hidden md:block" /> balance between creative
-              virtualization <br className="hidden md:block"/> and disciplined composition.
+            <p className="mt-4 mb-4  text-justify md:text-2xl text-[16px] text-gray-300">
+             
+                  Transform your ideas into visually stunning and user-friendly experiences.
+                Our UI/UX design services focus on intuitive navigation, responsive layouts, 
+                and seamless user interactions, ensuring an engaging and optimized digital presence. We blend creativity with functionality
+                  to enhance user satisfaction and drive business success.
             </p>
           </div>
 
