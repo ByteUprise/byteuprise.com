@@ -3,6 +3,7 @@ import React, { useState } from "react";
 import { FaBell } from "react-icons/fa";
 import { IoSettingsSharp, IoSearch } from "react-icons/io5";
 import Image from "next/image";
+import Navigation from '../admin_payment/navigation';  // Import the Navbar component
 
 const Header: React.FC = () => {
   // State to keep track of which button is clicked
@@ -12,31 +13,6 @@ const Header: React.FC = () => {
   const handleButtonClick = (buttonName: string) => {
     setClickedButton(buttonName === clickedButton ? null : buttonName);
   };
-
-  // Array of button names
-  const buttons: string[] = [
-    "DASHBOARD",
-    "USER MANAGEMENT",
-    "INTERNSHIP & JOB",
-    "SERVICES",
-    "TRAINING & SKILLS",
-    "RESOURCES",
-    "PAYMENTS",
-    "ANALYTICS",
-    "SUPPORT",
-    "SETTINGS",
-  ];
-
-  // Define the button text style
-  const buttonTextStyle = {
-    fontFamily: "Montserrat, sans-serif",
-    fontWeight: 700,
-    fontSize: "18px", // Adjusted font size
-    lineHeight: "162%",
-    letterSpacing: "0%",
-    textAlign: "center" as const,
-    textTransform: "uppercase" as const,
-  } as const;
 
   return (
     <div>
@@ -87,50 +63,8 @@ const Header: React.FC = () => {
         </div>
       </div>
 
-      {/* Button Section */}
-      <section className="pt-10 lg:px-8">
-        <div
-          style={{
-            backgroundColor: "rgba(56, 57, 58, 1)",
-            padding: "10px 20px",
-            width: "95%",
-            maxWidth: "1400px",
-            margin: "0 auto",
-          }}
-          className="text-white lg:px-16"
-        >
-          {/* Responsive grid layout for buttons */}
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-1">
-            {buttons.map((buttonName) => (
-              <div key={buttonName} className="flex justify-center">
-                <button
-                  style={{
-                    ...buttonTextStyle,
-                    display: "flex",
-                    alignItems: "center",
-                    justifyContent: "center",
-                    height: "50px",
-                    borderRadius: "5px",
-                    width: "100%",
-                    padding: "0 15px", // Default padding (used for smaller screens)
-                  }}
-                  className={`${
-                    buttonName === clickedButton
-                      ? "bg-[#8C52FF]" // Active button color changed to #8C52FF
-                      : buttonName === "USER MANAGEMENT" &&
-                        clickedButton === null
-                      ? "bg-[#8C52FF]" // Specific color for USER MANAGEMENT when no button is clicked
-                      : "bg-transparent" // Default color for other buttons
-                  } text-xs sm:text-sm md:text-base lg:text-lg xl:text-xl lg:px-10 md:px-12 xl:px-15`}
-                  onClick={() => handleButtonClick(buttonName)}
-                >
-                  {buttonName}
-                </button>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      {/* Use the pre-made Navbar component */}
+      <Navigation />
     </div>
   );
 };

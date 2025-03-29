@@ -1,11 +1,9 @@
 "use client";
 import React from "react";
 import { FaBell } from "react-icons/fa";
-import { IoSettingsSharp } from "react-icons/io5";
+import { IoSettingsSharp, IoSearch } from "react-icons/io5";
 import Image from "next/image";
-import { IoSearch } from "react-icons/io5";
-
-
+import Navigation from './admin_payment/navigation'; 
 export default function Head() {
   const menuItems = [
     "DASHBOARD",
@@ -21,9 +19,9 @@ export default function Head() {
   ];
 
   return (
-    <div className="bg-black text-white lg:px-12 px-4  overflow-x-hidden pb-10 space-y-10">
-      <div className="flex flex-wrap justify-between items-center h-auto w-full  ">
-        <div className="flex justify-center md:justify-start w-full md:w-auto  ">
+    <div className="bg-black text-white lg:px-12 px-4 overflow-x-hidden pb-10 space-y-10">
+      <div className="flex flex-wrap justify-between items-center h-auto w-full">
+        <div className="flex justify-center md:justify-start w-full md:w-auto">
           <Image
             src="/images/i-1.png"
             height={90}
@@ -37,7 +35,7 @@ export default function Head() {
           <div className="relative">
             <input
               placeholder="Search anything...."
-              className="py-3 rounded-full lg:w-[500px] md:w-[400px] w-[300px] text-[12px] text-black  focus:border-none focus:outline-none pl-4"
+              className="py-3 rounded-full lg:w-[500px] md:w-[400px] w-[300px] text-[12px] text-black focus:border-none focus:outline-none pl-4"
             />
             {/* Positioned the icon inside the input box */}
             <div className="h-[30px] w-[30px] rounded-[10px] border border-[#8C52FF] absolute right-2 top-1 flex justify-center items-center">
@@ -52,7 +50,7 @@ export default function Head() {
               <IoSettingsSharp className="text-[#8C52FF] text-[30px] hover:cursor-pointer mt-2" />
             </div>
           </div>
-          <div className="mt-3 md:mb-4 sm:mb-4 mb-4  lg:pl-4">
+          <div className="mt-3 md:mb-4 sm:mb-4 mb-4 lg:pl-4">
             <Image
               src="/images/i-2.png"
               alt="Profile"
@@ -66,15 +64,14 @@ export default function Head() {
       </div>
 
       {/* NAVBAR */}
-
-      <div className="pl-4 pr-4 lg:px-4">
+      {/* <div className="pl-4 pr-4 lg:px-4">
         <div className="w-full h-auto bg-[#3D3D3D] rounded-[10px] mt-10">
           <ul className="flex flex-wrap py-2 px-2">
             {menuItems.map((item, index) => (
               <li
                 key={index}
                 className={`w-[45%] sm:w-[45%] md:w-[30%] lg:w-[20%] text-center pt-2 lg:text-[16px] md:text-xl sm:text-sm text-[16px] font-bold ${
-                  item === "DASHBOARD" ? "bg-[#8C52FF] pt-2  lg:pt-1 rounded-[5px]" : ""
+                  item === "DASHBOARD" ? "bg-[#8C52FF] pt-2 lg:pt-1 rounded-[5px]" : ""
                 }`}
               >
                 {item}
@@ -82,7 +79,10 @@ export default function Head() {
             ))}
           </ul>
         </div>
-      </div>
+      </div> */}
+
+      {/* Use the pre-made Navbar component */}
+      <Navigation />
     </div>
   );
 }

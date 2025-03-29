@@ -5,7 +5,10 @@ import "../../../components/Buttons/Button.css";
 import { Card, CardContent } from "@/app/adminDashboard/TraningAndSkill/card";
 import { MouseEvent } from "react";
 import Image from "next/image";
-import Header from "@/app/adminDashboard/Head";
+// import Header from "@/app/adminDashboard/Head";
+import Head from '../admin_payment/head'; // Import the Head component
+import Navigation from '../admin_payment/navigation'; // Import the Navigation component
+
 
 
 const handleMouseEnter = (e: MouseEvent<HTMLButtonElement>) => {
@@ -44,9 +47,11 @@ const Dashboard = () => {
   return (
     
     <div className=" bg-black text-white p-6">
-       <Header>
-         {/* ✅ Children pass ho raha hai */}
-      </Header>
+       {/* Include the Head component */}
+            <Head />
+            
+            {/* Include the Navigation component */}
+            <Navigation />
      <div className="px-4 md:px-8 lg:px-12">
   <div className="mt-6 flex flex-col sm:flex-row justify-between items-center text-center sm:text-left">
     {/* Left Section */}
