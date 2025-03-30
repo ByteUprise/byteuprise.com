@@ -25,7 +25,7 @@ export default function Perks() {
         <h2 className="lg:text-5xl text-[32px] font-bold text-[#8357DA] mt-8 md:mt-0 lg:pl-8 text-center lg:text-start">
           Benefits for the whole<br></br> you
         </h2>
-        <p className="lg:text-2xl text-[16px] mt-8 pl-8 text-center lg:text-start ">
+        <p className="lg:text-2xl text-[16px] mt-8 md:pl-8 text-center lg:text-start ">
         We offer comprehensive benefits that support your health, financial security, and work-life balance.
         </p>
       </div>
@@ -36,10 +36,10 @@ export default function Perks() {
     <section className="flex flex-col md:flex-row items-center justify-center bg-black text-white p-10 mx-auto mt-[50px] md:px-20 ">
       {/* Left Text Section */}
       <div className="lg:w-1/2">
-        <h1 className="lg:text-5xl text-[32px] font-bold text-[#8357DA] w-[550px]  text-center lg:text-start pl-[4rem] pr-[4rem] lg:p-0">
+        <h1 className="lg:text-5xl text-[32px] font-bold text-[#8357DA] md:w-[550px]  text-center lg:text-start md:pl-[4rem] md:pr-[4rem] lg:p-0">
           Your financial well-<br></br>being
         </h1>
-        <p className="lg:text-2xl text-[16px] mt-8  text-center lg:text-start pl-[4rem] pr-[4rem] lg:p-0 ">
+        <p className="lg:text-2xl text-[16px] mt-8  text-center md:text-start md:pl-[4rem] md:pr-[4rem] lg:p-0 ">
         We enhance your financial wellness by providing you with benefits that enable you to get organized, deposit money, and safeguard your data at the workplace and beyond the office.
         </p>
       </div>
@@ -62,7 +62,7 @@ export default function Perks() {
 
    <div className="flex flex-col lg:flex-row items-center  justify-center gap-16  bg-black text-white mx-auto  mt-[60px]">
       {/* PTO Section */}
-      <div className="lg:w-1/2 pr-5 text-center ">
+      <div className="lg:w-1/2 pr-5">
       <div className="flex justify-center mb-10 lg:justify-start md:justify-start">
       <Image
           src="/benefitsImage2.png"
@@ -72,14 +72,14 @@ export default function Perks() {
           className="rounded-lg shadow-lg "
         />
         </div>
-        <h1 className="lg:text-4xl text-[32px] font-bold text-[#8357DA] mt-[10px] ml-[30px] md:ml-0 text-justify lg:text-start">Paid time off (PTO)</h1>
-        <p className="text-justify lg:text-xl text-[16px] mt-4  lg:text-start">
+        <h1 className="lg:text-4xl text-[32px] font-bold text-[#8357DA] mt-[10px] ml-[30px] md:ml-0 text-center lg:text-start">Paid time off (PTO)</h1>
+        <p className="lg:text-xl text-[16px] mt-4 text-center lg:text-start">
         We offer flexible paid time off to help you recharge, spend time with loved ones, and focus on what matters most. Prioritizing your well-being both at work and at home ensures you stay productive, motivated, and fulfilled.
         </p>
       </div>
 
       {/* Holidays Section */}
-      <div className="lg:w-1/2 pl-5">
+      <div className="lg:w-1/2 md:pl-5">
       <div className="flex justify-center mb-10 lg:justify-start md:justify-start">
       <Image
           src="/benefitsImage3.png"
@@ -104,7 +104,7 @@ export default function Perks() {
 
    <div className="flex flex-col md:flex-row gap-16 bg-black text-white p-10 mx-auto  mt-[60px]">
       {/* PTO Section */}
-      <div className="lg:w-1/2 pr-5 ml-[25px] md:ml-0">
+      <div className="lg:w-1/2 md:pr-5 md:ml-[25px] md:ml-0">
       <div className="flex justify-center mb-10 lg:mb-0  ">
         <div className="flex justify-center mt-4 lg:mt-0 lg:justify-start md:justify-start">
       <Image
@@ -126,14 +126,14 @@ export default function Perks() {
       </div>
 
       {/* Holidays Section */}
-      <div className="lg:w-1/2 pl-5">
+      <div className="lg:w-1/2 md:pl-5">
       <div className="flex justify-center mb-10 lg:justify-start md:justify-start">
       <Image
           src="/benefitsStay.png"
           alt="Financial Well-being"
           width={60}
           height={50}
-          className="rounded-lg shadow-lg ml-[30px]"
+          className="rounded-lg shadow-lg md:ml-[30px]"
         />
         </div>
         <h1 className="lg:text-4xl text-[32px] font-bold text-[#8357DA] mt-[10px] text-center lg:text-start">Stay in touch</h1>
@@ -145,14 +145,14 @@ export default function Perks() {
       </div>
 
       {/* PTO Section */}
-      <div className="lg:w-1/2 pr-5 ml-[25px] md:ml-0">
+      <div className="lg:w-1/2 md:pr-5 md:ml-[25px] md:ml-0">
       <div className="flex justify-center mb-10 lg:justify-start md:justify-start">
       <Image
           src="/benefitsGetJob.png"
           alt="Financial Well-being"
           width={60}
           height={50}
-          className="rounded-lg shadow-lg ml-[30px]"
+          className="rounded-lg shadow-lg md:ml-[30px]"
         />
         </div>
         <h1 className="lg:text-4xl  text-[32px] font-bold text-[#8357DA] mt-[10px] text-center lg:text-start">Get job alert</h1>

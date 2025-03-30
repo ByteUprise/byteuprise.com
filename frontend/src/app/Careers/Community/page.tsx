@@ -8,8 +8,8 @@ const community = () => {
         <Header/>
          <section className='flex flex-col md:flex-row gap-16 items-center mt-20 md:mt-32 px-[20px] md:px-[105px]'>
             <div>
-                <h1 className='text-white font-bold lg:text-6xl text-[32px] mb-6 text-justify lg:text-start'><span className='text-[#8C52FF]'>Whoever</span> you are, <span className='text-[#8C52FF]'>wherever</span>  you are from, you belong here</h1>
-                <p className='text-white font-semi-bold lg:text-2xl text-[16px] text-justify lg:text-start'>We create a welcoming workplace where everyone feels valued. Through connection, community, and flexible work options, we support you in both work and life. Join us and be part of a culture where you truly belong.</p>
+                <h1 className='text-white font-bold lg:text-6xl text-[32px] mb-6 text-center lg:text-start'><span className='text-[#8C52FF]'>Whoever</span> you are, <span className='text-[#8C52FF]'>wherever</span>  you are from, you belong here</h1>
+                <p className='text-white font-semi-bold lg:text-2xl text-[16px] text-center lg:text-start'>We create a welcoming workplace where everyone feels valued. Through connection, community, and flexible work options, we support you in both work and life. Join us and be part of a culture where you truly belong.</p>
             </div>
             <Image src={'/community.png'} alt='carreers' width={600} height={500}></Image>
         </section>

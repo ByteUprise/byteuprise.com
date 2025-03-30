@@ -1,16 +1,16 @@
 import Link from 'next/link'
-
+import {GoArrowUpRight} from "react-icons/go"
 const Footer = () => {
   return (
-    <footer className="bg-black text-white py-4 px-2 sm:px-2 lg:px-2 mt-8">
+    <footer className="bg-black text-white py-4 px-2 sm:px-2 lg:px-2 mt-8 mb-[-25px] md:mb-[-50px]">
       <div className="relative max-w-8xl mx-2 lg:mx-12 grid grid-cols-2 md:grid-cols-5 lg:grid-cols-5 gap-2">
         {/* Quick Links */}
         <div>
-          <h3 className="text-purple-500 font-semibold mb-4">Quick Links</h3>
-          <ul className="space-y-2">
+          <h3 className="text-purple-500 font-semibold">Quick Links</h3>
+          <ul className="">
             {['Home', 'Internships', 'Training', 'Resources', 'Our Blog', 'Pricing'].map((item) => (
               <li key={item}>
-                <Link href="#" className="hover:text-purple-500 transition-colors">
+                <Link href="#" className="hover:text-purple-500 text-[#757575] transition-colors">
                   {item}
                 </Link>
               </li>
@@ -20,8 +20,8 @@ const Footer = () => {
 
         {/* Services We Provide */}
         <div className="lg:col-span-1 mr-4">
-  <h3 className="text-purple-500 font-semibold mb-4">Services We Provide</h3>
-  <ul className="grid grid-cols-1 sm:grid-cols-1 gap-3">
+  <h3 className="text-purple-500 font-semibold">Services We Provide</h3>
+  <ul className="grid grid-cols-1 sm:grid-cols-1">
     {[
       { name: 'UI/UX Designing', href: '/uiux' },
       { name: 'Web App Development', href: '#' },
@@ -40,7 +40,7 @@ const Footer = () => {
       { name: 'Consulting', href: '#' }
     ].map(({ name, href }) => (
       <li key={name}>
-        <Link href={href} className="hover:text-purple-500 transition-colors">
+        <Link href={href} className="hover:text-purple-500 text-[#757575] transition-colors">
           {name}
         </Link>
       </li>
@@ -49,9 +49,9 @@ const Footer = () => {
 </div>
 
 
-<div className='relative top-[-550px] md:top-[0px]'>
-  <h3 className="text-purple-500 font-semibold mb-4">Company</h3>
-  <ul className="space-y-2">
+<div className='relative top-[-500px] md:top-[0px]'>
+  <h3 className="text-purple-500 font-semibold">Company</h3>
+  <ul className="">
     {[
       { label: 'About ByteUprise', href: '/aboutByteUprise' },
       { label: 'Departments', href: '#' },
@@ -61,7 +61,7 @@ const Footer = () => {
       { label: 'Contact Us', href: '#' },
     ].map((item) => (
       <li key={item.label}>
-        <Link href={item.href} className="hover:text-purple-500 transition-colors">
+        <Link href={item.href} className="hover:text-purple-500 text-[#757575] transition-colors">
           {item.label}
         </Link>
       </li>
@@ -72,11 +72,11 @@ const Footer = () => {
 
         {/* Legal */}
         <div className='relative left-[-170px] md:left-[0px] top-[-270px] md:top-[0px]'>
-          <h3 className="text-purple-500 font-semibold mb-4">Legal</h3>
-          <ul className="space-y-2">
+          <h3 className="text-purple-500 font-semibold">Legal</h3>
+          <ul className="">
             {['Privacy policy', 'Terms & Condition', 'Refund', 'Cancelation Policy', 'Support'].map((item) => (
               <li key={item}>
-                <Link href="/Internship" className="hover:text-purple-500 transition-colors">
+                <Link href="/Internship" className="hover:text-purple-500 text-[#757575] transition-colors">
                   {item}
                 </Link>
               </li>
@@ -87,7 +87,7 @@ const Footer = () => {
         
       {/* Address and Contact */}
       <div className="md:text-right relative top-[-250px] md:top-[0px]">
-        <h3 className="text-purple-500 font-semibold mb-2">Address</h3>
+        <h3 className="text-purple-500 font-semibold">Address</h3>
         <p>Nagpur, Maharashtra, India</p>
         <Link href="#" className="text-purple-500 hover:underline">
           Contact Us
@@ -97,11 +97,11 @@ const Footer = () => {
 
 
           {/* Social Media Links */}
-      <div className="mt-8 md:text-right space-y-2">
+      <div className="mt-8 md:text-right">
         {['Twitter', 'Facebook', 'Instagram', 'LinkedIn'].map((social) => (
-          <p key={social}>
-            <Link href="#" className="hover:text-purple-500 transition-colors">
-              {social}
+          <p key={social} >
+            <Link href="#" className="relative flex gap-2 md:left-[150px] hover:text-purple-500 text-[#8C52FF] transition-colors mb-2">
+              {social} <GoArrowUpRight/>
             </Link>
           </p>
         ))}
@@ -112,10 +112,10 @@ const Footer = () => {
 
 
       {/* Newsletter */}
-      <div className="mt-[-150px] md:mt-8">
+      <div className="mt-[-200px] md:mt-4">
         
-        <form className="flex flex-col md:flex-row  mt-12 mb-0">
-        <h2 className="text-3xl font-bold mb-4 pl-4 md:pl-8">ByteUprise Newsletter</h2>
+        <form className="flex flex-col items-center md:flex-row  mt-12 mb-0">
+        <h2 className="text-3xl font-bold pl-4 md:pl-8">ByteUprise Newsletter</h2>
         <div className='flex'>
           <input
             type="email"
@@ -130,9 +130,9 @@ const Footer = () => {
       </div>
 
       {/* Logo */}
-      <div className="container mx-auto mt-10 ml-2 mb-0 w-full overflow-hidden">
-  <h1 className="text-[#8B5CF6] text-[10vw] md:text-[15vw] lg:text-[6vw] font-bold leading-none max-w-full">
-    ByteUprise
+      <div className="mx-auto mt-6 md:mt-0">
+  <h1 className="relative text-[#8B5CF6] text-center text-[70px] md:text-[235px] font-bold leading-none max-w-full">
+    B<span className='relative top-[-4px] md:top-[-8px]'>y</span>teUprise
   </h1>
 </div>
 
