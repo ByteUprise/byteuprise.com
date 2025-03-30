@@ -1,10 +1,12 @@
 import React from "react";
-import ClientDashboard from "./clientdashboard/page";
+
+import Blogs from "./Blogs/page"
 
 function page() {
   return (
     <div>
-      <ClientDashboard />
+      <Blogs/>
+     
     </div>
   );
 }
