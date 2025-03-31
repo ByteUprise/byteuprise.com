@@ -43,7 +43,7 @@ export default function Head() {
           <div className="relative">
             <input
               placeholder="Search anything...."
-              className="py-3 rounded-[10px] lg:w-[500px] md:w-[400px] w-[300px] text-[12px] text-gray-500 text-center focus:border-none focus:outline-none"
+              className="py-3 rounded-full lg:w-[500px] md:w-[400px] w-[300px] text-[12px] text-black text-start pl-4 focus:border-none focus:outline-none"
             />
             {/* Positioned the icon inside the input box */}
             <div className="h-[30px] w-[30px] rounded-[10px] border border-[#8C52FF] absolute right-2 top-1 flex justify-center items-center">
@@ -98,7 +98,7 @@ export default function Head() {
         </div>
       </div>
 
-      <div className="flex flex-wrap mt-10 items-center justify-center lg:gap-[18rem] gap-[5rem]">
+      <div className="flex flex-wrap mt-10 items-center  lg:justify-between justify-center gap-[5rem] lg:px-10">
         {/* Profile Info Section */}
         <div className="flex items-center gap-4">
           <div>
