@@ -1,6 +1,6 @@
 'use client'
 
-import Head from '../Blogs/Head';
+import Head from './Head';
 import Image from 'next/image';
 import { Plus } from "lucide-react";
 import "../../../components/Buttons/Button.css";

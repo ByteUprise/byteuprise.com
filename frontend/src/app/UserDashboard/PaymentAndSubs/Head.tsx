@@ -113,7 +113,7 @@ export default function Head() {
             <a href="/UserDashboard/BlogsAndInsights">
             <li>BLOG & INSIGHTS</li>
             </a>
-            <a href="PaymentsAndSubs">
+            <a href="/UserDashboard/PaymentAndSubs">
             <li className="bg-[#8C52FF] rounded-full px-3 ">PAYMENT & SUBSCRIPTION</li>
             </a>
           </ul>

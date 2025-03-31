@@ -1,6 +1,5 @@
 "use client";
 import React from "react";
-import { MouseEvent } from "react";
 import { IoSearch } from "react-icons/io5";
 import { FaBell } from "react-icons/fa";
 import { IoSettingsSharp } from "react-icons/io5";
@@ -8,21 +7,7 @@ import Image from "next/image";
 
 
 export default function Head() {
-  const handleMouseEnter = (e: MouseEvent<HTMLButtonElement>) => {
-    const button = e.currentTarget;
-    const ripple = button.querySelector(".ripple") as HTMLElement;
-
-    // Center the ripple effect on the button
-    ripple.style.left = "10%";
-    ripple.style.top = "20%";
-    ripple.classList.add("animate-ripple");
-  };
-
-  const handleMouseLeave = (e: MouseEvent<HTMLButtonElement>) => {
-    const button = e.currentTarget;
-    const ripple = button.querySelector(".ripple") as HTMLElement;
-    ripple.classList.remove("animate-ripple");
-  };
+ 
 
   return (
     <div className="bg-black text-white lg:px-6  overflow-x-hidden ">
@@ -73,29 +58,55 @@ export default function Head() {
 
       {/* NAVBAR */}
 
-      <div className="pl-4 pr-4 lg:px-10">
+      <div className="pl-4 pr-4 lg:px-10 mb-8">
         <div className=" w-full h-auto bg-[#3D3D3D] rounded-[20px] mt-10">
-          <ul className="flex flex-wrap justify-center lg:gap-16 gap-4 md:gap-8 p-2 ">
-            <li>DASHBOARD</li>
-            <li>SERVICE</li>
-            <li>HIRING</li>
-            <li >PROJECT</li>
-            <li className="bg-[#8C52FF] rounded-full px-3 py-1">RESOURCES</li>
-            <li>BLOG </li>
-            <li >PAYMENTS</li>
-            <li>SUPPORT</li>
+          <ul className="flex flex-wrap justify-center items-center lg:gap-16 gap-4 md:gap-8 p-2 ">
+          <a href="/ClientDashboard/">
+            <li>
+              <div className="pt-1">
+                DASHBOARD
+              </div>
+            </li>
+            </a>
+            <a href="/ClientDashboard/serviceclient">
+            <li className="pt-1">
+              <div>SERVICES</div>
+            </li>
+            </a>
+            <a href="/ClientDashboard/Hiring">
+            <li className="pt-1">
+              <div >HIRING</div>
+            </li>
+            </a>
+            <a href="/ClientDashboard/ProjectClient">
+            <li className="pt-1">
+              <div>PROJECT</div>
+            </li>
+            </a>
+            <a href="/ClientDashboard/Resources">
+            <li className="pt-1">
+              <div className="bg-[#8C52FF] rounded-full px-2 py-1">RESOURCES</div>
+            </li>
+            </a>
+            <a href="/ClientDashboard/Blogs">
+            <li className="pt-1">
+              <div>BLOGS</div>
+            </li>
+            </a>
+            <a href="/ClientDashboard/Payments">
+            <li className="pt-1">
+              <div>PAYMENTS</div>
+            </li>
+            </a>
+            <a href="/ClientDashboard/SupportClient">
+            <li className="/ClientDashboard/SupportClient">
+              <div >SUPPORT</div>
+            </li>
+            </a>
           </ul>
         </div>
       </div>
 
-      <div className="flex flex-wrap mt-10 items-center  lg:justify-between justify-center lg:gap-[5rem] gap-[3rem] lg:px-10">
-        {/* Profile Info Section */}
-        <div className="flex items-center gap-2">
-          <div></div>
-        </div>
-
-
-      </div>
     </div>
   );
 }

@@ -1,27 +1,12 @@
 "use client";
 import React from "react";
-import { MouseEvent } from "react";
 import { IoSearch } from "react-icons/io5";
 import { FaBell } from "react-icons/fa";
 import { IoSettingsSharp } from "react-icons/io5";
 import Image from "next/image";
 
 export default function Head() {
-  const handleMouseEnter = (e: MouseEvent<HTMLButtonElement>) => {
-    const button = e.currentTarget;
-    const ripple = button.querySelector(".ripple") as HTMLElement;
-
-    // Center the ripple effect on the button
-    ripple.style.left = "10%";
-    ripple.style.top = "20%";
-    ripple.classList.add("animate-ripple");
-  };
-
-  const handleMouseLeave = (e: MouseEvent<HTMLButtonElement>) => {
-    const button = e.currentTarget;
-    const ripple = button.querySelector(".ripple") as HTMLElement;
-    ripple.classList.remove("animate-ripple");
-  };
+  
 
   return (
     <div className="bg-black text-white lg:px-6  overflow-x-hidden pb-10">
@@ -75,29 +60,51 @@ export default function Head() {
       <div className="pl-4 pr-4 lg:px-10">
         <div className=" w-full h-auto bg-[#3D3D3D] rounded-[20px] mt-10">
         <ul className="flex flex-wrap justify-evenly gap-4 p-2 ">
-            <a href="/UserDashboard/Dashboard">
-            <li>DASHBOARD</li></a>
-            <a href="/UserDashboard/Internships">
-            <li>SERVICES</li></a>
-            <a href="/UserDashboard/Hiring">
-            <li>PROJECT</li></a>
-            <a href="/UserDashboard/Training&skills">
-            <li>RESOURCES</li>
+        <a href="/ClientDashboard/">
+            <li>
+              <div className="pt-1">
+                DASHBOARD
+              </div>
+            </li>
             </a>
-            <a href="/UserDashboard/ResourceAndLearning">
-            <li  className="bg-[#8C52FF] rounded-full px-3 ">BLOGS</li>
+            <a href="/ClientDashboard/serviceclient">
+            <li className="pt-1">
+              <div>SERVICES</div>
+            </li>
             </a>
-            <a href="/UserDashboard/BlogsAndInsights">
-            <li>PAYMENTS</li>
+            <a href="/ClientDashboard/Hiring">
+            <li className="pt-1">
+              <div>HIRING</div>
+            </li>
             </a>
-            <a href="PaymentsAndSubs">
-            <li>SUPPORT</li>
+            <a href="/ClientDashboard/ProjectClient">
+            <li className="pt-1">
+              <div>PROJECT</div>
+            </li>
+            </a>
+            <a href="/ClientDashboard/Resources">
+            <li className="pt-1">
+              <div>RESOURCES</div>
+            </li>
+            </a>
+            <a href="/ClientDashboard/Blogs">
+            <li className="pt-1">
+              <div className="bg-[#8C52FF] rounded-full px-2 py-1">BLOGS</div>
+            </li>
+            </a>
+            <a href="/ClientDashboard/Payments">
+            <li className="pt-1">
+              <div>PAYMENTS</div>
+            </li>
+            </a>
+            <a href="/ClientDashboard/SupportClient">
+            <li className="/ClientDashboard/SupportClient">
+              <div >SUPPORT</div>
+            </li>
             </a>
           </ul>
         </div>
       </div>
-
-
     </div>
   );
 }

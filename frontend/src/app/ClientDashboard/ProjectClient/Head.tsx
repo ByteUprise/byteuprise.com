@@ -78,14 +78,48 @@ export default function Head() {
       <div className="pl-4 pr-4 lg:px-10">
         <div className=" w-full h-auto bg-[#3D3D3D] rounded-[20px] mt-10">
           <ul className="flex flex-wrap justify-center lg:gap-16 gap-4 md:gap-8 p-2 ">
-            <li >DASHBOARD</li>
-            <li>SERVICE</li>
-            <li>HIRING</li>
-            <li  className="bg-[#8C52FF] rounded-full px-3 py-1">PROJECT</li>
-            <li>RESOURCES</li>
-            <li>BLOG </li>
-            <li>PAYMENTS</li>
-            <li>SUPPORT</li>
+          <a href="/ClientDashboard/">
+            <li>
+              <div className="pt-1">
+                DASHBOARD
+              </div>
+            </li>
+            </a>
+            <a href="/ClientDashboard/serviceclient">
+            <li className="pt-1">
+              <div>SERVICES</div>
+            </li>
+            </a>
+            <a href="/ClientDashboard/Hiring">
+            <li className="pt-1">
+              <div >HIRING</div>
+            </li>
+            </a>
+            <a href="/ClientDashboard/ProjectClient">
+            <li className="pt-1">
+              <div className="bg-[#8C52FF] rounded-full px-2 py-1">PROJECT</div>
+            </li>
+            </a>
+            <a href="/ClientDashboard/Resources">
+            <li className="pt-1">
+              <div>RESOURCES</div>
+            </li>
+            </a>
+            <a href="/ClientDashboard/Blogs">
+            <li className="pt-1">
+              <div>BLOGS</div>
+            </li>
+            </a>
+            <a href="/ClientDashboard/Payments">
+            <li className="pt-1">
+              <div>PAYMENTS</div>
+            </li>
+            </a>
+            <a href="/ClientDashboard/SupportClient">
+            <li className="/ClientDashboard/SupportClient">
+              <div >SUPPORT</div>
+            </li>
+            </a>
           </ul>
         </div>
       </div>
