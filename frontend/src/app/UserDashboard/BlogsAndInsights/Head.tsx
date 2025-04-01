@@ -1,28 +1,12 @@
 "use client";
 import React from "react";
-import { MouseEvent } from "react";
 import { IoSearch } from "react-icons/io5";
 import { FaBell } from "react-icons/fa";
 import { IoSettingsSharp } from "react-icons/io5";
 import Image from "next/image";
 
 export default function Head() {
-  const handleMouseEnter = (e: MouseEvent<HTMLButtonElement>) => {
-    const button = e.currentTarget;
-    const ripple = button.querySelector(".ripple") as HTMLElement;
-
-    // Center the ripple effect on the button
-    ripple.style.left = "10%";
-    ripple.style.top = "20%";
-    ripple.classList.add("animate-ripple");
-  };
-
-  const handleMouseLeave = (e: MouseEvent<HTMLButtonElement>) => {
-    const button = e.currentTarget;
-    const ripple = button.querySelector(".ripple") as HTMLElement;
-    ripple.classList.remove("animate-ripple");
-  };
-
+ 
   return (
     <div className="bg-black text-white lg:px-6  overflow-x-hidden pb-10">
       {/* LOGO & BRANDNAME */}
@@ -72,31 +56,31 @@ export default function Head() {
 
       {/* NAVBAR */}
 
-      <div className="pl-4 pr-4 lg:px-10">
+      
+      <div className="pl-4 pr-4 lg:px-14">
         <div className=" w-full h-auto bg-[#3D3D3D] rounded-[20px] mt-10">
-        <ul className="flex flex-wrap justify-evenly gap-4 p-2 ">
+          <ul className="flex flex-wrap justify-center gap-4 p-2 ">
             <a href="/UserDashboard/Dashboard">
             <li>DASHBOARD</li></a>
             <a href="/UserDashboard/Internships">
-            <li>SERVICES</li></a>
+            <li>INTERNSHIP</li></a>
             <a href="/UserDashboard/Hiring">
-            <li>PROJECT</li></a>
+            <li>HIRING</li></a>
             <a href="/UserDashboard/Training&skills">
-            <li>RESOURCES</li>
+            <li>TRAINING & SKILLS</li>
             </a>
             <a href="/UserDashboard/ResourceAndLearning">
-            <li  className="bg-[#8C52FF] rounded-full px-3 ">BLOGS</li>
+            <li>RESOURCES & LEARNING</li>
             </a>
             <a href="/UserDashboard/BlogsAndInsights">
-            <li>PAYMENTS</li>
+            <li className="bg-[#8C52FF] rounded-full px-3 ">BLOG & INSIGHTS</li>
             </a>
-            <a href="PaymentsAndSubs">
-            <li>SUPPORT</li>
+            <a href="/UserDashboard/PaymentAndSubs">
+            <li>PAYMENT & SUBSCRIPTION</li>
             </a>
           </ul>
         </div>
       </div>
-
 
     </div>
   );

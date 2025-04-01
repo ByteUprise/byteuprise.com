@@ -65,7 +65,7 @@ export default function Head() {
           <div className="relative">
             <input
               placeholder="Search anything...."
-              className="py-3 rounded-[10px] lg:w-[500px] md:w-[400px] w-[300px] text-[12px] text-gray-500 text-center focus:border-none focus:outline-none"
+              className="py-3 rounded-full lg:w-[500px] md:w-[400px] w-[300px] text-[12px] text-black text-start focus:border-none focus:outline-none pl-4"
             />
             {/* Positioned the icon inside the input box */}
             <div className="h-[30px] w-[30px] rounded-[10px] border border-[#8C52FF] absolute right-2 top-1 flex justify-center items-center">
@@ -113,14 +113,14 @@ export default function Head() {
             <a href="/UserDashboard/BlogsAndInsights">
             <li>BLOG & INSIGHTS</li>
             </a>
-            <a href="PaymentsAndSubs">
+            <a href="/UserDashboard/PaymentAndSubs">
             <li className="bg-[#8C52FF] rounded-full px-3 ">PAYMENT & SUBSCRIPTION</li>
             </a>
           </ul>
         </div>
       </div>
 
-      <div className="flex flex-wrap mt-10 items-center justify-center lg:gap-[18rem] gap-[5rem] ">
+      <div className="flex flex-wrap mt-10 items-center lg:justify-between justify-center  gap-[5rem]  lg:px-10">
         {/* Profile Info Section */}
         <div className="flex items-center gap-4">
           <div>
@@ -163,7 +163,7 @@ export default function Head() {
         </div>
       </div>
 
-      <div className="flex gap-4 mt-10 flex-wrap justify-center px-4">
+      <div className="flex gap-4 mt-10 flex-wrap justify-center px-4 lg:px-10">
   {Data.map((item, index) => (
     <div key={index} className="h-auto w-full lg:w-[32%] bg-custom-gradient-2 hover:bg-custom-gradient border border-[#8C52FF] rounded-[10px]">
       <div className="flex justify-between pt-5 pl-6 pr-6">
