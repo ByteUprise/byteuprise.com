@@ -14,12 +14,6 @@ import GraduateScroll from "@/components/graduateScroll";
 import EmpowerCoders from "@/components/EmpowerCoders";
 import Benefits from "@/components/services/ExperienceKeyBenefits";
 import { MdContentCopy } from "react-icons/md";
-import IntercomComponent from "@/components/Intercom";
-
-
-
-
-
 
 interface Plan {
   title: string;
@@ -81,7 +75,6 @@ const Internship: React.FC = () => {
   return (
     <main className="bg-black text-white  min-h-screen overflow-hidden">
       <Header/>
-      <IntercomComponent />
       {/* Toggle Switch */}
       <Hero />
 
