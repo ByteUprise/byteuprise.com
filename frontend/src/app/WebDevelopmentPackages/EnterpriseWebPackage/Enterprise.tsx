@@ -14,7 +14,7 @@ export default function Enterprise() {
           </div>
           <div className="flex-item test1">
             <h1 className="head-1 text-center md:text-left text-[16px] md:text-lg mt-24">
-              Home/Websitedevelopment/Starter Website Development Package
+              Home/Websitedevelopment/Enterprise Website Development Package
             </h1>
             <h2 className="head-2 text-center md:text-left text-[16px] md:text-lg">Website development</h2>
 
@@ -24,14 +24,10 @@ export default function Enterprise() {
               <p className="price">&#8377; 7,999.00.</p>
             </div>
             <p className="para text-center md:text-left">
-              Embark on your online journey with simplicity and impact. Our
-              Starter Web Package is perfect for personal portfolios and small
-              businesses venturing into the digital space. For just &#8377;
-              7,999 (discounted from &#8377; 9,999), you get a 1-page website
-              with responsive design , basic SEO optimization , contact form
-              integration , and social media linkage. Take advantage of this
-              limited-time offer and establish your captivating online presence
-              today!
+            Power your enterprise with a high-performance, feature-rich website tailored for success. 
+            Our Enterprise Web Package is perfect for established businesses looking to scale their digital presence. 
+            For just ₹29,999 (discounted from ₹39,999), you get a custom-designed 10-page website with premium SEO optimization, advanced contact forms, interactive elements, blog integration, and e-commerce readiness. 
+            Stay ahead of the competition with a seamless, professional online experience. Grab this exclusive deal and transform your business today!
             </p>
 
             <div className="flex gap-4 items-center">

@@ -44,7 +44,7 @@ export default function Description() {
 
           <h3>Limited-Time-offer : &#8377; 7,999(Original Price:&#8377; 9,999)-$99 </h3>
           <p>
-            Dont miss out this incredible offer to establish your online presence at a discounted rate.Take the first step toward a captivating website with our<br/>Starter Web Package today!
+            Dont miss out this incredible offer to establish your online presence at a discounted rate.Take the first step toward a captivating website with our<br/>Enterprise Web Package today!
           </p>
         </div>
       </section>

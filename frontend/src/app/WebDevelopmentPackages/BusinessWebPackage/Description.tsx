@@ -16,7 +16,7 @@ export default function Description() {
          This package ensures a strong online presence that enhances credibility and drives growth.
         </p>
 
-        <h2 className="feature">Starter Website Development Package Key Features :</h2>
+        <h2 className="feature">Business Website Development Package Key Features :</h2>
         <div className="feature-cont">
           <h3>1.Multi-Page Website</h3>
           <p>
@@ -45,7 +45,7 @@ export default function Description() {
 
           <h3>Limited-Time-offer : &#8377; 7,999(Original Price:&#8377; 9,999)-$99 </h3>
           <p>
-            Dont miss out this incredible offer to establish your online presence at a discounted rate.Take the first step toward a captivating website with our<br/>Starter Web Package today!
+            Dont miss out this incredible offer to establish your online presence at a discounted rate.Take the first step toward a captivating website with our<br/>Business Web Package today!
           </p>
         </div>
       </section>

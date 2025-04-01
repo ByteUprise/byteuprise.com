@@ -24,14 +24,10 @@ export default function Business() {
               <p className="price">&#8377; 7,999.00.</p>
             </div>
             <p className="para text-center md:text-left">
-              Embark on your online journey with simplicity and impact. Our
-              Starter Web Package is perfect for personal portfolios and small
-              businesses venturing into the digital space. For just &#8377;
-              7,999 (discounted from &#8377; 9,999), you get a 1-page website
-              with responsive design , basic SEO optimization , contact form
-              integration , and social media linkage. Take advantage of this
-              limited-time offer and establish your captivating online presence
-              today!
+            Elevate your business with a professional and dynamic online presence. 
+            Our Business Web Package is designed for growing enterprises seeking a robust digital footprint. 
+            For just ₹14,999 (discounted from ₹19,999), you receive a 5-page website with a responsive design, advanced SEO optimization, contact forms, service pages, and social media integration. 
+            Enhance credibility and attract customers with a sleek, high-performance website. Don't miss this exclusive offer—take your business to the next level today!
             </p>
 
             <div className="flex gap-4 items-center">
