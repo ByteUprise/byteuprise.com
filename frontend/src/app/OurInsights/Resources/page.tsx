@@ -67,7 +67,7 @@ const Domain: React.FC = () => {
       </div>
       </div>
       <section>
-        <div className=" bg-black text-white px-2  md:mt-24">
+        <div className=" bg-black text-white px-2 md:mt-24 ">
           <h1 className="text-3xl font-bold text-center">
             Internship Programs
           </h1>
