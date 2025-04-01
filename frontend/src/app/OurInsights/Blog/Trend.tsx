@@ -85,7 +85,7 @@ export default function Trend () {
   ];
 
   return (
-    <div className="bg-black text-white pb-20">
+    <div className="bg-black text-white pb-20 pt-24">
       <div className="flex sm:pl-10 sm:pr-10 sm:justify-between  justify-center flex-wrap">
         <div>
           <h1 className="text-2xl font-bold mt-4 sm:mt-0 lg:pl-16 lg:pr-16">Latest Trends</h1>

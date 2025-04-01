@@ -15,7 +15,7 @@ const NavigationBar: React.FC = () => {
   const routeMap: Record<string, string> = {
     'DASHBOARD': '/adminDashboard',
     'USER MANAGEMENT': '/adminDashboard/User-management',
-    'INTERNSHIP & JOB': '/internship-job',
+    'INTERNSHIP & JOB': '/adminDashboard/Job-management',
     'SERVICES': '/adminDashboard/services',
     'TRAINING & SKILLS': '/adminDashboard/TraningAndSkill',
     'RESOURCES': '/adminDashboard/admin_resources',
