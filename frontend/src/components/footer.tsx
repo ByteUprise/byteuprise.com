@@ -1,5 +1,8 @@
 import Link from 'next/link'
 import {GoArrowUpRight} from "react-icons/go"
+
+
+
 const Footer = () => {
   return (
     <footer className="bg-black text-white py-4 px-2 sm:px-2 lg:px-2 mt-8 mb-[-25px] md:mb-[-50px]">
