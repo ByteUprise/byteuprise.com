@@ -35,7 +35,7 @@ const EmpowerCoders = () => {
           Empowering Innovation, <br /> Shaping Future Success
           </h1>
           <p className="text-gray-300 text-[16px] lg:text-lg mt-4 mb-2">
-          Learn more about ByteUprise’s mission and how we are changing the world of coding education for the better.
+          Welcome to ByteUprise! We're dedicated to empowering individuals, fostering innovation, and driving positive change. At ByteUprise, we believe learning should be accessible, engaging, and truly transformative.
             <br className="hidden md:block"></br>  ByteUprise is a 
             self paced platform purpose-built for coders of every level to come together and build a community.
           </p>

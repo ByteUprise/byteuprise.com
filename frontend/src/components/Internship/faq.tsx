@@ -4,27 +4,27 @@ import { useState } from 'react';
 const frequentfaqs = [
     {
       question: "What is ByteUprise?",
-      ans: "This is just a dummy text that has been inserted as a placeholder for future content. While it may seem insignificant at first glance, the use of dummy text is a common practice in the design and publishing industry, as it allows designers and developers to visualize the layout and overall aesthetic of a project without being distracted by the actual content.",
+      ans: " ByteUprise is an  innovative startup specializing in web development, UI/UX design, and software development. We work to help businesses succeed by delivering tailored digital solutions that meet their unique needs in today’s  competitive market.  At ByteUprise, we emphasize learning and growth, offering opportunities  such as internships and hands-on training to help individuals build  practical, real- world skills. We value innovation and development, not just for our clients but for our team as well.",
     },
     {
       question: "What is the duration of Internship?",
-      ans: "This is just a dummy text that has been inserted as a placeholder for future content. While it may seem insignificant at first glance, the use of dummy text is a common practice in the design and publishing industry, as it allows designers and developers to visualize the layout and overall aesthetic of a project without being distracted by the actual content.",
+      ans: " Internship durations vary based on the program and industry, commonly lasting 1, 3, or 6 months. Short-term internships (1 month) provide quick exposure, while mid-term (3 months) and long-term (6 months) internships offer deeper learning and hands-on experience.",
     },
     {
       question: "What is the criteria for selection?",
-      ans: "This is just a dummy text that has been inserted as a placeholder for future content. While it may seem insignificant at first glance, the use of dummy text is a common practice in the design and publishing industry, as it allows designers and developers to visualize the layout and overall aesthetic of a project without being distracted by the actual content.",
+      ans: "Determination to learn and grow is all what is needed.All you need is a strong desire to learn and grow. We’re looking for people who are curious, open to challenges, and eager to improve. If you have a positive attitude, love working with others, and are committed to learning, you’re exactly who we’re looking for!",
     },
     {
       question: "When does the internships starts?",
-      ans: "This is just a dummy text that has been inserted as a placeholder for future content. While it may seem insignificant at first glance, the use of dummy text is a common practice in the design and publishing industry, as it allows designers and developers to visualize the layout and overall aesthetic of a project without being distracted by the actual content.",
+      ans: "New internship batches begin either at the start or middle of each month and run for about a month, ending around the same time the following month.",
     },
     {
       question: "Is the internship Offline or Online?",
-      ans: "This is just a dummy text that has been inserted as a placeholder for future content. While it may seem insignificant at first glance, the use of dummy text is a common practice in the design and publishing industry, as it allows designers and developers to visualize the layout and overall aesthetic of a project without being distracted by the actual content.",
+      ans: "All our internships are completely online, so you can participate from anywhere.All our internships are conducted in Virtual mode (Online).",
     },
     {
       question: "Is there any fees for the internship?",
-      ans: "This is just a dummy text that has been inserted as a placeholder for future content. While it may seem insignificant at first glance, the use of dummy text is a common practice in the design and publishing industry, as it allows designers and developers to visualize the layout and overall aesthetic of a project without being distracted by the actual content.",
+      ans: "The internship is completely free. However certification fees of ₹89 has to be paid to cover the documentation expenses.",
     },
   ];
 
