@@ -15,7 +15,6 @@ import EmpowerCoders from "@/components/EmpowerCoders";
 import Benefits from "@/components/services/ExperienceKeyBenefits";
 import { MdContentCopy } from "react-icons/md";
 
-
 interface Plan {
   title: string;
   description: string;
@@ -307,7 +306,7 @@ const Internship: React.FC = () => {
           Helping and inspiring the next generation of tech leaders.
           </h2>
           <p className=" text-justify text-white  md:text-justify text-[16px] md:text-[20px]">
-             At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert 
+             At ByteUprise, we&apos;re a dedicated team with a passion for innovation, providing expert 
               solutions[core areas/services, e.g.,
               UX/UI design, software development]. We put in the hard work to
                understand the clients&apos; goals and effectively get there.

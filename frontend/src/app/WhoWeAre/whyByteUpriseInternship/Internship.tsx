@@ -16,7 +16,7 @@ const Internship = () => {
 
           Fueling futures, empowering students choose excellence, choose ByteUprise.
           Our platform goes beyond traditional learning, offering real-world internships, expert guidance, and a global community of passionate learners.
-          With ByteUprise, students get practical experience, close the knowledge gap between theory and practice, and become part of a community committed to developing tomorrow's tech leaders.
+          With ByteUprise, students get practical experience, close the knowledge gap between theory and practice, and become part of a community committed to developing tomorrow&apos;s tech leaders.
           </p>
 
           

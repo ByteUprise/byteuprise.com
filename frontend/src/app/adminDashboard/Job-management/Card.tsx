@@ -1,5 +1,6 @@
 import React from "react";
 import { IoMdAdd } from "react-icons/io";
+import Image from "next/image";
 
 export default function Card() {
   const cardData = [
@@ -35,7 +36,7 @@ export default function Card() {
                 <p className="font-semibold text-xl">{card.Count} </p>
               </div>
               <div className="h-16 w-16 rounded-full bg-[#8C52FF] flex justify-center items-center ml-4">
-                <img
+                <Image 
                   src={card.image}
                   alt={card.Heading}
                   className="w-8 h-8"

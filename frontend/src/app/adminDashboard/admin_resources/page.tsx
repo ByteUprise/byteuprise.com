@@ -2,12 +2,13 @@
 
 import { MouseEvent } from "react";
 
-import { FileText, Heading, Video } from "lucide-react";
 import Head from "../admin_payment/head"; // Import the Head component
 import Navigation from "../admin_payment/navigation"; // Import the Navigation component
 import { MdOutlineFileUpload, MdDelete } from "react-icons/md";
+import { FileText, Video } from "lucide-react";
 import { FaEdit } from "react-icons/fa";
 import { FaArrowLeftLong, FaArrowRightLong } from "react-icons/fa6";
+import Image from "next/image";
 
 const handleMouseEnter = (e: MouseEvent<HTMLButtonElement>) => {
   const button = e.currentTarget;
@@ -36,7 +37,7 @@ export default function ResourcesDashboard() {
       Author: "Sarah Johnson",
       Status: "Published",
       Action: {
-        icon: [<FaEdit />, <MdDelete />],
+        icon: [<FaEdit key="edit" />, <MdDelete key="delete" />],
       },
     },
 
@@ -45,7 +46,7 @@ export default function ResourcesDashboard() {
       Author: "Mike Chen",
       Status: "Draft",
       Action: {
-        icon: [<FaEdit />, <MdDelete />],
+        icon: [<FaEdit key="edit" />, <MdDelete key="delete" />],
       },
     },
   ];
@@ -61,10 +62,12 @@ export default function ResourcesDashboard() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
           <div className="bg-custom-gradient-2 hover:bg-custom-gradient border border-gray-500 text-white p-4 rounded-2xl shadow-lg flex items-center">
             <div className="p-3 rounded-lg mr-4">
-              <img
+              <Image
                 src="/images/resource.png"
                 alt="File Text Icon"
                 className="h-6 w-6"
+                width={24}
+                height={24}
               />
             </div>
             <div>
@@ -75,10 +78,12 @@ export default function ResourcesDashboard() {
 
           <div className="bg-custom-gradient-2 hover:bg-custom-gradient border border-gray-500 text-white p-4 rounded-2xl shadow-lg flex items-center">
             <div className="p-3 rounded-lg mr-4">
-              <img
+              <Image
                 src="/images/active.png"
                 alt="Video Icon"
                 className="h-6 w-6"
+                width={24}
+                height={24}
               />
             </div>
             <div>
@@ -89,10 +94,12 @@ export default function ResourcesDashboard() {
 
           <div className="bg-custom-gradient-2 hover:bg-custom-gradient border border-gray-500 text-white p-4 rounded-2xl shadow-lg flex items-center">
             <div className="p-3 rounded-lg mr-4">
-              <img
+              <Image
                 src="/images/uplo.png"
                 alt="Upload Icon"
                 className="h-6 w-6"
+                width={24}
+                height={24}
               />
             </div>
             <div>
@@ -103,7 +110,13 @@ export default function ResourcesDashboard() {
 
           <div className="bg-custom-gradient-2 hover:bg-custom-gradient border border-gray-500 text-white p-4 rounded-2xl shadow-lg flex items-center">
             <div className="p-3 rounded-lg mr-4">
-              <img src="/images/usr.png" alt="Users Icon" className="h-6 w-6" />
+              <Image
+                src="/images/usr.png"
+                alt="Users Icon"
+                className="h-6 w-6"
+                width={24}
+                height={24}
+              />
             </div>
             <div>
               <div className="text-sm text-gray-300">Total Users</div>

@@ -24,7 +24,7 @@ const WorkCulture = () => {
         <section className='flex flex-col md:flex-row gap-16 items-center mt-20 mb-20 px-[20px] lg:px-[105px]'>
             <div>
                 <h1 className='text-[#8C52FF] font-bold lg:text-6xl text-[32px] mb-6 text-center lg:text-start'>You’re welcome here</h1>
-                <p className='text-white font-semi-bold lg:text-2xl text-[16px] mb-4 text-center lg:text-start'>We value diversity and inclusion because they bring new ideas and drive success. By hiring people from all backgrounds, we create a supportive and innovative workplace. See how we're making inclusion a priority.</p>
+                <p className='text-white font-semi-bold lg:text-2xl text-[16px] mb-4 text-center lg:text-start'>We value diversity and inclusion because they bring new ideas and drive success. By hiring people from all backgrounds, we create a supportive and innovative workplace. See how we&apos;re making inclusion a priority.</p>
                 <div className='flex justify-center lg:justify-start'>
                 <button className='border-2 border-silid border-[#8C52FF] py-2 px-4 text-bold lg:text-xl rounded-xl text-[16px]'>See our communities</button>
                 </div>

@@ -1,19 +1,10 @@
-'use client';
-import React, { useState } from "react";
+"use client";
 import { FaBell } from "react-icons/fa";
 import { IoSettingsSharp, IoSearch } from "react-icons/io5";
 import Image from "next/image";
-import Navigation from '../admin_payment/navigation';  // Import the Navbar component
+import Navigation from "../admin_payment/navigation"; // Import the Navbar component
 
 const Header: React.FC = () => {
-  // State to keep track of which button is clicked
-  const [clickedButton, setClickedButton] = useState<string | null>(null);
-
-  // Function to handle button clicks
-  const handleButtonClick = (buttonName: string) => {
-    setClickedButton(buttonName === clickedButton ? null : buttonName);
-  };
-
   return (
     <div>
       {/* Header Section */}

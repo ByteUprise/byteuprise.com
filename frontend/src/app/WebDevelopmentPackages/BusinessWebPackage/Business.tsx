@@ -27,7 +27,7 @@ export default function Business() {
             Elevate your business with a professional and dynamic online presence. 
             Our Business Web Package is designed for growing enterprises seeking a robust digital footprint. 
             For just ₹14,999 (discounted from ₹19,999), you receive a 5-page website with a responsive design, advanced SEO optimization, contact forms, service pages, and social media integration. 
-            Enhance credibility and attract customers with a sleek, high-performance website. Don't miss this exclusive offer—take your business to the next level today!
+            Enhance credibility and attract customers with a sleek, high-performance website. Don&apos;t miss this exclusive offer—take your business to the next level today!
             </p>
 
             <div className="flex gap-4 items-center">
