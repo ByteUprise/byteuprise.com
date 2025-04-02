@@ -9,14 +9,11 @@
     "lint": "next lint"
   },
   "dependencies": {
-<<<<<<< HEAD
     "bcryptjs": "^3.0.2",
     "express": "^4.21.2",
     "jsonwebtoken": "^9.0.2",
-=======
     "@types/mongoose": "^5.11.97",
     "dotenv": "^16.4.7",
->>>>>>> 603be2bbb741fa5707c0487d398b8f44c785ac76
     "mongoose": "^8.11.0",
     "next": "15.2.0",
     "payload": "^3.25.0",

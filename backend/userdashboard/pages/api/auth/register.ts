@@ -1,10 +1,10 @@
-import { UserModel } from "../../../models/User";
-import bcrypt from "bcryptjs";
-import connectDB from "../../../lib/db";
 import { NextApiRequest, NextApiResponse } from "next";
+import bcrypt from "bcryptjs";
+import mongoose from "mongoose";
+import connectDB from "../../../lib/db";
 
 // Function to generate Student ID
-const generateStudentId = async (): Promise<string> => {
+const generateStudentId = async (UserModel: mongoose.Model<any>): Promise<string> => {
   const year = new Date().getFullYear();
   let studentId;
   let existingUser;
@@ -22,7 +22,16 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
   }
 
   try {
-    await connectDB(); // Ensure database connection
+    // Connect to userDB
+    const userDB = await connectDB(process.env.MONGODB_URI as string, "userDB");
+
+    // Check if the User model already exists to prevent overwriting it
+    const UserModel = userDB.models.User || userDB.model("User", new mongoose.Schema({
+      fullName: String,
+      email: String,
+      password: String,
+      studentId: String,
+    }));
 
     // Explicitly define req.body type
     const { fullName, email, password }: { fullName: string; email: string; password: string } = req.body;
@@ -33,20 +42,17 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
       return res.status(400).json({ message: "User already exists" });
     }
 
-    // Hash password
     // Hash password correctly
     const passwordString = String(password).trim();
     if (!passwordString) {
       return res.status(400).json({ message: "Password is required" });
     }
-    
-    const salt = 10; // Ensure salt is a number
-    const hashedPassword = await bcrypt.hash(passwordString, salt);
-    
 
+    const salt = 10;
+    const hashedPassword = await bcrypt.hash(passwordString, salt);
 
     // Generate Student ID
-    const studentId = await generateStudentId();
+    const studentId = await generateStudentId(UserModel);
 
     // Create new user
     const newUser = new UserModel({ fullName, email, password: hashedPassword, studentId });

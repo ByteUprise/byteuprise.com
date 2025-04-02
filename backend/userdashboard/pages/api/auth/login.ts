@@ -1,7 +1,7 @@
 import { NextApiRequest, NextApiResponse } from 'next';
 import bcrypt from 'bcryptjs';
 import jwt from 'jsonwebtoken';
-import { UserModel } from '../../../models/User';
+import mongoose from 'mongoose';
 import connectDB from '../../../lib/db';
 
 export default async function handler(req: NextApiRequest, res: NextApiResponse) {
@@ -10,7 +10,16 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
   }
 
   try {
-    await connectDB(); // Ensure database connection
+    // Connect to userDB
+    const userDB = await connectDB(process.env.MONGODB_URI as string, "userDB");
+
+    // Check if the User model already exists to prevent overwriting it
+    const UserModel = userDB.models.User || userDB.model("User", new mongoose.Schema({
+      fullName: String,
+      email: String,
+      password: String,
+      studentId: String,
+    }));
 
     const { email, password } = req.body;
 
@@ -27,18 +36,21 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
     }
 
     // Generate JWT token
-    const token = jwt.sign({ id: user._id, email: user.email }, process.env.JWT_SECRET || 'your_jwt_secret', {
-      expiresIn: '1h',
-    });
+    const token = jwt.sign(
+      { id: user._id, email: user.email },
+      process.env.JWT_SECRET || 'your_jwt_secret',
+      { expiresIn: '1h' }
+    );
 
-    res.status(200).json({  message: 'Login successfully', 
-        token,
-        user: {
-          id: user._id,
-          fullName: user.fullName,
-          studentId: user.studentId
-        }
-     });
+    res.status(200).json({
+      message: 'Login successfully',
+      token,
+      user: {
+        id: user._id,
+        fullName: user.fullName,
+        studentId: user.studentId,
+      }
+    });
   } catch (error) {
     if (error instanceof Error) {
       res.status(500).json({ message: "Server error", error: error.message });
@@ -46,5 +58,4 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
       res.status(500).json({ message: "Server error", error: "Unknown error occurred" });
     }
   }
-  
 }

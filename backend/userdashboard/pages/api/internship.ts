@@ -1,20 +1,29 @@
-import type { NextApiRequest, NextApiResponse } from 'next';
-import { connectMongo } from '@/lib/mongodb';
-import Internship from '@/models/Internship';
+import type { NextApiRequest, NextApiResponse } from "next";
+import connectDB from "../../lib/db";
+import mongoose from "mongoose";
 
 export default async function handler(req: NextApiRequest, res: NextApiResponse) {
-  await connectMongo();
-
-  const { userId } = req.query;
-
-  if (!userId) {
-    return res.status(400).json({ message: 'User ID is required' });
-  }
-
   try {
-    const internships = await Internship.find({ userId });
-    res.status(200).json({ internships, count: internships.length });
+    // Connect to adminDB
+    const adminDB = await connectDB(process.env.MONGODB_URI_ADMIN as string, "adminDB");
+
+    // Define the schema/model for Internship
+    const Internship = adminDB.model("Internship", new mongoose.Schema({
+      title: String,
+      description: String,
+      duration: String,
+      stipend: String,
+      location: String,
+      requirements: [String],
+    }));
+
+    // Fetch data from adminDB's Internship collection
+    const internships = await Internship.find({});
+
+    // Send the response with the fetched data
+    res.status(200).json({ success: true, internships });
   } catch (error) {
-    res.status(500).json({ message: 'Something went wrong' });
+    // Handle any errors
+    res.status(500).json({ success: false, message: "Error fetching internship data" });
   }
 }
