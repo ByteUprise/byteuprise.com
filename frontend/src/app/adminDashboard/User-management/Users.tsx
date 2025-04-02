@@ -3,6 +3,7 @@ import React, { useState } from "react";
 import { IoSearch } from "react-icons/io5";
 import { HiOutlineAdjustmentsHorizontal } from "react-icons/hi2";
 import { IoMdAdd, IoMdMore } from "react-icons/io";
+import Image from "next/image";
 
 export default function Users() {
   const HeadData = [
@@ -145,7 +146,7 @@ export default function Users() {
                 }`}
                 onClick={() => handleItemClick(item.heading)}
               >
-                <img
+                <Image 
                   src={item.image}
                   alt={item.heading}
                   className="w-8 h-8 rounded-full"
@@ -229,7 +230,7 @@ export default function Users() {
                     >
                       {/* Name & Image */}
                       <td className="py-3 px-4 flex items-center gap-2">
-                        <img
+                        <Image 
                           src={data.image}
                           alt={data.name}
                           className="w-10 h-10 rounded-full"
@@ -298,7 +299,7 @@ export default function Users() {
                 <span className="text-white font-bold text-3xl pt-4">{card.Count}</span>
               </div>
               <div className="flex items-center bg-[#8C52FF] h-20 w-20 rounded-full justify-center overflow-hidden">
-                <img
+                <Image 
                   src={card.image}
                   alt={card.Heading}
                   className="h-10 w-10"

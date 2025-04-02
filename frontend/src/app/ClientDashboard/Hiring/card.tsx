@@ -15,7 +15,6 @@ export default function JobListingsTable() {
   };
 
   const [currentPage, setCurrentPage] = useState(1);
-  const totalPages = 3;
   const jobs = [
     {
       title: "Senior Frontend Developer",

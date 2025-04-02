@@ -3,21 +3,8 @@ import React from "react";
 import { FaBell } from "react-icons/fa";
 import { IoSettingsSharp, IoSearch } from "react-icons/io5";
 import Image from "next/image";
-import Navigation from './admin_payment/navigation'; 
+import Navigation from "./admin_payment/navigation";
 export default function Head() {
-  const menuItems = [
-    "DASHBOARD",
-    "USER MANAGEMENT",
-    "INTERNSHIPS & JOB",
-    "SERVICES",
-    "TRAINING & SKILLS",
-    "RESOURCES",
-    "PAYMENTS",
-    "ANALYTICS",
-    "SUPPORT",
-    "SETTINGS",
-  ];
-
   return (
     <div className="bg-black text-white lg:px-12 px-4 overflow-x-hidden pb-10 space-y-10">
       <div className="flex flex-wrap justify-between items-center h-auto w-full">

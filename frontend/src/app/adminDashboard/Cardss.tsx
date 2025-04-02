@@ -1,6 +1,7 @@
 'use client'
-import { GraduationCap, Briefcase, DollarSign, Ticket, Users, Plus, CheckCircle, AlertCircle, HelpCircle, Bug } from "lucide-react";
+import { GraduationCap,  DollarSign,  Plus, CheckCircle, AlertCircle, HelpCircle, Bug } from "lucide-react";
 import { MouseEvent } from "react";
+import Image from "next/image";
 export default function Dashboard() {
   const stats = [
     { title: "Active Internships", value: "24", percentage: "12%", increase: true, image : "/images/C-4.png" },
@@ -56,7 +57,7 @@ export default function Dashboard() {
         <h3 className="text-sm">{stat.title}</h3>
         {/* Image Section instead of icon */}
         <div className="bg-[#8C52FF] p-4 rounded-full flex justify-between items-center">
-  <img 
+  <Image  
     src={stat.image} 
     alt={stat.title} 
     className={`w-6 h-6 ${index === 2 || index === 3 ? 'p-0 '  : ''}`} 
@@ -81,7 +82,7 @@ export default function Dashboard() {
       
       {/* Image Section */}
       <div className="p-4 rounded-full flex items-center justify-center">
-        <img src={action.image} alt={action.title} className="w-14 h-14 object-contain" />
+        <Image  src={action.image} alt={action.title} className="w-14 h-14 object-contain " />
       </div>
       
       <h3 className="text-xl font-semibold">{action.title}</h3>

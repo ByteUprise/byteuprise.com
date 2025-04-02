@@ -1,5 +1,6 @@
 import { FaUsers, FaEye, FaChartLine } from "react-icons/fa";
 import { IoTimeOutline } from "react-icons/io5";
+import Image from "next/image";
 
 export default function Dashboard() {
   const stats = [
@@ -59,8 +60,8 @@ export default function Dashboard() {
 
       {/* Recent Activities & Support Tickets */}
       <div className="grid grid-cols-1 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-full gap-6 w-full max-w-6xl mt-6">
-        <img src="/anyliss.png" alt="Recent Activities" className="w-full rounded-lg" />
-        <img src="/anylise.png" alt="Support Tickets" className="w-full rounded-lg" />
+        <Image  src="/anyliss.png" alt="Recent Activities" className="w-full rounded-lg" />
+        <Image  src="/anylise.png" alt="Support Tickets" className="w-full rounded-lg" />
       </div>
 
       {/* User Activity Table */}
@@ -79,7 +80,7 @@ export default function Dashboard() {
     <tbody>
       <tr className="border-b border-gray-700">
         <td className="p-3 flex items-center gap-2">
-          <img
+          <Image 
             src="/anylist 74.png"
             alt="User"
             className="w-8 h-8 rounded-full"
@@ -95,7 +96,7 @@ export default function Dashboard() {
       </tr>
       <tr className="border-b border-gray-700">
         <td className="p-3 flex items-center gap-2">
-          <img
+          <Image 
             src="/anylist 74.png"
             alt="User"
             className="w-8 h-8 rounded-full"
