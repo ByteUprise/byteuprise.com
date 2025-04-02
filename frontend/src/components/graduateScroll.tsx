@@ -20,22 +20,24 @@ const Graduates: Graduate[] = [
     profession: 'Founder of folcunX',
     description: 'Pain itself, sit with love, pure from faults. ',
     image: '/images/newgraduate.png'
-  }, {
-    name: 'kiran kumar',
-    profession: 'Founder of folcunX',
-    description: 'Pain itself, sit with love, pure from faults. ',
-    image: '/images/newgraduate.png'
+  }, 
+  {
+    name: 'Ravi Sharma',
+    profession: 'CEO of TechInnovate',
+    description: 'Innovation is the key to progress, embrace challenges and grow.',
+    image: '/images/newgraduate1.png'
   },
   {
-    name: 'kiran kumar',
-    profession: 'Founder of folcunX',
-    description: 'Pain itself, sit with love, pure from faults.',
-    image: '/images/newgraduate.png'
-  }, {
-    name: 'kiran kumar',
-    profession: 'Founder of folcunX',
-    description: 'Pain itself, sit with love, pure from faults. ',
-    image: '/images/newgraduate.png'
+    name: 'Neha Patel',
+    profession: 'Lead Developer at CodeCraft',
+    description: 'Code is art, and every line tells a story of creativity and passion.',
+    image: '/images/newgraduate2.png'
+  }, 
+  {
+    name: 'Amit Gupta',
+    profession: 'Founder of GreenTech Solutions',
+    description: 'Sustainability is the future, and change begins with the first step.',
+    image: '/images/newgraduate3.png'
   }
 ];
 const Graduates1: Graduate1[] = [
@@ -46,21 +48,21 @@ const Graduates1: Graduate1[] = [
     image: '/images/newgraduate.png'
   },
   {
-    name: ' kumar',
-    profession: 'Founder of folcunX',
-    description: 'Pain itself, sit with love, pure from faults. ',
-    image: '/images/newgraduate.png'
+    name: 'Ravi Sharma',
+    profession: 'CEO of TechInnovate',
+    description: 'Innovation is the key to progress, embrace challenges and grow.',
+    image: '/images/newgraduate1.png'
   },
   {
-    name: ' kumar',
-    profession: 'Founder of folcunX',
-    description: 'Pain itself, sit with love, pure from faults.',
-    image: '/images/newgraduate.png'
+    name: 'Neha Patel',
+    profession: 'Lead Developer at CodeCraft',
+    description: 'Code is art, and every line tells a story of creativity and passion.',
+    image: '/images/newgraduate2.png'
   }, {
-    name: ' kumar',
-    profession: 'Founder of folcunX',
-    description: 'Pain itself, sit with love, pure from faults.',
-    image: '/images/newgraduate.png'
+    name: 'Amit Gupta',
+    profession: 'Founder of GreenTech Solutions',
+    description: 'Sustainability is the future, and change begins with the first step.',
+    image: '/images/newgraduate3.png'
   }
 ];
 const GraduateScroll = () => {
