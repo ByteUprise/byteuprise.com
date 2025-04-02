@@ -11,70 +11,70 @@ const Card: React.FC = () => {
     {
       title: "Web Development",
       description:
-        "At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert solutions in core areas/services, e.g., UX/UI design, software development. We work closely with clients to bring their visions to life, redefining standards in the industry. Join us as we shape a future where creativity meets excellence.",
+        "kickstart your career with the ByteUprise Web Development Internship! Gain hands-on experience in frontend and backend development, working with HTML, CSS, JavaScript, React, and more. Learn to build responsive, user-friendly websites and dynamic web applications. Collaborate with industry experts, work on real-world projects, and sharpen your coding skills.",
       imageSrc: "/code.png",
       altText: "Web Development",
     },
     {
       title: "Software Development",
       description:
-        "At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert solutions in core areas/services, e.g., UX/UI design, software development. We work closely with clients to bring their visions to life, redefining standards in the industry. Join us as we shape a future where creativity meets excellence.",
+        "Start your journey in software development with our hands-on internship at ByteUprise! Learn to build web and mobile apps using Python, Java, and JavaScript. Work on real projects, improve your coding skills, and get guidance from experts. Gain the experience you need to start your career in software development.",
       imageSrc: "/software.jpg",
       altText: "Software Development",
     },
     {
             title: "Android Development",
             description:
-              "At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert solutions in core areas/services, e.g., UX/UI design, software development. We work closely with clients to bring their visions to life, redefining standards in the industry. Join us as we shape a future where creativity meets excellence.",
+              "Start your Android development journey with our internship at ByteUprise! You'll get hands-on experience building mobile apps using Java, Kotlin, and Android Studio. Work on real projects, improve your coding skills, and learn from expert mentors. It's the perfect opportunity to grow your skills and kickstart your career in app development!",
             imageSrc: "/Android.png", // Add image URL
             altText: "Android Development",
           },
           {
             title: "Machine Learning",
             description:
-              "At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert solutions in core areas/services, e.g., UX/UI design, software development. We work closely with clients to bring their visions to life, redefining standards in the industry. Join us as we shape a future where creativity meets excellence.",
+              "Start your journey in machine learning with our hands-on internship at ByteUprise! Learn to build AI-powered models using Python, TensorFlow, and scikit-learn. Work on real projects, improve your coding skills, and get expert guidance. Gain the experience you need to start your career in AI and data science.",
             imageSrc: "/machine.jpg", // Add image URL
             altText: "Machine Learning",
           },
           {
             title: "Data Science",
             description:
-              "At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert solutions in core areas/services, e.g., UX/UI design, software development. We work closely with clients to bring their visions to life, redefining standards in the industry. Join us as we shape a future where creativity meets excellence.",
+              "Begin your journey in data science with our hands-on internship at ByteUprise! Learn to analyze data, build predictive models, and work with Python, SQL, Pandas, and machine learning tools. Get real-world experience, improve your coding skills, and receive expert guidance. Gain the knowledge you need to succeed in data analytics and AI.",
             imageSrc: "/data.jpg", // Add image URL
             altText: "Data Science",
           },
           {
             title: "Java Programming",
             description:
-              "At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert solutions in core areas/services, e.g., UX/UI design, software development. We work closely with clients to bring their visions to life, redefining standards in the industry. Join us as we shape a future where creativity meets excellence.",
+              "Learn Java programming and create robust, secure, and scalable applications. Master core concepts like object-oriented programming (OOP), Java frameworks, and backend development. Java is widely used in web development, mobile apps, and enterprise solutions. Stay ahead with the latest Java updates and best practices",
             imageSrc: "/java.jpg", // Add image URL
             altText: "Java Programming",
           },
           {
             title: "Cyber Security",
             description:
-              "At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert solutions in core areas/services, e.g., UX/UI design, software development. We work closely with clients to bring their visions to life, redefining standards in the industry. Join us as we shape a future where creativity meets excellence.",
+              "Step into the fast-paced world of cybersecurity with our hands-on internship! Learn how to protect digital assets, mitigate cyber threats, and master the latest cyber defense strategies. Work alongside industry experts, gain real-world experience, and build the skills needed to thrive in the ever-evolving field of ethical hacking, threat analysis, and information security.",
             imageSrc: "/cyber.avif", // Add image URL
             altText: "Cyber Security",
           },
           {
             title: "Python Programming",
             description:
-              "At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert solutions in core areas/services, e.g., UX/UI design, software development. We work closely with clients to bring their visions to life, redefining standards in the industry. Join us as we shape a future where creativity meets excellence.",
+              "Take your Python programming skills to the next level with our immersive internship! Get hands-on experience in software development, automation, web development, and data science. Work on real-world projects, collaborate with industry professionals, and master the skills needed for a thriving career in tech, AI, and machine learning.Start your journey toward becoming a Python expert today",
             imageSrc: "/python.jpg", // Add image URL
             altText: "Python Programming",
           },
           {
             title: "UI/UX Designing",
             description:
-              "At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert solutions in core areas/services, e.g., UX/UI design, software development. We work closely with clients to bring their visions to life, redefining standards in the industry. Join us as we shape a future where creativity meets excellence.",
+              "Join our UI/UX Design internship and bring your creativity to life! Learn by doing gain experience in user research, wireframing, prototyping, and interactive design. Work on real projects, collaborate with experts, and build the skills to create user-friendly digital experiences.",
             imageSrc: "/UIUX.jpg", // Add image URL
             altText: "UI/UX Designing",
           },
           {
             title: "Artificial Intelligence",
             description:
-              "At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert solutions in core areas/services, e.g., UX/UI design, software development. We work closely with clients to bring their visions to life, redefining standards in the industry. Join us as we shape a future where creativity meets excellence.",
+              "Explore the power of Artificial Intelligence (AI) and how it’s changing the world. Learn about machine learning, deep learning, automation, and AI-driven solutions. AI is shaping industries like healthcare, finance, and technology with smart innovations. Stay ahead with the latest AI trends and applications. Discover how AI technology can create a smarter future! ",
             imageSrc: "/AI.jpg", // Add image URL
             altText: "Artificial Intelligence",
           },

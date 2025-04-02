@@ -8,12 +8,11 @@ interface Logo {
   }
   
   const LOGOS: Logo[] = [
-    { name: 'Google', color: '#4285F4', image: "/google.jpeg" },
-    { name: 'Logoism', color: '#7D00FF', image: "/ipsum1.jpeg"},
-    { name: 'Twitter', color: '#4285F4', image: "/twitter.jpeg" },
-    { name: 'Google', color: '#4285F4', image: "/google.jpeg" },
-    { name: 'Logoism', color: '#7D00FF', image: "/ipsum1.jpeg"},
-    { name: 'Twitter', color: '#4285F4', image: "/twitter.jpeg" },
+    { name: 'TCS', color: '#4285F4', image: "/TCS.png" },
+    { name: 'Infosys', color: '#7D00FF', image: "/Infosys.png"},
+    { name: 'Wipro', color: '#4285F4', image: "/wipro.png" },
+    { name: 'Tech Mahindra', color: '#4285F4', image: "/tech mahindra.png" },
+  
   
    
   ];
