@@ -18,49 +18,49 @@ const Graduates: Graduate[] = [
   {
     name: 'kiran kumar',
     profession: 'Founder of folcunX',
-    description: 'Lorem ipsum dolor, sit amet consectetur adipisicing elit. ',
-    image: '/images/graduate.png'
+    description: 'Pain itself, sit with love, pure from faults. ',
+    image: '/images/newgraduate.png'
   }, {
     name: 'kiran kumar',
     profession: 'Founder of folcunX',
-    description: 'Lorem ipsum dolor, sit amet consectetur adipisicing elit. ',
-    image: '/images/graduate.png'
+    description: 'Pain itself, sit with love, pure from faults. ',
+    image: '/images/newgraduate.png'
   },
   {
     name: 'kiran kumar',
     profession: 'Founder of folcunX',
-    description: 'Lorem ipsum dolor, sit amet consectetur adipisicing elit.',
-    image: '/images/graduate.png'
+    description: 'Pain itself, sit with love, pure from faults.',
+    image: '/images/newgraduate.png'
   }, {
     name: 'kiran kumar',
     profession: 'Founder of folcunX',
-    description: 'Lorem ipsum dolor, sit amet consectetur adipisicing elit. ',
-    image: '/images/graduate.png'
+    description: 'Pain itself, sit with love, pure from faults. ',
+    image: '/images/newgraduate.png'
   }
 ];
 const Graduates1: Graduate1[] = [
   {
-    name: 'kiran kumar',
+    name: '',
     profession: 'Founder of folcunX',
-    description: 'Lorem ipsum dolor,sit amet consectetur adipisicing elit. .',
-    image: '/images/graduate.png'
+    description: 'Pain itself, sit with love, pure from faults.',
+    image: '/images/newgraduate.png'
   },
   {
-    name: 'kiran kumar',
+    name: ' kumar',
     profession: 'Founder of folcunX',
-    description: 'Lorem ipsum dolor,sit amet consectetur adipisicing elit. ',
-    image: '/images/graduate.png'
+    description: 'Pain itself, sit with love, pure from faults. ',
+    image: '/images/newgraduate.png'
   },
   {
-    name: 'kiran kumar',
+    name: ' kumar',
     profession: 'Founder of folcunX',
-    description: 'Lorem ipsum dolor,sit amet consectetur adipisicing elit.',
-    image: '/images/graduate.png'
+    description: 'Pain itself, sit with love, pure from faults.',
+    image: '/images/newgraduate.png'
   }, {
-    name: 'kiran kumar',
+    name: ' kumar',
     profession: 'Founder of folcunX',
-    description: 'Lorem ipsum dolor,sit amet consectetur adipisicing elit. ',
-    image: '/images/graduate.png'
+    description: 'Pain itself, sit with love, pure from faults.',
+    image: '/images/newgraduate.png'
   }
 ];
 const GraduateScroll = () => {
@@ -84,7 +84,7 @@ const GraduateScroll = () => {
                   <h1 className='text-white font-bold'>{item.name}</h1>
                   <p className='text-white'>{item.profession}</p>
                   <div className='mt-4'>
-                  <p className='text-white'>Lorem ipsum dolor, sit amet consectetur <br/> adipisicing elit.Ipsa nostrum labore<br/> dolor facilis,nesciunt.</p>
+                  <p className='text-white'>Pain itself, sit with love, pure from faults. <br/> Elite in advertising. Our work itself is easy, <br/>unknown.</p>
                   </div>
                 </div>
               </div>
@@ -109,7 +109,7 @@ const GraduateScroll = () => {
                   <h1 className='text-white font-bold'>{item.name}</h1>
                   <p className='text-white'>{item.profession}</p>
                   <div className='mt-4'>
-                  <p className='text-white'>Lorem ipsum dolor, sit amet consectetur <br/> adipisicing elit.Ipsa nostrum labore<br/> dolor facilis,nesciunt.</p>
+                  <p className='text-white'>Pain itself, sit with love, pure from faults. <br/> Elite in advertising. Our work itself is easy, <br/>unknown.</p>
                   </div>
                 </div>
               </div>
@@ -134,7 +134,7 @@ const GraduateScroll = () => {
                   <h1 className='text-white font-bold'>{item.name}</h1>
                   <p className='text-white'>{item.profession}</p>
                   <div className='mt-4'>
-                  <p className='text-white'>Lorem ipsum dolor, sit amet consectetur <br/> adipisicing elit.Ipsa nostrum labore<br/> dolor facilis,nesciunt.</p>
+                  <p className='text-white'>Pain itself, sit with love, pure from faults. <br/> Elite in advertising. Our work itself is easy, <br/>unknown.</p>
                   </div>
                 </div>
               </div>
