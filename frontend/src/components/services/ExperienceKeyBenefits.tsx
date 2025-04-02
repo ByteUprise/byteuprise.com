@@ -38,7 +38,7 @@ const Benefits = () => {
               <h2 className="text-lg md:text-xl font-semibold overflow-hidden text-ellipsis whitespace-nowrap">
                 {item === 1
                   ? 'Real-Time Data Insights'
-                  : item === 2
+                  : item === 2 
                   ? 'User Behavior Tracking'
                   : 'Performance Analytics'}
               </h2>
