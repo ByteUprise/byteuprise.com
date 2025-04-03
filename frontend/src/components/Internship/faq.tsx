@@ -24,7 +24,7 @@ const frequentfaqs = [
     },
     {
       question: "Is there any fees for the internship?",
-      ans: "The internship is completely free. However certification fees of ₹89 has to be paid to cover the documentation expenses.",
+      ans: "The internship is completely free. ",
     },
   ];
 

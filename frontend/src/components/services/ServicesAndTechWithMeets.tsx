@@ -62,42 +62,42 @@ const services = [
   { 
     title: 'UX/UI Design', 
     href: '/services/ux-ui',
-    description: 'Create intuitive and visually appealing user interfaces for web and mobile applications.'
+    description: 'Best UIUX design practices ensure usability, while essential UIUX design techniques enhance experience.'
   },
   { 
     title: 'Software', 
     href: '/services/software',
-    description: 'Develop custom software solutions tailored to your business needs and requirements.'
+    description: 'Software development evolves with best practices, agile methods, and innovative solutions'
   },
   { 
     title: 'Web/App Development', 
     href: '/services/web-app',
-    description: 'Build responsive websites and powerful mobile applications for various platforms.'
+    description: 'web development services help small businesses build responsive websites and mobile apps.'
   },
   { 
     title: 'AI/ML', 
     href: '/services/ai-ml',
-    description: 'Implement artificial intelligence and machine learning solutions to optimize your business processes.'
+    description: '​Integrate artificial intelligence and machine learning solutions to enhance business process efficiency.'
   },
   { 
     title: 'Cyber Security', 
     href: '/services/security',
-    description: 'Protect your digital assets with advanced cybersecurity measures and threat detection systems.'
+    description: 'Protect digital assets with network security, cloud security solutions, and real-time threat detection.'
   },
   { 
     title: 'Data Science', 
     href: '/services/data-science',
-    description: 'Analyze and interpret complex data to derive valuable insights for informed decision-making.'
+    description: 'Leverage data analytics and machine learning to uncover insights, optimize decisions, and drive business success.'
   },
   { 
     title: 'Cloud Services & Hosting', 
     href: '/services/cloud',
-    description: 'Leverage cloud technologies for scalable, secure, and efficient hosting solutions.'
+    description: 'Scalable, secure, and cost-effective cloud hosting solutions for optimal performance.'
   },
   { 
     title: 'Blockchain Development', 
     href: '/services/blockchain',
-    description: 'Develop decentralized applications and implement blockchain solutions for various industries.'
+    description: 'Create secure, scalable decentralized apps and blockchain solutions for various industries..'
   },
 ]
 

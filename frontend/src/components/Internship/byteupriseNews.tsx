@@ -6,21 +6,21 @@ import Image from "next/image"
 const news = [
   {
     image: "/images/news.png",
-    date: "26th December, 2024",
+    date: "26 December, 2024",
     description:
       "At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert solutions in [core areas/services, e.g., [UX/UI design, software development]. ",
   },
   {
     image: "/images/news.png",
-    date: "26th December, 2024",
+    date: "22 January, 2025",
     description:
-      "At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert solutions in [core areas/services, e.g., [UX/UI design, software development]. ",
+      "At ByteUprise, we create smart solutions in [core services, e.g., UX/UI design, software development] to help businesses grow. Our team focuses on great user experiences, powerful software, and seamless digital processes. ",
   },
   {
     image: "/images/news.png",
-    date: "26th December, 2024",
+    date: "12 March, 2024",
     description:
-      "At ByteUprise, we’re a dedicated team with a passion for innovation, providing expert solutions in [core areas/services, e.g., [UX/UI design, software development]. ",
+      "At ByteUprise, we craft modern, high-performance websites and web applications tailored to your needs. Our expert team focuses on seamless user experiences, responsive design, and cutting-edge technology. ",
   },
 ]
 

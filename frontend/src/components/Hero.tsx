@@ -112,8 +112,8 @@ export default function Hero() {
         <div className="flex  flex-col-reverse md:grid md:grid-cols-2 gap-4 items-center">
         {/* Left Column */}
         <section className="md:relative md:left-[-30px] pt-2 lg:pt-0 pb-14 md:w-[1134px]">
-            <h1 className="uppercase text-[40px] text-center sm:text-left leading-tight lg:text-[40px] font-bold inter-800 text-white italic  pt-2">
-            Discover,<span className=" font-normal"> <i>Explore,</i></span> and Experience <br/>More {" "}
+            <h1 className="uppercase text-[40px] text-center sm:text-left leading-tight lg:text-[70px] font-bold inter-800 text-white italic  pt-2">
+            Discover,<span className=" font-normal"> <i>Explore,</i></span> and Experience More < br/>{" "}
               <span className="text-[#8357DA] transition-all duration-500   font-normal">
                 {technologies[currentTech]}
               </span>

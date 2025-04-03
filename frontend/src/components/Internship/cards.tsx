@@ -11,70 +11,70 @@ const Card: React.FC = () => {
     {
       title: "Web Development",
       description:
-        "kickstart your career with the ByteUprise Web Development Internship! Gain hands-on experience in frontend and backend development, working with HTML, CSS, JavaScript, React, and more. Learn to build responsive, user-friendly websites and dynamic web applications. Collaborate with industry experts, work on real-world projects, and sharpen your coding skills.",
+        "Start your journey in web development with our internship at ByteUprise! Gain hands-on experience working on real-world projects, enhance your skills with industry-standard tools, and receive mentorship from experts. This internship is the perfect opportunity to build your expertise, collaborate with professionals, and kickstart your career in web development.",
       imageSrc: "/code.png",
       altText: "Web Development",
     },
     {
       title: "Software Development",
       description:
-        "Start your journey in software development with our hands-on internship at ByteUprise! Learn to build web and mobile apps using Python, Java, and JavaScript. Work on real projects, improve your coding skills, and get guidance from experts. Gain the experience you need to start your career in software development.",
+        "Start your journey in software development with our internship at ByteUprise! Gain hands-on experience working on real-world projects, enhance your skills with industry-standard tools, and receive mentorship from experts. This internship is the perfect opportunity to build your expertise, collaborate with professionals, and kickstart your career in software development.",
       imageSrc: "/software.jpg",
       altText: "Software Development",
     },
     {
             title: "Android Development",
             description:
-              "Start your Android development journey with our internship at ByteUprise! You'll get hands-on experience building mobile apps using Java, Kotlin, and Android Studio. Work on real projects, improve your coding skills, and learn from expert mentors. It's the perfect opportunity to grow your skills and kickstart your career in app development!",
+              "Start your journey in android development with our internship at ByteUprise! Gain hands-on experience working on real-world projects, enhance your skills with industry-standard tools, and receive mentorship from experts. This internship is the perfect opportunity to build your expertise, collaborate with professionals, and kickstart your career in android development.",
             imageSrc: "/Android.png", // Add image URL
             altText: "Android Development",
           },
           {
             title: "Machine Learning",
             description:
-              "Start your journey in machine learning with our hands-on internship at ByteUprise! Learn to build AI-powered models using Python, TensorFlow, and scikit-learn. Work on real projects, improve your coding skills, and get expert guidance. Gain the experience you need to start your career in AI and data science.",
+              "Start your journey in machine learning with our internship at ByteUprise! Gain hands-on experience working on real-world projects, enhance your skills with industry-standard tools, and receive mentorship from experts. This internship is the perfect opportunity to build your expertise, collaborate with professionals, and kickstart your career in machine learning.",
             imageSrc: "/machine.jpg", // Add image URL
             altText: "Machine Learning",
           },
           {
             title: "Data Science",
             description:
-              "Begin your journey in data science with our hands-on internship at ByteUprise! Learn to analyze data, build predictive models, and work with Python, SQL, Pandas, and machine learning tools. Get real-world experience, improve your coding skills, and receive expert guidance. Gain the knowledge you need to succeed in data analytics and AI.",
+              "Start your journey in data science with our internship at ByteUprise! Gain hands-on experience working on real-world projects, enhance your skills with industry-standard tools, and receive mentorship from experts. This internship is the perfect opportunity to build your expertise, collaborate with professionals, and kickstart your career in data science .",
             imageSrc: "/data.jpg", // Add image URL
             altText: "Data Science",
           },
           {
             title: "Java Programming",
             description:
-              "Learn Java programming and create robust, secure, and scalable applications. Master core concepts like object-oriented programming (OOP), Java frameworks, and backend development. Java is widely used in web development, mobile apps, and enterprise solutions. Stay ahead with the latest Java updates and best practices",
+              "Start your journey in java programming with our internship at ByteUprise! Gain hands-on experience working on real-world projects, enhance your skills with industry-standard tools, and receive mentorship from experts. This internship is the perfect opportunity to build your expertise, collaborate with professionals, and kickstart your career in java programming .",
             imageSrc: "/java.jpg", // Add image URL
             altText: "Java Programming",
           },
           {
             title: "Cyber Security",
             description:
-              "Step into the fast-paced world of cybersecurity with our hands-on internship! Learn how to protect digital assets, mitigate cyber threats, and master the latest cyber defense strategies. Work alongside industry experts, gain real-world experience, and build the skills needed to thrive in the ever-evolving field of ethical hacking, threat analysis, and information security.",
+              "Start your journey in cyber security with our internship at ByteUprise! Gain hands-on experience working on real-world projects, enhance your skills with industry-standard tools, and receive mentorship from experts. This internship is the perfect opportunity to build your expertise, collaborate with professionals, and kickstart your career in cyber security.",
             imageSrc: "/cyber.avif", // Add image URL
             altText: "Cyber Security",
           },
           {
             title: "Python Programming",
             description:
-              "Take your Python programming skills to the next level with our immersive internship! Get hands-on experience in software development, automation, web development, and data science. Work on real-world projects, collaborate with industry professionals, and master the skills needed for a thriving career in tech, AI, and machine learning.Start your journey toward becoming a Python expert today",
+              "Start your journey in python programming with our internship at ByteUprise! Gain hands-on experience working on real-world projects, enhance your skills with industry-standard tools, and receive mentorship from experts. This internship is the perfect opportunity to build your expertise, collaborate with professionals, and kickstart your career in python programming.",
             imageSrc: "/python.jpg", // Add image URL
             altText: "Python Programming",
           },
           {
             title: "UI/UX Designing",
             description:
-              "Join our UI/UX Design internship and bring your creativity to life! Learn by doing gain experience in user research, wireframing, prototyping, and interactive design. Work on real projects, collaborate with experts, and build the skills to create user-friendly digital experiences.",
+              "Start your journey in UI/UX designing with our internship at ByteUprise! Gain hands-on experience working on real-world projects, enhance your skills with industry-standard tools, and receive mentorship from experts. This internship is the perfect opportunity to build your expertise, collaborate with professionals, and kickstart your career in UI/UX designing.",
             imageSrc: "/UIUX.jpg", // Add image URL
             altText: "UI/UX Designing",
           },
           {
             title: "Artificial Intelligence",
             description:
-              "Explore the power of Artificial Intelligence (AI) and how it’s changing the world. Learn about machine learning, deep learning, automation, and AI-driven solutions. AI is shaping industries like healthcare, finance, and technology with smart innovations. Stay ahead with the latest AI trends and applications. Discover how AI technology can create a smarter future! ",
+              "Start your journey in artificial intelligence with our internship at ByteUprise! Gain hands-on experience working on real-world projects, enhance your skills with industry-standard tools, and receive mentorship from experts. This internship is the perfect opportunity to build your expertise, collaborate with professionals, and kickstart your career in artificial intelligence.",
             imageSrc: "/AI.jpg", // Add image URL
             altText: "Artificial Intelligence",
           },
