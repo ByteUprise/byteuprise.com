@@ -1,5 +1,5 @@
-// src/collections/Resources.ts
-import { CollectionConfig, PayloadRequest, Validate } from 'payload'  // Note the updated import
+// src/collections/User-Resources.ts
+import { CollectionConfig, PayloadRequest, Validate } from 'payload'
 
 // Define the Admin user type based on your Admins collection
 interface AdminUser {
@@ -10,11 +10,11 @@ interface AdminUser {
   [key: string]: any
 }
 
-export const Resources: CollectionConfig = {
-  slug: 'resources',
+export const User_Resources: CollectionConfig = {  // Changed from Resources to User_Resources
+  slug: 'user-resources',  // Updated slug to match new naming convention
   admin: {
     useAsTitle: 'title',
-    description: 'Manage resources like roadmaps and guides',
+    description: 'Manage resources like roadmaps and guides for users',
   },
   access: {
     create: ({ req }: { req: PayloadRequest }) => {
@@ -71,7 +71,7 @@ export const Resources: CollectionConfig = {
         } catch {
           return 'Please enter a valid URL'
         }
-      }) as Validate<string>,  // Type assertion to match Payload's Validate type
+      }) as Validate<string>,
     },
   ],
 }

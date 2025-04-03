@@ -1,103 +1,88 @@
+<<<<<<< HEAD
+import { CollectionConfig } from 'payload';
+import { Admin } from '../payload-types'; // Adjust path if needed
+
+const Internships: CollectionConfig = {
+=======
 // collections/Internships.ts
 import type { CollectionConfig } from 'payload'
 import { clientDB, userDB } from '../payload.config';
 export const Internships: CollectionConfig = {
+>>>>>>> 9c710e71cf7c60897a2f0575a739187f3bed2ba4
   slug: 'internships',
   admin: {
     useAsTitle: 'title',
+  },
+  access: {
+    read: () => true, // Public read access
+    create: ({ req }) => !!req.user && (req.user as Admin).role === 'admin',
+    update: ({ req }) => !!req.user && (req.user as Admin).role === 'admin',
+    delete: ({ req }) => !!req.user && (req.user as Admin).role === 'admin',
   },
   fields: [
     {
       name: 'title',
       type: 'text',
       required: true,
+      label: 'Internship Title',
     },
     {
-      name: 'type',
-      type: 'select',
-      options: [
-        { label: 'ByteStart (1 month)', value: 'bytestart' },
-        { label: 'ByteBoost (6 months)', value: 'byteboost' },
-        { label: 'BytePro (3 months)', value: 'bytepro' },
-      ],
+      name: 'description',
+      type: 'textarea',
       required: true,
-    },
-    {
-      name: 'subType',
-      type: 'select',
-      options: [
-        { label: 'Software Development', value: 'software' },
-        { label: 'Android Development', value: 'android' },
-        { label: 'Data Science', value: 'data-science' },
-        { label: 'UI/UX Design', value: 'ui-ux' },
-        { label: 'Artificial Intelligence', value: 'ai' },
-        { label: 'Web Development', value: 'web' },
-      ],
-      required: true,
-    },
-    {
-      name: 'isPaid',
-      type: 'checkbox',
-      defaultValue: false,
-      label: 'Paid Internship',
-    },
-    {
-      name: 'price',
-      type: 'number',
-      required: true,
-      admin: {
-        condition: (data) => Boolean(data?.isPaid),  // Only show if it's a paid internship
-      },
+      label: 'Description',
     },
     {
       name: 'duration',
-      type: 'number',
+      type: 'select',
+      options: [
+        { label: '1 Month', value: '1_month' },
+        { label: '3 Months', value: '3_months' },
+        { label: '6 Months', value: '6_months' },
+      ],
       required: true,
+      label: 'Duration',
+    },
+    {
+      name: 'stipend',
+      type: 'number',
+      required: false,
+      label: 'Stipend (in your currency)',
       admin: {
-        description: 'Duration in months',
+        description: 'Enter the stipend amount (leave blank if unpaid)',
       },
     },
     {
-      name: 'skillsDeveloped',
+      name: 'paidOrUnpaid',
+      type: 'radio',
+      options: [
+        { label: 'Paid', value: 'paid' },
+        { label: 'Unpaid', value: 'unpaid' },
+      ],
+      defaultValue: 'unpaid',
+      required: true,
+      label: 'Paid or Unpaid',
+    },
+    {
+      name: 'skillsRequired',
       type: 'array',
+      label: 'Skills Required',
+      minRows: 1,
       fields: [
         {
           name: 'skill',
           type: 'text',
           required: true,
+          label: 'Skill',
         },
       ],
     },
-    {
-      name: 'assignedTo',
-      type: 'relationship',
-      relationTo: 'admins',  // Links to the Admins collection (previously Users)
-      hasMany: true,
-      admin: {
-        description: 'Users assigned to this internship',
-      },
-    },
-    {
-      name: 'startDate',
-      type: 'date',
-      required: true,
-    },
-    {
-      name: 'endDate',
-      type: 'date',
-      required: true,
-    },
-    {
-      name: 'status',
-      type: 'select',
-      options: [
-        { label: 'Active', value: 'active' },
-        { label: 'Completed', value: 'completed' },
-        { label: 'Pending', value: 'pending' },
-      ],
-      defaultValue: 'pending',
-    },
   ],
+<<<<<<< HEAD
+};
+
+export { Internships };
+=======
   hooks: {
     afterChange: [
       async ({ doc, req }) => {
@@ -150,3 +135,4 @@ export const Internships: CollectionConfig = {
     ],
   },
 }
+>>>>>>> 9c710e71cf7c60897a2f0575a739187f3bed2ba4
