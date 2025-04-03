@@ -1,12 +1,12 @@
 "use client";
 
 import React, { useState } from "react";
+import Link from "next/link"; // Import Link
 import Image from "next/image";
 import Footer from "@/components/footer";
 import Header from "@/components/Header/Header";
 
 const UIUXDesignPage: React.FC = () => {
-  // State to keep track of the currently open dropdown
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
 
   const handleDropdownToggle = (id: string) => {
@@ -15,27 +15,22 @@ const UIUXDesignPage: React.FC = () => {
 
   return (
     <div className="bg-black text-white min-h-screen">
-      {/* Header Section */}
       <Header />
 
       <div className="bg-black text-white font-sans">
-        {/* Header Section */}
         <div className="flex flex-col md:flex-row items-center justify-between px-[20px] md:px-[105px]">
-          {/* Left Side: Text Content */}
           <div className="md:w-1/2 text-center md:text-left mt-16 md:mt-[-146px] p-8">
             <h1 className=" text-[32px] md:text-7xl font-bold mb-6">UI/UX Design</h1>
-            <p className="mt-4 mb-4  text-justify md:text-2xl text-[16px] text-gray-300">
-             
-                  Transform your ideas into visually stunning and user-friendly experiences.
-                Our UI/UX design services focus on intuitive navigation, responsive layouts, 
-                and seamless user interactions, ensuring an engaging and optimized digital presence. We blend creativity with functionality
-                  to enhance user satisfaction and drive business success.
+            <p className="mt-4 mb-4 text-justify md:text-2xl text-[16px] text-gray-300">
+              Transform your ideas into visually stunning and user-friendly experiences.
+              Our UI/UX design services focus on intuitive navigation, responsive layouts,
+              and seamless user interactions, ensuring an engaging and optimized digital presence. We blend creativity with functionality
+              to enhance user satisfaction and drive business success.
             </p>
           </div>
 
-          {/* Right Side: Image Placeholder */}
           <div className="md:w-1/2 flex justify-center ">
-            <div className="w-full md:w-[860px]  md:h-[860px] rounded-lg flex items-center justify-center">
+            <div className="w-full md:w-[860px] md:h-[860px] rounded-lg flex items-center justify-center">
               <Image
                 src="/images/uiuxcube.gif"
                 alt="UI/UX Cube"
@@ -51,7 +46,7 @@ const UIUXDesignPage: React.FC = () => {
           <h2 className="text-[32px] md:text-5xl p-5 mb-16 font-bold text-white">Streamlining the Development Journey</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-8 px-[20px] md:px-[105px]">
             {/* Card 1 */}
-            <div className="p-4 bg-white rounded-lg shadow-2xl     hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
+            <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
               <div className="flex justify-center">
                 <Image
                   src="/images/uiuximg1.png"
@@ -127,7 +122,7 @@ const UIUXDesignPage: React.FC = () => {
             We offer creatively elegant and functionally articulate designs for
             enhancing your visual presence.
           </p>
-          <button className="w-[160px] px-6 py-2 rounded-s-full rounded-e-full bg-[white] border-[1px] border-[#8C52FF] hover:bg-transparent hover:border-white duration-300 m-2 text-black flex justify-center items-center relative overflow-hidden">
+          <Link href="/letsConnect" className="w-[160px] px-6 py-2 rounded-s-full rounded-e-full bg-[white] border-[1px] border-[#8C52FF] hover:bg-transparent hover:border-white duration-300 m-2 text-black flex justify-center items-center relative overflow-hidden">
             <span className="relative z-10 mr-6">Read More</span>
             <svg
               width="30"
@@ -139,7 +134,7 @@ const UIUXDesignPage: React.FC = () => {
             >
               <path d="M21.883 12l-7.527 6.235.644.765 9-7.521-9-7.479-.645.764 7.529 6.236h-21.884v1h21.883z" />
             </svg>
-          </button>
+          </Link>
         </div>
 
         {/* Serving Every Industry */}
@@ -152,7 +147,6 @@ const UIUXDesignPage: React.FC = () => {
             Trust our designing process and skills as they will leave a positive and healthy brand perception on your users.
           </p>
           <div className="space-y-8 py-8 px-[20px] md:px-[105px] md:py-32 gap-8">
-            {/* Dropdowns */}
             {["supplychain", "ondemand", "conglomerate", "otherindustries"].map((industry) => (
               <div
                 key={industry}

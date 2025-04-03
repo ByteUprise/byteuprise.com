@@ -2,6 +2,7 @@
 
 import React from "react";
 import Image from "next/image";
+import Link from "next/link"; 
 import Footer from "@/components/footer";
 import Header from "@/components/Header/Header";
 
@@ -118,6 +119,7 @@ const EcommerceSolutionsPage: React.FC = () => {
           <p className="text-gray-200 py-5 mb-4 md:text-2xl text-[16px]">
           Our team provides around-the-clock monitoring to identify and resolve issues before they impact your operations. You’ll always have expert support when you need it the most.
           </p>
+          <Link href="/letsConnect">
           <button className="dm-sans w-[160px] px-6 py-2 rounded-s-full rounded-e-full bg-[white] border-[1px] border-[#8C52FF] :bg-transparent :border-white -all duration-300 m-2 text-black flex justify-center items-center relative overflow-hidden">
             <span className="relative z-10 mr-6">Read More</span>
             <svg
@@ -131,7 +133,7 @@ const EcommerceSolutionsPage: React.FC = () => {
               <path d="M21.883 12l-7.527 6.235.644.765 9-7.521-9-7.479-.645.764 7.529 6.236h-21.884v1h21.883z" />
             </svg>
           </button>
-
+          </Link>
           {/* Add this style block */}
           <style jsx>{`
     .svg-animation {
