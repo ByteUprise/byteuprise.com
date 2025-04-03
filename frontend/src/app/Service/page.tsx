@@ -112,18 +112,18 @@ export default function Home() {
           <div className="flex  flex-col-reverse md:grid grid-cols-1 lg:grid-cols-2 gap-4 items-center">
             {/* Left Column */}
             <section className="md:relative  pt-2 lg:pt-0 pb-14 md:w-[1134px]">
-              <h1 className="uppercase  text-center sm:text-left text-[40px] md:text-[70px] leading-tight font-bold inter-800 text-white italic pt-2">
-                CONNECTING YOU TO THE {" "}
-                <span className="inter-100-italic text-white font-normal">WORLD</span>
-                EXPLORE {" "}
+              <h1 className="uppercase  text-center sm:text-left text-[40px] md:text-[40px] leading-tight font-bold inter-800 text-white italic pt-2">
+              DISCOVER, EXPLORE, AND {" "}
+                <span className="inter-100-italic text-white font-normal">EXPERIENCE </span><br />
+                MORE {" "}
                 <span className="text-[#8357DA] transition-all duration-500   font-normal">
                   {technologies[currentTech]}
                 </span>
               </h1>
               <p className="pt-12 text-center md:text-left text-[16px] inter-100 text-gray-400 md:text-lg">
-                Embark on a transformative journey with ByteUprise<br className="hidden md:block"  />
-                Dreams evolve into skills, aspirations flourish into expertise.<br className="hidden md:block" />
-                Join us, where visionary paths converge into real-world mastery.
+                  Start your journey with ByteUprise and witness the transformation!<br className="hidden md:block"  />
+                  Your dreams become life skills, and your aspirations evolve into expertise. <br className="hidden md:block" />
+                  Join us to help make your dreams a reality.
               </p>
               <div className="flex justify-center md:justify-start py-8">
                 <button className="border-[1.5px] border-[#8357DA] border-solid rounded-2xl text-[#8357DA] px-5 text-xs py-2 mr-6 hover:bg-[#8357DA] hover:text-white transition-all duration-300"

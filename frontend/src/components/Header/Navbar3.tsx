@@ -7,28 +7,28 @@ export const blogPosts= [
     title: "Industry trends",
     description:
       "In-depth articles on the latest trends in web development, machine learning, digital marketing, AI, cybersecurity, and more. These articles provide forecasts on how these industries are evolving.",
-    link: "/industry-trends", // Added link
+    link: "/OurInsights/Blog/IndustryTrends", // Added link
   },
   {
     id: 2,
     title: "Coding Tutorials",
     description:
       "Practical, step-by-step coding guides covering everything from front-end web development (HTML, CSS, JavaScript) to complex machine learning algorithms and Python programming",
-    link: "/coding-tutorials", // Added link
+    link: "/OurInsights/Blog/codingTutorial", // Added link
   },
   {
     id: 3,
     title: "Career Advice",
     description:
       "Articles offering tips on entering tech fields, acing interviews, building resumes, advancing skills, and finding internships or job opportunities",
-    link: "/career-advice", // Added link
+    link: "/OurInsights/Blog/CareerAdvice", // Added link
   },
   {
     id: 4,
     title: "Tech News",
     description:
       "Updates on new technologies, tools, and software that are shaping the industry",
-    link: "/tech-news", // Added link
+    link: "/OurInsights/Blog/TechNews", // Added link
   },
 ];
 
@@ -38,28 +38,28 @@ export const resources= [
     title: "Internship Tracks",
     description:
       "Detailed outlines of various internship programs, including objectives, skills developed, and outcomes.",
-    link: "/internship-tracks", // Added link
+    link: "/OurInsights/Resources/InternshipTracks", // Added link
   },
   {
     id: 2,
     title: "Roadmaps",
     description:
       "Comprehensive guides that map out the learning path for various fields, such as web development, data science, and AI, helping users navigate their career paths effectively.",
-    link: "/roadmaps", // Added link
+    link: "/OurInsights/Resources/RoadMaps", // Added link
   },
   {
     id: 3,
     title: "Learning Materials",
     description:
       "Curated resources, such as articles, videos, and exercises, to supplement learning in specific areas.",
-    link: "/learning-materials", // Added link
+    link: "/OurInsights/Resources/LearningMaterials", // Added link
   },
   {
     id: 4,
     title: "E-Books",
     description:
       "In-depth resources on topics like web development, machine learning, and digital marketing that users can download for free.",
-    link: "/ebooks", // Added link
+    link: "/OurInsights/Resources/Ebooks", // Added link
   },
 ];
 
@@ -74,7 +74,7 @@ const Navbar3: FC = () => {
 
   return (
     <div className="inline-block group py-5">
-      <span className="group-hover:text-[#8C52FF] tracking-[-0.23px] cursor-pointer">
+      <span className="group-hover:text-[#8C52FF] text-white tracking-[-0.23px] cursor-pointer">
         Our Insights
       </span>{" "}
       <Image

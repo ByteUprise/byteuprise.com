@@ -53,47 +53,45 @@ export default function Card() {
   ];
 
   return (
-    <div className="bg-black text-white lg:pl-16  lg:pr-16 pb-20 lg:pt-20 md:pt-20 sm:pt-20 pt-80">
-      {/* CODE FOR 6 CARD */}
+    <div className="bg-black text-white mx-[20px] md:mx-[90px]  pb-20 pt-20 sm:pt-20 md:pt-20 lg:pt-20">
+      {/* Grid for 6 Cards */}
+<div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 lg:gap-6  px-2 sm:px-4 lg:px-6 mb-10">
+  {cardData.map((item, idx) => (
+    <div
+      key={idx}
+      className="w-full  h-[220px] bg-custom-gradient-2 hover:bg-custom-gradient rounded-lg border border-white p-6 flex flex-col items-start text-left justify-between"
+    >
+      <Image src={item.image} height={60} width={60} alt="icon" />
+      <h1 className="text-4xl font-bold">{item.count}</h1>
+      <p className="text-xl">{item.title}</p>
+    </div>
+  ))}
+</div>
 
-      <div className="flex flex-wrap justify-center gap-10 lg:pb-28">
-        {cardData.map((item, idx) => (
-          <div
-            key={idx}
-            className="h-[150px] w-[350px] bg-custom-gradient-2 hover:bg-custom-gradient rounded-[10px] border border-[white]"
-          >
-            <div className="mt-4 ml-4">
-              <Image src={item.image} height={40} width={40} alt="image"/>
-            </div>
-            <h1 className="pl-4 pt-2 text-[32px] font-bold">{item.count}</h1>
-            <p className="pl-4 ">{item.title}</p>
-          </div>
-        ))}
+
+      {/* 2 Large Cards Section */}
+<div className="grid grid-cols-1 md:grid-cols-2 justify-center gap-8 sm:gap-10 pt-20 px-2 sm:px-4 lg:px-6 mb-10">
+  {card2Data.map((item, idx) => (
+    <div
+      key={idx}
+      className="w-full  min-h-[400px] bg-black rounded-[12px] border border-white p-8 md:pb-10 flex flex-col justify-start items-start text-left"
+    >
+      {/* Heading - Left Aligned */}
+      <h1 className="font-bold text-[36px] sm:text-[42px] lg:text-[48px]">{item.Heading}</h1>
+
+      {/* Image - Increased Size & Alignment Fixed */}
+      <div className="h-full w-full flex justify-center items-center mt-auto">
+        <Image
+          src={item.Image}
+          height={450} 
+          width={650}  
+          className="max-w-full max-h-[450px] object-contain  md:mt-2" 
+          alt="image"
+        />
       </div>
-
-      {/* CODE FOR 2 CARD */}
-
-      <div className="flex flex-wrap  justify-center gap-8 pt-20  pl-[10px] pr-[10px] lg:p-0">
-        {card2Data.map((item, idx) => (
-          <div
-            key={idx}
-            className="h-[450px] w-[550px] bg-black rounded-[10px] border border-white mt-20 pl-[10px]"
-          >
-            <h1 className="font-bold lg:text-[50px] pl-8 pt-2 md:text-[40px] md:text-center text-[40px]">
-              {item.Heading}
-            </h1>
-            <div className="h-[420px] w-[100%]  item-center ">
-              <Image
-                src={item.Image}
-                height={300}
-                width={300}
-                className="w-[100%] pl-8 pr-8 lg:pt-4 pt-16"
-                alt="image"
-              />
-            </div>
-          </div>
-        ))}
-      </div>
+    </div>
+  ))}
+</div>
     </div>
   );
 }

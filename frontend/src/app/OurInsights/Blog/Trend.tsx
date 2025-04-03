@@ -85,7 +85,7 @@ export default function Trend () {
   ];
 
   return (
-    <div className="bg-black text-white pb-20">
+    <div className="bg-black text-white pb-20 pt-24">
       <div className="flex sm:pl-10 sm:pr-10 sm:justify-between  justify-center flex-wrap">
         <div>
           <h1 className="text-2xl font-bold mt-4 sm:mt-0 lg:pl-16 lg:pr-16">Latest Trends</h1>
@@ -101,7 +101,7 @@ export default function Trend () {
       </div>
 
       {/* CARD PART */}
-      <div className="    mt-10 lg:pl-16 lg:pr-16 flex flex-wrap gap-5 pl-2 pr-2 md:pl-16 md:pr-16 sm:pl-16 sm:pr-16 ">
+      <div className="    mt-10  flex flex-wrap justify-center gap-5 pl-2 pr-2 ">
         {data.map((item, idx) => (
           <div
             key={idx}

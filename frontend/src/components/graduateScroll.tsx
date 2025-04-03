@@ -18,49 +18,51 @@ const Graduates: Graduate[] = [
   {
     name: 'kiran kumar',
     profession: 'Founder of folcunX',
-    description: 'Lorem ipsum dolor, sit amet consectetur adipisicing elit. ',
-    image: '/images/graduate.png'
-  }, {
-    name: 'kiran kumar',
-    profession: 'Founder of folcunX',
-    description: 'Lorem ipsum dolor, sit amet consectetur adipisicing elit. ',
-    image: '/images/graduate.png'
+    description: 'Pain itself, sit with love, pure from faults. ',
+    image: '/images/newgraduate.png'
+  }, 
+  {
+    name: 'Ravi Sharma',
+    profession: 'CEO of TechInnovate',
+    description: 'Innovation is the key to progress, embrace challenges and grow.',
+    image: '/images/newgraduate1.png'
   },
   {
-    name: 'kiran kumar',
-    profession: 'Founder of folcunX',
-    description: 'Lorem ipsum dolor, sit amet consectetur adipisicing elit.',
-    image: '/images/graduate.png'
-  }, {
-    name: 'kiran kumar',
-    profession: 'Founder of folcunX',
-    description: 'Lorem ipsum dolor, sit amet consectetur adipisicing elit. ',
-    image: '/images/graduate.png'
+    name: 'Neha Patel',
+    profession: 'Lead Developer at CodeCraft',
+    description: 'Code is art, and every line tells a story of creativity and passion.',
+    image: '/images/newgraduate2.png'
+  }, 
+  {
+    name: 'Amit Gupta',
+    profession: 'Founder of GreenTech Solutions',
+    description: 'Sustainability is the future, and change begins with the first step.',
+    image: '/images/newgraduate3.png'
   }
 ];
 const Graduates1: Graduate1[] = [
   {
-    name: 'kiran kumar',
+    name: '',
     profession: 'Founder of folcunX',
-    description: 'Lorem ipsum dolor,sit amet consectetur adipisicing elit. .',
-    image: '/images/graduate.png'
+    description: 'Pain itself, sit with love, pure from faults.',
+    image: '/images/newgraduate.png'
   },
   {
-    name: 'kiran kumar',
-    profession: 'Founder of folcunX',
-    description: 'Lorem ipsum dolor,sit amet consectetur adipisicing elit. ',
-    image: '/images/graduate.png'
+    name: 'Ravi Sharma',
+    profession: 'CEO of TechInnovate',
+    description: 'Innovation is the key to progress, embrace challenges and grow.',
+    image: '/images/newgraduate1.png'
   },
   {
-    name: 'kiran kumar',
-    profession: 'Founder of folcunX',
-    description: 'Lorem ipsum dolor,sit amet consectetur adipisicing elit.',
-    image: '/images/graduate.png'
+    name: 'Neha Patel',
+    profession: 'Lead Developer at CodeCraft',
+    description: 'Code is art, and every line tells a story of creativity and passion.',
+    image: '/images/newgraduate2.png'
   }, {
-    name: 'kiran kumar',
-    profession: 'Founder of folcunX',
-    description: 'Lorem ipsum dolor,sit amet consectetur adipisicing elit. ',
-    image: '/images/graduate.png'
+    name: 'Amit Gupta',
+    profession: 'Founder of GreenTech Solutions',
+    description: 'Sustainability is the future, and change begins with the first step.',
+    image: '/images/newgraduate3.png'
   }
 ];
 const GraduateScroll = () => {
@@ -84,7 +86,7 @@ const GraduateScroll = () => {
                   <h1 className='text-white font-bold'>{item.name}</h1>
                   <p className='text-white'>{item.profession}</p>
                   <div className='mt-4'>
-                  <p className='text-white'>Lorem ipsum dolor, sit amet consectetur <br/> adipisicing elit.Ipsa nostrum labore<br/> dolor facilis,nesciunt.</p>
+                  <p className='text-white'>Pain itself, sit with love, pure from faults. <br/> Elite in advertising. Our work itself is easy, <br/>unknown.</p>
                   </div>
                 </div>
               </div>
@@ -109,7 +111,7 @@ const GraduateScroll = () => {
                   <h1 className='text-white font-bold'>{item.name}</h1>
                   <p className='text-white'>{item.profession}</p>
                   <div className='mt-4'>
-                  <p className='text-white'>Lorem ipsum dolor, sit amet consectetur <br/> adipisicing elit.Ipsa nostrum labore<br/> dolor facilis,nesciunt.</p>
+                  <p className='text-white'>Pain itself, sit with love, pure from faults. <br/> Elite in advertising. Our work itself is easy, <br/>unknown.</p>
                   </div>
                 </div>
               </div>
@@ -134,7 +136,7 @@ const GraduateScroll = () => {
                   <h1 className='text-white font-bold'>{item.name}</h1>
                   <p className='text-white'>{item.profession}</p>
                   <div className='mt-4'>
-                  <p className='text-white'>Lorem ipsum dolor, sit amet consectetur <br/> adipisicing elit.Ipsa nostrum labore<br/> dolor facilis,nesciunt.</p>
+                  <p className='text-white'>Pain itself, sit with love, pure from faults. <br/> Elite in advertising. Our work itself is easy, <br/>unknown.</p>
                   </div>
                 </div>
               </div>

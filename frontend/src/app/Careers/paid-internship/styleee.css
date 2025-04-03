@@ -1,0 +1,10 @@
+
+.card{
+    background: linear-gradient(127.46deg, #000000 2.36%, #000000 74.42%, rgba(140, 82, 255, 0) 104.87%);
+
+    border: 1.7px solid;
+
+    border-image-source: linear-gradient(90deg, #313131 0%, #262626 63.1%, rgba(140, 82, 255, 0.4) 100%);
+    
+    
+}

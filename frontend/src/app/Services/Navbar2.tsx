@@ -16,7 +16,7 @@ export const webPackages= [
     icon: "/images/Vector11.png",
     description:
       "Comprehensive site for growing business: multi-pages, SEO, analytics, and lead forms.",
-    link: "/business-web-package", // Link added
+    link: "/WebDevelopmentPackages/BusinessWebPackage", // Link added
   },
   {
     id: 3,
@@ -24,7 +24,7 @@ export const webPackages= [
     icon: "/images/Group 19.png",
     description:
       "Scalable solution for large organizations custom design, APIs, e-commerce, SEO, security.",
-    link: "/enterprise-web-package", // Link added
+    link: "/WebDevelopmentPackages/EnterpriseWebPackage", // Link added
   }
 ];
 
@@ -130,7 +130,7 @@ const Navbar2: FC = () => {
   
   return (
     <div className="inline-block group py-5">
-      <span className="group-hover:text-[#8C52FF] tracking-[-0.23px] cursor-pointer">
+      <span className="group-hover:text-[#8C52FF] text-white tracking-[-0.23px] cursor-pointer">
         Services We Provide
       </span>{" "}
       <Image

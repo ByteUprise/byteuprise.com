@@ -50,7 +50,7 @@ export default function Update() {
         <h1 className="bg-black text-white sm:pl-20 text-xl font-bold sm:pt-10 text-center sm:text-start pt-5 pb-5">
         Latest Updates
       </h1>
-      <div className="flex  flex-wrap bg-black pb-5 gap-10  px-2 md:px-16 justify-center lg:justify-start md:justify-start sm:justify-start  ">
+      <div className="flex  flex-wrap bg-black pb-5 gap-10  px-2 md:px-16 justify-center ">
         {Data.map((item, idx) => (
           <div key={idx} className="pt-4  md:h-[350px] md:w-[100%] lg:w-[350px] relative overflow-hidden">
             {" "}

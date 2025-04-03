@@ -39,7 +39,7 @@ export default function Categories () {
         Explore the latest trend across the across different industires{" "}
       </p>
 
-      <div className="flex  flex-wrap  items-center gap-4 justify-center pb-20 pt-20  lg:pl-16 lg:pr-16 ">
+      <div className="flex  flex-wrap  items-center gap-4 justify-center md:justify-between pb-20 pt-20 px-12 ">
         {data.map((item, idx) => (
           <div className="flex  mt-4 " key={idx} >
             <div>

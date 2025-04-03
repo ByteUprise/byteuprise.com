@@ -91,7 +91,9 @@ const OurTeam = () => {
         <section className='px-[20px] md:px-[105px] mb-24'>
             <h1 className='text-white text-center font-bold lg:text-5xl  text-[32px] mb-12 md:mb-24 mt-16'>Our Vision</h1>
             <div className='grid grid-cols-1 md:grid-cols-2 gap-16'>
-                <p className='lg:text-2xl  text-[16px] text-center'>We aim to innovate and create impactful digit experiences that empower brands to succeed and connect meaningfully with their audiences in a dynamic digital landscape. We aim to innovate and create impactful digit experiences that empower brands to succeed and connect meaningfully with their audiences in a dynamic digital landscape.</p>
+                <p className='lg:text-2xl text-justify text-[16px] text-center'>We will empower the brands to create meaningful connections with their
+                     audiences in the digital world arising now and later. Our sights are aimed at improving brand engagement, digital transformation, and user experience by
+                     using advanced technology and original ideas.</p>
                 <div className='flex flex-col md:flex-row gap-20 md:pl-0 md:ml-0 pl-2 ml-16'>
                     <Image src={'/team3.png'} alt='team' width={200} height={200} className='team' id='team1'></Image>
                     <Image src={'/team2.png'} alt='team' width={200} height={200} className='team' id='team2'></Image>
@@ -124,8 +126,8 @@ const OurTeam = () => {
                     <Image src={'/team2.png'} alt='team' width={200} height={200} className='team' id='team2'></Image>
                 </div>
                 <div className=' md:w-1/3 relative md:left-[-70px] mb-20 mt-20 md:mb-0 md:mt-0 px-2'>
-                    <h1 className='text-white text-center font-bold lg:text-4xl text-[32px] md:text-4xl mb-4'>Where Creativity meets cutting edge technology</h1>
-                    <p className='lg:text-xl text-[16px] text-center'>We believe in the power of creativity to transform ideas into impactful digital experiences. Founded with a passion for innovation, we are a team of visionary creators. Strategic thinkers and tech professionals dedicated to bringing your trend’s story to</p>
+                    <h1 className='text-white text-justify font-bold lg:text-4xl text-[32px] md:text-4xl mb-4'>Where Creativity meets cutting edge technology</h1>
+                    <p className='lg:text-xl text-[16px] text-justify'>We believe in the power of creativity to transform ideas into impactful digital experiences. Founded with a passion for innovation, we are a team of visionary creators. Strategic thinkers and tech professionals dedicated to bringing your trend’s story.</p>
                 </div>
                 <div className='flex flex-col gap-20  md:w-1/3'>
                     <Image src={'/team2.png'} alt='team' width={200} height={200} className='team' id='team2'></Image>

@@ -112,7 +112,7 @@ export default function Article() {
       </div>
 
       {/* CARD PART */}
-      <div className=" flex flex-wrap  pl-3 pr-2 gap-4 " >
+      <div className=" flex flex-wrap justify-center  gap-4 " >
         {data.map((item, idx) => (
           <div
             key={idx}

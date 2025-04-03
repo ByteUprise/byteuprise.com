@@ -5,7 +5,7 @@ import { FaArrowRightLong } from "react-icons/fa6";
 import { MouseEvent } from "react";
 import "../../../../components/Buttons/Button.css";
 import Image from "next/image";
-
+import Link from "next/link";
 export default function Categories() {
   const handleMouseEnter = (e: MouseEvent<HTMLButtonElement>) => {
     const button = e.currentTarget;
@@ -29,7 +29,7 @@ export default function Categories() {
       id: 1,
       title: "Digital Marketing",
       description:
-        "Discover the latest digital marketing trends and strategies in our upcoming webinar. Register now to learn from expert speakers on social media marketing.",
+        "Learn how to create  web applications from the ground up. Explore cutting-edge frameworks, best coding practices, and insights from actual projects by attending our expert-led webinar.",
       speaker: "Michael Smith",
       date: "Mon 12 March",
       time: "01:00PM - 03:00PM",
@@ -38,9 +38,9 @@ export default function Categories() {
 
     {
       id: 2,
-      title: "Digital Marketing",
+      title: "FullStack Development",
       description:
-        "Discover the latest digital marketing trends and strategies in our upcoming webinar. Register now to learn from expert speakers on social media marketing.",
+        "Learn how to build powerful web applications from the ground up. In this webinar, industry experts will guide you through modern frameworks, best coding practices.",
       speaker: "Michael Smith",
       date: "Mon 12 March ",
       time: "01:00PM - 03:00PM",
@@ -115,6 +115,7 @@ export default function Categories() {
                   />
                 </div>
                 <div className="main md:mt-10  md:px-6 sm:mt-14 mt-40 lg:mt-48 ">
+                  <Link href='/OurInsights/SuccessStories/WebinarRegistration'>
                   <button
                     onMouseEnter={handleMouseEnter}
                     onMouseLeave={handleMouseLeave}
@@ -124,6 +125,7 @@ export default function Categories() {
                     Register now
                     <FaArrowRightLong className="inline-block pl-1 text-[#8C52FF] group-hover:text-white transition-colors duration-200" />
                   </button>
+                  </Link>
                 </div>
               </div>
             </div>

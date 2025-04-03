@@ -42,11 +42,9 @@ const ValuePage: React.FC = () => {
             <br />
             Connecting Startups and Customers
           </h1>
-          <p className="text-[16px] md:text-xl text-gray-300 mb-6 md:mb-12 leading-relaxed max-w-4xl">
-            At ByteUprise, we bridge the gap between innovative startups and customers
-            looking for cutting-edge solutions. Whether you&apos;re a startup ready to showcase
-            your ideas or a customer seeking tailored products and services, we provide the
-            perfect platform to connect, grow, and succeed together.
+          <p className="text-[16px] md:text-xl text-justify text-gray-300 mb-6 md:mb-12 leading-relaxed max-w-4xl">
+            At ByteUprise, we bridge the gap between innovative startups and guests looking for cutting- edge results. Whether you are a incipiency ready to showcase your ideas or a 
+            client seeking acclimatized products and services , we give the perfect platform to connect grow, and succeed together.
           </p>
           <div className="flex justify-center space-x-6">
             <button className="bg-purple-600 text-white text-[16px] md:text-lg font-medium py-1 md:py-4 px-1 md:px-8 rounded-full hover:bg-purple-800 hover:scale-105 transition duration-300">

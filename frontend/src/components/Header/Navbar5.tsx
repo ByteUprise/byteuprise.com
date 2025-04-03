@@ -12,7 +12,7 @@ export const navSections= [
   {
     title: "Life at ByteUprise",
     items: [
-      { label: "Your Journey Here", link: "/Careers/journey" },
+      { label: "Your Journey Here", link: "/Careers/YourJourney" },
       { label: "Perks & Benefits", link: "/Careers/PerksBenefits" },
       { label: "Our Community", link: "/Careers/Community" },
       { label: "Work Culture", link: "/Careers/WorkCulture" },
@@ -22,9 +22,9 @@ export const navSections= [
   {
     title: "Jobs and Internships",
     items: [
-      { label: "Paid Internship", link: "/paid-internship" },
-      { label: "Stipend Internship", link: "/stipend-internship" },
-      { label: "Free Internship", link: "/free-internship" },
+      { label: "Paid Internship", link: "/Careers/paid-internship" },
+      { label: "Stipend Internship", link: "/Careers/Stipend-Internship" },
+      { label: "Free Internship", link: "/Careers/Free-Internship" },
     ],
   },
 ];
@@ -32,7 +32,7 @@ export const navSections= [
 const Navbar5: React.FC = () => {
   return (
     <div className="inline-block group py-5">
-      <span className="group-hover:text-[#8C52FF] tracking-[-0.23px] cursor-pointer">
+      <span className="group-hover:text-[#8C52FF] text-white tracking-[-0.23px] cursor-pointer">
         Careers
       </span>{" "}
       <Image

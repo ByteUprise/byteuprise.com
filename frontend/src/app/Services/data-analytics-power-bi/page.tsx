@@ -16,7 +16,7 @@ const EcommerceSolutionsPage: React.FC = () => {
         <div className=" flex flex-col md:flex-row items-center justify-between px-[20px] md:px-[105px]">
           {/* Left Side: Text Content */}
           <div className="md:w-1/2 text-center md:text-left text-top   mt-16 md:mt-36 ">
-            <h1 className="text-[32px] md:text-7xl font-bold mb-8">
+            <h1 className="text-[32px] md:text-6xl font-bold mb-8">
               Data Analytics & Power BI
             </h1>
             <p className="mt-4 mb-4 md:text-2xl text-[16px]  text-gray-300">
@@ -29,14 +29,14 @@ const EcommerceSolutionsPage: React.FC = () => {
           </div>
 
           {/* Right Side: Image Placeholder */}
-          <div className="md:w-1/2 flex justify-center mt-8 md:mt-36">
-            <div className="md:w-[600px] md:h-[50px] rounded-lg flex items-center justify-center  ">
+          <div className="md:w-1/2 flex justify-center mt-8 md:mt-[250px]">
+            <div className="md:w-[600px] md:h-[10px] rounded-lg flex items-center justify-center  ">
               {/* Replace the div below with your actual image */}
               <Image
                 src="/data Anyalytcis.jpg"
                 alt="Ecommerce Illustration"
                 width={600}
-                    height={50}
+                    height={10}
                 className=" rounded-lg"
               />
             </div>

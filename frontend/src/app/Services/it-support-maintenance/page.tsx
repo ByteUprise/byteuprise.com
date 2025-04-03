@@ -20,7 +20,7 @@ const EcommerceSolutionsPage: React.FC = () => {
             IT Support & Maintenance
             </h1>
             <p className="mt-4 mb-4 md:text-2xl text-[16px] text-gray-300">
-            IT systems are the backbone of any modern business. Our IT Support & Maintenance services are designed to keep your technology running smoothly, providing proactive monitoring, troubleshooting, and efficient solutions. We ensure minimal downtime, so you can focus on what matters most—growing your business.
+            Your business relies on technology keep it running smoothly with our IT support and maintenance services. We provide proactive monitoring, troubleshooting, and fast issue resolution to minimize downtime and maximize efficiency. With  system maintenance, and security updates, we ensure your IT infrastructure stays reliable, so you can focus on growing your business without disruptions.
             </p>
           </div>
 

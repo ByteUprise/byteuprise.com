@@ -63,7 +63,7 @@ const SoftwareDevelopment = () => {
         <section className='px-[20px] md:px-[105px]  grid drid-cols-1 md:grid-cols-2 '>
           <div className=' mt-24 md:mt-36 flex flex-col gap-8'>
             <h1 className='text-white font-bold text-[40px] md:text-5xl md:text-6xl'>Launch Your Career in <span className='text-[#8C52FF]'>Software Development</span></h1>
-            <p className='text-white text-[24px] md:text-2xl'>Join our internship program and work on real projects with experienced designers.Learn modern tools and methodologies while building your portfilio.</p>
+            <p className='text-white text-justify text-[24px] md:text-2xl'>Join our  Software Development internship program and work on real projects with experienced professionals.Learn modern tools and methodologies while building your portfolio.</p>
             <Startapplicationbutton/>
           </div>
           <div className='p-4 mt-16 md:mt-36 mx-auto'>

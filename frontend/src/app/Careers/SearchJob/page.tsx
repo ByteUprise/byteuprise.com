@@ -11,44 +11,44 @@ const jobListings = [
   {
     title: 'Product Designer',
     department: 'Design',
-    location: 'San Francisco, CA',
+    location: 'India',
     labels: ['Full-time', 'Hybrid', 'Mid Level'],
-    description: 'Join our design team to create beautiful and intuitive user experiences. You\'ll work closely with product and engineering teams to bring designs to life.'
+    description: 'Work with us to create stunning, intuitive experiences. To make concepts a reality, work together with engineering and product!.'
   },
   {
     title: 'Senior Software Engineer',
     department: 'Engineering',
-    location: 'New York, NY',
+    location: 'India',
+    labels: ['Full-time', 'Remote', 'Senior Level'],
+    description: 'Join our team as a Senior Software Engineer and play a key role in developing core products and scaling infrastructure. Work on impactful projects, collaborate with top talent, and help shape the future of our technology!'
+  },
+  {
+    title: 'Product Manager',
+    department: 'Product',
+    location: 'India',
+    labels: ['Full-time', 'Hybrid', 'Mid Level'],
+    description: 'We are looking for a Product Manager to guide strategy, stimulate creativity, and collaborate with our team to create significant solutions. '
+  },
+  {
+    title: 'Web Developer',
+    department: 'development',
+    location: 'India',
+    labels: ['Full-time', 'Hybrid', 'Mid Level'],
+    description: 'We are hiring a Web Developer to build fast, user-friendly websites and collaborate on innovative digital solutions. Join us!'
+  },
+  {
+    title: 'Senior Software Engineer',
+    department: 'Engineering',
+    location: 'India',
     labels: ['Full-time', 'Remote', 'Senior Level'],
     description: 'We\'re looking for a Senior Software Engineer to join our growing team. You\'ll be working on our core products and helping to scale our infrastructure.'
   },
   {
     title: 'Product Manager',
     department: 'Product',
-    location: 'London, UK',
+    location: 'India',
     labels: ['Full-time', 'Hybrid', 'Mid Level'],
-    description: 'We\'re seeking an experienced Product Manager to lead our product initiatives. You\'ll work with cross-functional teams to define and execute product strategy.'
-  },
-  {
-    title: 'Product Designer',
-    department: 'Design',
-    location: 'San Francisco, CA',
-    labels: ['Full-time', 'Hybrid', 'Mid Level'],
-    description: 'Join our design team to create beautiful and intuitive user experiences. You\'ll work closely with product and engineering teams to bring designs to life.'
-  },
-  {
-    title: 'Senior Software Engineer',
-    department: 'Engineering',
-    location: 'New York, NY',
-    labels: ['Full-time', 'Remote', 'Senior Level'],
-    description: 'We\'re looking for a Senior Software Engineer to join our growing team. You\'ll be working on our core products and helping to scale our infrastructure.'
-  },
-  {
-    title: 'Product Manager',
-    department: 'Product',
-    location: 'London, UK',
-    labels: ['Full-time', 'Hybrid', 'Mid Level'],
-    description: 'We\'re seeking an experienced Product Manager to lead our product initiatives. You\'ll work with cross-functional teams to define and execute product strategy.'
+    description: 'We are looking for a Product Manager to guide strategy, stimulate creativity, and collaborate with our team to create significant solutions.'
   }
 ];
 
@@ -68,7 +68,7 @@ export default function SearchJob(){
     <main className='bg-black text-white'>
          <Header />
         <div className='md:flex md:flex-row px-4 md:px-20 py-10 md:py-0'>
-          <div className="w-full md:w-[300px] bg-gray-500 rounded-2xl p-6 mb-6 border border-gray-800 border-r-[#8357DA] bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out shadow-lg overflow-hidden md:mt-[150px]">
+          <div className="w-full md:w-[300px] bg-gray-500 rounded-2xl p-6 mb-6 border border-gray-800 border-r-[#8357DA] bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out shadow-lg overflow-hidden mt-[70px] md:mt-[150px]">
             <div className="z-10 text-white mt-5 ml-5">
               <p className='flex flex-row'>
                 <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">

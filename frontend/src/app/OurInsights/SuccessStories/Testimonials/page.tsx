@@ -8,79 +8,79 @@ const cards = [
   {
     title: "Software Development",
     subtitle: "Desktop & Enterprise Apps",
-    text: "“They Organized their work and internal managemnet was outstanding”",
+    text: "Their web development expertise delivered a fast, responsive, and stunning website beyond our expectations.",          
     tags: ["C++", "C#", ".NET"],
-    name: " jahan Melad",
+    name: " Aarav Sharma",
     domain: "UI/UX intern",
-    city: "New York city,New York",
+    city: "Nagpur"
   },
   {
     title: "Android Development",
     subtitle: "Mobile Apps",
-    text: "“They Organized their work and internal managemnet was outstanding”",
+    text: "Their Android guidance improved my skills in building smooth, user-friendly apps..",
     tags: ["Kotlin", "Java", "Android SDK"],
 
-    name: " jahan Melad",
-    domain: "UI/UX intern",
-    city: "New York city,New York",
+    name: " Rohan Gupta",
+    domain: "Android Development Intern",
+    city: "Pune"
   },
   {
     title: "Machine Learning",
     subtitle: "AI & ML",
-    text: "“They Organized their work and internal managemnet was outstanding”",
+    text: "Their AI and ML mentorship sharpened my skills in model development, algorithm optimization, and real-world applications.",
     tags: ["Python", "TensorFlow", "PyTorch"],
-    name: " jahan Melad",
-    domain: "UI/UX intern",
-    city: "New York city,New York",
+    name: " Priya Patel",
+    domain: "AI & ML intern",
+    city: "Mumbai",
   },
   {
     title: "Data Science",
     subtitle: "Data Analytics & Visualization",
-    text: "“They Organized their work and internal managemnet was outstanding”",
+    text: "“Their mentorship provided hands-on experience in data analysis, ML, and predictive modeling.”",
     duration: "4-6 months",
     tags: ["Python", "R", "SQL"],
-    name: " jahan Melad",
-    domain: "UI/UX intern",
-    city: "New York city,New York",
+    name: " Ananya Desai",
+    domain: "Data Science intern",
+    city: "Banglore ",
   },
   {
-    title: "UI /UX Design",
+    title: "Java Programming",
     subtitle: "User Internface & Experience",
-    text: "“They Organized their work and internal managemnet was outstanding”",
+    text: "“Their program provided hands-on Java experience in scalable apps, efficient coding, and industry best practices.",
     tags: ["Figma", "Adobe XD", "Sketch"],
-    name: " jahan Melad",
-    domain: "UI/UX intern",
-    city: "New York city,New York",
+    name: " Karan Mehta",
+    domain: "Java intern",
+    city: "Gujrat",
   },
   {
     title: "Cyber Security",
     subtitle: "Security & Network",
-    text: "“They Organized their work and internal managemnet was outstanding”",
+    text: "The internship provided experience in vulnerability detection, security protocols, and cyber threat protection",
     tags: ["Network Security", "Cryptography", "Ethical Hacking"],
-    name: " jahan Melad",
-    domain: "UI/UX intern",
-    city: "New York city,New York",
+    name: " Neha Reddy",
+    domain: "Cyber Security intern",
+    city: "Nashik",
   },
 ];
 
 const Reviews = [
   {
     rewtext:
-      "“Creative, innovative and strategic. We have great achivements made togather and looking to more”",
-    rewname: "Henry Arthur",
+      "Exceptional service and innovative solutions. The team exceeded our expectations, delivering outstanding results with precision and creativity",
+    rewname: "Rahul Verma",
     rewcity: "Head of Engineering, Mumbai",
   },
   {
     rewtext:
-      "“Creative, innovative and strategic. We have great achivements made togather and looking to more”",
-    rewname: "Henry Arthur",
-    rewcity: "Head of Engineering, Mumbai",
+      "Outstanding experience! The team’s expertise and dedication helped us achieve remarkable results. Highly professional and innovative",
+    rewname: "Yash Thakur",
+    rewcity: " Pune",
   },
   {
     rewtext:
-      "“Creative, innovative and strategic. We have great achivements made togather and looking to more”",
-    rewname: "Henry Arthur",
-    rewcity: "Head of Engineering, Mumbai",
+      "A truly transformative experience! Their innovative approach and attention to detail made a significant impact on our success.",
+    rewname: "Kavya Nair",
+    rewcity: " Nagpur",
   },
 ];
 
@@ -91,12 +91,12 @@ const Testimonals = () => {
       {/* Hero Section */}
       <section className="relative flex flex-col md:flex-row items-center justify-between px-[20px] md:px-[105px] py-16 md:py-32">
         <div className="max-w-full md:max-w-3xl mb-12 md:mb-0 ">
-          <h1 className="text-[40px] md:text-2xl font-bold mb-4">
-            Intern’s story
+          <h1 className="text-[40px] md:text-3xl font-bold mb-4">
+          The story of the intern
           </h1>
-          <p className=" mb-10 text-[20px] text-center md:text-left md:text-4xl">
-            “Our growth no longer <br></br>necessitates the recruitment<br></br>{" "}
-            and education of additional <br></br> design professionals”
+          <p className=" mb-10 text-[20px] text-center md:text-left md:text-2xl">
+        
+          The hiring and training of new design professionals <br />is no longer necessary for our expansion.
           </p>
           <div className="flex flex-col md:flex-row gap-6">
             <ReadMoreButton />
@@ -146,7 +146,7 @@ const Testimonals = () => {
               </div>
 
               {/* Details */}
-              <div className="mb-4 mt-[50px]">
+              <div className="mb-4 md:mt-[50px]">
                 <p className="flex  md:text-2xl sm:text-xl items-center text-center font-bold text-black">
                   {card.text}
                 </p>

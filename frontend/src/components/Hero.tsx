@@ -112,16 +112,17 @@ export default function Hero() {
         <div className="flex  flex-col-reverse md:grid md:grid-cols-2 gap-4 items-center">
         {/* Left Column */}
         <section className="md:relative md:left-[-30px] pt-2 lg:pt-0 pb-14 md:w-[1134px]">
-            <h1 className="uppercase text-[40px] text-center sm:text-left leading-tight lg:text-[70px] font-bold inter-800 text-white italic  pt-2">
-              CONNECTING YOU TO THE<span className=" font-normal"> <i>WORLD</i></span> EXPLORE {" "}
+            <h1 className="uppercase text-[40px] text-center sm:text-left leading-tight lg:text-[40px] font-bold inter-800 text-white italic  pt-2">
+            Discover,<span className=" font-normal"> <i>Explore,</i></span> and Experience <br/>More {" "}
               <span className="text-[#8357DA] transition-all duration-500   font-normal">
                 {technologies[currentTech]}
               </span>
             </h1>
             <p className="pt-12 inter-100 text-gray-400 text-center sm:text-left text-[16px] md:text-lg">
-              Embark on a transformative journey with ByteUprise <br className="hidden md:block"  />
-              Dreams evolve into skills, aspirations flourish into expertise. <br className="hidden md:block" />
-              Join us, where visionary paths converge into real-world mastery.
+              
+              Start your journey with ByteUprise and witness the transformation!<br className="hidden md:block"  />
+              Your dreams become life skills, and your aspirations evolve into expertise. <br className="hidden md:block" />
+              Join us to help make your dreams a reality.
             </p>
             <div className="flex  justify-center sm:justify-start  py-8">
               <button className="border-[1.5px] border-[#8357DA] border-solid rounded-2xl text-[#8357DA] px-5 text-xs py-2 mr-6 hover:bg-[#8357DA] hover:text-white transition-all duration-300"

@@ -1,6 +1,5 @@
 "use client";
 import React from "react";
-import { MouseEvent } from "react";
 import Image from "next/image";
 import { FaRegBookmark } from "react-icons/fa";
 <FaRegBookmark />
@@ -34,29 +33,14 @@ export default function Learning() {
       
     },
   ];
-
-  const handleMouseEnter = (e: MouseEvent<HTMLButtonElement>) => {
-    const button = e.currentTarget;
-    const ripple = button.querySelector(".ripple") as HTMLElement;
-
-    // Center the ripple effect on the button
-    ripple.style.left = "10%";
-    ripple.style.top = "20%";
-    ripple.classList.add("animate-ripple");
-  };
-
-  const handleMouseLeave = (e: MouseEvent<HTMLButtonElement>) => {
-    const button = e.currentTarget;
-    const ripple = button.querySelector(".ripple") as HTMLElement;
-    ripple.classList.remove("animate-ripple");
-  };
+ 
 
   // Define background colors for each topic
   const backgroundColors = ["#8C52FF", "#25DD1B", "#FB0D0D"];
 
   return (
     <div className="bg-black text-white lg:pl-16 lg:pr-16 pb-20 md:pl-16 md:pr-16 sm:pl-16 sm:pr-16 pl-[20px] pr-[20px]">
-      <div className="flex flex-wrap justify-center lg:gap-[18rem] gap-8 mt-20 item-center mb-10">
+      <div className="flex flex-wrap justify-center lg:gap-[18rem] gap-8 pt-20 item-center mb-10">
         <div>
           <h2 className="lg:text-[32px] text-[32px]">Learning Materials</h2>
         </div>

@@ -64,7 +64,7 @@ const DataScience: React.FC  = () => {
         <section className='px-[20px] md:px-[105px]  grid drid-cols-1 md:grid-cols-2'>
           <div className='mt-36 flex flex-col gap-8'>
             <h1 className='text-white font-bold text-center md:text-left text-[40px] md:text-6xl'>Launch Your Career in <span className='text-[#8C52FF]'>Data Science</span></h1>
-            <p className='text-white text-center md:text-left text-[24px] md:text-2xl'>Join our internship program and work on realprojects with experienced designers.Learn modern tools and methodologies while building your portfilio.</p>
+            <p className='text-white text-justify md:text-left text-[24px] md:text-2xl'>Join our Data Science Internship Program and work on real projects with experienced data scientists. Learn modern tools and methodologies while building your portfolio.</p>
              <Startapplicationbutton/> 
           </div>
           <div className='mx-auto mt-[16px] md:mt-36'>

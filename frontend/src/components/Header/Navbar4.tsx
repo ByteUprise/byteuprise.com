@@ -19,7 +19,7 @@ export const teamItems = [
 const Navbar4: React.FC = () => {
   return (
     <div className="inline-block group py-5">
-      <span className="group-hover:text-[#8C52FF] tracking-[-0.23px] cursor-pointer">
+      <span className="group-hover:text-[#8C52FF] text-white tracking-[-0.23px] cursor-pointer">
         Who We Are
       </span>{" "}
       <Image
@@ -30,7 +30,7 @@ const Navbar4: React.FC = () => {
         height={25}
       />
       <div className="absolute w-full left-0 top-[100%] min-h-[70vh] border-b-[1px] border-t-[1px] border-[#8C52FF] roboto-regular bg-[#202020] hidden group-hover:block hover:block text-[#bbbb] px-4 md:px-12">
-        <Link href={"WhoWeAre"}>
+        <Link href={"/WhoWeAre"}>
           <h2 className="py-5 font-bold text-2xl md:text-3xl text-[#8C52FF]">
             Who We Are
           </h2>

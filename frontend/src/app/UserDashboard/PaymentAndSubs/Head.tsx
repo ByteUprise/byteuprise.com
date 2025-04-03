@@ -61,11 +61,11 @@ export default function Head() {
             priority
           />
         </div>
-        <div className="flex flex-wrap gap-4 justify-center items-center w-full md:w-auto">
+        <div className="flex flex-wrap gap-4 justify-center items-center w-full md:w-auto px-6">
           <div className="relative">
             <input
               placeholder="Search anything...."
-              className="py-3 rounded-[10px] lg:w-[500px] w-[400px] text-[12px] text-gray-500 text-center"
+              className="py-3 rounded-full lg:w-[500px] md:w-[400px] w-[300px] text-[12px] text-black text-start focus:border-none focus:outline-none pl-4"
             />
             {/* Positioned the icon inside the input box */}
             <div className="h-[30px] w-[30px] rounded-[10px] border border-[#8C52FF] absolute right-2 top-1 flex justify-center items-center">
@@ -97,21 +97,30 @@ export default function Head() {
 
       <div className="pl-4 pr-4 lg:px-10">
         <div className=" w-[100%] lg:h-[40px] bg-[#3D3D3D] rounded-[20px] mt-10">
-          <ul className="flex flex-wrap justify-center gap-4 p-2">
-            <li>DASHBOARD</li>
-            <li>INTERNSHIP</li>
-            <li>HIRING</li>
+        <ul className="flex flex-wrap justify-center gap-4 p-2 ">
+            <a href="/UserDashboard/Dashboard">
+            <li>DASHBOARD</li></a>
+            <a href="/UserDashboard/Internships">
+            <li>INTERNSHIP</li></a>
+            <a href="/UserDashboard/Hiring">
+            <li>HIRING</li></a>
+            <a href="/UserDashboard/Training&skills">
             <li>TRAINING & SKILLS</li>
-            <li >
-              RESOURCES & LEARNING
-            </li>
+            </a>
+            <a href="/UserDashboard/ResourceAndLearning">
+            <li>RESOURCES & LEARNING</li>
+            </a>
+            <a href="/UserDashboard/BlogsAndInsights">
             <li>BLOG & INSIGHTS</li>
+            </a>
+            <a href="/UserDashboard/PaymentAndSubs">
             <li className="bg-[#8C52FF] rounded-full px-3 ">PAYMENT & SUBSCRIPTION</li>
+            </a>
           </ul>
         </div>
       </div>
 
-      <div className="flex flex-wrap mt-10 items-center justify-center lg:gap-[18rem] gap-[5rem] ">
+      <div className="flex flex-wrap mt-10 items-center lg:justify-between justify-center  gap-[5rem]  lg:px-10">
         {/* Profile Info Section */}
         <div className="flex items-center gap-4">
           <div>
@@ -151,17 +160,12 @@ export default function Head() {
             </button>
           </div>
 
-          {/* ICONS  */}
-          <div className="flex gap-8">
-            <FaBell className="text-[#8C52FF] text-[40px] hover:cursor-pointer" />
-            <IoSettingsSharp className="text-[#8C52FF] text-[40px] hover:cursor-pointer" />
-          </div>
         </div>
       </div>
 
-      <div className="flex gap-4 mt-10 flex-wrap justify-center">
+      <div className="flex gap-4 mt-10 flex-wrap justify-center px-4 lg:px-10">
   {Data.map((item, index) => (
-    <div key={index} className="h-[100px] w-[360px] bg-custom-gradient-2 hover:bg-custom-gradient border border-[#8C52FF] rounded-[10px]">
+    <div key={index} className="h-auto w-full lg:w-[32%] bg-custom-gradient-2 hover:bg-custom-gradient border border-[#8C52FF] rounded-[10px]">
       <div className="flex justify-between pt-5 pl-6 pr-6">
         <div>
           <p>{item.totalAmt}</p>
