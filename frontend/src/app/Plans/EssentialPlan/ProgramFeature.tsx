@@ -53,9 +53,8 @@ export default function ProgramFeature() {
       <div>
       <h1 className="text-center font-bold text-3xl">Program Features</h1>
       <p className="text-center  text-lg pt-5">
-        Discover the comprehensive aand opportunities that our internship
-        program offers to
-         enhance your professional journey
+    
+      Discover the comprehensive learning experience and opportunities that our internship program offers to enhance<br/> your professional journey. Gain hands-on experience, work on real-world projects, and receive expert mentorship. Develop essential skills, <br/>collaborate with industry professionals, and boost your career prospects with our structured and immersive program. 
       </p>
       </div>
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-20">

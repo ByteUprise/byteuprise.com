@@ -13,9 +13,7 @@ export default function Skills() {
           Skills Development
         </h1>
         <p className="text-center pt-4 pb-4">
-          Enhance your professional journey with our comprehensive skills
-          development program <br />
-          designed to boost your career growth
+        Master cutting-edge technologies and tools essential for modern software development. Gain hands-on experience with industry-standard frameworks and best practices. Build a strong technical foundation to stay ahead.
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mt-8">
@@ -36,7 +34,7 @@ export default function Skills() {
               </h1>
               <p className="text-[16px] pt-4 pb-4 text-center ">
                 Master cutting-edge technologies and tools
-                <br /> essential for modern software development. <br/>From 
+                <br/> essential for modern software development. <br/>From 
                 programming languages to development
                 <br />
                 frameworks, build a strong technical foundation.
@@ -76,9 +74,7 @@ export default function Skills() {
               Problem Solving
             </h1>
             <p className="text-[16px] pt-4 pb-4 text-center">
-              Develop critical thinking and analytical skills to <br /> tackle
-              complex challenges. Learn structured
-              <br /> approaches to problem-solving and decision making
+              Develop critical thinking and analytical skills<br/> to tackle complex challenges. Learn structured <br/>approaches to efficient problem-solving and <br/>decision-making. Strengthen your ability to adapt <br/>and innovate.
             </p>
 
             <div className="flex justify-center">
@@ -114,9 +110,9 @@ export default function Skills() {
               Professional Development
             </h1>
             <p className="text-[16px] pt-4 pb-4 text-center">
-              Enhance your career prospects with essential <br />
-              workplace skills. Focus on leadership, <br />
-              communication , and professional growth <br />
+            Enhance your career prospects with essential <br />workplace skills.
+              workplace skills. Focus on <br />leadership,
+              communication , and professional<br /> growth
               opportunities
             </p>
 
