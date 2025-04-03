@@ -67,7 +67,7 @@ export interface Config {
   blocks: {};
   collections: {
     admins: Admin;
-    resources: Resource;
+    'user-resources': UserResource;
     seo: Seo;
     'client-resources': ClientResource;
     internships: Internship;
@@ -78,7 +78,7 @@ export interface Config {
   collectionsJoins: {};
   collectionsSelect: {
     admins: AdminsSelect<false> | AdminsSelect<true>;
-    resources: ResourcesSelect<false> | ResourcesSelect<true>;
+    'user-resources': UserResourcesSelect<false> | UserResourcesSelect<true>;
     seo: SeoSelect<false> | SeoSelect<true>;
     'client-resources': ClientResourcesSelect<false> | ClientResourcesSelect<true>;
     internships: InternshipsSelect<false> | InternshipsSelect<true>;
@@ -140,12 +140,12 @@ export interface Admin {
   password?: string | null;
 }
 /**
- * Manage resources like roadmaps and guides
+ * Manage resources like roadmaps and guides for users
  *
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "resources".
+ * via the `definition` "user-resources".
  */
-export interface Resource {
+export interface UserResource {
   id: string;
   title: string;
   type: 'Roadmap' | 'Guide' | 'Tutorial';
@@ -239,8 +239,8 @@ export interface PayloadLockedDocument {
         value: string | Admin;
       } | null)
     | ({
-        relationTo: 'resources';
-        value: string | Resource;
+        relationTo: 'user-resources';
+        value: string | UserResource;
       } | null)
     | ({
         relationTo: 'seo';
@@ -314,9 +314,9 @@ export interface AdminsSelect<T extends boolean = true> {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "resources_select".
+ * via the `definition` "user-resources_select".
  */
-export interface ResourcesSelect<T extends boolean = true> {
+export interface UserResourcesSelect<T extends boolean = true> {
   title?: T;
   type?: T;
   link?: T;

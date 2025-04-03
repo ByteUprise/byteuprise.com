@@ -10,9 +10,9 @@ import sharp from 'sharp'
 
 import { Admins } from './collections/Admins'
 import { Internships } from './collections/Internships'
-import { Resources } from './collections/Resources'
-import { SEO } from './collections/SEO' // Add this import
-import { ClientResources } from './collections/ClientResources'
+import { User_Resources } from './collections/User-Resources'  // Updated import
+import { SEO } from './collections/SEO'
+import { ClientResources } from './collections/Client-Resources'  // Updated import
 
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
@@ -24,7 +24,7 @@ export default buildConfig({
       baseDir: path.resolve(dirname),
     },
   },
-  collections: [Admins, Resources, SEO, ClientResources, Internships], // Add SEO here
+  collections: [Admins, User_Resources, SEO, ClientResources, Internships],  // Updated collection names
   editor: lexicalEditor(),
   secret: process.env.PAYLOAD_SECRET || '',
   typescript: {
