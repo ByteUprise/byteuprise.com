@@ -74,7 +74,7 @@ export default function Skills() {
               Problem Solving
             </h1>
             <p className="text-[16px] pt-4 pb-4 text-center">
-              Develop critical thinking and analytical skills<br/> to tackle complex challenges. Learn structured <br/>approaches to efficient problem-solving and <br/>decision-making. Strengthen your ability to adapt <br/>and innovate.
+              Develop critical thinking and analytical skills<br/> to tackle complex challenges. Learn structured <br/>approaches to efficient problem-solving and decision<br/>-making. Strengthen your ability to adapt and innovate.
             </p>
 
             <div className="flex justify-center">
@@ -110,10 +110,7 @@ export default function Skills() {
               Professional Development
             </h1>
             <p className="text-[16px] pt-4 pb-4 text-center">
-            Enhance your career prospects with essential <br />workplace skills.
-              workplace skills. Focus on <br />leadership,
-              communication , and professional<br /> growth
-              opportunities
+            Enhance your career prospects with essential<br/> workplace skills. Focus on leadership, communication,<br/> collaboration, problem-solving, adaptability, critical thinking,<br/> time management, teamwork, decision-making.
             </p>
 
             <div className="flex justify-center">
