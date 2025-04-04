@@ -11,8 +11,9 @@ const cards = [
     text: "Their web development expertise delivered a fast, responsive, and stunning website beyond our expectations.",          
     tags: ["C++", "C#", ".NET"],
     name: " Aarav Sharma",
-    domain: "UI/UX intern",
-    city: "Nagpur"
+    domain: "UI/UX intern at ByteUprise",
+    city: "Nagpur",
+    image: "/reviewImage1.jpg.jpg", // ✔ Corrected path and extension
   },
   {
     title: "Android Development",
@@ -21,17 +22,19 @@ const cards = [
     tags: ["Kotlin", "Java", "Android SDK"],
 
     name: " Rohan Gupta",
-    domain: "Android Development Intern",
-    city: "Pune"
+    domain: "Android Development Intern at ByteUprise",
+    city: "Pune",
+    image: "/reviewImage2.jpg.jpg",
   },
   {
     title: "Machine Learning",
     subtitle: "AI & ML",
-    text: "Their AI and ML mentorship sharpened my skills in model development, algorithm optimization, and real-world applications.",
+    text: "Their AI/ML mentorship enhanced my skills in model development, algorithm optimization, and practical applications.",
     tags: ["Python", "TensorFlow", "PyTorch"],
     name: " Priya Patel",
-    domain: "AI & ML intern",
+    domain: "AI & ML intern at ByteUprise",
     city: "Mumbai",
+    image: "/reviewImage3.jpg.jpg",
   },
   {
     title: "Data Science",
@@ -40,8 +43,9 @@ const cards = [
     duration: "4-6 months",
     tags: ["Python", "R", "SQL"],
     name: " Ananya Desai",
-    domain: "Data Science intern",
+    domain: "Data Science intern at ByteUprise",
     city: "Banglore ",
+    image: "/reviewImage4.jpg.jpg",
   },
   {
     title: "Java Programming",
@@ -49,8 +53,9 @@ const cards = [
     text: "“Their program provided hands-on Java experience in scalable apps, efficient coding, and industry best practices.",
     tags: ["Figma", "Adobe XD", "Sketch"],
     name: " Karan Mehta",
-    domain: "Java intern",
+    domain: "Java intern at ByteUprise",
     city: "Gujrat",
+    image: "/reviewImage5.jpg.jpg",
   },
   {
     title: "Cyber Security",
@@ -58,8 +63,9 @@ const cards = [
     text: "The internship provided experience in vulnerability detection, security protocols, and cyber threat protection",
     tags: ["Network Security", "Cryptography", "Ethical Hacking"],
     name: " Neha Reddy",
-    domain: "Cyber Security intern",
+    domain: "Cyber Security intern at ByteUprise",
     city: "Nashik",
+    image: "/reviewImage6.jpg.jpg",
   },
 ];
 
@@ -68,7 +74,8 @@ const Reviews = [
     rewtext:
       "Exceptional service and innovative solutions. The team exceeded our expectations, delivering outstanding results with precision and creativity",
     rewname: "Rahul Verma",
-    rewcity: "Head of Engineering, Mumbai",
+    rewcity: " Mumbai",
+    image: "public/reviewImage9.JFIF" 
   },
   {
     rewtext:
@@ -104,29 +111,38 @@ const Testimonals = () => {
           </div>
         </div>
 
-        <div className="md:w-[500px] md:h-[500px]  bg-[url('/reviewBackground.jpeg')] bg-cover bg-center rounded-2xl">
-          <svg
-            width="60"
-            height="63"
-            viewBox="0 0 80 83"
-            fill="none"
-            xmlns="http://www.w3.org/2000/svg"
-            className="ml-[220px] mt-[210px] sm:mr-[50px]"
-          >
-            <ellipse
-              cx="40"
-              cy="41.5"
-              rx="40"
-              ry="41.5"
-              fill="black"
-              className="hover:fill-white"
-            />
-            <path
-              d="M54.0666 40.9998L33.1244 53.2239L33.0092 28.9755L54.0666 40.9998Z"
-              fill="#D9D9D9"
-            />
-          </svg>
-        </div>
+                <div className="md:w-[500px] md:h-[500px] rounded-2xl overflow-hidden relative">
+                  <video
+                    src="/videoplayback (3).mp4"
+                    autoPlay
+                    loop
+                    muted
+                    className="w-full h-full object-cover"
+                    />
+                    <svg
+                      width="60"
+                      height="63"
+                      viewBox="0 0 80 83"
+                      fill="none"
+                      
+                      className="absolute ml-[220px] mt-[210px] sm:mr-[50px]"
+                    >
+                      <ellipse
+                        cx="40"
+                        cy="41.5"
+                        rx="40"
+                        ry="41.5"
+                        fill="black"
+                        className="hover:fill-white"
+                      />
+                      
+                    <path
+                      d="M54.0666 40.9998L33.1244 53.2239L33.0092 28.9755L54.0666 40.9998Z"
+                      fill="#D9D9D9"
+                    />
+                  </svg>
+                </div>
+
       </section>
 
       {/* Programs Section */}
@@ -139,11 +155,16 @@ const Testimonals = () => {
             <div
               key={index}
               className="bg-white border border-gray-600 text-white rounded-3xl p-6   shadow-lg bg-gradient-to-br bg-[length:250%] hover:bg-[length:130%] from-white via-white to-gray-700 transition-all duration-300 ease-in-out  "
-            >
-              {/* Icon and Title */}
-              <div className="flex items-center mb-4 ">
-                <div className="bg-purple-500 p-3 w-[80px] h-[80px] rounded-full bg-[url('/reviewImage.jpg')] bg-cover bg-center"></div>
+            >{/* Profile Image and Name */}
+            <div className="flex items-center mb-4">
+              <div className="w-[80px] h-[80px] rounded-full overflow-hidden border-2 border-gray-300">
+                <img
+                  src={card.image}
+                  alt={card.name}
+                  className="object-cover w-full h-full"
+                />
               </div>
+            </div>
 
               {/* Details */}
               <div className="mb-4 md:mt-[50px]">
@@ -188,12 +209,10 @@ const Testimonals = () => {
               </div>
 
               <div className="mb-4 mt-[70px]  ">
-                <p className="flex items-center justify-center ">
-                  <FaStar className="text-yellow-400 text-2xl" />
-                  <FaStar className="text-yellow-400 text-2xl" />
-                  <FaStar className="text-yellow-400 text-2xl" />
-                  <FaStar className="text-yellow-400 text-2xl" />
-                  <FaStar className="text-yellow-400 text-2xl" />
+              <p className="flex items-center justify-center">
+                  {[...Array(index === Reviews.length - 1 ? 4 : 5)].map((_, i) => (
+                    <FaStar key={i} className="text-yellow-400 text-2xl" />
+                  ))}
                 </p>
                 <p className="flex justify-center items-center mt-[25px] md:text-xl sm:text-xs">
                   <span className="material-icons text-white mr-2"> </span>
