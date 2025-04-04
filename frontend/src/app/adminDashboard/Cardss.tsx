@@ -61,6 +61,8 @@ export default function Dashboard() {
     src={stat.image} 
     alt={stat.title} 
     className={`w-6 h-6 ${index === 2 || index === 3 ? 'p-0 '  : ''}`} 
+    height={24}
+    width={24}
   />
 </div>
 
@@ -82,7 +84,7 @@ export default function Dashboard() {
       
       {/* Image Section */}
       <div className="p-4 rounded-full flex items-center justify-center">
-        <Image  src={action.image} alt={action.title} className="w-14 h-14 object-contain " />
+        <Image  src={action.image} alt={action.title} className="w-14 h-14 object-contain " height={56} width={56} />
       </div>
       
       <h3 className="text-xl font-semibold">{action.title}</h3>
