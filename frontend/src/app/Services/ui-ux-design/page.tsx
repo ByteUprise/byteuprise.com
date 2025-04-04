@@ -22,8 +22,7 @@ const UIUXDesignPage: React.FC = () => {
           <div className="md:w-1/2 text-center md:text-left mt-16 md:mt-[-146px] p-8">
             <h1 className=" text-[32px] md:text-7xl font-bold mb-6">UI/UX Design</h1>
             <p className="mt-4 mb-4 text-justify md:text-2xl text-[16px] text-gray-300">
-            Like the sacred Ganges that originates from the mighty Himalayas and journeys through countless landscapes with grace, resilience, and purpose, I too strive to move forward with clarity and determination in my journey as a developer. Each line of code I write is more than syntax, it’s a reflection of my growth, patience, and problem-solving spirit. Just as the Ganges nourishes life along its path, I aim to build digital solutions that are thoughtful, impactful, and meaningful leaving behind a trail of value, learning, and purpose in every project I touch.
-            </p>
+            ByteUprise offers professional UI/UX design services that boost user engagement, improve conversions, and create seamless digital experiences. Our team designs user-friendly interfaces for websites, mobile apps, and web applications using the latest design trends and tools. As a leading UI/UX design company, we focus on usability, responsiveness, and customer satisfaction to help your brand stand out online. Get high-quality UI/UX solutions tailored to your business goals and audience needs.            </p>
           </div>
 
           <div className="md:w-1/2 flex justify-center ">
