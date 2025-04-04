@@ -29,8 +29,9 @@ const WebAppDevelopmentPage: React.FC = () => {
               Web Application Development
             </h1>
             <p className="mt-4 mb-4  text-justify md:text-2xl text-[16px] text-gray-300">
-            We build secure, high-speed web applications tailored specifically for your business. Our dedicated team prioritizes seamless performance, scalability, and an effortless user experience, all aimed at helping you shine online.
-            </p>
+            We build secure and delivers custom web application development solutions that are fast, secure, and scalable. Our expert developers use cutting-edge technologies to build responsive web apps tailored to your business needs. Whether you're a startup or an enterprise, we create user-friendly, high-performance applications that drive results. Partner with a trusted web app development company to turn your ideas into reality.
+
+</p>
           </div>
 
           {/* Right Side: Image Placeholder */}
