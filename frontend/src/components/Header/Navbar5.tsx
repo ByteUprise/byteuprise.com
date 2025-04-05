@@ -16,7 +16,7 @@ export const navSections= [
       { label: "Perks & Benefits", link: "/Careers/PerksBenefits" },
       { label: "Our Community", link: "/Careers/Community" },
       { label: "Work Culture", link: "/Careers/WorkCulture" },
-      { label: "Careers Insights", link: "/Careers/careers-insights" },
+      { label: "Careers Insights", link: "/Careers/carrierpage" },
     ],
   },
   {

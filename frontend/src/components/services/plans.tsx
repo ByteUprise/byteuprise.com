@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import React, { useState } from 'react';
 
 const Plan = () => {
@@ -105,6 +106,7 @@ const Plan = () => {
                     ))}
                   </ul>
                 </div>
+                <Link href='/letsConnect'>
                 <button
                   className={`w-full py-3 rounded-full font-medium ${index === 1
                     ? "bg-purple-600 text-white border-2 border-[#717171]"
@@ -114,7 +116,7 @@ const Plan = () => {
                   
                   Let&apos;s Connect
                 </button>
-                
+                </Link>
               </div>
             </div>
           ))}

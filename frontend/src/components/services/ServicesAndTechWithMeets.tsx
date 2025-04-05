@@ -61,42 +61,42 @@ function HeroSection() {
 const services = [
   { 
     title: 'UX/UI Design', 
-    href: '/services/ux-ui',
+    href: '/Services/ui-ux-design',
     description: 'Best UIUX design practices ensure usability, while essential UIUX design techniques enhance experience.'
   },
   { 
     title: 'Software', 
-    href: '/services/software',
+    href: '/Services/custom-software-development',
     description: 'Software development evolves with best practices, agile methods, and innovative solutions'
   },
   { 
     title: 'Web/App Development', 
-    href: '/services/web-app',
+    href: '/Services/web-application-development',
     description: 'web development services help small businesses build responsive websites and mobile apps.'
   },
   { 
     title: 'AI/ML', 
-    href: '/services/ai-ml',
+    href: '/Services/machine-learning-ai-solutions',
     description: '​Integrate artificial intelligence and machine learning solutions to enhance business process efficiency.'
   },
   { 
     title: 'Cyber Security', 
-    href: '/services/security',
+    href: '/Services/cybersecurity-services',
     description: 'Protect digital assets with network security, cloud security solutions, and real-time threat detection.'
   },
   { 
     title: 'Data Science', 
-    href: '/services/data-science',
+    href: '/Services/data-analytics-power-bi',
     description: 'Leverage data analytics and machine learning to uncover insights, optimize decisions, and drive business success.'
   },
   { 
     title: 'Cloud Services & Hosting', 
-    href: '/services/cloud',
+    href: '/Services/cloud-solutions-hosting',
     description: 'Scalable, secure, and cost-effective cloud hosting solutions for optimal performance.'
   },
   { 
     title: 'Blockchain Development', 
-    href: '/services/blockchain',
+    href: '/Services/blockchain-development',
     description: 'Create secure, scalable decentralized apps and blockchain solutions for various industries..'
   },
 ]

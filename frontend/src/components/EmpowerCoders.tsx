@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import React from "react";
 import { useState, MouseEvent } from "react";
 const EmpowerCoders = () => {
@@ -35,10 +36,11 @@ const EmpowerCoders = () => {
           Empowering Innovation, <br /> Shaping Future Success
           </h1>
           <p className="text-gray-300 text-[16px] lg:text-lg mt-4 mb-2">
-          Welcome to ByteUprise! We're dedicated to empowering individuals, fostering innovation, and driving positive change. At ByteUprise, we believe learning should be accessible, engaging, and truly transformative.
+          Welcome to ByteUprise! We&apos;re dedicated to empowering individuals, fostering innovation, and driving positive change. At ByteUprise, we believe learning should be accessible, engaging, and truly transformative.
             <br className="hidden md:block"></br>  ByteUprise is a 
             self paced platform purpose-built for coders of every level to come together and build a community.
           </p>
+          <Link href='/letsConnect'>
           <button
             className="border-[1.5px] border-[#8357DA] border-solid  ml-16 md:ml-0 rounded-full text-white px-5 text-lg md:text-xl font-bold py-2 mr-6  mt-12 hover:bg-[#8357DA] hover:text-white transition-all duration-300  bg-[#8357DA]"
             onMouseEnter={() => setHover(true)} 
@@ -51,6 +53,7 @@ const EmpowerCoders = () => {
               }`}
             />
           </button>
+          </Link>
         </div>
         <div className="block md:hidden bg-[#8c52FF] h-[2px] w-full mx-auto"></div> 
         {/* Features Section */}

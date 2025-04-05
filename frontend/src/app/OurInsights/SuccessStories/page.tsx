@@ -154,7 +154,7 @@ const Success = () => {
             {successStories.map((item,index)=>(
                 <div key={index} className={`flex flex-row flex-shrink-0 gap-24 w-[700] h-[300] px-10 pt-10 ${item.color}`}>
                     <div className='relative  overflow-hidden '>
-                    <Image src={item.image} alt='success' width={300} height={270} className=' relative'></Image>
+                    <Image src={item.image} alt='success' width={300} height={300} className=' relative'></Image>
 
                     <a href='/video.mp4' target='-blank'>
                         <Image src={'/images/Play-1.svg'} alt='play' width={60} height={60} className='p-4   rounded-full bg-white top-[-120px]  relative'></Image>
@@ -203,7 +203,7 @@ const Success = () => {
 </section>
 
        <section className='mb-16 px-[20px] '>
-       <h1 className='text-white font-bold text-[32px] md:text-4xl text-center mb-16'>We’ve built  partnerships <br/>with the ambitious brands across the globe</h1>
+       <h1 className='text-white font-bold text-[32px] md:text-4xl text-center mb-16'>We&apos;ve built  partnerships <br/>with the ambitious brands across the globe</h1>
        <div className='grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 md:px-20 gap-6 lg:gap-14 md:gap-16'>
         {companies.map((item,index)=>(
             <div key={index} className='flex items-center gap-4 '>
