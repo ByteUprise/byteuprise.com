@@ -110,7 +110,7 @@ export default function Skills() {
               Professional Development
             </h1>
             <p className="text-[16px] pt-4 pb-4 text-center">
-            Enhance your career prospects with essential<br/> workplace skills. Focus on leadership, communication,<br/> collaboration, problem-solving, adaptability, critical thinking,<br/> time management, teamwork, decision-making.
+            Enhance your career prospects with essential<br/> workplace skills. Focus on leadership, communication,<br/> collaboration, problem-solving, adaptability, critical thinking, time management, teamwork, decision-making.
             </p>
 
             <div className="flex justify-center">
