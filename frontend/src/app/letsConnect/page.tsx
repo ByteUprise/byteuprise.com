@@ -6,23 +6,12 @@ import { ArrowLeftIcon } from '@heroicons/react/24/solid'; // Correct import pat
 
 const ConnectPage: React.FC = () => {
   useEffect(() => {
-    // Check if the script is already present
-    if (!document.querySelector('script[src="https://asset-tidycal.b-cdn.net/js/embed.js"]')) {
+    // Check if the Calendly script is already present
+    if (!document.querySelector('script[src="https://assets.calendly.com/assets/external/widget.js"]')) {
       const script = document.createElement('script');
-      script.src = 'https://asset-tidycal.b-cdn.net/js/embed.js';
+      script.src = 'https://assets.calendly.com/assets/external/widget.js';
       script.async = true;
-      script.onload = () => {
-        // Initialize the TidyCal embed after the script has loaded
-        if (window.TidyCal) {
-          window.TidyCal.init();
-        }
-      };
       document.body.appendChild(script);
-    } else {
-      // If the script is already present, initialize the TidyCal embed
-      if (window.TidyCal) {
-        window.TidyCal.init();
-      }
     }
   }, []);
 
@@ -38,7 +27,7 @@ const ConnectPage: React.FC = () => {
         <p className="text-base md:text-lg mb-8 text-center">
           Schedule a time to connect with us using the calendar below:
         </p>
-        <div className="tidycal-embed" data-path="byteuprise"></div>
+        <div className="calendly-inline-widget" data-url="https://calendly.com/byteuprise" style={{ minWidth: '320px', height: '700px' }}></div>
       </div>
     </div>
   );

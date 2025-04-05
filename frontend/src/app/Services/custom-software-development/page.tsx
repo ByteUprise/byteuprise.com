@@ -51,77 +51,77 @@ const CustomSoftwareDevelopmentPage: React.FC = () => {
         </div>
 
         <div className="text-center mt-16 bg-black py-8 px-[20px] md:px-[105px]">
-          <h2 className="md:text-5xl text-[32px] p-5 mb-16 font-bold text-white">Transforming Ideas into Impactful Solutions</h2>
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-8 py-4 md:py-16">
-            {/* Card 1 */}
-            <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
-              <div className="flex justify-center">
-                <Image
-                  src="/images/uiuximg1.png"
-                  alt="Planning and Strategy Icon"
-                  width={96}
-                  height={96}
-                  className=" mb-4 mt-8"
-                />
-              </div>
-              <h3 className="md:text-2xl text-[24px] font-bold text-black">Planning and Strategy</h3>
-              <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
-                We conduct thorough research and strategic planning to ensure your custom software aligns with your business goals and addresses your unique challenges.
-              </p>
-            </div>
+  <h2 className="md:text-5xl text-[32px] p-5 mb-16 font-bold text-white">Transforming Ideas into Impactful Solutions</h2>
+  <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-8 py-4 md:py-16">
+    {/* Card 1 */}
+    <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
+      <div className="flex justify-center">
+        <Image
+          src="/images/uiuximg1.png"
+          alt="Planning and Strategy Icon"
+          width={96}
+          height={96}
+          className="mb-4 mt-8"
+        />
+      </div>
+      <h3 className="md:text-2xl text-[24px] font-bold text-black">Comprehensive Planning</h3>
+      <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
+        We start with in-depth analysis and strategic planning to align your software with business objectives and market demands.
+      </p>
+    </div>
 
-            {/* Card 2 */}
-            <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
-              <div className="flex justify-center">
-                <Image
-                  src="/images/uiuximg2.png"
-                  alt="Design and Prototyping Icon"
-                  width={96}
-                  height={96}
-                  className=" mb-4 mt-8"
-                />
-              </div>
-              <h3 className="md:text-2xl text-[24px] font-bold text-black">Design and Prototyping</h3>
-              <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
-                Our design team crafts intuitive and user-centric prototypes to ensure your software offers the best possible user experience, while being visually appealing.
-              </p>
-            </div>
+    {/* Card 2 */}
+    <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
+      <div className="flex justify-center">
+        <Image
+          src="/images/uiuximg2.png"
+          alt="Design and Prototyping Icon"
+          width={96}
+          height={96}
+          className="mb-4 mt-8"
+        />
+      </div>
+      <h3 className="md:text-2xl text-[24px] font-bold text-black">Innovative Design</h3>
+      <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
+        Our designers create user-friendly interfaces and prototypes that enhance user engagement and visual appeal.
+      </p>
+    </div>
 
-            {/* Card 3 */}
-            <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
-              <div className="flex justify-center">
-                <Image
-                  src="/images/uiuximg3.png"
-                  alt="Development and Implementation Icon"
-                  width={96}
-                  height={96}
-                  className=" mb-4 mt-8"
-                />
-              </div>
-              <h3 className="md:text-2xl  text-[24px] font-bold text-black">Development and Implementation</h3>
-              <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
-                Our skilled development team brings your vision to life by building scalable, secure, and high-performance software solutions that meet your business needs.
-              </p>
-            </div>
+    {/* Card 3 */}
+    <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
+      <div className="flex justify-center">
+        <Image
+          src="/images/uiuximg3.png"
+          alt="Development and Implementation Icon"
+          width={96}
+          height={96}
+          className="mb-4 mt-8"
+        />
+      </div>
+      <h3 className="md:text-2xl text-[24px] font-bold text-black">Robust Development</h3>
+      <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
+        Our developers build scalable, secure software solutions that bring your vision to life and drive business growth.
+      </p>
+    </div>
 
-            {/* Card 4 */}
-            <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
-              <div className="flex justify-center">
-                <Image
-                  src="/images/uiuximg4.png"
-                  alt="Testing and Quality Assurance Icon"
-                  width={96}
-                  height={96}
-                  className=" mb-4 mt-8"
-                />
-              </div>
-              <h3 className="md:text-2xl text-[24px] font-bold text-black">Testing and Quality Assurance</h3>
-              <p className="text-gray-900 mt-2 md:text-lg text-[16px] mb-12">
-                We implement a rigorous testing process to ensure that your software is bug-free, reliable, and ready to perform at scale in any environment.
-              </p>
-            </div>
-          </div>
-        </div>
+    {/* Card 4 */}
+    <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
+      <div className="flex justify-center">
+        <Image
+          src="/images/uiuximg4.png"
+          alt="Testing and Quality Assurance Icon"
+          width={96}
+          height={96}
+          className="mb-4 mt-8"
+        />
+      </div>
+      <h3 className="md:text-2xl text-[24px] font-bold text-black">Quality Assurance</h3>
+      <p className="text-gray-900 mt-2 md:text-lg text-[16px] mb-12">
+        We conduct thorough testing to ensure your software is reliable, efficient, and ready for deployment.
+      </p>
+    </div>
+  </div>
+</div>
 
         {/* Call to Action */}
         <div className="mt-8 bg-[#8C52FF] text-center py-4 px-[20px] md:px-[105px] rounded-3xl flex flex-col items-center w-10/12 mx-auto">

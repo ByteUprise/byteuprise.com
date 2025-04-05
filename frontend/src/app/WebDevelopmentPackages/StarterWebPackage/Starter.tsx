@@ -34,7 +34,7 @@ export default function Starter() {
               today!
             </p>
 
-            <div className="flex gap-4 items-center">
+            {/* <div className="flex gap-4 items-center">
               <div className="flex gap-1">
                 <div className="h-8 w-8 bg-white mt-10 text-center text-gray-800">
                   +
@@ -52,7 +52,7 @@ export default function Starter() {
                   Add To Basket
                 </button>
               </div>
-            </div>
+            </div> */}
           </div>
         </section>
       </div>

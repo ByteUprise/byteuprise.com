@@ -54,7 +54,7 @@ const UIUXDesignPage: React.FC = () => {
               </div>
               <h3 className="text-[24px] md:text-2xl font-bold text-black">Strategy and Research</h3>
               <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
-                Executing extensive research practices for your project idea we devise a robust strategy that synchronizes with your thought process and our agile methodology.
+                We conduct thorough research to create a strategic plan that aligns with your vision and utilizes agile methodologies.
               </p>
             </div>
 
@@ -71,8 +71,8 @@ const UIUXDesignPage: React.FC = () => {
               </div>
               <h3 className="text-[24px] md:text-2xl font-bold text-black">Prospective Product Design</h3>
               <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
-                Every division of our team starts brainstorming to put forward the best possible solutions capable of providing a comprehensive and secure user experience.
-              </p>
+  Our team collaborates to design innovative solutions, ensuring a seamless and secure user experience.
+</p>
             </div>
 
             {/* Card 3 */}
@@ -88,8 +88,8 @@ const UIUXDesignPage: React.FC = () => {
               </div>
               <h3 className="text-[24px] md:text-2xl font-bold text-black">Robust and Secure Development</h3>
               <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
-                We have a team of skilled developers led by experienced leaders putting together their collaborative approach, developing an optimum and scalable solution.
-              </p>
+  Expert developers build scalable, secure solutions using the latest technologies for robust applications.
+</p>
             </div>
 
             {/* Card 4 */}
@@ -105,8 +105,8 @@ const UIUXDesignPage: React.FC = () => {
               </div>
               <h3 className="text-[24px] md:text-2xl font-bold text-black">Quality Assurance and Support</h3>
               <p className="text-gray-900 mt-2 md:text-lg text-[16px] mb-12">
-                We ensure a bug-free life cycle for the product/solution by using industry-standard quality testing practices and our support team is there for you 24/7.
-              </p>
+  We ensure a bug-free product with rigorous testing and offer 24/7 support for your project.
+</p>
             </div>
           </div>
         </div>
@@ -115,8 +115,7 @@ const UIUXDesignPage: React.FC = () => {
         <div className="mt-8 bg-[#8C52FF] text-center py-4 px-[20px] md:px-[105px] rounded-3xl flex flex-col items-center w-10/12 mx-auto">
           <h3 className="text-[32px] md:text-5xl font-bold py-5 mb-[-4]">Your Ideas and Our Empirical Solutions</h3>
           <p className="text-gray-200 py-5 mb-4 text-[16px] md:text-2xl">
-            We offer creatively elegant and functionally articulate designs for
-            enhancing your visual presence.
+            We craft user-friendly interfaces that enhance user experience and drive engagement.
           </p>
           <Link href="/letsConnect" className="w-[160px] px-6 py-2 rounded-s-full rounded-e-full bg-[white] border-[1px] border-[#8C52FF] hover:bg-transparent hover:border-white duration-300 m-2 text-black flex justify-center items-center relative overflow-hidden">
             <span className="relative z-10 mr-6">Read More</span>
@@ -135,55 +134,55 @@ const UIUXDesignPage: React.FC = () => {
 
         {/* Serving Every Industry */}
         <div className="mt-16 bg-black text-white py-8 mb-16">
-          <h2 className="text-center text-[32px] md:text-5xl font-bold py-4">Serving Every Industry</h2>
-          <p className="text-center text-gray-200 mt-2 py-2 text-[16px] md:text-3xl">
-            We have been successfully serving every industry
-          </p>
-          <p className="text-center text-gray-300 md:text-lg text-[16px] mt-1 py-2">
-            Trust our designing process and skills as they will leave a positive and healthy brand perception on your users.
-          </p>
-          <div className="space-y-8 py-8 px-[20px] md:px-[105px] md:py-32 gap-8">
-            {["supplychain", "ondemand", "conglomerate", "otherindustries"].map((industry) => (
-              <div
-                key={industry}
-                className={`group bg-white p-4 rounded-xl text-black transition-all duration-300 ${openDropdown === industry ? "bg-gray-100" : ""}`}
-              >
-                <summary
-                  className="cursor-pointer text-lg font-semibold flex items-center justify-between"
-                  onClick={() => handleDropdownToggle(industry)}
-                >
-                  <div className="flex items-center">
-                    <Image
-                      src={`/images/uiux${industry.charAt(0).toUpperCase() + industry.slice(1)}.png`}
-                      alt={`${industry} Icon`}
-                      width={32}
-                      height={32}
-                      className="mr-2 ml-2"
-                    />
-                    <p className="text-center text-xl font-bold text-black text-cm mt-1 py-2 ml-4">
-                      {industry.replace("-", " ").toUpperCase()}
-                    </p>
-                  </div>
-                  <span className="text-purple-600">▼</span>
-                </summary>
-                <div
-                  className={`mt-4 text-black ml-16 ${openDropdown === industry ? "block" : "hidden"}`}
-                >
-                  <p>
-                    {industry === "supplychain"
-                      ? "Bringing business closer to customers, educating them, and creating reliability using UI/UX enabled marketable designs."
-                      : industry === "on-demand"
-                      ? "Our UI/UX designs will help your brand to be vocal and gain a progressive momentum in this digital world."
-                      : industry === "conglomerate"
-                      ? "We care about how your users think about you. Visually exemplary, that is what you can be using our UI/UX designs."
-                      : "No matter the challenge we are ready to deliver spectacular graphics and UI/UX that vibrantly expresses your message."
-                    }
-                  </p>
-                </div>
-              </div>
-            ))}
+  <h2 className="text-center text-[32px] md:text-5xl font-bold py-4">Serving Every Industry</h2>
+  <p className="text-center text-gray-200 mt-2 py-2 text-[16px] md:text-3xl">
+    We have been successfully serving every industry.
+  </p>
+  <p className="text-center text-gray-300 md:text-lg text-[16px] mt-1 py-2">
+    Trust our design process to enhance your brand&apos;s perception.
+  </p>
+  <div className="space-y-8 py-8 px-[20px] md:px-[105px] md:py-32 gap-8">
+    {["supplychain", "ondemand", "conglomerate", "otherindustries"].map((industry) => (
+      <div
+        key={industry}
+        className={`group bg-white p-4 rounded-xl text-black transition-all duration-300 ${openDropdown === industry ? "bg-gray-100" : ""}`}
+      >
+        <summary
+          className="cursor-pointer text-lg font-semibold flex items-center justify-between"
+          onClick={() => handleDropdownToggle(industry)}
+        >
+          <div className="flex items-center">
+            <Image
+              src={`/images/uiux${industry.charAt(0).toUpperCase() + industry.slice(1)}.png`}
+              alt={`${industry} Icon`}
+              width={32}
+              height={32}
+              className="mr-2 ml-2"
+            />
+            <p className="text-center text-xl font-bold text-black text-cm mt-1 py-2 ml-4">
+              {industry.replace("-", " ").toUpperCase()}
+            </p>
           </div>
+          <span className="text-purple-600">▼</span>
+        </summary>
+        <div
+          className={`mt-4 text-black ml-16 ${openDropdown === industry ? "block" : "hidden"}`}
+        >
+          <p>
+            {industry === "supplychain"
+              ? "Enhance customer connections and reliability with our marketable UI/UX designs tailored for the supply chain."
+              : industry === "on-demand"
+              ? "Our UI/UX designs amplify your brand's voice, driving progressive momentum in the digital landscape."
+              : industry === "conglomerate"
+              ? "Achieve visual excellence and positive user perception with our exemplary UI/UX solutions."
+              : "No matter the challenge, we deliver vibrant graphics and UI/UX that effectively convey your message."
+            }
+          </p>
         </div>
+      </div>
+    ))}
+  </div>
+</div>
       </div>
 
       <Footer />
