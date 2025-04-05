@@ -13,7 +13,7 @@ import { Internships } from './collections/Internships';
 import { ClientResources } from './collections/Client-Resources';
 import { User_Resources } from './collections/User-Resources';
 import { SEO } from './collections/SEO';
-import Blogs from './collections/Blogs'; // Ensure this import is correct
+import Blogs from './collections/Blogs'; // Ensure this import Z
 
 const filename = fileURLToPath(import.meta.url);
 const dirname = path.dirname(filename);
