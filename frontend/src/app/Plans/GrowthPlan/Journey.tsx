@@ -36,7 +36,7 @@ export default function Journey() {
           Growth plan
         </h3>
         <p className="text-center mt-8">
-          <span className="text-center font-bold text-5xl">&#8377;999</span>
+          <span className="text-center font-bold text-5xl">&#8377;2999</span>
           /month
         </p>
 
@@ -48,7 +48,7 @@ export default function Journey() {
           >
             <span className="ripple absolute w-3 h-3 bg-white/20 rounded-full -translate-x-1/2 -translate-y-1/2 "></span>
             <Image src="/images/cap.png" alt="cap-icon" className="inline-block mr-2 pb-1" height={30} width={30} />
-            1 Month Program
+            3 Month Program
           </button>
         </div>
 
@@ -57,15 +57,15 @@ export default function Journey() {
         </p>
         <div className="flex flex-wrap justify-center gap-[1rem] mt-[2rem]">
           <div className="h-[5rem] w-[15rem] bg-[#8C52FF] rounded">
-            <p className="text-center pt-4 font-medium">April 5, 2025</p>
+            <p className="text-center pt-4 font-medium">Upcoming 5th Date </p>
             <p className="text-center">10 spots left</p>
           </div>
           <div className="h-[5rem] w-[15rem] bg-[#8C52FF] rounded">
-            <p className="text-center pt-4 font-medium">April 15, 2025</p>
+            <p className="text-center pt-4 font-medium">Upcoming 15th Date</p>
             <p className="text-center">15 spots left</p>
           </div>
           <div className="h-[5rem] w-[15rem] bg-[#8C52FF] rounded">
-            <p className="text-center pt-4 font-medium">April 25, 2025</p>
+            <p className="text-center pt-4 font-medium">Upcoming 25th Date </p>
             <p className="text-center">20 spots left</p>
           </div>
         </div>
@@ -76,7 +76,7 @@ export default function Journey() {
               <Image src="/images/grp-1.png" className="block mt-4" alt="grp" height={30} width={30} />
             </div>
             <p className="text-center pt-2">
-              Master Web Development in 1 month
+              Master Web Development in 3 month
             </p>
           </div>
           <div className="h-[5rem] w-[15rem] ">

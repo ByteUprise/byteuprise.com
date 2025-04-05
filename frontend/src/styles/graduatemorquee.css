@@ -17,6 +17,10 @@
     display: flex;
     animation: scroll-left 75s linear infinite ; /* Left to right animation */
   }
+  .description {
+    white-space: normal; /* Ensures the text wraps naturally */
+    word-wrap: break-word; /* Prevents long words from overflowing */
+  }
   .my-marquee-animateS {
     display: flex;
     flex-direction: column;

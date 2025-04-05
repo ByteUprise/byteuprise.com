@@ -6,52 +6,52 @@ import Image from "next/image";
 const data = [
   {
     id: 1,
-    img: "/images/user.png",
-    name: "Henry Arthur",
+    img: "/review17.jpg",
+    name: "Aarav Sharma",
     description:
-      '"The webinar was informative engaging and full of practical insights, making it valuable for all skills levels. it provide clear explaination and actionable startegies for digital marketing success"',
+      'The webinar was informative engaging and full of practical insights, making it valuable for all skills levels. it provide clear explaination and actionable startegies for digital marketing success.',
     rating: "/images/rating.png",
   },
 
   {
     id: 2,
-    img: "/images/user.png",
-    name: "Henry Arthur",
+    img: "/review12.jpg",
+    name: "Vikram Joshi",
     description:
-      '"The webinar was informative engaging and full of practical insights, making it valuable for all skills levels. it provide clear explaination and actionable startegies for digital marketing success"',
+      'The session was incredibly insightful and engaging. The practical examples shared made it easy to understand and apply the concepts.',
     rating: "/images/rating.png",
   },
 
   {
     id: 3,
-    img: "/images/user.png",
-    name: "Henry Arthur",
+    img: "/review13.jpg",
+    name: "Neha Iyer",
     description:
-      '"The webinar was informative engaging and full of practical insights, making it valuable for all skills levels. it provide clear explaination and actionable startegies for digital marketing success"',
+      'An excellent webinar with a well-structured approach. It provided deep insights and valuable strategies that I can implement right away. A must-attend for marketers!',
     rating: "/images/rating.png",
   },
   {
     id: 4,
-    img: "/images/user.png",
-    name: "Henry Arthur",
+    img: "/review14.jpg",
+    name: "Ishita Verma",
     description:
-      '"The webinar was informative engaging and full of practical insights, making it valuable for all skills levels. it provide clear explaination and actionable startegies for digital marketing success"',
+      'I loved the interactive nature of the workshop. The speakers shared real-world case studies that helped bridge the gap between theory and practice. Truly worth attending',
     rating: "/images/rating.png",
   },
   {
     id: 5,
-    img: "/images/user.png",
-    name: "Henry Arthur",
+    img: "/review15.jpg",
+    name: "Aarav Sharma",
     description:
-      '"The webinar was informative engaging and full of practical insights, making it valuable for all skills levels. it provide clear explaination and actionable startegies for digital marketing success"',
+      'The workshop exceeded my expectations! It covered everything from beginner to advanced strategies, making it beneficial for all experience levels. Looking forward to more sessions like this.',
     rating: "/images/rating.png",
   },
   {
     id: 6,
-    img: "/images/user.png",
-    name: "Henry Arthur",
+    img: "/review16.jpg",
+    name: "Aditya Jadhav",
     description:
-      '"The webinar was informative engaging and full of practical insights, making it valuable for all skills levels. it provide clear explaination and actionable startegies for digital marketing success"',
+      'This webinar was a game-changer! The insights were practical, easy to follow, and incredibly valuable. I walked away with actionable strategies that I can apply immediately. Highly recommended!',
     rating: "/images/rating.png",
   },
 ];
@@ -91,11 +91,18 @@ const Testimonial = () => {
           {[...data, ...data].map((item, index) => (
             <div
               key={index}
-              className=" flex-shrink-0 w-[350px] h-[400px] gap-6 border border-[white]  rounded-[30px] bg-custom-gradient-2 hover:bg-custom-gradient overflow-y-hidden"
+              className=" flex-shrink-0 w-[350px] h-[400px] gap-6 border border-[white]  rounded-[20px] bg-custom-gradient-2 hover:bg-custom-gradient overflow-hidden shadow-lg"
             >
               <div className="flex pt-5 gap-5">
-                <div className=" ml-5 ">
-                  <Image src={item.img} alt={item.name} height={80} width={80} />
+              <div className="ml-5">
+                  <Image
+                    src={item.img}
+                    alt={item.name}
+                    height={80}
+                    width={80}
+                    
+                    className="rounded-full object-cover"
+                  />
                 </div>
                 <div>
                   <p className="text-white pt-7 text-xl ">{item.name}</p>
@@ -104,7 +111,7 @@ const Testimonial = () => {
               <p className="text-white pl-5 pt-6 text-lg ">
                 {item.description}
               </p>
-              <div className="mt-8 ml-5">
+              <div className="flex justify-center mt-8 ml-5">
                 <Image src={item.rating} height={150} width={150} alt="image" />
               </div>
             </div>

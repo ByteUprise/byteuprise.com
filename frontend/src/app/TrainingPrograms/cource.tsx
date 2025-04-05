@@ -81,7 +81,7 @@ const Cource = () => {
             </div>
             <div>
               <h4 className="font-bold text-xl">Class Starts On</h4>
-              <p className="text-white text-xl">25th April, 2024</p>
+              <p className="text-white text-xl">Upcoming 5th date</p>
             </div>
           </div>
           {/* Item 8 */}

@@ -19,8 +19,7 @@ export default function ProgramTimeline() {
           </div>
           <p className="text-center pt-2 text-[20px] font-medium">Week 1</p>
           <p className="text-center text-[16px] pt-3">
-            foundation learning with comprehensive study <br /> material and
-            interactive lesson
+          Focus on core concepts through learning materials and classes.
           </p>
         </div>
 
@@ -36,7 +35,8 @@ export default function ProgramTimeline() {
           </div>
           <p className="text-center pt-2 text-[20px] font-medium">Week 2</p>
           <p className="text-center text-[16px] pt-3">
-            Hand on practice with coding expercise and real-world example
+           Engage in small tasks designed to apply learned concepts.
+
           </p>
         </div>
 
@@ -51,8 +51,7 @@ export default function ProgramTimeline() {
           </div>
           <p className="text-center pt-2 text-[20px] font-medium">week 3-4</p>
           <p className="text-center text-[16px] pt-3">
-            Project development phase with mentorship and <br /> portfolio
-            building
+          Work on the final project, applying skills to complete a real-world task.
           </p>
         </div>
       </div>
