@@ -6,11 +6,7 @@ export const Admins: CollectionConfig = {
   admin: {
     useAsTitle: 'email',
   },
-  // auth: true,
-  auth: {
-    maxLoginAttempts: 10, // Default is 5
-    lockTime: 600 * 1000, // 10 minutes (default is 15 minutes, 900000 ms)
-  },
+  auth: true,
   fields: [
     {
       name: 'role',

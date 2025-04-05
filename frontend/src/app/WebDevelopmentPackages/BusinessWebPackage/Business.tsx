@@ -30,7 +30,7 @@ export default function Business() {
             Enhance credibility and attract customers with a sleek, high-performance website. Don&apos;t miss this exclusive offer—take your business to the next level today!
             </p>
 
-            <div className="flex gap-4 items-center">
+            {/* <div className="flex gap-4 items-center">
               <div className="flex gap-1">
                 <div className="h-8 w-8 bg-white mt-10 text-center text-gray-800">
                   +
@@ -48,7 +48,7 @@ export default function Business() {
                   Add To Basket
                 </button>
               </div>
-            </div>
+            </div> */}
           </div>
         </section>
       </div>

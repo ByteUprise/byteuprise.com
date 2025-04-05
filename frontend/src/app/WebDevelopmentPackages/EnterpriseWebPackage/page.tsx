@@ -2,8 +2,8 @@ import React from "react";
 import "./style.css";
 import Enterprise from "./Enterprise";
 import Description from "./Description";
-import RelatedProduct from "./RelatedProduct";
-
+// import RelatedProduct from "./RelatedProduct";
+import StarterWebPackageCards from '../StarterWebPackage/card';
 import Footer from "@/components/footer";
 
 
@@ -12,7 +12,8 @@ export default function page() {
   
     <Enterprise/>
     <Description/>
-    <RelatedProduct/>
+    {/* <RelatedProduct/> */}
+    <StarterWebPackageCards />
     <Footer/>
   </div>;
 }

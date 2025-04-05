@@ -21,7 +21,11 @@ const EcommerceSolutionsPage: React.FC = () => {
               ML and AL Solutions
             </h1>
             <p className="mt-4 mb-4 md:text-2xl text-[16px] text-gray-300">
-            Machine Learning and Artificial Intelligence are reshaping industries by providing businesses with tools to predict trends, automate repetitive tasks, and enhance customer experiences. Our ML and AI solutions are tailored to your unique needs, helping you achieve greater efficiency, innovation, and growth.
+              Machine Learning and Artificial Intelligence are reshaping
+              industries by providing businesses with tools to predict trends,
+              automate repetitive tasks, and enhance customer experiences. Our
+              ML and AI solutions are tailored to your unique needs, helping you
+              achieve greater efficiency, innovation, and growth.
             </p>
           </div>
 
@@ -33,7 +37,7 @@ const EcommerceSolutionsPage: React.FC = () => {
                 src="/AIand ML.gif"
                 alt="Ecommerce Illustration"
                 width={700}
-                    height={700}
+                height={700}
                 className=" object-cover rounded-lg"
               />
             </div>
@@ -41,22 +45,27 @@ const EcommerceSolutionsPage: React.FC = () => {
         </div>
 
         <div className="text-center mt-6 bg-black py-8 px-[20px] md:px-[105px]">
-          <h2 className="md:text-5xl text-[32px] p-5 mb-16 font-bold text-white">Optimizing Your ML and AI  Journey</h2>
+          <h2 className="md:text-5xl text-[32px] p-5 mb-16 font-bold text-white">
+            Optimizing Your ML and AI Journey
+          </h2>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-8 py-4 md:py-16">
             {/* Card 1 */}
             <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
               <div className="flex justify-center">
                 <Image
                   src="/images/uiuximg1.png"
-                  alt="Strategy Icon"
+                  alt="Predictive Analytics Icon"
                   width={96}
-                    height={96}
-                  className=" mb-4 mt-8"
+                  height={96}
+                  className="mb-4 mt-8"
                 />
               </div>
-              <h3 className="md:text-2xl text-[24px] font-bold text-black"> Predictive Analytics</h3>
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">
+                Predictive Analytics
+              </h3>
               <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
-              Harness the power of data to forecast market trends, customer behavior, and sales performance. Stay ahead with accurate predictions.
+                Utilize advanced algorithms to anticipate market trends and
+                customer behaviors, enabling proactive strategies.
               </p>
             </div>
 
@@ -65,15 +74,18 @@ const EcommerceSolutionsPage: React.FC = () => {
               <div className="flex justify-center">
                 <Image
                   src="/images/uiuximg2.png"
-                  alt="Product Design Icon"
+                  alt="Process Automation Icon"
                   width={96}
-                    height={96}
+                  height={96}
                   className="mb-4 mt-8"
                 />
               </div>
-              <h3 className="md:text-2xl text-[24px] font-bold text-black">Process Automation</h3>
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">
+                Process Automation
+              </h3>
               <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
-              Automate repetitive and time-consuming tasks, freeing up resources to focus on strategy and growth.
+                Implement AI-driven automation to streamline operations, reduce
+                costs, and enhance productivity.
               </p>
             </div>
 
@@ -82,15 +94,18 @@ const EcommerceSolutionsPage: React.FC = () => {
               <div className="flex justify-center">
                 <Image
                   src="/images/uiuximg3.png"
-                  alt="Development Icon"
+                  alt="Customer Experience Icon"
                   width={96}
-                    height={96}
+                  height={96}
                   className="mb-4 mt-8"
                 />
               </div>
-              <h3 className="md:text-2xl text-[24px] font-bold text-black">Enhanced Customer Experience</h3>
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">
+                Enhanced Customer Experience
+              </h3>
               <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
-              Use AI to personalize customer interactions, improve engagement, and boost satisfaction.
+                Leverage AI to deliver personalized experiences that increase
+                engagement and customer loyalty.
               </p>
             </div>
 
@@ -99,80 +114,92 @@ const EcommerceSolutionsPage: React.FC = () => {
               <div className="flex justify-center">
                 <Image
                   src="/images/uiuximg4.png"
-                  alt="QA Icon"
+                  alt="Real-Time Decision-Making Icon"
                   width={96}
-                    height={96}
+                  height={96}
                   className="mb-4 mt-8"
                 />
               </div>
-              <h3 className="md:text-2xl text-[24px] font-bold text-black">Real-Time Decision-Making</h3>
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">
+                Real-Time Decision-Making
+              </h3>
               <p className="text-gray-900 mt-2 md:text-lg text-[16px] mb-12">
-              Leverage AI-driven insights for fast, data-backed decisions that improve efficiency and reduce risks.
+                Use AI insights to make informed decisions quickly, enhancing
+                agility and reducing risk.
               </p>
             </div>
           </div>
         </div>
-
         {/* Call to Action */}
         <div className="mt-8 bg-[#8C52FF] text-center py-4 px-[20px] md:px-[105px] rounded-3xl flex flex-col items-center w-10/12 mx-auto">
-          <h3 className="md:text-4xl text-[32px] font-bold py-5 mb-[-4]">Tailored ML & AI Solutions for Every Need</h3>
-          <p className="text-gray-200 py-5 mb-4  md:text-2xl text-[16px]">
-          Develop AI models tailored to your business objectives.Ensure your data is ready for analysis.Deliver insights in a visually engaging and actionable way.
+          <h3 className="md:text-4xl text-[32px] font-bold py-5 mb-[-4]">
+            Custom AI Solutions for Your Business
+          </h3>
+          <p className="text-gray-200 py-5 mb-4 md:text-2xl text-[16px]">
+            Design AI models that align with your goals, prepare your data for
+            optimal analysis, and present insights in a clear, actionable
+            format.
           </p>
           <Link href="/letsConnect">
-          <button className="dm-sans w-[160px] px-6 py-2 rounded-s-full rounded-e-full bg-[white] border-[1px] border-[#8C52FF] :bg-transparent :border-white -all duration-300 m-2 text-black flex justify-center items-center relative overflow-hidden">
-            <span className="relative z-10 mr-6">Read More</span>
-            <svg
-              width="30"
-              height="20"
-              xmlns="http://www.w3.org/2000/svg"
-              fillRule="evenodd"
-              clipRule="evenodd"
-              className="mr-3 absolute right-0 translate-x-[0%] transition-transform duration-700 ease-in-out"
-            >
-              <path d="M21.883 12l-7.527 6.235.644.765 9-7.521-9-7.479-.645.764 7.529 6.236h-21.884v1h21.883z" />
-            </svg>
-          </button>
+            <button className="dm-sans w-[160px] px-6 py-2 rounded-s-full rounded-e-full bg-[white] border-[1px] border-[#8C52FF] hover:bg-transparent hover:border-white transition-all duration-300 m-2 text-black flex justify-center items-center relative overflow-hidden">
+              <span className="relative z-10 mr-6">Learn More</span>
+              <svg
+                width="30"
+                height="20"
+                xmlns="http://www.w3.org/2000/svg"
+                fillRule="evenodd"
+                clipRule="evenodd"
+                className="mr-3 absolute right-0 translate-x-[0%] transition-transform duration-700 ease-in-out"
+              >
+                <path d="M21.883 12l-7.527 6.235.644.765 9-7.521-9-7.479-.645.764 7.529 6.236h-21.884v1h21.883z" />
+              </svg>
+            </button>
           </Link>
-          {/* Add this style block */}
+
           <style jsx>{`
-    .svg-animation {
-      animation: move-svg 1.5s ease-in-out infinite;
-    }
+            .svg-animation {
+              animation: move-svg 1.5s ease-in-out infinite;
+            }
 
-    @keyframes move-svg {
-      0% {
-        transform: translateX(0) scale(1);
-        opacity: 1;
-      }
-      50% {
-        transform: translateX(120%) scale(0.5);
-        opacity: 0;
-      }
-      51% {
-        transform: translateX(-120%) scale(0.5);
-        opacity: 0;
-      }
-      100% {
-        transform: translateX(0) scale(1);
-        opacity: 1;
-      }
-    }
+            @keyframes move-svg {
+              0% {
+                transform: translateX(0) scale(1);
+                opacity: 1;
+              }
+              50% {
+                transform: translateX(120%) scale(0.5);
+                opacity: 0;
+              }
+              51% {
+                transform: translateX(-120%) scale(0.5);
+                opacity: 0;
+              }
+              100% {
+                transform: translateX(0) scale(1);
+                opacity: 1;
+              }
+            }
 
-    button:hover svg {
-      animation: move-svg 1.5s ease-in-out infinite;
-    }
-  `}</style>
+            button:hover svg {
+              animation: move-svg 1.5s ease-in-out infinite;
+            }
+          `}</style>
         </div>
 
         {/* Serving Every Industry */}
         <div className="mt-16 bg-black text-white py-8 mb-16 px-[20px] md:px-[105px]">
-          <h2 className="text-center md:text-5xl text-[32px] font-bold py-4">AI-Powered Solutions for Every Industry</h2>
+          <h2 className="text-center md:text-5xl text-[32px] font-bold py-4">
+            AI-Powered Solutions for Every Industry
+          </h2>
           <p className="text-center text-gray-200 mt-2 py-2 md:text-2xl text-[16px]">
-          No matter the sector, Machine Learning and Artificial Intelligence can unlock unparalleled opportunities for innovation, efficiency, and growth. 
+            No matter the sector, Machine Learning and Artificial Intelligence
+            can unlock unparalleled opportunities for innovation, efficiency,
+            and growth.
           </p>
           <p className="text-center text-gray-300 md:text-lg text-[16px] mt-1 py-2">
-          From automating operations to delivering actionable insights, our solutions are tailored to meet the unique challenges of your industry.
+            From automating operations to delivering actionable insights, our
+            solutions are tailored to meet the unique challenges of your
+            industry.
           </p>
           <div className="space-y-8 py-4 md:py-32 gap-8">
             {/* Supply Chain */}
@@ -193,7 +220,13 @@ const EcommerceSolutionsPage: React.FC = () => {
                 <span className="text-purple-600">▼</span>
               </summary>
               <div className="mt-4 text-black ml-16">
-                <p>Revolutionize your supply chain with Machine Learning and Artificial Intelligence. Leverage predictive analytics for demand forecasting, real-time inventory tracking, and route optimization. Enhance supplier performance, minimize costs, and eliminate inefficiencies by automating complex processes.</p>
+                <p>
+                  Revolutionize your supply chain with Machine Learning and
+                  Artificial Intelligence. Leverage predictive analytics for
+                  demand forecasting, real-time inventory tracking, and route
+                  optimization. Enhance supplier performance, minimize costs,
+                  and eliminate inefficiencies by automating complex processes.
+                </p>
               </div>
             </details>
 
@@ -215,7 +248,13 @@ const EcommerceSolutionsPage: React.FC = () => {
                 <span className="text-purple-600">▼</span>
               </summary>
               <div className="mt-4 text-black ml-16">
-                <p>Make informed decisions instantly with on-demand AI-powered insights. Access interactive dashboards, monitor critical KPIs, and receive predictive alerts in real-time. Stay agile and ahead of the competition with AI solutions designed for dynamic decision-making.</p>
+                <p>
+                  Make informed decisions instantly with on-demand AI-powered
+                  insights. Access interactive dashboards, monitor critical
+                  KPIs, and receive predictive alerts in real-time. Stay agile
+                  and ahead of the competition with AI solutions designed for
+                  dynamic decision-making.
+                </p>
               </div>
             </details>
 
@@ -237,7 +276,13 @@ const EcommerceSolutionsPage: React.FC = () => {
                 <span className="text-purple-600">▼</span>
               </summary>
               <div className="mt-4 text-black ml-16">
-                <p>AI and ML empower conglomerates to unify data from multiple business units into a single intelligent platform. Access consolidated dashboards, analyze trends across divisions, and optimize decision-making at the executive level. Simplify complexity and maximize efficiency with tailored AI solutions.</p>
+                <p>
+                  AI and ML empower conglomerates to unify data from multiple
+                  business units into a single intelligent platform. Access
+                  consolidated dashboards, analyze trends across divisions, and
+                  optimize decision-making at the executive level. Simplify
+                  complexity and maximize efficiency with tailored AI solutions.
+                </p>
               </div>
             </details>
 
@@ -259,7 +304,12 @@ const EcommerceSolutionsPage: React.FC = () => {
                 <span className="text-purple-600">▼</span>
               </summary>
               <div className="mt-4 text-black ml-16">
-                <p>No matter your industry, AI and ML solutions can drive growth, efficiency, and innovation. From retail and finance to healthcare and manufacturing, our AI technologies adapt to your unique challenges and deliver measurable results.</p>
+                <p>
+                  No matter your industry, AI and ML solutions can drive growth,
+                  efficiency, and innovation. From retail and finance to
+                  healthcare and manufacturing, our AI technologies adapt to
+                  your unique challenges and deliver measurable results.
+                </p>
               </div>
             </details>
           </div>
