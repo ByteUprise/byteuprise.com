@@ -54,6 +54,7 @@ export type SupportedTimezones =
   | 'Asia/Singapore'
   | 'Asia/Tokyo'
   | 'Asia/Seoul'
+  | 'Australia/Brisbane'
   | 'Australia/Sydney'
   | 'Pacific/Guam'
   | 'Pacific/Noumea'
@@ -67,10 +68,10 @@ export interface Config {
   blocks: {};
   collections: {
     admins: Admin;
+    internships: Internship;
+    'client-resources': ClientResource;
     'user-resources': UserResource;
     seo: Seo;
-    'client-resources': ClientResource;
-    internships: Internship;
     'payload-locked-documents': PayloadLockedDocument;
     'payload-preferences': PayloadPreference;
     'payload-migrations': PayloadMigration;
@@ -78,10 +79,10 @@ export interface Config {
   collectionsJoins: {};
   collectionsSelect: {
     admins: AdminsSelect<false> | AdminsSelect<true>;
+    internships: InternshipsSelect<false> | InternshipsSelect<true>;
+    'client-resources': ClientResourcesSelect<false> | ClientResourcesSelect<true>;
     'user-resources': UserResourcesSelect<false> | UserResourcesSelect<true>;
     seo: SeoSelect<false> | SeoSelect<true>;
-    'client-resources': ClientResourcesSelect<false> | ClientResourcesSelect<true>;
-    internships: InternshipsSelect<false> | InternshipsSelect<true>;
     'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
     'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
     'payload-migrations': PayloadMigrationsSelect<false> | PayloadMigrationsSelect<true>;
@@ -140,35 +141,33 @@ export interface Admin {
   password?: string | null;
 }
 /**
- * Manage resources like roadmaps and guides for users
- *
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "user-resources".
+ * via the `definition` "internships".
  */
-export interface UserResource {
+export interface Internship {
   id: string;
   title: string;
-  type: 'Roadmap' | 'Guide' | 'Tutorial';
-  link: string;
-  updatedAt: string;
-  createdAt: string;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "seo".
- */
-export interface Seo {
-  id: string;
-  title: string;
-  meta: {
-    description: string;
-    keywords?:
-      | {
-          keyword?: string | null;
-          id?: string | null;
-        }[]
-      | null;
-  };
+  type: 'bytestart' | 'byteboost' | 'bytepro';
+  subType: 'software' | 'android' | 'data-science' | 'ui-ux' | 'ai' | 'web';
+  isPaid?: boolean | null;
+  price?: number | null;
+  /**
+   * Duration in months
+   */
+  duration: number;
+  skillsDeveloped?:
+    | {
+        skill: string;
+        id?: string | null;
+      }[]
+    | null;
+  /**
+   * Users assigned to this internship
+   */
+  assignedTo?: (string | Admin)[] | null;
+  startDate: string;
+  endDate: string;
+  status?: ('active' | 'completed' | 'pending') | null;
   updatedAt: string;
   createdAt: string;
 }
@@ -205,25 +204,35 @@ export interface ClientResource {
   createdAt: string;
 }
 /**
+ * Manage resources like roadmaps and guides for users
+ *
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "internships".
+ * via the `definition` "user-resources".
  */
-export interface Internship {
+export interface UserResource {
   id: string;
   title: string;
-  description: string;
-  duration: '1_month' | '3_months' | '6_months';
-  /**
-   * Enter the stipend amount (leave blank if unpaid)
-   */
-  stipend?: number | null;
-  paidOrUnpaid: 'paid' | 'unpaid';
-  skillsRequired?:
-    | {
-        skill: string;
-        id?: string | null;
-      }[]
-    | null;
+  type: 'Roadmap' | 'Guide' | 'Tutorial';
+  link: string;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "seo".
+ */
+export interface Seo {
+  id: string;
+  title: string;
+  meta: {
+    description: string;
+    keywords?:
+      | {
+          keyword?: string | null;
+          id?: string | null;
+        }[]
+      | null;
+  };
   updatedAt: string;
   createdAt: string;
 }
@@ -239,20 +248,20 @@ export interface PayloadLockedDocument {
         value: string | Admin;
       } | null)
     | ({
-        relationTo: 'user-resources';
-        value: string | UserResource;
-      } | null)
-    | ({
-        relationTo: 'seo';
-        value: string | Seo;
+        relationTo: 'internships';
+        value: string | Internship;
       } | null)
     | ({
         relationTo: 'client-resources';
         value: string | ClientResource;
       } | null)
     | ({
-        relationTo: 'internships';
-        value: string | Internship;
+        relationTo: 'user-resources';
+        value: string | UserResource;
+      } | null)
+    | ({
+        relationTo: 'seo';
+        value: string | Seo;
       } | null);
   globalSlug?: string | null;
   user: {
@@ -314,6 +323,45 @@ export interface AdminsSelect<T extends boolean = true> {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "internships_select".
+ */
+export interface InternshipsSelect<T extends boolean = true> {
+  title?: T;
+  type?: T;
+  subType?: T;
+  isPaid?: T;
+  price?: T;
+  duration?: T;
+  skillsDeveloped?:
+    | T
+    | {
+        skill?: T;
+        id?: T;
+      };
+  assignedTo?: T;
+  startDate?: T;
+  endDate?: T;
+  status?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "client-resources_select".
+ */
+export interface ClientResourcesSelect<T extends boolean = true> {
+  title?: T;
+  subtype?: T;
+  metaDescription?: T;
+  type?: T;
+  link?: T;
+  description?: T;
+  createdBy?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "user-resources_select".
  */
 export interface UserResourcesSelect<T extends boolean = true> {
@@ -339,40 +387,6 @@ export interface SeoSelect<T extends boolean = true> {
               keyword?: T;
               id?: T;
             };
-      };
-  updatedAt?: T;
-  createdAt?: T;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "client-resources_select".
- */
-export interface ClientResourcesSelect<T extends boolean = true> {
-  title?: T;
-  subtype?: T;
-  metaDescription?: T;
-  type?: T;
-  link?: T;
-  description?: T;
-  createdBy?: T;
-  updatedAt?: T;
-  createdAt?: T;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "internships_select".
- */
-export interface InternshipsSelect<T extends boolean = true> {
-  title?: T;
-  description?: T;
-  duration?: T;
-  stipend?: T;
-  paidOrUnpaid?: T;
-  skillsRequired?:
-    | T
-    | {
-        skill?: T;
-        id?: T;
       };
   updatedAt?: T;
   createdAt?: T;
