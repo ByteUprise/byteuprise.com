@@ -3,7 +3,7 @@ import Footer from "@/components/footer";
 import Header from "@/components/Header/Header";
 import ReadMoreButton from "@/components/Buttons/ReadMorebutton";
 import { FaStar } from "react-icons/fa";
-
+import Link from "next/link";
 const cards = [
   {
     title: "Software Development",
@@ -106,7 +106,9 @@ const Testimonals = () => {
           The hiring and training of new design professionals <br />is no longer necessary for our expansion.
           </p>
           <div className="flex flex-col md:flex-row gap-6">
+            <Link href='/letsConnect'>
             <ReadMoreButton />
+            </Link>
             {/* <ViewCurriculumButton/> */}
           </div>
         </div>
@@ -246,12 +248,12 @@ const Testimonals = () => {
           />
         </svg>
 
-        <div className="flex flex-row ">
+        <div className="flex flex-row">
           <div>
-            <h1 className="text-white text-5xl md:text-7xl font-bold ml-2 md:ml-[400px] mt-[50px]">
+            <h1 className="text-white text-5xl md:text-7xl font-bold ml-2 md:ml-[250px] mt-[50px]">
               45+
             </h1>
-            <p className=" ml-2 md:ml-[400px]">Happy Customer</p>
+            <p className=" ml-2 md:ml-[250px]">Happy Customer</p>
           </div>
           <svg
             width="3"

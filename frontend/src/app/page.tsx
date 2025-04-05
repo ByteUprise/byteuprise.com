@@ -14,7 +14,7 @@ import GraduateScroll from "@/components/graduateScroll";
 import EmpowerCoders from "@/components/EmpowerCoders";
 import Benefits from "@/components/services/ExperienceKeyBenefits";
 import { MdContentCopy } from "react-icons/md";
-
+import Link from "next/link";
 interface Plan {
   title: string;
   description: string;
@@ -169,6 +169,7 @@ const Internship: React.FC = () => {
                       ))}
                     </ul>
                   </div>
+                  <Link href='/letsConnect'>
                   <button
                     className={`w-full py-3 rounded-full font-medium ${
                       index === 1
@@ -178,6 +179,7 @@ const Internship: React.FC = () => {
                   >
                     Let&apos;s Connect
                   </button>
+                  </Link>
                 </div>
               </div>
             ))}

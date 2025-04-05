@@ -8,10 +8,10 @@ export default function Blenz() {
 
 
   return (
-    <main className="bg-black text-white min-h-screen "><br></br>
+    <main className="bg-black text-white min-h-screen ">
       {/* Hero Section */}
       <Header />
-     <section className="bg-[#8357DA] h-[650px]">
+     <section className="bg-[#8357DA] h-[650px] ">
       <div className=" max-w-7xl md:h-[700px] mx-auto md:ml-[220px] ml-[50px] ">
       <p className="text-white text-4xs pt-8 md:pt-[110px] font-bold">BUILD WITH REFOUNDRY</p>
       <h1 className="text-white md:text-8xl text-4xl  font-bold pt-[20px] ">Blenz</h1>
@@ -23,9 +23,9 @@ export default function Blenz() {
 <br></br>User Experience Design<br></br>Web Design<br></br>Web Hosting & Maintenance</p>
 </div>
 
-<div className="relative z-10  h-[400px] left-[-120px] top-[250px] md:left-[0px] md:top-[0px] w-[400px] md:h-[500px] bg-[url('/coffee.jpeg')] bg-cover bg-center md:ml-[500px]"></div>
+<div className="relative z-10  h-[400px] left-[-120px] top-[250px] md:left-[0px] md:top-[0px] w-[400px] md:h-[500px] bg-[url('/coffee.jpeg')] bg-cover bg-center md:ml-[400px]"></div>
 
-<svg width="388" height="388" viewBox="0 0 388 388" fill="none" xmlns="http://www.w3.org/2000/svg" className="absolute  z-0 w-[300px] md:w-[388px]   mt-[350px] md:mt-[200px] md:ml-[780px]">
+<svg width="388" height="388" viewBox="0 0 388 388" fill="none" xmlns="http://www.w3.org/2000/svg" className="absolute  z-0 w-[300px] md:w-[388px]   mt-[350px] md:mt-[200px] md:ml-[700px]">
 <g filter="url(#filter0_f_4694_9045)">
 <circle cx="194" cy="194" r="190" fill="black"/>
 <circle cx="194" cy="194" r="189.5" stroke="#8C52FF"/>
@@ -47,7 +47,7 @@ export default function Blenz() {
      
      </section>
 
-     <section className="bg-black text-white flex flex-col items-center p-8 md:px-32 mt-64 md:ml-[200px]">
+     <section className="bg-black text-white flex flex-col items-center p-8 md:px-32 mt-64 ">
      <h1 className="md:text-6xl text-2xl text-center font-bold mb-6">About the Company</h1>
         <div className=" w-full grid grid-cols-1 md:grid-cols-2 gap-16 mt-[60px]">
       <div className="max-w-4xl ">
@@ -86,7 +86,7 @@ export default function Blenz() {
       </div>
     </section>
 
-    <section className="bg-black text-white flex flex-col p-8 mt-[100px] md:px-32 md:ml-[200px]">
+    <section className="bg-black text-white flex flex-col p-8 mt-[100px] md:px-32 ">
       <h1 className="md:text-6xl text-2xl font-bold mb-6 text-center">Phases</h1>
       
       <div className="max-w-6xl  mt-[60px] ">
@@ -109,6 +109,8 @@ export default function Blenz() {
             <Image
               src="/Blenzphase1.png"
               alt="Prototyping"
+              width={550}
+              height={450}
               className=" md:h-[450px] md:w-[550px]"
             />
           </div>
@@ -121,6 +123,8 @@ export default function Blenz() {
             <Image
               src="/Blenzphase2.png"
               alt="Style"
+              width={550}
+              height={450}
               className=" md:h-[450px] md:w-[550px]"
             />
           </div>

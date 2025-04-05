@@ -3,6 +3,7 @@
 import React from "react";
 import Image from "next/image";
 import { useRef, useEffect } from "react";
+import Link from "next/link";
 
 const Card: React.FC = () => {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -131,9 +132,11 @@ const Card: React.FC = () => {
                   {card.title}
                 </h2>
                 <p className="text-white-300 mt-2 text-[16px] md:mt-4">{card.description}</p>
+                <Link href='/Careers/ApplyNow'>
                 <button className="border-[1.5px] border-[#8357DA] border-solid rounded-full text-[#8357DA] px-5 text-2xs pb-2 mt-2 md:mt-16 hover:bg-[#8357DA] hover:text-white transition-all duration-300 text-center">
                   Apply Now <span className="ml-2 text-xl">&rarr;</span>
                 </button>
+                </Link>
               </div>
 
               {/* Right Image */}
