@@ -7,6 +7,7 @@ import ApplyNowButton from "@/components/Buttons/ApplyNowbutton";
 import EnrollNowButton from "@/components/Buttons/EnrollNowbutton";
 import Image from "next/image";
 import Cource from "../cource";
+
 const FullStackCoursePage: React.FC = () => {
   // State to track hover state
   const [hover, setHover] = useState(false);
@@ -70,12 +71,12 @@ const FullStackCoursePage: React.FC = () => {
         <p className="mt-6 text-center text-white text-[16px] md:text-lg">
           Master both front-end and back-end development skills
         </p>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8  mt-8 md:mt-32 justify-center items-center max-w-7xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8 mt-8 md:mt-32 justify-center items-center max-w-7xl mx-auto">
           {[
             {
               title: "Front-end Development",
               description:
-                "Master HTML, CSS, JavaScript and modern frameworks like React to build responsive user interfaces.",
+                "Master HTML, CSS, JavaScript and modern frameworks, React to build user interfaces.",
               icon: "/images/fullstackdevfrontend.png",
             },
             {
@@ -209,28 +210,26 @@ const FullStackCoursePage: React.FC = () => {
               <div className="w-full overflow-hidden ">
                 <Image
                   src="/images/fullstackdevimg3.png"
-                  alt="Project Management App"
+                  alt="Task Management App"
                   width={560}
                   height={280}
                   className="w-full object-cover"
                 />
               </div>
-              <h1 className="text-white-400 text-[24px]  p-4">
-                Project Management App
-              </h1>
+              <h1 className="text-white-400 text-[24px] p-4">Task Manager</h1>
               <p className="text-white-300 text-[16px] p-4">
-                Develop a collaborative project management solution.
+                Build a task management application with CRUD functionality.
               </p>
               {/* Stack Boxes */}
               <div className="flex gap-2 p-4 flex-wrap">
                 <div className="px-3 py-1 bg-[#8C52FF] text-white text-xs font-bold rounded-md">
-                  Angular
+                  React.js
                 </div>
                 <div className="px-3 py-1 bg-[#8C52FF] text-white text-xs font-bold rounded-md">
-                  Firebase
+                  Express
                 </div>
                 <div className="px-3 py-1 bg-[#8C52FF] text-white text-xs font-bold rounded-md">
-                  Redux
+                  PostgreSQL
                 </div>
               </div>
             </div>
@@ -238,50 +237,7 @@ const FullStackCoursePage: React.FC = () => {
         </div>
       </section>
 
-      {/* Course Details Section */}
-      <div className="py-16 bg-black px-[20px] md:px-[105px]">
-        <h2 className="text-[32px] md:text-4xl font-bold text-center text-white p-4">
-          Full Stack Web Development Course
-        </h2>
-        <p className="mt-4 text-white text-justify md:text-left max-w-7xl mx-auto text-[16px]  md:text-2xl mb-20">
-          A comprehensive program that covers both frontend and backend web
-          development. Learn modern technologies including HTML, CSS,
-          JavaScript, React, Node.js, Express, and MongoDB. This course is
-          designed for aspiring web developers and includes hands-on projects,
-          real-world applications, and industry best practices. Perfect for
-          beginners and those looking to transition into web development
-          careers.{" "}
-        </p>
-        <Cource/>
-        </div>
-
-      {/* Call to Action Section */}
-      <section className="px-[20px] md:px-[105px]">
-        <div
-          className="mb-48  max-w-6xl mx-auto bg-zinc-950 flex lg:flex-row sm:flex-col items-center justify-center rounded-[50px] border-2 border-solid border-purple-800 shadow-lg relative mt-[100px]"
-          onMouseMove={handleMouseMove}
-          onMouseEnter={handleMouseEnter} // Start glow on mouse enter
-          onMouseLeave={handleMouseLeave} // Remove glow on mouse leave
-          style={{
-            background: hover
-              ? `radial-gradient(circle at ${gradientPosition.x}px ${gradientPosition.y}px, rgba(90, 62, 148, 1), transparent 40%)`
-              : "transparent", // Apply glow only when hovered
-            transition: "background 0.1s ease",
-          }}
-        >
-          {/* Top Section */}
-          <div className="ext-center flex flex-col items-center justify-center py-32">
-            <h1 className="text-[32px] md:text-5xl  text-center font-bold">
-              Ready To Start Your{" "}
-              <span className="text-purple-600">Journey?</span>
-            </h1>
-            <p className="text-white  text-[16px] md:text-2xl mt-6 mb-6 text-center ">
-              Join your next cohort to transform your career in tech.
-            </p>
-            <ApplyNowButton />
-          </div>
-        </div>
-      </section>
+      {/* Footer Section */}
       <Footer />
     </div>
   );

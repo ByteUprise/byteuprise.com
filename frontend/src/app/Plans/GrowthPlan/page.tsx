@@ -5,8 +5,8 @@ import Journey from "./Journey";
 import Footer from "@/components/footer";
 import Header from "@/components/Header/Header";
 import ProgramFeature from "../EssentialPlan/ProgramFeature";
-import ProgramTimeline from "../EssentialPlan/ProgramTimeline";
-import Skills from "../EssentialPlan/Skills";
+import GrowthmTimeline from "../GrowthPlan/GrowthProgramTimeline";
+import Skills from "../GrowthPlan/Skills";
 
 const YourComponentName: React.FC = () => {
   return (
@@ -14,7 +14,7 @@ const YourComponentName: React.FC = () => {
       <Header />
       <Plan />
       <ProgramFeature/>
-      <ProgramTimeline/>
+      <GrowthmTimeline/>
       <Skills/>
       <Journey />
       <Footer />

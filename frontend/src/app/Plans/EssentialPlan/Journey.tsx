@@ -63,15 +63,15 @@ export default function Journey() {
         </p>
         <div className="flex flex-wrap justify-center gap-[1rem] mt-[2rem]">
           <div className="h-[5rem] w-[15rem] bg-[#8C52FF] rounded">
-            <p className="text-center pt-4 font-medium">April 5, 2025</p>
+            <p className="text-center pt-4 font-medium">Upcoming 5th Date</p>
             <p className="text-center">10 spots left</p>
           </div>
           <div className="h-[5rem] w-[15rem] bg-[#8C52FF] rounded">
-            <p className="text-center pt-4 font-medium">April 15, 2025</p>
+            <p className="text-center pt-4 font-medium">Upcoming 15th Date</p>
             <p className="text-center">15 spots left</p>
           </div>
           <div className="h-[5rem] w-[15rem] bg-[#8C52FF] rounded">
-            <p className="text-center pt-4 font-medium">April 25, 2025</p>
+            <p className="text-center pt-4 font-medium">Upcoming 25th Date</p>
             <p className="text-center">20 spots left</p>
           </div>
         </div>
