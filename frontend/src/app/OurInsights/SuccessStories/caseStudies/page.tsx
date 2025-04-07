@@ -2,6 +2,7 @@ import Image from 'next/image';
 import Footer from "@/components/footer";
 import Header from "@/components/Header/Header";
 import ReadMoreButton from "@/components/Buttons/ReadMorebutton";
+import Link from 'next/link';
 
 
 const caseStudies = [
@@ -112,7 +113,9 @@ export default function CaseStudies() {
             <div className="mt-6">
             <div className="text-[24px] text-center md:text-left  md:text-4xl mb-6 font-bold">{study.descTitle}</div>
             <p className="text-[20px] text-center md:text-left md:text-2xl text-gray-300">{study.description}</p>
+            <Link href='/OurInsights/SuccessStories/BlenzCoffee'>
               <ReadMoreButton/>
+              </Link>
             </div>
           </div>
         ))}
