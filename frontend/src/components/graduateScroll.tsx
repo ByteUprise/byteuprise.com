@@ -12,8 +12,8 @@ interface Graduate {
 const Graduates: Graduate[] = [
   {
     name: 'Kiran Kumar',
-    profession: 'B.E. in IT,BITS Pilani',
-    description: 'Dedicated to merging technology and <br/>design for seamless user experiences. <br /> Passionate about UI/UX principles .',
+    profession: 'B.E. in IT, BITS Pilani',
+    description: 'Dedicated to merging technology and <br/>design for seamless user experiences. <br /> Passionate about UI/UX principles.',
     image: '/images/newgraduate.png'
   },
   {
@@ -36,12 +36,11 @@ const Graduates: Graduate[] = [
   }
 ];
 
-// Function to shuffle the array and prevent consecutive duplicates
 const shuffleArray = (array: Graduate[]) => {
   let shuffledArray = [...array];
   for (let i = shuffledArray.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
-    [shuffledArray[i], shuffledArray[j]] = [shuffledArray[j], shuffledArray[i]]; // Swap elements
+    [shuffledArray[i], shuffledArray[j]] = [shuffledArray[j], shuffledArray[i]];
   }
   return shuffledArray;
 };
@@ -54,11 +53,11 @@ const GraduateScroll = () => {
 
   return (
     <div className='flex flex-col gap-4 md:gap-6'>
-      {/* Upper section */}
+      {/* Upper Section */}
       <div className='hidden md:block relative overflow-hidden'>
         <div className='my-marquee-content'>
-          <div className='my-marquee-animate gap-2 md:gap-6'>
-            {upperGraduates.map((item, idx) => (
+          <div className='my-marquee-animate gap-6'>
+            {[...upperGraduates, ...upperGraduates].map((item, idx) => (
               <div key={idx} className='flex gap-2 bg-[#8C52FF] w-[432px] rounded-2xl overflow-hidden'>
                 <Image src={item.image} alt={item.name} width={100} height={70} />
                 <div className='flex flex-col md:px-4 h-auto'>
@@ -74,11 +73,11 @@ const GraduateScroll = () => {
         </div>
       </div>
 
-      {/* Middle section */}
+      {/* Middle Section (Left to Right, No Gap, Infinite) */}
       <div className='hidden md:block relative overflow-hidden'>
         <div className='my-marquee-content'>
-          <div className='my-marquee-animate gap-2 md:gap-6'>
-            {middleGraduates.map((item, idx) => (
+          <div className='my-marquee-animate middle gap-0'>
+            {[...middleGraduates, ...middleGraduates].map((item, idx) => (
               <div key={idx} className='flex gap-2 bg-[#8C52FF] w-[432px] rounded-2xl overflow-hidden'>
                 <Image src={item.image} alt={item.name} width={100} height={70} />
                 <div className='flex flex-col md:px-4 h-auto'>
@@ -94,11 +93,11 @@ const GraduateScroll = () => {
         </div>
       </div>
 
-      {/* Lower section */}
+      {/* Lower Section */}
       <div className='hidden md:block relative overflow-hidden'>
         <div className='my-marquee-content'>
-          <div className='my-marquee-animate gap-2 md:gap-6'>
-            {lowerGraduates.map((item, idx) => (
+          <div className='my-marquee-animate gap-6'>
+            {[...lowerGraduates, ...lowerGraduates].map((item, idx) => (
               <div key={idx} className='flex gap-2 bg-[#8C52FF] w-[432px] rounded-2xl overflow-hidden'>
                 <Image src={item.image} alt={item.name} width={100} height={70} />
                 <div className='flex flex-col md:px-4 h-auto'>
@@ -114,7 +113,7 @@ const GraduateScroll = () => {
         </div>
       </div>
 
-      {/* Mobile version */}
+      {/* Mobile Vertical Scroll */}
       <div className='block md:hidden relative overflow-hidden'>
         <div className='h-auto'>
           <div className='my-marquee-animateS middle gap-2 md:gap-4'>

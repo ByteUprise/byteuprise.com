@@ -9,11 +9,9 @@ import Image from "next/image";
 import Cource from "../cource";
 
 const FullStackCoursePage: React.FC = () => {
-  // State to track hover state
   const [hover, setHover] = useState(false);
   const [gradientPosition, setGradientPosition] = useState({ x: 0, y: 0 });
 
-  // Handle mouse move to update the gradient position
   const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
     const { left, top } = e.currentTarget.getBoundingClientRect();
     const x = e.clientX - left;
@@ -21,7 +19,6 @@ const FullStackCoursePage: React.FC = () => {
     setGradientPosition({ x, y });
   };
 
-  // Handle mouse enter and leave events to toggle the hover state
   const handleMouseEnter = () => setHover(true);
   const handleMouseLeave = () => setHover(false);
 
@@ -29,10 +26,11 @@ const FullStackCoursePage: React.FC = () => {
     <div className="bg-black text-white font-sans">
       {/* Header Section */}
       <Header />
-      <div className=" flex flex-col md:flex-row items-center justify-between px-[105px]">
+
+      <div className="flex flex-col md:flex-row items-center justify-between px-[105px]">
         {/* Left Side: Text Content */}
-        <div className="md:w-1/2 text-center md:text-left text-top mt-16 md:mt-[-128] ">
-          <h1 className="text-[40px]  text-center md:text-left md:text-6xl font-bold mb-8">
+        <div className="md:w-1/2 text-center md:text-left text-top mt-16 md:mt-[-128]">
+          <h1 className="text-[40px] text-center md:text-left md:text-6xl font-bold mb-8">
             Master Full Stack{" "}
             <span className="text-purple-600">
               <br />
@@ -51,13 +49,12 @@ const FullStackCoursePage: React.FC = () => {
         {/* Right Side: Image Placeholder */}
         <div className="md:w-1/2 flex justify-center ,d:mt-8 md:mt-0">
           <div className="w-full md:w-[860px] md:h-[860px] rounded-lg flex items-center justify-center">
-            {/* Replace the div below with your actual image */}
             <Image
               src="/images/fullstackdevmaster.gif"
               alt="Image 2"
               width={1000}
               height={700}
-              className=" object-cover rounded-lg"
+              className="object-cover rounded-lg"
             />
           </div>
         </div>
@@ -100,34 +97,29 @@ const FullStackCoursePage: React.FC = () => {
           ].map((highlight, index) => (
             <div
               key={index}
-              className="relative bg-gradient-to-br from-black to-purple-700 via-black hover:from-black hover:to-purple-700 hover:via-black transition-all duration-1000 p-8 rounded-xl shadow-lg text-white flex flex-col justify-between md:h-[350px] w-full max-w-full aspect-[16/9] bg-[length:150%_150%] hover:bg-[length:100%_100%] border border-gray-700"
+              className="relative bg-gradient-to-br from-black to-purple-700 via-black hover:from-black hover:to-purple-700 hover:via-black transition-all duration-1000 p-8 rounded-xl shadow-lg text-white flex items-center justify-center text-center h-[350px] border border-gray-700"
             >
-              {/* Icon Section */}
-              <div className="space-y-8 md:space-y-14">
-                <div className="flex items-center gap-2">
-                  <div className="w-20 h-20 bg-opacity-10 rounded-full flex items-center justify-center">
-                    <Image
-                      src={highlight.icon}
-                      alt={`${highlight.title} Icon`}
-                      width={80} height={80}
-                      className="w-16 h-16"
-                    />
-                  </div>
-                  <h3 className="text-[24px] md:text-3xl font-semibold">{highlight.title}</h3>
-                </div>
-
-                {/* Description */}
-                <p className="text-white text-[20px] md:text-2xl leading-relaxed">
+              <div className="flex flex-col items-center justify-center text-center h-full gap-4">
+                <Image
+                  src={highlight.icon}
+                  alt={`${highlight.title} Icon`}
+                  width={80}
+                  height={80}
+                  className="w-20 h-20"
+                />
+                <h3 className="text-[24px] md:text-3xl font-semibold">
+                  {highlight.title}
+                </h3>
+                <p className="text-white text-[18px] md:text-xl leading-relaxed px-4">
                   {highlight.description}
                 </p>
               </div>
-
-              {/* Hover Glow */}
             </div>
           ))}
         </div>
       </div>
 
+      {/* Projects Section */}
       <section className="px-[20px] md:px-[105px] py-8 md:py-16 mb-16">
         <div className="flex flex-col items-center gap-6">
           <h1 className="text-white text-[16px] md:text-3xl mt-40">Projects</h1>
@@ -140,7 +132,7 @@ const FullStackCoursePage: React.FC = () => {
           <div className="relative bg-gradient-to-br from-black to-black via-black hover:from-black hover:to-purple-700 hover:via-black transition-all duration-1000 rounded-b-xl shadow-lg text-white flex flex-col justify-between h-[390px] w-full max-w-full aspect-[16/9] bg-[length:150%_150%] hover:bg-[length:100%_100%] border border-gray-700">
             <div className="absolute border-2 rounded-2xl border-[#8C52FF] inset-0 bg-gradient-to-tl from-[#8C52FF] via-black to-black opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
             <div className="relative z-10">
-              <div className="w-full overflow-hidden ">
+              <div className="w-full overflow-hidden">
                 <Image
                   src="/images/fullstackdevimg1.png"
                   alt="E-commerce Platform"
@@ -149,13 +141,12 @@ const FullStackCoursePage: React.FC = () => {
                   className="w-full object-cover"
                 />
               </div>
-              <h1 className="text-white-400 text-[24px]  p-4">
+              <h1 className="text-white-400 text-[24px] p-4">
                 E-commerce Platform
               </h1>
               <p className="text-white-300 text-[16px] p-4">
                 Develop an online shopping cart and payment system.
               </p>
-              {/* Stack Boxes */}
               <div className="flex gap-2 p-4 flex-wrap">
                 <div className="px-3 py-1 bg-[#8C52FF] text-white text-xs font-bold rounded-md">
                   React
@@ -173,7 +164,7 @@ const FullStackCoursePage: React.FC = () => {
           <div className="relative bg-gradient-to-br from-black to-black via-black hover:from-black hover:to-purple-700 hover:via-black transition-all duration-1000 rounded-b-xl shadow-lg text-white flex flex-col justify-between h-[390px] w-full max-w-full aspect-[16/9] bg-[length:150%_150%] hover:bg-[length:100%_100%] border border-gray-700">
             <div className="absolute border-2 rounded-2xl border-[#8C52FF] inset-0 bg-gradient-to-tl from-[#8C52FF] via-black to-black opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
             <div className="relative z-10">
-              <div className="w-full overflow-hidden ">
+              <div className="w-full overflow-hidden">
                 <Image
                   src="/images/fullstackdevimg2.png"
                   alt="Social Media Dashboard"
@@ -182,14 +173,13 @@ const FullStackCoursePage: React.FC = () => {
                   className="w-full object-cover"
                 />
               </div>
-              <h1 className="text-white-400 text-[24px]  p-4">
+              <h1 className="text-white-400 text-[24px] p-4">
                 Social Media Dashboard
               </h1>
               <p className="text-white-300 text-[16px] p-4">
                 Create an analytics dashboard with real-time updates and
                 visualization.
               </p>
-              {/* Stack Boxes */}
               <div className="flex gap-2 p-4 mt-[-25] flex-wrap">
                 <div className="px-3 py-1 bg-[#8C52FF] text-white text-xs font-bold rounded-md">
                   Vue.js
@@ -207,7 +197,7 @@ const FullStackCoursePage: React.FC = () => {
           <div className="relative bg-gradient-to-br from-black to-black via-black hover:from-black hover:to-purple-700 hover:via-black transition-all duration-1000 rounded-b-xl shadow-lg text-white flex flex-col justify-between h-[390px] w-full max-w-full aspect-[16/9] bg-[length:150%_150%] hover:bg-[length:100%_100%] border border-gray-700">
             <div className="absolute border-2 rounded-2xl border-[#8C52FF] inset-0 bg-gradient-to-tl from-[#8C52FF] via-black to-black opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
             <div className="relative z-10">
-              <div className="w-full overflow-hidden ">
+              <div className="w-full overflow-hidden">
                 <Image
                   src="/images/fullstackdevimg3.png"
                   alt="Task Management App"
@@ -220,7 +210,6 @@ const FullStackCoursePage: React.FC = () => {
               <p className="text-white-300 text-[16px] p-4">
                 Build a task management application with CRUD functionality.
               </p>
-              {/* Stack Boxes */}
               <div className="flex gap-2 p-4 flex-wrap">
                 <div className="px-3 py-1 bg-[#8C52FF] text-white text-xs font-bold rounded-md">
                   React.js

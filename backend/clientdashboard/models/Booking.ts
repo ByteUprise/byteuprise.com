@@ -30,6 +30,10 @@ const BookingSchema = new mongoose.Schema({
         type: String,
         enum: ["Pending", "Confirmed", "Cancelled"],
         default: "Confirmed"
+    },
+    srsDocument: {
+        type: String, // This will store the file URL or path
+        required: false
     }
 }, { timestamps: true });
 
