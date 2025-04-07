@@ -1,8 +1,7 @@
 "use client";
-import Link from "next/link";
 import React from "react";
 import { useState, MouseEvent } from "react";
-import Link from 'next/link';
+import Link from "next/link";
 const EmpowerCoders = () => {
   const [hover, setHover] = useState(false);
   const [glowStyle, setGlowStyle] = useState({});
@@ -34,33 +33,33 @@ const EmpowerCoders = () => {
             Who are We
           </h3>
           <h1 className="text-white md:text-left text-center text-[28px] md:text-4xl lg:text-5xl mb-10 font-bold mt-2">
-          Empowering Innovation, <br /> Shaping Future Success
+            Empowering Innovation, <br /> Shaping Future Success
           </h1>
           <p className="text-gray-300 text-[16px] lg:text-lg mt-4 mb-2">
-          Welcome to ByteUprise! We&apos;re dedicated to empowering individuals, fostering innovation, and driving positive change. At ByteUprise, we believe learning should be accessible, engaging, and truly transformative.
-            <br className="hidden md:block"></br>  ByteUprise is a 
-            self paced platform purpose-built for coders of every level to come together and build a community.
+            Welcome to ByteUprise! We&apos;re dedicated to empowering
+            individuals, fostering innovation, and driving positive change. At
+            ByteUprise, we believe learning should be accessible, engaging, and
+            truly transformative.
+            <br className="hidden md:block"></br> ByteUprise is a self paced
+            platform purpose-built for coders of every level to come together
+            and build a community.
           </p>
-<<<<<<< HEAD
           <Link href="/letsConnect">
-=======
-          <Link href='/letsConnect'>
->>>>>>> b45fac5ffe246af82acfe95338826756ddb73a45
-          <button
-            className="border-[1.5px] border-[#8357DA] border-solid  ml-16 md:ml-0 rounded-full text-white px-5 text-lg md:text-xl font-bold py-2 mr-6  mt-12 hover:bg-[#8357DA] hover:text-white transition-all duration-300  bg-[#8357DA]"
-            onMouseEnter={() => setHover(true)} 
-            onMouseLeave={() => setHover(false)}
-          >
-            Lets Connect<span className="ml-2 text-xl">&rarr;</span>
-            <i
-              className={`bi bi-arrow-right ml-1 transition-all ease-in-out duration-300 transform ${
-                hover ? "translate-x-0 inline-block" : "-translate-x-2 hidden"
-              }`}
-            />
-          </button>
+            <button
+              className="border-[1.5px] border-[#8357DA] border-solid  ml-16 md:ml-0 rounded-full text-white px-5 text-lg md:text-xl font-bold py-2 mr-6  mt-12 hover:bg-[#8357DA] hover:text-white transition-all duration-300  bg-[#8357DA]"
+              onMouseEnter={() => setHover(true)}
+              onMouseLeave={() => setHover(false)}
+            >
+              Lets Connect<span className="ml-2 text-xl">&rarr;</span>
+              <i
+                className={`bi bi-arrow-right ml-1 transition-all ease-in-out duration-300 transform ${
+                  hover ? "translate-x-0 inline-block" : "-translate-x-2 hidden"
+                }`}
+              />
+            </button>
           </Link>
         </div>
-        <div className="block md:hidden bg-[#8c52FF] h-[2px] w-full mx-auto"></div> 
+        <div className="block md:hidden bg-[#8c52FF] h-[2px] w-full mx-auto"></div>
         {/* Features Section */}
         <div className=" lg:ml-8">
           {/* Feature 1 */}

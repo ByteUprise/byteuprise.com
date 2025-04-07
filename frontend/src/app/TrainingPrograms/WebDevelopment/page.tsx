@@ -35,7 +35,7 @@ const WebDevelopmentCoursePage: React.FC = () => {
           <h1 className="text-[40px] text-center md:text-left md:text-6xl font-bold mb-8">
             Become a <span className="text-purple-600"><br />Web Developer</span>
           </h1>
-          <p className="mt-4 mb-4 text-[20px] text-center md:text-left md::text-xl text-gray-300 text-justify">
+          <p className="mt-4 mb-4 text-[20px] text-center md:text-left md::text-xl text-gray-300 ">
             Explore the world of web development and create visually stunning, high-performing websites. Master both front-end and back-end technologies to bring your ideas to life and achieve your goals!
           </p>
           <EnrollNowButton />
@@ -177,7 +177,7 @@ const WebDevelopmentCoursePage: React.FC = () => {
           Web Development Course Details
         </h2>
         <p className="mt-4 text-white text-center md:text-left max-w-7xl mx-auto md:p-6 text-[16px] md:text-2xl mb-20">
-          This comprehensive course covers everything you need to know to become a proficient web developer. You'll learn frontend technologies like HTML, CSS, JavaScript, and React, as well as backend frameworks like Node.js and Express. With hands-on projects, you'll gain practical experience that will make you job-ready. 
+          This comprehensive course covers everything you need to know to become a proficient web developer. You&apos;ll learn frontend technologies like HTML, CSS, JavaScript, and React, as well as backend frameworks like Node.js and Express. With hands-on projects, you&apos;ll gain practical experience that will make you job-ready. 
         </p>
         <Cource/>
       </div>

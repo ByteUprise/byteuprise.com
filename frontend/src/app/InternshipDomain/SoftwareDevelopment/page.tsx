@@ -65,7 +65,7 @@ const SoftwareDevelopment = () => {
             <Header />
             <section className='px-[20px] md:px-[105px] grid grid-cols-1 md:grid-cols-2 '>
                 <div className='mt-24 md:mt-36 flex flex-col gap-8'>
-                    <h1 className='text-white font-bold text-[40px] md:text-5xl md:text-6xl'>Launch Your Career in <span className='text-[#8C52FF]'>Software Development</span></h1>
+                    <h1 className='text-white font-bold text-[40px] md:text-5xl '>Launch Your Career in <span className='text-[#8C52FF]'>Software Development</span></h1>
                     <p className='text-white text-justify text-[24px] md:text-2xl'>Join our Software Development internship program and work on real projects with experienced professionals. Learn modern tools and methodologies while building your portfolio.</p>
                     <Startapplicationbutton />
                 </div>
@@ -84,7 +84,7 @@ const SoftwareDevelopment = () => {
                     onMouseLeave={() => setGlowStyle({ transform: 'scale(1)' })}
                 >
                     <p className='text-[#8c52FF] text-[16px] md:text-xl text-center mb-4'>Program details</p>
-                    <h1 className='text-white text-center text-[32] md:text-4xl font-bold mb-16'>What You'll Learn</h1>
+                    <h1 className='text-white text-center text-[32] md:text-4xl font-bold mb-16'>What You&apos;ll Learn</h1>
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                         {
                             programsLearn.map((item, index) => (

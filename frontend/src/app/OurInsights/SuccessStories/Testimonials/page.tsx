@@ -4,6 +4,7 @@ import Header from "@/components/Header/Header";
 import ReadMoreButton from "@/components/Buttons/ReadMorebutton";
 import { FaStar } from "react-icons/fa";
 import Link from "next/link";
+import Image from "next/image";
 const cards = [
   {
     title: "Software Development",
@@ -160,7 +161,7 @@ const Testimonals = () => {
             >{/* Profile Image and Name */}
             <div className="flex items-center mb-4">
               <div className="w-[80px] h-[80px] rounded-full overflow-hidden border-2 border-gray-300">
-                <img
+                <Image
                   src={card.image}
                   alt={card.name}
                   className="object-cover w-full h-full"

@@ -84,7 +84,7 @@ export default function IntershipQue() {
           >
             <hr className="border border-black"/>
             <p className="text-lg text-gray-600">
-            We believe in giving opportunities to those who are eager to develop their skills and expand their knowledge. So if you're passionate about learning and ready to take on new challenges, you're exactly the kind of intern we're looking for.
+            We believe in giving opportunities to those who are eager to develop their skills and expand their knowledge. So if you&apos;re passionate about learning and ready to take on new challenges, you&apos;re exactly the kind of intern we&apos;re looking for.
 
             </p>
           </div>
