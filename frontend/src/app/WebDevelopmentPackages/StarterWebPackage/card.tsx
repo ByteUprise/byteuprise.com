@@ -1,5 +1,5 @@
 "use client";
-
+import Link from "next/link"; 
 interface Plan {
   title: string;
   description: string;
@@ -118,6 +118,7 @@ const InternshipDurationsAndPlans: React.FC = () => {
                       ))}
                     </ul>
                   </div>
+                  <Link href="/letsConnect">
                   <button
                     className={`w-full py-3 rounded-full font-medium ${
                       index === 1
@@ -127,6 +128,7 @@ const InternshipDurationsAndPlans: React.FC = () => {
                   >
                    Read More
                   </button>
+                  </Link>
                 </div>
               </div>
             ))}

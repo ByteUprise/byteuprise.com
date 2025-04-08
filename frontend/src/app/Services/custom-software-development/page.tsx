@@ -31,7 +31,10 @@ const CustomSoftwareDevelopmentPage: React.FC = () => {
               Custom Software Development
             </h1>
             <p className="mt-4 mb-4 md:text-2xl text-[16px] text-gray-300">
-            Custom software solutions crafted to fit your unique business requirements.We specialize in creating scalable, secure, and high-performing software to accelerate your business growth and success.
+              Custom software solutions crafted to fit your unique business
+              requirements.We specialize in creating scalable, secure, and
+              high-performing software to accelerate your business growth and
+              success.
             </p>
           </div>
 
@@ -51,141 +54,160 @@ const CustomSoftwareDevelopmentPage: React.FC = () => {
         </div>
 
         <div className="text-center mt-16 bg-black py-8 px-[20px] md:px-[105px]">
-  <h2 className="md:text-5xl text-[32px] p-5 mb-16 font-bold text-white">Transforming Ideas into Impactful Solutions</h2>
-  <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-8 py-4 md:py-16">
-    {/* Card 1 */}
-    <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
-      <div className="flex justify-center">
-        <Image
-          src="/images/uiuximg1.png"
-          alt="Planning and Strategy Icon"
-          width={96}
-          height={96}
-          className="mb-4 mt-8"
-        />
-      </div>
-      <h3 className="md:text-2xl text-[24px] font-bold text-black">Comprehensive Planning</h3>
-      <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
-        We start with in-depth analysis and strategic planning to align your software with business objectives and market demands.
-      </p>
-    </div>
+          <h2 className="md:text-5xl text-[32px] p-5 mb-16 font-bold text-white">
+            Transforming Ideas into Impactful Solutions
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-8 py-4 md:py-16">
+            {/* Card 1 */}
+            <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
+              <div className="flex justify-center">
+                <Image
+                  src="/images/uiuximg1.png"
+                  alt="Planning and Strategy Icon"
+                  width={96}
+                  height={96}
+                  className="mb-4 mt-8"
+                />
+              </div>
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">
+                Comprehensive Planning
+              </h3>
+              <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
+                We start with in-depth analysis and strategic planning to align
+                your software with business objectives and market demands.
+              </p>
+            </div>
 
-    {/* Card 2 */}
-    <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
-      <div className="flex justify-center">
-        <Image
-          src="/images/uiuximg2.png"
-          alt="Design and Prototyping Icon"
-          width={96}
-          height={96}
-          className="mb-4 mt-8"
-        />
-      </div>
-      <h3 className="md:text-2xl text-[24px] font-bold text-black">Innovative Design</h3>
-      <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
-        Our designers create user-friendly interfaces and prototypes that enhance user engagement and visual appeal.
-      </p>
-    </div>
+            {/* Card 2 */}
+            <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
+              <div className="flex justify-center">
+                <Image
+                  src="/images/uiuximg2.png"
+                  alt="Design and Prototyping Icon"
+                  width={96}
+                  height={96}
+                  className="mb-4 mt-8"
+                />
+              </div>
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">
+                Innovative Design
+              </h3>
+              <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
+                Our designers create user-friendly interfaces and prototypes
+                that enhance user engagement and visual appeal.
+              </p>
+            </div>
 
-    {/* Card 3 */}
-    <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
-      <div className="flex justify-center">
-        <Image
-          src="/images/uiuximg3.png"
-          alt="Development and Implementation Icon"
-          width={96}
-          height={96}
-          className="mb-4 mt-8"
-        />
-      </div>
-      <h3 className="md:text-2xl text-[24px] font-bold text-black">Robust Development</h3>
-      <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
-        Our developers build scalable, secure software solutions that bring your vision to life and drive business growth.
-      </p>
-    </div>
+            {/* Card 3 */}
+            <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
+              <div className="flex justify-center">
+                <Image
+                  src="/images/uiuximg3.png"
+                  alt="Development and Implementation Icon"
+                  width={96}
+                  height={96}
+                  className="mb-4 mt-8"
+                />
+              </div>
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">
+                Robust Development
+              </h3>
+              <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
+                Our developers build scalable, secure software solutions that
+                bring your vision to life and drive business growth.
+              </p>
+            </div>
 
-    {/* Card 4 */}
-    <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
-      <div className="flex justify-center">
-        <Image
-          src="/images/uiuximg4.png"
-          alt="Testing and Quality Assurance Icon"
-          width={96}
-          height={96}
-          className="mb-4 mt-8"
-        />
-      </div>
-      <h3 className="md:text-2xl text-[24px] font-bold text-black">Quality Assurance</h3>
-      <p className="text-gray-900 mt-2 md:text-lg text-[16px] mb-12">
-        We conduct thorough testing to ensure your software is reliable, efficient, and ready for deployment.
-      </p>
-    </div>
-  </div>
-</div>
+            {/* Card 4 */}
+            <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
+              <div className="flex justify-center">
+                <Image
+                  src="/images/uiuximg4.png"
+                  alt="Testing and Quality Assurance Icon"
+                  width={96}
+                  height={96}
+                  className="mb-4 mt-8"
+                />
+              </div>
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">
+                Quality Assurance
+              </h3>
+              <p className="text-gray-900 mt-2 md:text-lg text-[16px] mb-12">
+                We conduct thorough testing to ensure your software is reliable,
+                efficient, and ready for deployment.
+              </p>
+            </div>
+          </div>
+        </div>
 
         {/* Call to Action */}
         <div className="mt-8 bg-[#8C52FF] text-center py-4 px-[20px] md:px-[105px] rounded-3xl flex flex-col items-center w-10/12 mx-auto">
-          <h3 className="md:text-5xl text-[32px] font-bold py-5 mb-[-4]">Your Vision, Our Expertise</h3>
+          <h3 className="md:text-5xl text-[32px] font-bold py-5 mb-[-4]">
+            Your Vision, Our Expertise
+          </h3>
           <p className="text-gray-200 py-5 mb-4 md:text-2xl text-[16px]">
-            We deliver tailor-made software solutions that drive growth and innovation for your business.
+            We deliver tailor-made software solutions that drive growth and
+            innovation for your business.
           </p>
           <Link href="/letsConnect">
-          <button className="dm-sans w-[160px] px-6 py-2 rounded-s-full rounded-e-full bg-[white] border-[1px] border-[#8C52FF] :bg-transparent :border-white -all duration-300 m-2 text-black flex justify-center items-center relative overflow-hidden">
-            <span className="relative z-10 mr-6">Get Started</span>
-            <svg
-              width="30"
-              height="20"
-              xmlns="http://www.w3.org/2000/svg"
-              fillRule="evenodd"
-              clipRule="evenodd"
-              className="mr-3 absolute right-0 translate-x-[0%] transition-transform duration-700 ease-in-out"
-            >
-              <path d="M21.883 12l-7.527 6.235.644.765 9-7.521-9-7.479-.645.764 7.529 6.236h-21.884v1h21.883z" />
-            </svg>
-          </button>
+            <button className="dm-sans w-[160px] px-6 py-2 rounded-s-full rounded-e-full bg-[white] border-[1px] border-[#8C52FF] :bg-transparent :border-white -all duration-300 m-2 text-black flex justify-center items-center relative overflow-hidden">
+              <span className="relative z-10 mr-6">Get Started</span>
+              <svg
+                width="30"
+                height="20"
+                xmlns="http://www.w3.org/2000/svg"
+                fillRule="evenodd"
+                clipRule="evenodd"
+                className="mr-3 absolute right-0 translate-x-[0%] transition-transform duration-700 ease-in-out"
+              >
+                <path d="M21.883 12l-7.527 6.235.644.765 9-7.521-9-7.479-.645.764 7.529 6.236h-21.884v1h21.883z" />
+              </svg>
+            </button>
           </Link>
           {/* Add this style block */}
           <style jsx>{`
-    .svg-animation {
-      animation: move-svg 1.5s ease-in-out infinite;
-    }
+            .svg-animation {
+              animation: move-svg 1.5s ease-in-out infinite;
+            }
 
-    @keyframes move-svg {
-      0% {
-        transform: translateX(0) scale(1);
-        opacity: 1;
-      }
-      50% {
-        transform: translateX(120%) scale(0.5);
-        opacity: 0;
-      }
-      51% {
-        transform: translateX(-120%) scale(0.5);
-        opacity: 0;
-      }
-      100% {
-        transform: translateX(0) scale(1);
-        opacity: 1;
-      }
-    }
+            @keyframes move-svg {
+              0% {
+                transform: translateX(0) scale(1);
+                opacity: 1;
+              }
+              50% {
+                transform: translateX(120%) scale(0.5);
+                opacity: 0;
+              }
+              51% {
+                transform: translateX(-120%) scale(0.5);
+                opacity: 0;
+              }
+              100% {
+                transform: translateX(0) scale(1);
+                opacity: 1;
+              }
+            }
 
-    button:hover svg {
-      animation: move-svg 1.5s ease-in-out infinite;
-    }
-  `}</style>
+            button:hover svg {
+              animation: move-svg 1.5s ease-in-out infinite;
+            }
+          `}</style>
         </div>
 
-          {/* Serving Every Industry */}
-          <div className="mt-16 bg-black text-white px-[20px] md:px-[105px] py-8 mb-16">
-          <h2 className="text-center text-[32px] md:text-5xl font-bold py-4">Serving Every Industry</h2>
+        {/* Serving Every Industry */}
+        <div className="mt-16 bg-black text-white px-[20px] md:px-[105px] py-8 mb-16">
+          <h2 className="text-center text-[32px] md:text-5xl font-bold py-4">
+            Serving Every Industry
+          </h2>
           <p className="text-center text-gray-200 mt-2 py-2 md:text-4xl text-[16px]">
-          We have successfully delivered custom software solutions across multiple industries.
-
-</p>
+            We have successfully delivered custom software solutions across
+            multiple industries.
+          </p>
           <p className="text-center text-gray-300 md:text-lg text-[16px] mt-1 py-2">
-          Trust our development process and expertise to transform your ideas into impactful software solutions.
-
-</p>
+            Trust our development process and expertise to transform your ideas
+            into impactful software solutions.
+          </p>
           <div className="space-y-8 py-4 md:py-32 gap-8">
             {/* Supply Chain */}
             <div
@@ -217,9 +239,10 @@ const CustomSoftwareDevelopmentPage: React.FC = () => {
                 }`}
               >
                 <p>
-                We build custom software solutions that optimize operations, reduce inefficiencies, and enhance communication across your supply chain network.
-
-</p>
+                  We build custom software solutions that optimize operations,
+                  reduce inefficiencies, and enhance communication across your
+                  supply chain network.
+                </p>
               </div>
             </div>
 
@@ -253,9 +276,10 @@ const CustomSoftwareDevelopmentPage: React.FC = () => {
                 }`}
               >
                 <p>
-                From rapid prototyping to full-scale deployment, we provide on-demand custom software development solutions that fit your business needs.
-
-</p>
+                  From rapid prototyping to full-scale deployment, we provide
+                  on-demand custom software development solutions that fit your
+                  business needs.
+                </p>
               </div>
             </div>
 
@@ -289,9 +313,10 @@ const CustomSoftwareDevelopmentPage: React.FC = () => {
                 }`}
               >
                 <p>
-                Custom software solutions to manage complex conglomerates, streamline operations, and provide robust data analysis for improved decision-making.
-
-</p>
+                  Custom software solutions to manage complex conglomerates,
+                  streamline operations, and provide robust data analysis for
+                  improved decision-making.
+                </p>
               </div>
             </div>
 
@@ -325,9 +350,10 @@ const CustomSoftwareDevelopmentPage: React.FC = () => {
                 }`}
               >
                 <p>
-                Regardless of your industry, we are equipped to deliver high-quality, custom software solutions tailored to your needs.
-
-</p>
+                  Regardless of your industry, we are equipped to deliver
+                  high-quality, custom software solutions tailored to your
+                  needs.
+                </p>
               </div>
             </div>
           </div>
