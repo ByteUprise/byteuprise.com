@@ -114,8 +114,8 @@ const GraduateScroll = () => {
 
   return (
     <div className='flex flex-col gap-4 md:gap-6'>
-      {/* Upper Section */}
-      <div className='hidden md:block relative overflow-hidden'>
+      {/* Shared marquee sections for all screen sizes */}
+      <div className='relative overflow-hidden'>
         <div className='my-marquee-content'>
           <div className='my-marquee-animate gap-6'>
             {[...upperGraduates, ...upperGraduates].map(renderCard)}
@@ -123,8 +123,7 @@ const GraduateScroll = () => {
         </div>
       </div>
 
-      {/* Middle Section */}
-      <div className='hidden md:block relative overflow-hidden'>
+      <div className='relative overflow-hidden'>
         <div className='my-marquee-content'>
           <div className='my-marquee-animate middle gap-6'>
             {[...middleGraduates, ...middleGraduates].map(renderCard)}
@@ -132,29 +131,10 @@ const GraduateScroll = () => {
         </div>
       </div>
 
-      {/* Lower Section */}
-      <div className='hidden md:block relative overflow-hidden'>
+      <div className='relative overflow-hidden'>
         <div className='my-marquee-content'>
           <div className='my-marquee-animate gap-6'>
             {[...lowerGraduates, ...lowerGraduates].map(renderCard)}
-          </div>
-        </div>
-      </div>
-
-      {/* Mobile Vertical Scroll */}
-      <div className='block md:hidden relative overflow-hidden'>
-        <div className='h-auto'>
-          <div className='my-marquee-animateS middle gap-2 md:gap-4'>
-            {[...upperGraduates, ...middleGraduates, ...lowerGraduates].map((item, idx) => (
-              <div key={idx} className='flex flex-col gap-2 bg-[#8C52FF] rounded-2xl h-auto overflow-hidden'>
-                <Image src={item.image} alt={item.name} width={160} height={140} className='w-full' />
-                <div className='flex flex-col items-center justify-center gap-2'>
-                  <h1 className='text-white font-bold'>{item.name}</h1>
-                  <p className='text-white'>{item.profession}</p>
-                  <p className='text-white text-center' dangerouslySetInnerHTML={{ __html: item.description }} />
-                </div>
-              </div>
-            ))}
           </div>
         </div>
       </div>
