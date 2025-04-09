@@ -3,24 +3,14 @@
 import React, { useState } from "react";
 import Footer from "@/components/footer";
 import Header from "@/components/Header/Header";
-import ApplyNowButton from "@/components/Buttons/ApplyNowbutton";
 import EnrollNowButton from "@/components/Buttons/EnrollNowbutton";
 import Image from "next/image";
-import Cource from "../cource";
 
 const FullStackCoursePage: React.FC = () => {
-  const [hover, setHover] = useState(false);
-  const [gradientPosition, setGradientPosition] = useState({ x: 0, y: 0 });
+  const [] = useState(false);
+  const [] = useState({ x: 0, y: 0 });
 
-  const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
-    const { left, top } = e.currentTarget.getBoundingClientRect();
-    const x = e.clientX - left;
-    const y = e.clientY - top;
-    setGradientPosition({ x, y });
-  };
 
-  const handleMouseEnter = () => setHover(true);
-  const handleMouseLeave = () => setHover(false);
 
   return (
     <div className="bg-black text-white font-sans">

@@ -7,15 +7,15 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
     // Connect to adminDB
     const adminDB = await connectDB(process.env.MONGODB_URI_ADMIN as string, "adminDB");
 
-    // Define the schema/model for Resource
-    const Resource = adminDB.model("Resource", new mongoose.Schema({
+    // Define the schema/model for client-resources
+    const ClientResource = adminDB.model("ClientResource", new mongoose.Schema({
       title: String,
       description: String,
       link: String,
-    }));
+    }, { collection: "client-resources" })); // 👈 this tells Mongoose the exact collection name
 
-    // Fetch data from adminDB's Resource collection
-    const resources = await Resource.find({});
+    // Fetch data from client-resources collection in adminDB
+    const resources = await ClientResource.find({});
 
     // Send the response with the fetched data
     res.status(200).json({ success: true, resources });

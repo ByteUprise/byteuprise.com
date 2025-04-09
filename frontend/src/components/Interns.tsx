@@ -1,68 +1,65 @@
 import React from 'react'
 import Image from 'next/image'
 
-const interns = [
+const graduates = [
   {
-    name: 'ARVIND KUMAR',
-    domain: 'Frontend Developer',
-    image: '/images/intern3.png',
-    testimonial:
-      'Interning at ByteUprise was an amazing journey. I had the opportunity to work on cutting-edge technologies and learn from some of the brightest minds in the industry.',
+    name: 'Kiran Kumar',
+    domain: 'B.E. in IT, BITS Pilani',
+    image: '/images/newgraduate6.png',
+    description: 'Dedicated to merging technology and design. Passionate about UI/UX principles.',
   },
   {
-    name: 'POOJA CHOPRA',
-    domain: 'UI/UX Designer',
-    image: '/images/intern4.png',
-    testimonial:
-      'Working as an intern at ByteUprise was an incredible learning experience! The supportive team and real-world projects helped me grow both professionally and personally.',
+    name: 'Ravi Sharma',
+    domain: 'MBA in TT, IIM Bangalore',
+    image: '/images/newgraduate1.png',
+    description: 'Passionate about driving business transformations. Focused on leveraging AI&ML.',
   },
   {
-    name: 'RITA SHARMA',
-    domain: 'Backend Developer',
-    image: '/images/intern5.png',
-    testimonial:
-      'As a backend development intern at ByteUprise, I worked on exciting projects that challenged my skills and helped me grow. The mentorship I received was phenomenal.',
+    name: 'Neha Patel',
+    domain: 'B.Tech in CS, IIT Delhi',
+    image: '/images/newgraduate2.png',
+    description: 'Expert in Web development. Focused on scalable web solutions and learning.',
   },
   {
-    name: 'MANISH SINGH',
-    domain: 'Mobile App Developer',
-    image: '/images/intern3.png',
-    testimonial:
-      'ByteUprise gave me the chance to work on mobile development projects that enhanced my skills. The team support and learning atmosphere were outstanding.',
+    name: 'Amit Gupta',
+    domain: 'M.Tech in AI, IISc Bangalore',
+    image: '/images/newgraduate3.png',
+    description: 'Committed to AI-driven solutions. Specializing in ML and DL algorithms.',
   },
   {
-    name: 'PRIYA GUPTA',
-    domain: 'Data Scientist',
-    image: '/images/intern4.png',
-    testimonial:
-      'My internship in Data Science was filled with learning opportunities—from machine learning models to real-time data processing. Highly recommended!',
+    name: 'Priya Desai',
+    domain: 'MCA, NIT Trichy',
+    image: '/images/newgraduate4.png',
+    description: 'Experienced in Web development. Focused on community building.',
   },
   {
-    name: 'SUMIT VERMA',
-    domain: 'DevOps Engineer',
-    image: '/images/intern5.png',
-    testimonial:
-      'ByteUprise gave me hands-on experience with cloud tools and deployment pipelines. It was an ideal launchpad into DevOps.',
+    name: 'Aditya Verma',
+    domain: 'B.Sc in CS, University of Mumbai',
+    image: '/images/newgraduate5.png',
+    description: 'Strong background in data structures and algorithms. Enjoys coding challenges.',
   },
 ]
 
-const Interns = () => {
+const GraduateScroll = () => {
   return (
     <div className='relative lg:pl-16'>
       <div className='flex flex-row items-center overflow-x-auto scrollbar-hide gap-6'>
-        {interns.map((item, index) => (
+        {graduates.map((item, index) => (
           <div
             key={index}
             className='flex flex-row flex-shrink-0 gap-4 bg-white rounded-2xl w-[400px] md:w-[600px] px-4 relative overflow-hidden'
           >
-            <Image
-              src={item.image}
-              alt='intern'
-              width={200}
-              height={70}
-              className='w-40 md:w-50 md:h-17 md:px-6 relative md:top-[40px]'
-            />
-            <div className='flex flex-col md:gap-4 py-4'>
+            {/* Set equal height for the flex card */}
+            <div className='relative w-[300px] md:w-[400px] h-[350px]'> {/* Adjusted height */}
+              <Image
+                src={item.image}
+                alt={item.name}
+                width={400} // Fixed width
+                height={250} // Fixed height
+                className='w-full h-full object-cover rounded-xl'
+              />
+            </div>
+            <div className='flex flex-col md:gap-4 py-4 h-full'>
               <Image
                 src='/images/quote.png'
                 alt='quote'
@@ -71,10 +68,10 @@ const Interns = () => {
                 className='w-8 h-8 md:w-15 md:h-15'
               />
               <h1 className='text-black text-[18px] md:text-xl font-bold'>
-                Empowering Interns to Thrive and Innovate at ByteUprise
+                Empowering Graduates to Thrive and Innovate
               </h1>
-              <p className='text-black'>{item.testimonial}</p>
-              <div>
+              <p className='text-black'>{item.description}</p>
+              <div className='mt-auto'> {/* This ensures the text area takes up remaining space */}
                 <h2 className='text-black font-bold'>{item.name}</h2>
                 <p className='text-black'>{item.domain}</p>
               </div>
@@ -87,4 +84,4 @@ const Interns = () => {
   )
 }
 
-export default Interns
+export default GraduateScroll

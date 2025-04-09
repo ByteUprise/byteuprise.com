@@ -6,7 +6,7 @@ import Image from "next/image";
 const data = [
   {
     id: 1,
-    img: "/review17.jpg",
+    img: "/Q1.jpg",
     name: "Aarav Sharma",
     description:
       'The webinar was informative engaging and full of practical insights, making it valuable for all skills levels. it provide clear explaination and actionable startegies for digital marketing success.',
@@ -15,7 +15,7 @@ const data = [
 
   {
     id: 2,
-    img: "/review12.jpg",
+    img: "/Q2.jpg",
     name: "Vikram Joshi",
     description:
       'The session was incredibly insightful and engaging. The practical examples shared made it easy to understand and apply the concepts.',
@@ -24,7 +24,8 @@ const data = [
 
   {
     id: 3,
-    img: "/review13.jpg",
+    img: "/Q3.jpg",
+    
     name: "Neha Iyer",
     description:
       'An excellent webinar with a well-structured approach. It provided deep insights and valuable strategies that I can implement right away. A must-attend for marketers!',
@@ -32,7 +33,7 @@ const data = [
   },
   {
     id: 4,
-    img: "/review14.jpg",
+    img: "/Q4.jpg",
     name: "Ishita Verma",
     description:
       'I loved the interactive nature of the workshop. The speakers shared real-world case studies that helped bridge the gap between theory and practice. Truly worth attending',
@@ -40,7 +41,7 @@ const data = [
   },
   {
     id: 5,
-    img: "/review15.jpg",
+    img: "/Q5.jpg",
     name: "Aarav Sharma",
     description:
       'The workshop exceeded my expectations! It covered everything from beginner to advanced strategies, making it beneficial for all experience levels. Looking forward to more sessions like this.',
@@ -48,7 +49,7 @@ const data = [
   },
   {
     id: 6,
-    img: "/review16.jpg",
+    img: "/Q6.jpg",
     name: "Aditya Jadhav",
     description:
       'This webinar was a game-changer! The insights were practical, easy to follow, and incredibly valuable. I walked away with actionable strategies that I can apply immediately. Highly recommended!',
@@ -102,6 +103,7 @@ const Testimonial = () => {
                     width={80}
                     
                     className="rounded-full object-cover"
+                  
                   />
                 </div>
                 <div>
@@ -112,7 +114,7 @@ const Testimonial = () => {
                 {item.description}
               </p>
               <div className="flex justify-center mt-8 ml-5">
-                <Image src={item.rating} height={150} width={150} alt="image" />
+                <Image src={item.rating} height={150} width={150} alt="rating" />
               </div>
             </div>
           ))}

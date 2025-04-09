@@ -4,6 +4,7 @@ import Header from "@/components/Header/Header";
 import ReadMoreButton from "@/components/Buttons/ReadMorebutton";
 import { FaStar } from "react-icons/fa";
 import Link from "next/link";
+import Image from "next/image";
 const cards = [
   {
     title: "Software Development",
@@ -13,7 +14,7 @@ const cards = [
     name: " Aarav Sharma",
     domain: "UI/UX intern at ByteUprise",
     city: "Nagpur",
-    image: "/reviewImage1.jpg.jpg", // ✔ Corrected path and extension
+    image: "/reviewImage1.png", // ✔ Corrected path and extension
   },
   {
     title: "Android Development",
@@ -24,7 +25,7 @@ const cards = [
     name: " Rohan Gupta",
     domain: "Android Development Intern at ByteUprise",
     city: "Pune",
-    image: "/reviewImage2.jpg.jpg",
+    image: "/reviewImage2.png",
   },
   {
     title: "Machine Learning",
@@ -34,7 +35,7 @@ const cards = [
     name: " Priya Patel",
     domain: "AI & ML intern at ByteUprise",
     city: "Mumbai",
-    image: "/reviewImage3.jpg.jpg",
+    image: "/reviewImage3.png",
   },
   {
     title: "Data Science",
@@ -45,7 +46,7 @@ const cards = [
     name: " Ananya Desai",
     domain: "Data Science intern at ByteUprise",
     city: "Banglore ",
-    image: "/reviewImage4.jpg.jpg",
+    image: "/reviewImage4.png",
   },
   {
     title: "Java Programming",
@@ -55,7 +56,7 @@ const cards = [
     name: " Karan Mehta",
     domain: "Java intern at ByteUprise",
     city: "Gujrat",
-    image: "/reviewImage5.jpg.jpg",
+    image: "/reviewImage5.png",
   },
   {
     title: "Cyber Security",
@@ -65,7 +66,7 @@ const cards = [
     name: " Neha Reddy",
     domain: "Cyber Security intern at ByteUprise",
     city: "Nashik",
-    image: "/reviewImage6.jpg.jpg",
+    image: "/reviewImage6.png",
   },
 ];
 
@@ -160,9 +161,11 @@ const Testimonals = () => {
             >{/* Profile Image and Name */}
             <div className="flex items-center mb-4">
               <div className="w-[80px] h-[80px] rounded-full overflow-hidden border-2 border-gray-300">
-                <img
+                <Image
                   src={card.image}
                   alt={card.name}
+                  width={80}
+                  height={80}
                   className="object-cover w-full h-full"
                 />
               </div>
