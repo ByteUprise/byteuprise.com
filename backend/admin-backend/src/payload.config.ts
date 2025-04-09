@@ -13,7 +13,7 @@ import { User_Resources } from './collections/User-Resources';
 import { SEO } from './collections/SEO';
 import Blogs from './collections/Blogs';
 // import { LearningMaterial } from './collections/LearningMaterial';
-// import { EBooks } from './collections/EBooks';
+ import { EBooks } from './collections/EBooks';
  import { Webinar } from './collections/Webinar';
 import { Media } from './collections/Media';
 
@@ -36,6 +36,7 @@ export default buildConfig({
     Blogs,
     Media,
     Webinar,
+    EBooks,
   
   ],
   editor: lexicalEditor(),
