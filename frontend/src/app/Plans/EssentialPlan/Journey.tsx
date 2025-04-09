@@ -9,8 +9,6 @@ export default function Journey() {
   const handleMouseEnter = (e: MouseEvent<HTMLButtonElement>) => {
     const button = e.currentTarget;
     const ripple = button.querySelector(".ripple") as HTMLElement;
-
-    // Center the ripple effect on the button
     ripple.style.left = "-5%";
     ripple.style.top = "50%";
     ripple.classList.add("animate-ripple");
@@ -115,10 +113,9 @@ export default function Journey() {
           </div>
         </div>
 
-        {/* Enroll Now Button with Link */}
+        {/* Enroll Now Button */}
         <div className="main flex justify-center pt-6">
           <Link href="/Careers/ApplyNow">
-
             <button
               onMouseEnter={handleMouseEnter}
               onMouseLeave={handleMouseLeave}
