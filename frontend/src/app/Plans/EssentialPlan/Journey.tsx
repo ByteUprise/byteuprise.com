@@ -115,7 +115,7 @@ export default function Journey() {
 
         {/* Enroll Now Button */}
         <div className="main flex justify-center pt-6">
-          <Link href="/Careers/ApplyNow">
+          <Link href="http://localhost:3000/Careers/ApplyNow">
             <button
               onMouseEnter={handleMouseEnter}
               onMouseLeave={handleMouseLeave}
