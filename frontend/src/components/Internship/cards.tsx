@@ -149,7 +149,7 @@ const Card: React.FC = () => {
                   alt={card.altText}
                   className="h-[150px] md:h-[300px] md:w-[500px] md:mt-6 rounded-2xl mr-8 object-cover"
                   width={800}
-                  height={700}
+                  height={700}  
                 />
               </div>
             </div>
