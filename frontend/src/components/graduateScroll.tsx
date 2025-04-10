@@ -13,73 +13,73 @@ const Graduates: Graduate[] = [
   {
     name: 'Kiran Kumar',
     profession: 'B.E. in IT, BITS Pilani',
-    description: 'Passionate about UI/UX principles.',
+    description: 'Dedicated to merging technology and design. Passionate about UI/UX principles.',
     image: '/images/newgraduate.png'
   },
   {
     name: 'Ravi Sharma',
     profession: 'MBA in TT, IIM Bangalore',
-    description: 'Focused on leveraging AI&ML.',
+    description: 'Passionate about driving business transfo- rmations. Focused on leveraging AI&ML.',
     image: '/images/newgraduate1.png'
   },
   {
     name: 'Neha Patel',
     profession: 'B.Tech in CS, IIT Delhi',
-    description: 'Expert in Web development.',
+    description: 'Expert in Web development. Focused on scalable web solutions and learning.',
     image: '/images/newgraduate2.png'
   },
   {
     name: 'Amit Gupta',
     profession: 'M.Tech in AI, IISc Bangalore',
-    description: ' Specializing in ML and DL algorithms.',
+    description: 'Committed to AI-driven solutions. Specializing in ML and DL algorithms.',
     image: '/images/newgraduate3.png'
   },
   {
     name: 'Priya Desai',
     profession: 'MCA, NIT Trichy',
-    description: ' Focused on the community building.',
+    description: 'Experienced in the Web development. Focused on the community building.',
     image: '/images/newgraduate4.png'
   },
   {
     name: 'Aditya Verma',
     profession: 'B.Sc in CS, University of Mumbai',
-    description: 'Strong background in data structures and algorithms.',
+    description: 'Strong background in data structures and algorithms. Enjoys coding challenges.',
     image: '/images/newgraduate5.png'
   },
   {
     name: 'Simran Kaur',
     profession: 'B.Des in Communication Design, NID',
-    description: 'Passionate about blending art and tech.',
+    description: 'Focused on building visual experiences.Passionate about blending art and tech.',
     image: '/images/newgraduate6.png'
   },
   {
     name: 'Harsh Mehta',
     profession: 'PGDM, ISB Hyderabad',
-    description: 'Interested in product management.',
+    description: 'Bridging gap between business & technology. Interested in product management.',
     image: '/images/newgraduate7.png'
   },
   {
     name: 'Anjali Nair',
     profession: 'B.Tech in ECE, VIT Vellore',
-    description: 'Robotics enthusiast integrating embedded systems.',
+    description: 'Robotics enthusiast integrating embedded systems with AI to solve real-world problems.',
     image: '/images/newgraduate8.png'
   },
   {
     name: 'Rohit Sinha',
     profession: 'M.Tech in Cybersecurity, IIT Kanpur',
-    description: 'Focused on ethical hacking & security.',
+    description: 'Focused on ethical hacking & security.Contributor to open-source cybersecurity.',
     image: '/images/newgraduate9.png'
   },
   {
     name: 'Meera Joshi',
     profession: 'MBA in Marketing, FMS Delhi',
-    description: 'Driven by customer insight & data-led storytelling.',
+    description: 'Driven by customer insight & data-led storytelling. Explores intersection of tech.',
     image: '/images/newgraduate10.png'
   },
   {
     name: 'Abhinav Rao',
     profession: 'BCA, Christ University',
-    description: 'Building scalable backend systems.',
+    description: 'Building scalable backend systems. Skilled in Node.js, MongoDB & AWS technologies.',
     image: '/images/newgraduate11.png'
   }
 ];

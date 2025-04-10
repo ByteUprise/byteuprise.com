@@ -308,18 +308,10 @@ const Internship: React.FC = () => {
           Helping and inspiring the next generation of tech leaders.
           </h2>
           <p className=" text-justify text-white  md:text-justify text-[16px] md:text-[20px]">
-             At ByteUprise, we&apos;re a dedicated team with a passion for innovation, providing expert 
-              solutions[core areas/services, e.g.,
-              UX/UI design, software development]. We put in the hard work to
-               understand the clients&apos; goals and effectively get there.
-                Some of our alumni have worked in some of the best tech 
-                companies in the world and even played an active role in 
-                that respect. Our goal is to induce leaders to rise up and
-                 taking full advantage of the incredible learning opportunities
-                  we offer. Thus our mission is to narrow the difference between 
-                  academic knowledge and real-world skills. Join a transformation 
-                  journey which will boost your career and at the same time will be
-                   your invaluable contribution to the tech world.
+          We’re a passionate team offering expert solutions in UX/UI and software
+        development. Our alumni have joined top tech firms, bridging the gap between
+        academics and real-world skills. Join us to elevate your career and make an
+        impact in the tech world.
           </p>
         </div>
       </div>
