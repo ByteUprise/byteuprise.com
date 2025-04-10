@@ -103,7 +103,7 @@ const Internship: React.FC = () => {
           <button className=" border-2 border-solid  border-[#A5A5A5] px-6 py-4 rounded-full  text-white ">
             Internships
           </button>
-          <h1 className="text-white text-[32px] md:text-4xl font-bold mt-10">
+          <h1 className="text-white text-[59px] md:text-4xl font-bold mt-10">
             Internship Durations and Plans
           </h1>
         </div>
@@ -189,7 +189,7 @@ const Internship: React.FC = () => {
 
       {/* student testimonals */}
       <section className="px-[20px] md:px-[105px] mt-16">
-        <h1 className="text-white text-center text-[32px] md:text-4xl font-montreal font-bold pb-16">
+        <h1 className="text-white text-center text-[59px] md:text-4xl font-montreal font-bold pb-16">
           Students Testimonials
         </h1>
         <div className="flex flex-col md:flex-row gap-4">

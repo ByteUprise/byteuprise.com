@@ -29,7 +29,7 @@ const EmpowerCoders = () => {
       >
         {/* Top Section */}
         <div className="mb-10 px-4 py-4">
-          <h3 className="text-purple-400 text-[28px] md:text-left text-center md:text-2xl  m-2 md:m-0 md:mb-6 uppercase font-bold">
+          <h3 className="text-purple-400 text-[30px] md:text-left text-center md:text-2xl  m-2 md:m-0 md:mb-6 uppercase font-bold">
             Who are We
           </h3>
           <h1 className="text-white md:text-left text-center text-[28px] md:text-4xl lg:text-5xl mb-10 font-bold mt-2">
