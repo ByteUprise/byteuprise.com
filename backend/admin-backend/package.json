@@ -15,29 +15,17 @@
     "start": "cross-env NODE_OPTIONS=--no-deprecation nodemon --exec next start"
   },
   "dependencies": {
-<<<<<<< HEAD
-    "@payloadcms/db-mongodb": "3.27.0",
-    "@payloadcms/next": "3.27.0",
-    "@payloadcms/payload-cloud": "3.27.0",
-    "@payloadcms/richtext-lexical": "3.27.0",
-=======
-    "@payloadcms/db-mongodb": "latest",
-    "@payloadcms/next": "latest",
+    "@payloadcms/db-mongodb": "^3.28.1",
+    "@payloadcms/next": "^3.28.1",
     "@payloadcms/payload-cloud": "^3.29.0",
-    "@payloadcms/richtext-lexical": "latest",
->>>>>>> 9c710e71cf7c60897a2f0575a739187f3bed2ba4
+    "@payloadcms/richtext-lexical": "^3.28.1",
     "cross-env": "^7.0.3",
     "dotenv": "^16.4.7",
     "express": "^4.21.2",
     "graphql": "^16.8.1",
-<<<<<<< HEAD
-    "next": "15.1.5",
-    "payload": "3.27.0",
-=======
     "jsonwebtoken": "^9.0.2",
     "next": "^15.2.3",
     "payload": "^3.28.1",
->>>>>>> 9c710e71cf7c60897a2f0575a739187f3bed2ba4
     "react": "19.0.0",
     "react-dom": "19.0.0",
     "sharp": "0.32.6"

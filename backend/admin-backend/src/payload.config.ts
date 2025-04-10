@@ -9,18 +9,11 @@ import sharp from 'sharp';
 import mongoose from 'mongoose';
 import 'dotenv/config';
 
-<<<<<<< HEAD
-import { Admins } from './collections/Admins'
-import { Internships } from './collections/Internships'
-import { User_Resources } from './collections/User-Resources'  // Updated import
-import { SEO } from './collections/SEO'
-import { ClientResources } from './collections/Client-Resources'  // Updated import
-=======
 import { Admins } from './collections/Admins';
 import { Internships } from './collections/Internships';
-import { Resources } from './collections/Resources';
+import { User_Resources } from './collections/User-Resources';  // Updated import
 import { SEO } from './collections/SEO';
->>>>>>> 9c710e71cf7c60897a2f0575a739187f3bed2ba4
+import { ClientResources } from './collections/Client-Resources';  // Updated import
 
 export const mainDB = mongoose.createConnection(process.env.MAIN_DB_URI || '', { autoIndex: false });
 export const clientDB = mongoose.createConnection(process.env.CLIENT_DB_URI || '', { autoIndex: false });
@@ -52,18 +45,8 @@ const filename = fileURLToPath(import.meta.url);
 const dirname = path.dirname(filename);
 
 export default buildConfig({
-<<<<<<< HEAD
-  admin: {
-    user: Admins.slug,
-    importMap: {
-      baseDir: path.resolve(dirname),
-    },
-  },
-  collections: [Admins, User_Resources, SEO, ClientResources, Internships],  // Updated collection names
-=======
   admin: { user: Admins.slug, importMap: { baseDir: path.resolve(dirname) } },
-  collections: [Admins, Internships, Resources, SEO],
->>>>>>> 9c710e71cf7c60897a2f0575a739187f3bed2ba4
+  collections: [Admins, User_Resources, SEO, ClientResources, Internships],
   editor: lexicalEditor(),
   secret: process.env.PAYLOAD_SECRET || '',
   typescript: { outputFile: path.resolve(dirname, 'payload-types.ts') },
