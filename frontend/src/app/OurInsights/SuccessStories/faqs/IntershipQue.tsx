@@ -48,7 +48,7 @@ export default function IntershipQue() {
           >
             <hr  className="border border-black"/>
             <p className="text-lg text-gray-600">
-              All our internships are for a period of 1 month only.
+            Our internships are designed to last for 1 month. Each batch starts at the beginning or middle of the month and concludes at the start or mid of the following month, respectively. This compact duration allows you to gain valuable experience and skills in a focused timeframe.
             </p>
           </div>
         </div>
@@ -84,7 +84,8 @@ export default function IntershipQue() {
           >
             <hr className="border border-black"/>
             <p className="text-lg text-gray-600">
-              Determination to learn and grow is all what is needed.
+            We believe in giving opportunities to those who are eager to develop their skills and expand their knowledge. So if you&apos;re passionate about learning and ready to take on new challenges, you&apos;re exactly the kind of intern we&apos;re looking for.
+
             </p>
           </div>
         </div>
@@ -120,8 +121,7 @@ export default function IntershipQue() {
           >
             <hr className="border border-black" />
             <p className="text-lg text-gray-600">
-              Each batch start at the start or mid of the month and ends on
-              start or mid of next month respectively.
+            Our internships start at the beginning or middle of each month, giving you the flexibility to choose a schedule that suits you.
             </p>
           </div>
         </div>
@@ -193,8 +193,7 @@ export default function IntershipQue() {
           >
             <hr className="border border-black" />
             <p className="text-lg text-gray-600">
-              The internship is completly free However certification fees of
-              89rs has to be paid to cover the documentation expenses
+              The internship is completly free.
             </p>
           </div>
         </div>

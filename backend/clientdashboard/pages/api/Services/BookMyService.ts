@@ -1,6 +1,15 @@
 import type { NextApiRequest, NextApiResponse } from "next";
 import connectDB from "../../../lib/db";
 import mongoose from "mongoose";
+import cloudinary from "../../../lib/cloudinary";
+import formidable from "formidable";
+
+// Disable default body parser
+export const config = {
+  api: {
+    bodyParser: false,
+  },
+};
 
 const services = [
   "UI/UX Design",
@@ -9,7 +18,7 @@ const services = [
   "E-commerce Solutions",
   "Digital Marketing & SEO",
   "AI & Machine Learning Solutions",
-  "Cloud & DevOps"
+  "Cloud & DevOps",
 ];
 
 export default async function handler(req: NextApiRequest, res: NextApiResponse) {
@@ -17,41 +26,64 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
     return res.status(405).json({ error: "Method Not Allowed" });
   }
 
-  try {
-    // Connect to clientDB
-    const clientDB = await connectDB(process.env.MONGODB_URI as string, "clientDB");
+  const form = formidable({ multiples: false });
 
-    // Check if the Booking model already exists to prevent overwriting it
-    const Booking = clientDB.models.Booking || clientDB.model("Booking", new mongoose.Schema({
-      name: String,
-      email: String,
-      service: String,
-      date: Date,
-      status: String,
-    }));
+  form.parse(req, async (err, fields, files) => {
+    if (err) {
+      return res.status(500).json({ error: "File parsing error." });
+    }
 
-    const { name, email, service, date } = req.body;
+    // Convert form fields safely
+    const name = Array.isArray(fields.name) ? fields.name[0] : fields.name;
+    const email = Array.isArray(fields.email) ? fields.email[0] : fields.email;
+    const service = Array.isArray(fields.service) ? fields.service[0] : fields.service;
+    const date = Array.isArray(fields.date) ? fields.date[0] : fields.date;
 
     if (!name || !email || !service || !date) {
-      return res.status(400).json({ error: "All fields are required." });
+      return res.status(400).json({ error: "All fields except SRS document are required." });
     }
 
     if (!services.includes(service)) {
       return res.status(400).json({ error: "Invalid service selected." });
     }
 
-    const booking = new Booking({
-      name,
-      email,
-      service,
-      date,
-      status: "Confirmed"
-    });
+    try {
+      const clientDB = await connectDB(process.env.MONGODB_URI as string, "clientDB");
 
-    await booking.save();
+      const Booking = clientDB.models.Booking || clientDB.model("Booking", new mongoose.Schema({
+        name: String,
+        email: String,
+        service: String,
+        date: Date,
+        status: { type: String, enum: ["Pending", "Confirmed", "Cancelled"], default: "Confirmed" },
+        srsDocument: String,
+      }));
 
-    return res.status(201).json({ message: "Service booked successfully!", booking });
-  } catch (error: any) {
-    return res.status(500).json({ error: error.message });
-  }
+      let srsDocumentUrl = "";
+
+      // Handle SRS document upload to Cloudinary
+      if (files.srsDocument) {
+        const file = Array.isArray(files.srsDocument) ? files.srsDocument[0] : files.srsDocument;
+        const result = await cloudinary.uploader.upload(file.filepath, {
+          folder: "bookings/srs_documents",
+        });
+        srsDocumentUrl = result.secure_url;
+      }
+
+      const booking = new Booking({
+        name,
+        email,
+        service,
+        date,
+        status: "Confirmed",
+        srsDocument: srsDocumentUrl || null,
+      });
+
+      await booking.save();
+
+      return res.status(201).json({ message: "Service booked successfully!", booking });
+    } catch (error: any) {
+      return res.status(500).json({ error: error.message });
+    }
+  });
 }

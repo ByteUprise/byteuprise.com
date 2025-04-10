@@ -17,13 +17,13 @@ const joinProcess = [
       number:'3',
       title: "Package Selection",
       description:
-        "Choose your ideal progeram",
+        "Select the package that aligns perfectly with your career goals.",
     },
     {
         number:'4',
         title: "Start Program",
         description:
-          "Begin your internship journey",
+          "Kickstart your internship journey and gain real-world experience.",
       }
   ];
 const ApplyProcess = () => {

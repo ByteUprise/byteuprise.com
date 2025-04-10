@@ -9,6 +9,7 @@ import { useState, MouseEvent } from "react";
 import Startapplicationbutton from "@/components/Buttons/Startapplicationbutton";
 import JoinProcess from "@/components/internshipDomain/JoinProcess";
 import ApplyNow from "@/components/internshipDomain/ApplyNow";
+
 const workProcess = [
   {
     title: "mobile app design",
@@ -32,21 +33,21 @@ const workProcess = [
 
 const programsLearn = [
   {
-    title: "Android Development Fundamentals",
+    title: "Networking and APIs",
     description:
-      "Master the principles of visual design,typography,color theory, and layout composition.",
+      "Learn to integrate network functionality and consume data from APIs.",
     logo: "/UI1.png",
   },
   {
-    title: "Android Enmulator fundamentals",
+    title: "Programming Languages",
     description:
-      "Master the principles of visual design,typography,color theory, and layout composition.",
+      "Gain proficiency in Java or Kotlin, the primary languages for Android app development.",
     logo: "/programLearn2.png",
   },
   {
-    title: "proto typing",
+    title: "User Interface Design",
     description:
-      "Master the principles of visual design,typography,color theory, and layout composition.",
+      "Learn to design intuitive and appealing UIs using XML and Android Studio.",
     logo: "/IDP10.png",
   },
 ];
@@ -64,17 +65,20 @@ const AndroidDevelopment = () => {
       transform: "scale(1.0)",
     });
   };
+
   return (
     <div className="bg-black text-white">
       <Header />
-      <section className="px-[20px] md:px-[105px]  grid drid-cols-1 md:grid-cols-2">
-        <div className=" mt-24 md:mt-36 flex flex-col gap-8">
+      <section className="px-[20px] md:px-[105px] grid drid-cols-1 md:grid-cols-2">
+        <div className="mt-24 md:mt-36 flex flex-col gap-8">
           <h1 className="text-white font-bold text-center md:text-left text-[40px] md:text-5xl md:text-6xl">
             Launch Your Career in{" "}
             <span className="text-[#8C52FF]">Android Development</span>
           </h1>
-          <p className="text-white  text-justify md:text-left text-[24px] md:text-2xl">
-          Join our Android Development Internship Program and work on real projects with experienced developers. Learn modern tools and methodologies while building your portfolio.
+          <p className="text-white text-justify md:text-left text-[24px] md:text-2xl">
+            Join our Android Development Internship Program and work on real
+            projects with experienced developers. Learn modern tools and
+            methodologies while building your portfolio.
           </p>
           <Startapplicationbutton />
         </div>
@@ -98,18 +102,13 @@ const AndroidDevelopment = () => {
           onMouseMove={handleMouseMove}
           onMouseLeave={() => setGlowStyle({ transform: "scale(1)" })}
         >
-          <p className="text-[#8c52FF] text-xl text-center mb-4">
-            Program details
-          </p>
+          <p className="text-[#8c52FF] text-xl text-center mb-4">Program details</p>
           <h1 className="text-white text-center text-4xl font-bold mb-16">
             What You&apos;ll Learn
           </h1>
-          <div className=" grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {programsLearn.map((item, index) => (
-              <div
-                key={index}
-                className="flex flex-col items-center gap-4 md:p-12"
-              >
+              <div key={index} className="flex flex-col items-center gap-4 md:p-12">
                 <Image
                   src={item.logo}
                   alt="learn"
@@ -128,27 +127,28 @@ const AndroidDevelopment = () => {
       </section>
       <section className="py-8 md:py-16 px-[20px] md:px-[105px]">
         <div className="flex flex-col items-center gap-2">
-          <p className="text-center text-[#8C52FF] text-[16px] md:text-2xl mb-4">Projects</p>
-          <h1 className="text-white text-[32px] md:text-4xl  font-bold mb-16">Sample Work</h1>
+          <p className="text-center text-[#8C52FF] text-[16px] md:text-2xl mb-4">
+            Projects
+          </p>
+          <h1 className="text-white text-[32px] md:text-4xl font-bold mb-16 text-center">
+            Sample Work
+          </h1>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 justify-center items-center">
           {workProcess.map((item, index) => (
             <div
               key={index}
-              className=" group relative flex flex-col gap-8  border-2 rounded-b-2xl border-gray-600   bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out"
+              className="group relative flex flex-col items-center justify-center gap-8 border-2 rounded-b-2xl border-gray-600 bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out"
             >
-              <div className="realative z-10 ">
-                <Image
-                  src={item.img}
-                  alt="work"
-                  width={470}
-                  height={50}
-                ></Image>
-                <div className="p-6">
-                  <h1 className="text-white-400  text-[24px]  mb-4">
+              <div className="relative z-10">
+                <Image src={item.img} alt="work" width={470} height={50}></Image>
+                <div className="p-6 text-center">
+                  <h1 className="text-white-400 text-[24px] mb-4">
                     {item.title}
                   </h1>
-                  <p className="text-white-300 text-[16px] mb-8">{item.description}</p>
+                  <p className="text-white-300 text-[16px] mb-8">
+                    {item.description}
+                  </p>
                 </div>
               </div>
             </div>
@@ -157,7 +157,9 @@ const AndroidDevelopment = () => {
       </section>
       <JoinProcess />
       <section>
-        <p className="text-center text-[#8C52FF] text-[16px] md:text-2xl mb-4">Testimonals</p>
+        <p className="text-center text-[#8C52FF] text-[16px] md:text-2xl mb-4">
+          Testimonals
+        </p>
         <h1 className="text-white text-center text-[32px] md:text-4xl font-bold mb-16">
           What Our Interns Say
         </h1>
@@ -168,7 +170,7 @@ const AndroidDevelopment = () => {
           Apply Now
         </h1>
         <h3 className="text-white text-[20px] md:text-xl text-center mb-16">
-          Ready to start your journey?Fill out the form below to apply for
+          Ready to start your journey? Fill out the form below to apply for
           Android Development internship program
         </h3>
         <ApplyNow />

@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
+import Link from "next/link"; 
 import Footer from "@/components/footer";
 import Header from "@/components/Header/Header";
 
@@ -30,13 +31,12 @@ const MobileAppDevPage: React.FC = () => {
               Mobile Application Development
             </h1>
             <p className="mt-4 mb-4 text-justify md:text-2xl text-[16px] text-gray-300">
-                                
-                  Mobile Application Development
-                  Create innovative, high-performance mobile applications designed to
-                  improve the user experience and ensure transparent functionality. 
-                  The development process incorporates the latest technology into
-                  intuitive designs to provide high-quality applications tailored 
-                  to the needs of your business.
+              Mobile Application Development Create innovative, high-performance
+              mobile applications designed to improve the user experience and
+              ensure transparent functionality. The development process
+              incorporates the latest technology into intuitive designs to
+              provide high-quality applications tailored to the needs of your
+              business.
             </p>
           </div>
 
@@ -55,9 +55,11 @@ const MobileAppDevPage: React.FC = () => {
           </div>
         </div>
 
-        <div className="text-center mt-16 bg-black py-8  px-[20px] md:px-[105px]">
-          <h2 className="md:text-5xl text-[32px] p-5 mb-16 font-bold text-white">Streamlining the Mobile App Development Journey</h2>
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-8  py-4 md:py-16">
+        <div className="text-center mt-16 bg-black py-8 px-[20px] md:px-[105px]">
+          <h2 className="md:text-5xl text-[32px] p-5 mb-16 font-bold text-white">
+            Streamlining the Mobile App Development Journey
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-8 py-4 md:py-16">
             {/* Card 1 */}
             <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
               <div className="flex justify-center">
@@ -66,12 +68,15 @@ const MobileAppDevPage: React.FC = () => {
                   alt="Strategy Icon"
                   width={96}
                   height={96}
-                  className=" mb-4 mt-8"
+                  className="mb-4 mt-8"
                 />
               </div>
-              <h3 className="md:text-2xl text-[24px] font-bold text-black">Strategic Planning</h3>
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">
+                Strategic Planning
+              </h3>
               <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
-                Through detailed research and market analysis, we craft a strategic plan to build mobile applications that meet user needs and achieve business objectives.
+                We begin with comprehensive research to develop a strategic plan
+                that aligns with your business goals and user needs.
               </p>
             </div>
 
@@ -83,12 +88,15 @@ const MobileAppDevPage: React.FC = () => {
                   alt="Design Icon"
                   width={96}
                   height={96}
-                  className=" mb-4 mt-8"
+                  className="mb-4 mt-8"
                 />
               </div>
-              <h3 className="md:text-2xl text-[24px] font-bold text-black">Intuitive App Design</h3>
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">
+                Intuitive App Design
+              </h3>
               <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
-                Our design team focuses on crafting beautiful, intuitive mobile apps that prioritize user experience and interface design, ensuring a seamless interaction with every touch.
+                Our design team creates visually appealing and user-friendly
+                mobile apps that ensure seamless interaction.
               </p>
             </div>
 
@@ -100,12 +108,15 @@ const MobileAppDevPage: React.FC = () => {
                   alt="Development Icon"
                   width={96}
                   height={96}
-                  className=" mb-4 mt-8"
+                  className="mb-4 mt-8"
                 />
               </div>
-              <h3 className="md:text-2xl text-[24px] font-bold text-black">Efficient Mobile App Development</h3>
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">
+                Efficient Development
+              </h3>
               <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
-                We utilize the latest mobile technologies and frameworks to build high-performance, scalable, and secure apps across multiple platforms including iOS and Android.
+                We leverage the latest technologies to build high-performance,
+                scalable apps for iOS and Android platforms.
               </p>
             </div>
 
@@ -120,9 +131,12 @@ const MobileAppDevPage: React.FC = () => {
                   className="mb-4 mt-8"
                 />
               </div>
-              <h3 className="md:text-2xl text-[24px] font-bold text-black">24/7 Support & Maintenance</h3>
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">
+                24/7 Support & Maintenance
+              </h3>
               <p className="text-gray-900 mt-2 md:text-lg text-[16px] mb-12">
-                Our team is committed to providing ongoing support, ensuring your app stays updated, secure, and optimized for the best user experience throughout its lifecycle.
+                Our dedicated team provides continuous support to keep your app
+                updated, secure, and optimized.
               </p>
             </div>
           </div>
@@ -130,24 +144,28 @@ const MobileAppDevPage: React.FC = () => {
 
         {/* Call to Action */}
         <div className="mt-8 bg-[#8C52FF] text-center py-4 px-[20px] md:px-[105px] rounded-3xl flex flex-col items-center w-10/12 mx-auto ">
-          <h3 className="md:text-5xl text-[32px] font-bold py-5 mb-[-4]">Transform Your Ideas into Reality</h3>
+          <h3 className="md:text-5xl text-[32px] font-bold py-5 mb-[-4]">
+            Transform Your Ideas into Reality
+          </h3>
           <p className="text-gray-200 py-5 mb-4 text-[16px]md:text-2xl">
-            Let us build a custom mobile app tailored to your business goals with user-centered design and cutting-edge technologies.
+            Let us build a custom mobile app tailored to your business goals
+            with user-centered design and cutting-edge technologies.
           </p>
-          <button className="dm-sans w-[160px] px-6 py-2 rounded-s-full rounded-e-full bg-[white] border-[1px] border-[#8C52FF] :bg-transparent :border-white -all duration-300 m-2 text-black flex justify-center items-center relative overflow-hidden">
-            <span className="relative z-10 mr-6">Read More</span>
-            <svg
-              width="30"
-              height="20"
-              xmlns="http://www.w3.org/2000/svg"
-              fillRule="evenodd"
-              clipRule="evenodd"
-              className="mr-3 absolute right-0 translate-x-[0%] transition-transform duration-700 ease-in-out"
-            >
-              <path d="M21.883 12l-7.527 6.235.644.765 9-7.521-9-7.479-.645.764 7.529 6.236h-21.884v1h21.883z" />
-            </svg>
-          </button>
-
+          <Link href="/letsConnect">
+            <button className="dm-sans w-[160px] px-6 py-2 rounded-s-full rounded-e-full bg-[white] border-[1px] border-[#8C52FF] :bg-transparent :border-white -all duration-300 m-2 text-black flex justify-center items-center relative overflow-hidden">
+              <span className="relative z-10 mr-6">Read More</span>
+              <svg
+                width="30"
+                height="20"
+                xmlns="http://www.w3.org/2000/svg"
+                fillRule="evenodd"
+                clipRule="evenodd"
+                className="mr-3 absolute right-0 translate-x-[0%] transition-transform duration-700 ease-in-out"
+              >
+                <path d="M21.883 12l-7.527 6.235.644.765 9-7.521-9-7.479-.645.764 7.529 6.236h-21.884v1h21.883z" />
+              </svg>
+            </button>
+          </Link>
           {/* Add this style block */}
           <style jsx>{`
             .svg-animation {
@@ -179,16 +197,18 @@ const MobileAppDevPage: React.FC = () => {
           `}</style>
         </div>
 
-          {/* Serving Every Industry */}
-          <div className="mt-16 bg-black text-white  px-[20px] md:px-[105px] py-8 mb-16">
-          <h2 className="text-center md:text-5xl text-[32px] font-bold py-4">Serving Every Industry</h2>
+        {/* Serving Every Industry */}
+        <div className="mt-16 bg-black text-white px-[20px] md:px-[105px] py-8 mb-16">
+          <h2 className="text-center md:text-5xl text-[32px] font-bold py-4">
+            Serving Every Industry
+          </h2>
           <p className="text-center text-gray-200 mt-2 py-2 md:text-4xl text-[16px]">
-            We have been successfully serving every industry
+            We deliver tailored mobile solutions across diverse industries.
           </p>
-          <p className="text-center text-gray-300 md:text-lg mt-1  text-[16px] py-2">
-          Trust our development process and expertise to craft mobile solutions that bring your business vision to life.
-
-</p>
+          <p className="text-center text-gray-300 md:text-lg mt-1 text-[16px] py-2">
+            Leverage our expertise to transform your business vision into
+            reality with innovative mobile apps.
+          </p>
           <div className="space-y-8 py-4 md:py-32 gap-8">
             {/* Supply Chain */}
             <div
@@ -206,7 +226,7 @@ const MobileAppDevPage: React.FC = () => {
                     alt="Supply Chain Icon"
                     width={32}
                     height={32}
-                    className=" mr-2 ml-2"
+                    className="mr-2 ml-2"
                   />
                   <p className="text-center text-xl font-bold text-black text-cm mt-1 py-2 ml-4">
                     Supply Chain
@@ -220,9 +240,9 @@ const MobileAppDevPage: React.FC = () => {
                 }`}
               >
                 <p>
-                Creating mobile applications that streamline processes, enhance real-time data flow, and improve communication within supply chain management.
-
-</p>
+                  Enhance logistics with apps that optimize inventory, track
+                  shipments, and improve supplier collaboration.
+                </p>
               </div>
             </div>
 
@@ -242,7 +262,7 @@ const MobileAppDevPage: React.FC = () => {
                     alt="On-Demand Icon"
                     width={32}
                     height={32}
-                    className=" mr-2 ml-2"
+                    className="mr-2 ml-2"
                   />
                   <p className="text-center text-xl font-bold text-black text-cm mt-1 py-2 ml-4">
                     On-Demand
@@ -256,9 +276,9 @@ const MobileAppDevPage: React.FC = () => {
                 }`}
               >
                 <p>
-                Delivering mobile apps that enable real-time services and products on demand, enhancing customer experiences across industries.
-
-</p>
+                  Create seamless user experiences with apps that provide
+                  instant access to services and products.
+                </p>
               </div>
             </div>
 
@@ -292,9 +312,9 @@ const MobileAppDevPage: React.FC = () => {
                 }`}
               >
                 <p>
-                Building mobile apps that integrate with multiple business segments to improve operational efficiency and brand visibility.
-
-</p>
+                  Integrate diverse business units with apps that enhance
+                  operational efficiency and brand synergy.
+                </p>
               </div>
             </div>
 
@@ -314,7 +334,7 @@ const MobileAppDevPage: React.FC = () => {
                     alt="Other Industries Icon"
                     width={32}
                     height={32}
-                    className=" mr-2 ml-2"
+                    className="mr-2 ml-2"
                   />
                   <p className="text-center text-xl font-bold text-black text-cm mt-1 py-2 ml-4">
                     Other Industries
@@ -328,9 +348,9 @@ const MobileAppDevPage: React.FC = () => {
                 }`}
               >
                 <p>
-                We develop custom mobile applications for various industries, delivering outstanding user experiences and impactful solutions.
-
-</p>
+                  Delivering custom mobile apps that drive innovation and
+                  enhance user engagement across various sectors.
+                </p>
               </div>
             </div>
           </div>

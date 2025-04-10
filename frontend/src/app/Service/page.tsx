@@ -112,10 +112,10 @@ export default function Home() {
           <div className="flex  flex-col-reverse md:grid grid-cols-1 lg:grid-cols-2 gap-4 items-center">
             {/* Left Column */}
             <section className="md:relative  pt-2 lg:pt-0 pb-14 md:w-[1134px]">
-              <h1 className="uppercase  text-center sm:text-left text-[40px] md:text-[40px] leading-tight font-bold inter-800 text-white italic pt-2">
+              <h1 className="uppercase  text-center sm:text-left text-[40px] md:text-[70px] leading-tight font-bold inter-800 text-white italic pt-2">
               DISCOVER, EXPLORE, AND {" "}
-                <span className="inter-100-italic text-white font-normal">EXPERIENCE </span><br />
-                MORE {" "}
+                <span className="inter-100-italic text-white font-normal">EXPERIENCE </span>
+                MORE <br />{" "}
                 <span className="text-[#8357DA] transition-all duration-500   font-normal">
                   {technologies[currentTech]}
                 </span>

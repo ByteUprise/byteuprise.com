@@ -14,7 +14,7 @@ import GraduateScroll from "@/components/graduateScroll";
 import EmpowerCoders from "@/components/EmpowerCoders";
 import Benefits from "@/components/services/ExperienceKeyBenefits";
 import { MdContentCopy } from "react-icons/md";
-
+import Link from "next/link";
 interface Plan {
   title: string;
   description: string;
@@ -35,38 +35,38 @@ const Internship: React.FC = () => {
 
   const plans: Plan[] = [
     {
-      title: "Essentail",
+      title: "Essential Plan  ",
       description:
-        "A short-term program ideal for gaining basic exposure and hands-on experience in specific domains.",
+        " Basic training and practical experience.",
       duration: "1 month",
       features: [
-        "All analytics features",
-        "Up to 250,000 tracked visits",
-        "Normal support",
+        "Basic technical skills ",
+        "Problem-solving",
+        "Professional confidence  ",
         "Normal Projects",
       ],
     },
     {
-      title: "Mystery",
+      title: " Mastery Plan",
       description:
-        "A comprehensive program designed for those who want to develop significant expertise through long-term projects and mentorship.",
+        "Advanced skills, comprehensive project work, and live projects.",
       duration: "6 month",
       features: [
-        "All analytics features",
-        "Up to 250,000 tracked visits",
-        "Normal support",
-        "Live Projects",
+        "Advanced technical expertise",
+        "Advanced technical expertise",
+        " High employability",
+        "Live Projects", 
       ],
     },
     {
-      title: "Essentail",
+      title: "Growth Plan",
       description:
-        "A medium-term internship offering a more in-depth learning experience, including real-world projects.",
+        " In-depth training, hands-on experience, and live projects.",
       duration: "3 month",
       features: [
-        "All analytics features",
-        "Up to 250,000 tracked visits",
-        "Normal support",
+        "Advanced technical skills",
+        "Real project experience",
+        "Job-ready confidence",
         "Live Projects",
       ],
     },
@@ -169,6 +169,7 @@ const Internship: React.FC = () => {
                       ))}
                     </ul>
                   </div>
+                  <Link href='/Careers/ApplyNow'>
                   <button
                     className={`w-full py-3 rounded-full font-medium ${
                       index === 1
@@ -176,8 +177,9 @@ const Internship: React.FC = () => {
                         : "border border-solid border-purple-600 text-[18px] text-purple-400 flex flex-row justify-center items-center px-6 py-4 gap-2 isolate w-[300px] h-[40px] rounded-[40px] flex-none order-1 self-stretch flex-grow-0"
                     }`}
                   >
-                    Let&apos;s Connect
+                    Read more
                   </button>
+                  </Link>
                 </div>
               </div>
             ))}

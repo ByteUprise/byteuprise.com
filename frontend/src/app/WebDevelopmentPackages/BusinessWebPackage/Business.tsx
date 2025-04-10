@@ -2,6 +2,7 @@ import React from "react";
 import "./style.css";
 import Header from "@/components/Header/Header";
 import Image from "next/image";
+import Link from "next/link"; 
 
 export default function Business() {
   return (
@@ -28,9 +29,14 @@ export default function Business() {
             Our Business Web Package is designed for growing enterprises seeking a robust digital footprint. 
             For just ₹14,999 (discounted from ₹19,999), you receive a 5-page website with a responsive design, advanced SEO optimization, contact forms, service pages, and social media integration. 
             Enhance credibility and attract customers with a sleek, high-performance website. Don&apos;t miss this exclusive offer—take your business to the next level today!
-            </p>
+            </p><br />
+            <Link href="/letsConnect">
+              <button className="dm-sans w-[140px] sm:w-[160px] md:w-[180px] lg:w-[200px] px-4 sm:px-6 py-2 sm:py-3 rounded-s-full rounded-e-full bg-black text-white border border-white hover:bg-white hover:text-black hover:border-[#8C52FF] duration-300 m-2 flex justify-center items-center relative overflow-hidden text-sm sm:text-base md:text-lg">
+                <span className="relative z-10 mr-6">Read More</span>
+              </button>
+            </Link>
 
-            <div className="flex gap-4 items-center">
+            {/* <div className="flex gap-4 items-center">
               <div className="flex gap-1">
                 <div className="h-8 w-8 bg-white mt-10 text-center text-gray-800">
                   +
@@ -48,8 +54,10 @@ export default function Business() {
                   Add To Basket
                 </button>
               </div>
-            </div>
+            </div> */}
           </div>
+
+
         </section>
       </div>
     </main>

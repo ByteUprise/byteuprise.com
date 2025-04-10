@@ -3,11 +3,11 @@ import React from "react";
 import "./style.css";
 
 
-
+import StarterWebPackageCards from '../StarterWebPackage/card';
 
 import Business from "./Business";
 import Description from "./Description";
-import RelatedProduct from "./RelatedProduct"; //
+// import RelatedProduct from "./RelatedProduct"; //
 
 import Footer from "@/components/footer";
 
@@ -17,7 +17,8 @@ export default function page() {
   
     <Business/>
     <Description/>
-    <RelatedProduct/>
+    {/* <RelatedProduct/> */}
+    <StarterWebPackageCards />
     <Footer/>
   </div>;
 }

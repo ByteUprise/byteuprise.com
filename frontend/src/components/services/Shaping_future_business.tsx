@@ -88,7 +88,7 @@ const Future: React.FC = () => {
               Welcome to ByteUprise – your gateway to future-ready tech education! 
               We’re redefining learning by combining cutting-edge online courses with hands-on internships, 
                giving you the perfect balance of knowledge and real-world experience.
-                Stay ahead in the tech world with a dynamic, career-focused approach to education.
+                
           </p>
           <a href="#" className="text-[#8C52FF] font-bold text-lg">Read more →</a>
         </div>

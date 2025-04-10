@@ -1,76 +1,83 @@
 "use client"
-import React from 'react'
+import React, { useState, MouseEvent } from 'react'
 import Header from '@/components/Header/Header'
 import Footer from '@/components/footer'
 import Interns from '@/components/Interns'
 import EmpowerCoders from '@/components/EmpowerCoders'
 import Image from 'next/image'
-import { useState,MouseEvent } from 'react'
 import Startapplicationbutton from '@/components/Buttons/Startapplicationbutton'
 import JoinProcess from '@/components/internshipDomain/JoinProcess'
 import ApplyNow from '@/components/internshipDomain/ApplyNow'
-const workProcess=[
-    {
-        title:'mobile app redesign',
-        description:'Redesigned a fitness app tracking app with improved user experience and modern interface',
-        img:'/samplework1.png'
-    },
-    {
-        title:'In E-commerce product price pridiction',
-        description:'Redesigned a fitness app tracking app with improved user experience and modern interface',
-        img:'/samplework2.png'
-    },
-    {
-        title:'Analysis software trends',
-        description:'Redesigned a fitness app tracking app with improved user experience and modern interface',
-        img:'/samplework3.png'
-    }
+
+const workProcess = [
+  {
+    title: 'Mobile App Redesign',
+    description: 'Redesigned a fitness app tracking app with improved user experience and modern interface',
+    img: '/samplework1.png'
+  },
+  {
+    title: 'E-commerce Price Prediction',
+    description: 'Implemented ML models to predict product prices in a competitive market using real-world data',
+    img: '/samplework2.png'
+  },
+  {
+    title: 'Analysis Software Trends',
+    description: 'Conducted analysis of tech trends using Python and data visualization to forecast innovations',
+    img: '/samplework3.png'
+  }
 ]
-  const programsLearn=[
-    {
-      title:'Machine Learning Fundamentals',
-      description:'Master the principles of machine learning fundamentals and types.',
-      logo:'/UI1.png'
-    },
-    {
-      title:'Basic Algorithms',
-      description:'Master the basic algorithms like convolutional networks,Decision making algorithms etc.',
-      logo:'/programLearn2.png'
-    },
-    {
-      title:'Train models using data sets',
-      description:'Master the training the models using different data sets.',
-      logo:'/IDP10.png'
-    }
-  ]
+
+const programsLearn = [
+  {
+    title: 'Machine Learning Fundamentals',
+    description: 'Grasp the foundational concepts and principles that underpin machine learning algorithms and models.',
+    logo: '/UI1.png'
+  },
+  {
+    title: 'Data Exploration and Preprocessing',
+    description: 'Learn how to clean, preprocess, and explore datasets, ensuring data quality and relevance for machine learning tasks.',
+    logo: '/programLearn2.png'
+  },
+  {
+    title: 'Natural Language Processing (NLP)',
+    description: 'Delve into the field of NLP, learning how to analyze and process human language using machine learning algorithms.',
+    logo: '/IDP10.png'
+  }
+]
 
 const MachineLearning = () => {
-   const [glowStyle, setGlowStyle] = useState({});
-  
-    const handleMouseMove = (e: MouseEvent<HTMLDivElement>) => {
-      const { left, top } = e.currentTarget.getBoundingClientRect();
-      const x = e.clientX - left;
-      const y = e.clientY - top;
-      setGlowStyle({
-        background: `radial-gradient(circle at ${x}px ${y}px, rgba(140, 82, 255, 0.7), transparent 40%)`,
-        transition: 'background 0.1s ease-out',
-        transform: 'scale(1.0)',
-      });
-    };
+  const [glowStyle, setGlowStyle] = useState({});
+
+  const handleMouseMove = (e: MouseEvent<HTMLDivElement>) => {
+    const { left, top } = e.currentTarget.getBoundingClientRect();
+    const x = e.clientX - left;
+    const y = e.clientY - top;
+    setGlowStyle({
+      background: `radial-gradient(circle at ${x}px ${y}px, rgba(140, 82, 255, 0.7), transparent 40%)`,
+      transition: 'background 0.1s ease-out',
+      transform: 'scale(1.0)',
+    });
+  };
+
   return (
     <div className='bg-black text-white'>
-        <Header/>
-        <section className='px-[20px] md:px-[105px] grid drid-cols-1 md:grid-cols-2 '>
-          <div className='mt-24 mt-36 flex flex-col gap-8'>
-            <h1 className='text-white font-bold text-center md:text-left text-[40px] md:text-6xl'>Launch Your Career in <span className='text-[#8C52FF]'>Machine Learning</span></h1>
-            <p className='text-white text-justify-custom md:text-left text-[24px] md:text-2xl'>Join our  Machine Learning internship program and work on real projects with experienced professionals.Learn modern tools and methodologies while building your portofolio.</p>
-            <Startapplicationbutton/>
-          </div>
-          <div className='mx-auto mt-16 md:mt-36'>
-         <Image src={'/ml.gif'} alt='logo' width={400} height={400}></Image>
-        </div> 
-        </section>
-        <section className="max-w-7xl mx-auto my-24 text-center mb-12 px-[20px] md:px-[72px]">
+      <Header />
+      <section className='px-[20px] md:px-[105px] grid grid-cols-1 md:grid-cols-2'>
+        <div className='mt-24 md:mt-36 flex flex-col gap-8'>
+          <h1 className='text-white font-bold text-center md:text-left text-[40px] md:text-6xl'>
+            Launch Your Career in <span className='text-[#8C52FF]'>Machine Learning</span>
+          </h1>
+          <p className='text-white text-justify-custom md:text-left text-[24px] md:text-2xl'>
+            Join our Machine Learning internship program and work on real projects with experienced professionals. Learn modern tools and methodologies while building your portfolio.
+          </p>
+          <Startapplicationbutton />
+        </div>
+        <div className='mx-auto mt-16 md:mt-36'>
+          <Image src={'/ml.gif'} alt='logo' width={400} height={400} />
+        </div>
+      </section>
+
+      <section className="max-w-7xl mx-auto my-24 text-center mb-12 px-[20px] md:px-[72px]">
         <div
           className="bg-black rounded-[50px] p-8 md:p-12"
           style={{
@@ -81,58 +88,59 @@ const MachineLearning = () => {
           onMouseLeave={() => setGlowStyle({ transform: 'scale(1)' })}
         >
           <p className='text-[#8c52FF] text-[16px] md:text-xl text-center mb-4'>Program details</p>
-          <h1 className='text-white text-center text-[32px] md:text-4xl font-bold mb-16' >What You&apos;ll Learn</h1>
-          <div className=" grid grid-cols-1 md:grid-cols-3 gap-8">
-           {
-            programsLearn.map((item,index)=>(
+          <h1 className='text-white text-center text-[32px] md:text-4xl font-bold mb-16'>What You&apos;ll Learn</h1>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {programsLearn.map((item, index) => (
               <div key={index} className='flex flex-col items-center gap-4 md:p-12'>
-                <Image src={item.logo} alt='learn' width={100} height={100} className='p-4 bg-[#8c52FF] rounded-2xl'></Image>
-                <h1 className='text-white font-SemiBold text-[20px]'>{item.title}</h1>
+                <Image src={item.logo} alt='learn' width={100} height={100} className='p-4 bg-[#8c52FF] rounded-2xl' />
+                <h1 className='text-white font-semibold text-[20px]'>{item.title}</h1>
                 <p className='text-[16px]'>{item.description}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
-        <section className="py-8 md:py-16 px-[20px] md:px-[105px]">
-        <div className="flex flex-col items-center gap-2">
-        <p className='text-center text-[#8C52FF] text-[16px] md:text-2xl mb-4'>Projects</p>
-          <h1 className="text-white text-[32px] md:text-4xl  font-bold mb-16">
-            Sample Work
-          </h1>
+
+      {/* ✅ Updated Sample Work section */}
+      <section className="py-8 md:py-16 px-[20px] md:px-[105px]">
+        <div className="flex flex-col items-center text-center gap-2">
+          <p className='text-[#8C52FF] text-[16px] md:text-2xl mb-4'>Projects</p>
+          <h1 className="text-white text-[32px] md:text-4xl font-bold mb-16">Sample Work</h1>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 justify-items-center">
           {workProcess.map((item, index) => (
             <div
               key={index}
-              className=" group relative flex flex-col gap-8  border-2 rounded-b-2xl border-gray-600  bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out"
+              className="group relative flex flex-col gap-4 border-2 rounded-b-2xl border-gray-600 bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out w-full max-w-[370px]"
             >
-              <div className="realative z-10 ">
-                <Image src={item.img} alt='work' width={470} height={50}></Image>
-                <div className='p-6'>
-                <h1 className="text-white-400  text-[24px]  mb-4">
-                  {item.title}
-                </h1>
-                <p className="text-white-300 text-[16px] mb-8">{item.description}</p>
-                </div>
+              <Image src={item.img} alt='work' width={470} height={50} className="w-full rounded-t-2xl" />
+              <div className='p-6 text-center'>
+                <h1 className="text-white text-[24px] mb-4">{item.title}</h1>
+                <p className="text-white text-[16px] mb-4">{item.description}</p>
               </div>
             </div>
           ))}
         </div>
       </section>
-       <JoinProcess/>
-        <section>
-            <p className='text-center text-[#8C52FF] text-[16px] md:text-2xl mb-4'>Testimonals</p>
-            <h1 className='text-white text-center text-[32px] md:text-4xl font-bold mb-16'>What Our Interns Say</h1>
-            <Interns/>
-        </section>
-        <section className='px-[20px] md:px-[105px] mt-20'>
-          <h1 className='text-white text-[32px] md:text-4xl text-center font-bold mb-4'>Apply Now</h1>
-          <h3 className='text-white text-[24px] md:text-xl text-center mb-16'>Ready to start your journey?Fill out the form below to apply for Machine learning internship program</h3>
-          <ApplyNow/>
-        </section>
-        <EmpowerCoders/>
-        <Footer/>
+
+      <JoinProcess />
+
+      <section>
+        <p className='text-center text-[#8C52FF] text-[16px] md:text-2xl mb-4'>Testimonials</p>
+        <h1 className='text-white text-center text-[32px] md:text-4xl font-bold mb-16'>What Our Interns Say</h1>
+        <Interns />
+      </section>
+
+      <section className='px-[20px] md:px-[105px] mt-20'>
+        <h1 className='text-white text-[32px] md:text-4xl text-center font-bold mb-4'>Apply Now</h1>
+        <h3 className='text-white text-[24px] md:text-xl text-center mb-16'>
+          Ready to start your journey? Fill out the form below to apply for Machine Learning internship program
+        </h3>
+        <ApplyNow />
+      </section>
+
+      <EmpowerCoders />
+      <Footer />
     </div>
   )
 }

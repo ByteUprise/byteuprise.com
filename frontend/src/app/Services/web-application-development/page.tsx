@@ -19,7 +19,6 @@ const WebAppDevelopmentPage: React.FC = () => {
     <div className="bg-black text-white min-h-screen">
       {/* Header Section */}
       <Header />
-
       <div className="bg-black text-white font-sans">
         {/* Header Section */}
         <div className="flex flex-col md:flex-row items-center justify-between px-[20px] md:px-[105px]">
@@ -29,7 +28,14 @@ const WebAppDevelopmentPage: React.FC = () => {
               Web Application Development
             </h1>
             <p className="mt-4 mb-4  text-justify md:text-2xl text-[16px] text-gray-300">
-            We build secure, high-speed web applications tailored specifically for your business. Our dedicated team prioritizes seamless performance, scalability, and an effortless user experience, all aimed at helping you shine online.
+              We build secure and delivers custom web application development
+              solutions that are fast, secure, and scalable. Our expert
+              developers use cutting-edge technologies to build responsive web
+              apps tailored to your business needs. Whether you&apos;re a
+              startup or an enterprise, we create user-friendly,
+              high-performance applications that drive results. Partner with a
+              trusted web app development company to turn your ideas into
+              reality.
             </p>
           </div>
 
@@ -61,12 +67,15 @@ const WebAppDevelopmentPage: React.FC = () => {
                   alt="Planning and Research Icon"
                   width={96}
                   height={96}
-                  className=" mb-4 mt-8"
+                  className="mb-4 mt-8"
                 />
               </div>
-              <h3 className="md:text-2xl text-[24px] font-bold text-black">Planning and Research</h3>
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">
+                Planning and Research
+              </h3>
               <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
-                We start by understanding your business needs and target audience, conducting in-depth research to lay a solid foundation for the project.
+                We begin by analyzing your goals and audience, conducting
+                thorough research to set a strong project foundation.
               </p>
             </div>
 
@@ -81,9 +90,12 @@ const WebAppDevelopmentPage: React.FC = () => {
                   className="mb-4 mt-8"
                 />
               </div>
-              <h3 className="md:text-2xl text-[24px] font-bold text-black">Custom Web Application Design</h3>
-              <p className="text-gray-900 mt-2 md:text-lg text-[16px] ">
-                We create intuitive and responsive web designs that not only look great but also provide an outstanding user experience across all devices.
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">
+                Custom Web Application Design
+              </h3>
+              <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
+                Our designs are intuitive and responsive, ensuring a seamless
+                user experience on any device.
               </p>
             </div>
 
@@ -95,12 +107,15 @@ const WebAppDevelopmentPage: React.FC = () => {
                   alt="Development Icon"
                   width={96}
                   height={96}
-                  className=" mb-4 mt-8"
+                  className="mb-4 mt-8"
                 />
               </div>
-              <h3 className=" md:text-2xl text-[24px] font-bold text-black">Robust and Scalable Development</h3>
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">
+                Robust and Scalable Development
+              </h3>
               <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
-                Using the latest technologies, we develop scalable, fast, and secure web applications that meet your business needs and growth objectives.
+                We use cutting-edge technology to build fast, secure, and
+                scalable web applications tailored to your needs.
               </p>
             </div>
 
@@ -112,24 +127,29 @@ const WebAppDevelopmentPage: React.FC = () => {
                   alt="Testing and Support Icon"
                   width={96}
                   height={96}
-                  className=" mb-4 mt-8"
+                  className="mb-4 mt-8"
                 />
               </div>
-              <h3 className="md:text-2xl text-[24px] font-bold text-black">Quality Assurance and Ongoing Support</h3>
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">
+                Quality Assurance and Ongoing Support
+              </h3>
               <p className="text-gray-900 mt-2 md:text-lg text-[16px] mb-12">
-                Our rigorous testing process ensures a bug-free and high-performance application. Plus, our support team is always ready to assist you post-launch.
+                Our comprehensive testing ensures high performance, with ongoing
+                support available post-launch.
               </p>
             </div>
           </div>
         </div>
-
         {/* Call to Action */}
-        <div className="mt-8 bg-[#8C52FF] text-center px-[20px] md:px-[105px] rounded-3xl flex flex-col items-center w-10/12 mx-auto ">
-          <h3 className="md:text-5xl text-[32px] font-bold py-5 mb-[-4]">Empowering Your Business with Custom Web Solutions</h3>
+        <div className="mt-8 bg-[#8C52FF] text-center px-[20px] md:px-[105px] rounded-3xl flex flex-col items-center w-10/12 mx-auto">
+          <h3 className="md:text-5xl text-[32px] font-bold py-5 mb-[-4]">
+            Transform Your Business with Tailored Web Solutions
+          </h3>
           <p className="text-gray-200 py-5 mb-4 md:text-2xl text-[16px]">
-            Our web development services are tailored to help you build powerful, functional applications that drive business success.
+            Our custom web development services deliver robust, scalable
+            applications designed to enhance your business operations.
           </p>
-          <button className="dm-sans w-[160px] px-6 py-2 rounded-s-full rounded-e-full bg-[white] border-[1px] border-[#8C52FF] :bg-transparent :border-white -all duration-300 m-2 text-black flex justify-center items-center relative overflow-hidden">
+          <button className="dm-sans w-[160px] px-6 py-2 rounded-s-full rounded-e-full bg-[white] border-[1px] border-[#8C52FF] hover:bg-transparent hover:border-white transition-all duration-300 m-2 text-black flex justify-center items-center relative overflow-hidden">
             <span className="relative z-10 mr-6">Get Started</span>
             <svg
               width="30"
@@ -143,7 +163,6 @@ const WebAppDevelopmentPage: React.FC = () => {
             </svg>
           </button>
 
-          {/* Add this style block */}
           <style jsx>{`
             .svg-animation {
               animation: move-svg 1.5s ease-in-out infinite;
@@ -174,16 +193,18 @@ const WebAppDevelopmentPage: React.FC = () => {
           `}</style>
         </div>
 
-          {/* Serving Every Industry */}
-          <div className="mt-16 bg-black text-white py-8 mb-16 px-[20px] md:px-[105px]">
-          <h2 className="text-center md:text-5xl text-[32px] font-bold py-4">Serving Every Industry</h2>
+        {/* Serving Every Industry */}
+        <div className="mt-16 bg-black text-white py-8 mb-16 px-[20px] md:px-[105px]">
+          <h2 className="text-center md:text-5xl text-[32px] font-bold py-4">
+            Serving Every Industry
+          </h2>
           <p className="text-center text-gray-200 mt-2 py-2 md:text-4xl text-[16px]">
             We have been successfully serving every industry
           </p>
           <p className="text-center text-gray-300 md:text-lg text-[16px] mt-1 py-2">
-          Leverage our expertise in developing custom web applications that transform businesses and engage users.
-
-</p>
+            Leverage our expertise in developing custom web applications that
+            transform businesses and engage users.
+          </p>
           <div className="space-y-8  py-4 md:py-32 gap-8">
             {/* Supply Chain */}
             <div
@@ -215,9 +236,10 @@ const WebAppDevelopmentPage: React.FC = () => {
                 }`}
               >
                 <p>
-                Optimizing logistics and improving operational efficiency through custom web applications designed for the supply chain industry.
-
-</p>
+                  Optimizing logistics and improving operational efficiency
+                  through custom web applications designed for the supply chain
+                  industry.
+                </p>
               </div>
             </div>
 
@@ -251,9 +273,9 @@ const WebAppDevelopmentPage: React.FC = () => {
                 }`}
               >
                 <p>
-                Delivering dynamic, real-time web applications for on-demand services that can scale with your growing business.
-
-</p>
+                  Delivering dynamic, real-time web applications for on-demand
+                  services that can scale with your growing business.
+                </p>
               </div>
             </div>
 
@@ -287,9 +309,10 @@ const WebAppDevelopmentPage: React.FC = () => {
                 }`}
               >
                 <p>
-                Enhancing business processes and improving stakeholder engagement with web applications tailored for large organizations.
-
-</p>
+                  Enhancing business processes and improving stakeholder
+                  engagement with web applications tailored for large
+                  organizations.
+                </p>
               </div>
             </div>
 
@@ -323,14 +346,16 @@ const WebAppDevelopmentPage: React.FC = () => {
                 }`}
               >
                 <p>
-                Whatever your industry, we have the experience and tools to create web solutions that elevate your brand and engage your users.
-
-</p>
+                  Whatever your industry, we have the experience and tools to
+                  create web solutions that elevate your brand and engage your
+                  users.
+                </p>
               </div>
             </div>
           </div>
         </div>
-      </div>      <Footer />
+      </div>{" "}
+      <Footer />
     </div>
   );
 };

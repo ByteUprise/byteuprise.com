@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import Link from "next/link"; 
 import Image from "next/image";
 import Footer from "@/components/footer";
 import Header from "@/components/Header/Header";
@@ -30,10 +31,14 @@ const EcommerceSolutionsPage: React.FC = () => {
               Ecommerce Solutions
             </h1>
             <p className="mt-4 mb-4 md:text-2xl text-[16px] text-gray-300">
-              Empowering your business with customized <br className="hidden md:block"  /> ecommerce solutions 
-              that help drive sales,<br className="hidden md:block" ></br> improve customer engagement,and streamline  <br className="hidden md:block" /> operations. 
-              We design and develop  intuitive, <br />user-friendly platforms that 
-              elevate your online <br className="hidden md:block"  />presence and boost your revenue. 
+              Empowering your business with customized{" "}
+              <br className="hidden md:block" /> ecommerce solutions that help
+              drive sales,<br className="hidden md:block"></br> improve customer
+              engagement,and streamline <br className="hidden md:block" />{" "}
+              operations. We design and develop intuitive, <br />
+              user-friendly platforms that elevate your online{" "}
+              <br className="hidden md:block" />
+              presence and boost your revenue.
             </p>
           </div>
 
@@ -52,8 +57,10 @@ const EcommerceSolutionsPage: React.FC = () => {
           </div>
         </div>
 
-        <div className="text-center mt-16 bg-black py-8  px-[20px] md:px-[105px]">
-          <h2 className="md:text-5xl text-[32px] p-5 mb-16 font-bold text-white">Optimizing Your Ecommerce Journey</h2>
+        <div className="text-center mt-16 bg-black py-8 px-[20px] md:px-[105px]">
+          <h2 className="md:text-5xl text-[32px] p-5 mb-16 font-bold text-white">
+            Optimizing Your E-commerce Journey
+          </h2>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-8 py-4 md:py-16">
             {/* Card 1 */}
             <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
@@ -66,9 +73,12 @@ const EcommerceSolutionsPage: React.FC = () => {
                   className="mb-4 mt-8"
                 />
               </div>
-              <h3 className="md:text-2xl text-[24px] font-bold text-black">Business Strategy & Research</h3>
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">
+                Market Analysis & Strategy
+              </h3>
               <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
-                We conduct thorough research and strategy planning to understand your market and customers, ensuring your ecommerce platform is tailored for success.
+                We analyze market trends and customer behavior to develop
+                strategies that position your e-commerce platform for success.
               </p>
             </div>
 
@@ -80,12 +90,15 @@ const EcommerceSolutionsPage: React.FC = () => {
                   alt="Product Design Icon"
                   width={96}
                   height={96}
-                  className=" mb-4 mt-8"
+                  className="mb-4 mt-8"
                 />
               </div>
-              <h3 className="md:text-2xl text-[24px] font-bold text-black">Custom Product Design</h3>
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">
+                Engaging Product Design
+              </h3>
               <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
-                Our design team creates visually appealing and functional product layouts that enhance user experience and increase conversions.
+                Our team designs user-friendly product pages that captivate
+                customers and drive sales conversions.
               </p>
             </div>
 
@@ -97,12 +110,15 @@ const EcommerceSolutionsPage: React.FC = () => {
                   alt="Development Icon"
                   width={96}
                   height={96}
-                  className=" mb-4 mt-8"
+                  className="mb-4 mt-8"
                 />
               </div>
-              <h3 className="md:text-2xl  text-[24px] font-bold text-black">Seamless Ecommerce Development</h3>
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">
+                Robust E-commerce Development
+              </h3>
               <p className="text-gray-900 mt-2 md:text-lg text-[16px]">
-                Our developers work with cutting-edge technology to build robust, scalable, and secure ecommerce solutions that support your business growth.
+                We build scalable and secure e-commerce platforms using the
+                latest technologies to support your business growth.
               </p>
             </div>
 
@@ -114,12 +130,15 @@ const EcommerceSolutionsPage: React.FC = () => {
                   alt="QA Icon"
                   width={96}
                   height={96}
-                  className=" mb-4 mt-8"
+                  className="mb-4 mt-8"
                 />
               </div>
-              <h3 className="md:text-2xl text-[24px] font-bold text-black">Quality Assurance & Optimization</h3>
+              <h3 className="md:text-2xl text-[24px] font-bold text-black">
+                Continuous Optimization & Support
+              </h3>
               <p className="text-gray-900 mt-2 md:text-lg text-[16px] mb-12">
-                We ensure a seamless shopping experience through rigorous quality testing and performance optimization for high-conversion results.
+                We provide ongoing optimization and support to ensure your
+                platform delivers a seamless shopping experience.
               </p>
             </div>
           </div>
@@ -127,66 +146,72 @@ const EcommerceSolutionsPage: React.FC = () => {
 
         {/* Call to Action */}
         <div className="mt-8 bg-[#8C52FF] text-center py-4  px-[20px] md:px-[105px] rounded-3xl flex flex-col items-center w-10/12 mx-auto">
-          <h3 className="md:text-5xl text-[32px] font-bold py-5 mb-[-4]">Transform Your Ecommerce Vision</h3>
+          <h3 className="md:text-5xl text-[32px] font-bold py-5 mb-[-4]">
+            Transform Your Ecommerce Vision
+          </h3>
           <p className="text-gray-200 py-5 mb-4 text-[16px] md:text-2xl">
-            We provide high-performance ecommerce solutions that drive results and optimize your business processes.
+            We provide high-performance ecommerce solutions that drive results
+            and optimize your business processes.
           </p>
-          <button className="dm-sans w-[160px] px-6 py-2 rounded-s-full rounded-e-full bg-[white] border-[1px] border-[#8C52FF] :bg-transparent :border-white -all duration-300 m-2 text-black flex justify-center items-center relative overflow-hidden">
-            <span className="relative z-10 mr-6">Read More</span>
-            <svg
-              width="30"
-              height="20"
-              xmlns="http://www.w3.org/2000/svg"
-              fillRule="evenodd"
-              clipRule="evenodd"
-              className="mr-3 absolute right-0 translate-x-[0%] transition-transform duration-700 ease-in-out"
-            >
-              <path d="M21.883 12l-7.527 6.235.644.765 9-7.521-9-7.479-.645.764 7.529 6.236h-21.884v1h21.883z" />
-            </svg>
-          </button>
-
+          <Link href="/letsConnect">
+            <button className="dm-sans w-[160px] px-6 py-2 rounded-s-full rounded-e-full bg-[white] border-[1px] border-[#8C52FF] :bg-transparent :border-white -all duration-300 m-2 text-black flex justify-center items-center relative overflow-hidden">
+              <span className="relative z-10 mr-6">Read More</span>
+              <svg
+                width="30"
+                height="20"
+                xmlns="http://www.w3.org/2000/svg"
+                fillRule="evenodd"
+                clipRule="evenodd"
+                className="mr-3 absolute right-0 translate-x-[0%] transition-transform duration-700 ease-in-out"
+              >
+                <path d="M21.883 12l-7.527 6.235.644.765 9-7.521-9-7.479-.645.764 7.529 6.236h-21.884v1h21.883z" />
+              </svg>
+            </button>
+          </Link>
           {/* Add this style block */}
           <style jsx>{`
-    .svg-animation {
-      animation: move-svg 1.5s ease-in-out infinite;
-    }
+            .svg-animation {
+              animation: move-svg 1.5s ease-in-out infinite;
+            }
 
-    @keyframes move-svg {
-      0% {
-        transform: translateX(0) scale(1);
-        opacity: 1;
-      }
-      50% {
-        transform: translateX(120%) scale(0.5);
-        opacity: 0;
-      }
-      51% {
-        transform: translateX(-120%) scale(0.5);
-        opacity: 0;
-      }
-      100% {
-        transform: translateX(0) scale(1);
-        opacity: 1;
-      }
-    }
+            @keyframes move-svg {
+              0% {
+                transform: translateX(0) scale(1);
+                opacity: 1;
+              }
+              50% {
+                transform: translateX(120%) scale(0.5);
+                opacity: 0;
+              }
+              51% {
+                transform: translateX(-120%) scale(0.5);
+                opacity: 0;
+              }
+              100% {
+                transform: translateX(0) scale(1);
+                opacity: 1;
+              }
+            }
 
-    button:hover svg {
-      animation: move-svg 1.5s ease-in-out infinite;
-    }
-  `}</style>
+            button:hover svg {
+              animation: move-svg 1.5s ease-in-out infinite;
+            }
+          `}</style>
         </div>
 
-          {/* Serving Every Industry */}
-          <div className="mt-16 bg-black text-white py-8  px-[20px] md:px-[105px] mb-16">
-          <h2 className="text-center text-[32px] md:text-5xl font-bold py-4">Serving Every Industry</h2>
+        {/* Serving Every Industry */}
+        <div className="mt-16 bg-black text-white py-8  px-[20px] md:px-[105px] mb-16">
+          <h2 className="text-center text-[32px] md:text-5xl font-bold py-4">
+            Serving Every Industry
+          </h2>
           <p className="text-center text-gray-200 mt-2 py-2 md:text-4xl text-[16px]">
-          We provide industry-specific ecommerce solutions that meet the unique needs of every business sector.
-
-</p>
+            We provide industry-specific ecommerce solutions that meet the
+            unique needs of every business sector.
+          </p>
           <p className="text-center text-gray-300 md:text-lg text-[16px] mt-1 py-2">
-          Rely on our expertise to deliver high-impact ecommerce designs and platforms that create a lasting impression on your users.
-
-</p>
+            Rely on our expertise to deliver high-impact ecommerce designs and
+            platforms that create a lasting impression on your users.
+          </p>
           <div className="space-y-8 py-4 md:py-32 gap-8">
             {/* Supply Chain */}
             <div
@@ -218,9 +243,10 @@ const EcommerceSolutionsPage: React.FC = () => {
                 }`}
               >
                 <p>
-                Enhancing the flow of products and services with streamlined ecommerce platforms that connect vendors, clients, and customers efficiently.
-
-</p>
+                  Enhancing the flow of products and services with streamlined
+                  ecommerce platforms that connect vendors, clients, and
+                  customers efficiently.
+                </p>
               </div>
             </div>
 
@@ -254,9 +280,10 @@ const EcommerceSolutionsPage: React.FC = () => {
                 }`}
               >
                 <p>
-                Optimize your ecommerce business with a flexible, scalable, and user-centered design that adapts to the demands of your customers.
-
-</p>
+                  Optimize your ecommerce business with a flexible, scalable,
+                  and user-centered design that adapts to the demands of your
+                  customers.
+                </p>
               </div>
             </div>
 
@@ -290,9 +317,10 @@ const EcommerceSolutionsPage: React.FC = () => {
                 }`}
               >
                 <p>
-                Building unified, integrated ecommerce solutions that help large businesses manage and optimize multiple product lines and services.
-
-</p>
+                  Building unified, integrated ecommerce solutions that help
+                  large businesses manage and optimize multiple product lines
+                  and services.
+                </p>
               </div>
             </div>
 
@@ -326,9 +354,9 @@ const EcommerceSolutionsPage: React.FC = () => {
                 }`}
               >
                 <p>
-                Whatever the industry, our ecommerce solutions can be tailored to match your business needs and scale with your success.
-
-</p>
+                  Whatever the industry, our ecommerce solutions can be tailored
+                  to match your business needs and scale with your success.
+                </p>
               </div>
             </div>
           </div>

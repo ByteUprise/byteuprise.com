@@ -3,6 +3,7 @@
 import React from "react";
 import Image from "next/image";
 import Footer from "@/components/footer";
+import Link from "next/link"; 
 import Header from "@/components/Header/Header";
 
 const EcommerceSolutionsPage: React.FC = () => {
@@ -36,7 +37,7 @@ const EcommerceSolutionsPage: React.FC = () => {
                 src="/data Anyalytcis.jpg"
                 alt="Ecommerce Illustration"
                 width={600}
-                    height={10}
+                height={10}
                 className=" rounded-lg"
               />
             </div>
@@ -55,7 +56,7 @@ const EcommerceSolutionsPage: React.FC = () => {
                   src="/images/uiuximg1.png"
                   alt="Strategy Icon"
                   width={96}
-                    height={96}
+                  height={96}
                   className="mb-4 mt-8"
                 />
               </div>
@@ -76,7 +77,7 @@ const EcommerceSolutionsPage: React.FC = () => {
                   src="/images/uiuximg2.png"
                   alt="Product Design Icon"
                   width={96}
-                    height={96}
+                  height={96}
                   className="mb-4 mt-8"
                 />
               </div>
@@ -97,7 +98,7 @@ const EcommerceSolutionsPage: React.FC = () => {
                   src="/images/uiuximg3.png"
                   alt="Development Icon"
                   width={96}
-                    height={96}
+                  height={96}
                   className="mb-4 mt-8"
                 />
               </div>
@@ -118,7 +119,7 @@ const EcommerceSolutionsPage: React.FC = () => {
                   src="/images/uiuximg4.png"
                   alt="QA Icon"
                   width={96}
-                    height={96}
+                  height={96}
                   className=" mb-4 mt-8"
                 />
               </div>
@@ -137,28 +138,28 @@ const EcommerceSolutionsPage: React.FC = () => {
         {/* Call to Action */}
         <div className="mt-8 bg-[#8C52FF] text-center py-4 px-[20px] md:px-[105px] rounded-3xl flex flex-col items-center w-10/12 mx-auto">
           <h3 className="md:text-4xl text-[32px] font-bold py-5 mb-[-4]">
-            Training & Support
+            Empower Your Team with Power BI
           </h3>
           <p className="text-gray-200 py-5 mb-4 md:text-2xl text-[16px]">
-            Equip your employees with the skills to make the most of Power BI.
-            Our training programs ensure your team is ready to analyze and act
-            on critical insights.
+            Our comprehensive training programs equip your team with the skills
+            to leverage Power BI for data-driven decision-making.
           </p>
-          <button className="dm-sans w-[160px] px-6 py-2 rounded-s-full rounded-e-full bg-[white] border-[1px] border-[#8C52FF] :bg-transparent :border-white -all duration-300 m-2 text-black flex justify-center items-center relative overflow-hidden">
-            <span className="relative z-10 mr-6">Read More</span>
-            <svg
-              width="30"
-              height="20"
-              xmlns="http://www.w3.org/2000/svg"
-              fillRule="evenodd"
-              clipRule="evenodd"
-              className="mr-3 absolute right-0 translate-x-[0%] transition-transform duration-700 ease-in-out"
-            >
-              <path d="M21.883 12l-7.527 6.235.644.765 9-7.521-9-7.479-.645.764 7.529 6.236h-21.884v1h21.883z" />
-            </svg>
-          </button>
+          <Link href="/letsConnect">
+            <button className="dm-sans w-[160px] px-6 py-2 rounded-s-full rounded-e-full bg-[white] border-[1px] border-[#8C52FF] hover:bg-transparent hover:border-white transition-all duration-300 m-2 text-black flex justify-center items-center relative overflow-hidden">
+              <span className="relative z-10 mr-6">Learn More</span>
+              <svg
+                width="30"
+                height="20"
+                xmlns="http://www.w3.org/2000/svg"
+                fillRule="evenodd"
+                clipRule="evenodd"
+                className="mr-3 absolute right-0 translate-x-[0%] transition-transform duration-700 ease-in-out"
+              >
+                <path d="M21.883 12l-7.527 6.235.644.765 9-7.521-9-7.479-.645.764 7.529 6.236h-21.884v1h21.883z" />
+              </svg>
+            </button>
+          </Link>
 
-          {/* Add this style block */}
           <style jsx>{`
             .svg-animation {
               animation: move-svg 1.5s ease-in-out infinite;
@@ -188,7 +189,6 @@ const EcommerceSolutionsPage: React.FC = () => {
             }
           `}</style>
         </div>
-
         {/* Serving Every Industry */}
         <div className="mt-16 bg-black text-white py-8 mb-16 px-[20px] md:px-[105px]">
           <h2 className="text-center md:text-5xl text-[32px] font-bold py-4">
