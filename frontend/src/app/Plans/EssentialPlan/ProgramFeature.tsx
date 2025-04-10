@@ -63,13 +63,11 @@ export default function ProgramFeature() {
     <div className="text-white bg-black pb-[8rem] mt-5 px-[20px] md:px-[105px]">
       <div>
         <h1 className="text-center font-bold text-3xl">Program Features</h1>
-        <p className="text-center text-lg pt-5">
+        <p className="text-justify text-lg pt-5">
           Discover the comprehensive learning experience and opportunities that
-          our internship program offers to enhance
-          <br /> your professional journey. Gain hands-on experience, work on
+          our internship program offers to enhance your professional journey. Gain hands-on experience, work on
           real-world projects, and receive expert mentorship. Develop essential
-          skills,
-          <br /> collaborate with industry professionals, and boost your career
+          skills, collaborate with industry professionals, and boost your career
           prospects with our structured and immersive program.
         </p>
       </div>
@@ -79,11 +77,9 @@ export default function ProgramFeature() {
             key={index}
             className="flex flex-col items-center justify-center gap-4 border-[1.75px] border-gray-700 rounded-2xl p-8 bg-custom-gradient-2 hover:bg-custom-gradient"
           >
-            <Image src={item.image} alt="image" width={60} height={60} />
+            <Image src={item.image} alt={item.name} width={60} height={60} />
             <h1 className="font-bold text-[20px]">{item.name}</h1>
-            <p className="text-center text-[16px]">{item.description}</p> {/* Centered description */}
-            
-
+            <p className="text-center text-[16px] md:text-justify">{item.description}</p>
           </div>
         ))}
       </div>
