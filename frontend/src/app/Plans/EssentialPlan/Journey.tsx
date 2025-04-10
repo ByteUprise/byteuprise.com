@@ -1,11 +1,13 @@
+// src/app/Plans/EssentialPlan/Journey.tsx
 "use client";
+
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { MouseEvent } from "react";
-import "../../../components/Buttons/Button.css";
+import "../../../components/Buttons/Button.css"; // Assuming the custom button styles are here
 
-export default function Journey() {
+const Journey = () => {
   const handleMouseEnter = (e: MouseEvent<HTMLButtonElement>) => {
     const button = e.currentTarget;
     const ripple = button.querySelector(".ripple") as HTMLElement;
@@ -117,7 +119,7 @@ export default function Journey() {
 
         {/* Enroll Now Button with Link */}
         <div className="main flex justify-center pt-6">
-          <Link href="http://localhost:3000/Careers/ApplyNow">
+          <Link href="/Careers/ApplyNow">
             <button
               onMouseEnter={handleMouseEnter}
               onMouseLeave={handleMouseLeave}
@@ -131,4 +133,6 @@ export default function Journey() {
       </div>
     </div>
   );
-}
+};
+
+export default Journey;

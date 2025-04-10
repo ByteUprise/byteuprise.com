@@ -1,4 +1,6 @@
+// src/app/Careers/ApplyNow/page.tsx
 "use client";
+
 import Header from "@/components/Header/Header";
 import Footer from "@/components/footer";
 
@@ -42,4 +44,3 @@ const ApplyNow = () => {
 };
 
 export default ApplyNow;
-
