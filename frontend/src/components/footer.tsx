@@ -9,7 +9,7 @@ const Footer = () => {
       <div className="relative max-w-8xl mx-2 lg:mx-12 grid grid-cols-2 md:grid-cols-5 lg:grid-cols-5 gap-2">
         {/* Quick Links */}
         <div>
-          <h3 className="text-purple-500 font-semibold sm:mt-32 lg:mt-0 md:mt-0">Quick Links</h3>
+          <h3 className="text-purple-500 font-semibold">Quick Links</h3>
           <ul className="">
             {['Home', 'Internships', 'Training', 'Resources', 'Our Blog', 'Pricing'].map((item) => (
               <li key={item}>
@@ -53,7 +53,7 @@ const Footer = () => {
 
 
 <div className='relative top-[-500px] md:top-[0px]'>
-  <h3 className="text-purple-500 font-semibold mt-16 lg:mt-0 md:">Company</h3>
+  <h3 className="text-purple-500 font-semibold">Company</h3>
   <ul className="">
     {[
       { label: 'About ByteUprise', href: '/aboutByteUprise' },
@@ -74,8 +74,8 @@ const Footer = () => {
 
 
         {/* Legal */}
-        <div className='relative left-[-190px] md:left-[0px] top-[-270px] md:top-[0px]'>
-          <h3 className="text-purple-500 font-semibold  lg:mt-0 md:mt-0 sm:mt-0 mt-4">Legal</h3>
+        <div className='relative left-[-170px] md:left-[0px] top-[-270px] md:top-[0px]'>
+          <h3 className="text-purple-500 font-semibold">Legal</h3>
           <ul className="">
             {['Privacy policy', 'Terms & Condition', 'Refund', 'Cancelation Policy', 'Support'].map((item) => (
               <li key={item}>

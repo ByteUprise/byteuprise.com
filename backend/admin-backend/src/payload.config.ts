@@ -1,5 +1,7 @@
 // src/payload.config.ts
+// storage-adapter-import-placeholder
 import { mongooseAdapter } from '@payloadcms/db-mongodb';
+import { payloadCloudPlugin } from '@payloadcms/payload-cloud';
 import { lexicalEditor } from '@payloadcms/richtext-lexical';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -11,11 +13,7 @@ import { Internships } from './collections/Internships';
 import { ClientResources } from './collections/Client-Resources';
 import { User_Resources } from './collections/User-Resources';
 import { SEO } from './collections/SEO';
-import Blogs from './collections/Blogs';
-// import { LearningMaterial } from './collections/LearningMaterial';
- import { EBooks } from './collections/EBooks';
- import { Webinar } from './collections/Webinar';
-import { Media } from './collections/Media';
+import Blogs from './collections/Blogs'; // Ensure this import Z
 
 const filename = fileURLToPath(import.meta.url);
 const dirname = path.dirname(filename);
@@ -33,11 +31,8 @@ export default buildConfig({
     ClientResources,
     User_Resources,
     SEO,
-    Blogs,
-    Media,
-    Webinar,
-    EBooks,
-  
+    Blogs, // Add the Blogs collection
+    // Removed media and users collections as per your request
   ],
   editor: lexicalEditor(),
   secret: process.env.PAYLOAD_SECRET || '',
@@ -48,4 +43,8 @@ export default buildConfig({
     url: process.env.DATABASE_URI || '',
   }),
   sharp,
+  plugins: [
+    payloadCloudPlugin(),
+    // storage-adapter-placeholder
+  ],
 });

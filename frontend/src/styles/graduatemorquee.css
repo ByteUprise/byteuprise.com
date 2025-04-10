@@ -2,7 +2,6 @@
   display: flex;
   white-space: nowrap;
   align-items: center;
-  overflow: hidden;
 }
 
 .my-marquee-animate {
@@ -11,7 +10,24 @@
 }
 
 .my-marquee-animate.middle {
+  display: flex;
   animation: scroll-left 75s linear infinite;
+}
+
+.my-marquee-contentS {
+  display: flex;
+}
+
+.my-marquee-animateS {
+  display: flex;
+  flex-direction: column;
+  animation: scroll-up 35s linear infinite;
+}
+
+.my-marquee-animateS.middle {
+  display: flex;
+  flex-direction: column;
+  animation: scroll-down 75s linear infinite;
 }
 
 .description {
@@ -19,7 +35,7 @@
   word-wrap: break-word;
 }
 
-/* Horizontal scroll animations */
+/* Animations */
 @keyframes scroll-right {
   0% {
     transform: translateX(0);
@@ -38,14 +54,20 @@
   }
 }
 
-/* Optional: Responsive tweaks for mobile */
-@media (max-width: 768px) {
-  .my-marquee-content {
-    flex-wrap: nowrap;
-    overflow-x: hidden;
+@keyframes scroll-up {
+  0% {
+    transform: translateY(0);
   }
+  100% {
+    transform: translateY(-50%);
+  }
+}
 
-  .my-marquee-animate {
-    gap: 1rem;
+@keyframes scroll-down {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(0%);
   }
 }
