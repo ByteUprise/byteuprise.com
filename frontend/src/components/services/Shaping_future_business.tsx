@@ -84,7 +84,7 @@ const Future: React.FC = () => {
         <div className="lg:absolute w-full md:h-[350px] md:w-[580px] lg:left-[650px] lg:top-[1080px] md:pl-8 pt-2 bg-black border-t-2 md:mr-12 border-[#8C52FF]">
           <h2 className="text-[#8D8D8D] mb-2 font-montserrat text-xl">Stories</h2>
           <h3 className="text-white text-xl md:text-4xl mb-4 font-neue">Boost Your Business with ByteUprise Innovation</h3>
-          <p className="mb-6 text-20px text-justify text-sm md:text-lg font-roboto">
+          <p className="mb-6 text-[16x]text-justify text-sm md:text-lg font-roboto">
               Welcome to ByteUprise – your gateway to future-ready tech education! 
               We’re redefining learning by combining cutting-edge online courses with hands-on internships, 
                giving you the perfect balance of knowledge and real-world experience.

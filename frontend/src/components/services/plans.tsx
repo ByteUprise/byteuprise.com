@@ -77,7 +77,7 @@ const Plan = () => {
         {/* Pricing Cards */}
 
         {/* Pricing Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 px-4">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-14 px-4">
           {plans.map((plan, index) => (
             <div
               key={index}
@@ -91,7 +91,7 @@ const Plan = () => {
                   : ''
               }}
             >
-              <div className="space-y-4">
+              <div className="space-y-4 ">
                 <h3 className="text-xl font-bold text-white">{plan.title}</h3>
                 <p className="text-gray-400 text-sm">{plan.description}</p>
                 <div className="py-4">
