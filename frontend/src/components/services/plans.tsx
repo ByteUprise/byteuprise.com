@@ -110,6 +110,7 @@ const Plan = () => {
                   </ul>
                 </div>
                 <Link href={plan.link}>
+                <div className="mt-6 flex justify-center"></div>
                 <button
                   className={`w-full py-3 rounded-full font-medium ${index === 1
                     ? "bg-purple-600 text-white border-2 border-[#717171]"
