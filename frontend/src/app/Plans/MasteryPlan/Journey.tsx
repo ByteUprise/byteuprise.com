@@ -117,7 +117,7 @@ export default function Journey() {
 
         <div className="main flex justify-center pt-6">
           <a
-            href="http://localhost:3000/Careers/ApplyNow" // Replace with the correct URL
+            href="/Careers/ApplyNow" // Replace with the correct URL
             target="_blank"
             rel="noopener noreferrer"
           >

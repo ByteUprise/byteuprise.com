@@ -126,18 +126,20 @@ const Card: React.FC = () => {
               key={index}
               className="flex-shrink-0  flex flex-col-reverse md:flex-row  justify-between w-[372px] md:w-[1000px] h-[515px] md:h-[350px] rounded-xl mx-auto overflow-hidden bg-zinc-950 shadow-lg border border-purple-700 py-6 md:relative "
             >
-              {/* Left Content */}
-              <div className="p-4 md:p-8 text-left  md:w-[960px]">
-                <h2 className="hidden md:block text-[#8C52FF] text-2xl md:text-3xl font-semibold">
+             {/* Left Content */}
+              <div className="p-2 sm:p-4 md:p-8 text-left w-full sm:w-[640px] md:w-[960px] lg:w-[1080px]">
+                <h2 className="hidden sm:hidden md:block text-[#8C52FF] text-lg sm:text-xl md:text-2xl lg:text-3xl font-semibold">
                   {card.title}
                 </h2>
-                <p className="text-white-300 mt-2 text-[16px] md:mt-4">{card.description}</p>
-                <Link href='/Careers/ApplyNow'>
-                <button className="border-[1.5px] border-[#8357DA] border-solid rounded-full text-[#8357DA] px-5 text-2xs pb-2 mt-2 md:mt-16 hover:bg-[#8357DA] hover:text-white transition-all duration-300 text-center">
-                  Apply Now <span className="ml-2 text-xl">&rarr;</span>
-                </button>
+                <p className="text-white-300 mt-1 sm:mt-2 md:mt-4 text-sm sm:text-base md:text-[16px]">
+                  {card.description}
+                </p>
+                <Link href="/Careers/ApplyNow">
+                  <button className="border-[1.5px] border-[#8357DA] border-solid rounded-full text-[#8357DA] px-4 sm:px-5 text-xs sm:text-sm pb-2 mt-2 sm:mt-4 md:mt-16 hover:bg-[#8357DA] hover:text-white transition-all duration-300 text-center">
+                    Apply Now <span className="ml-1 sm:ml-2 text-base sm:text-xl">&rarr;</span>
+                  </button>
                 </Link>
-              </div>
+                </div>
 
               {/* Right Image */}
               <div className="md:relative px-4">

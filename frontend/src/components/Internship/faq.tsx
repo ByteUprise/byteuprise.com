@@ -44,7 +44,7 @@ const Faq = () => {
     <p className="text-white  text-center text-[24px] md:text-4xl">
       Any Questions? Answered.
     </p>
-    <h1 className="text-white text-center text-[32px] md:text-4xl  font-bold mb-16">
+    <h1 className="text-white text-center text-[32px] md:text-4xl  font-bold mb-16 font-Neue Montreal">
       Frequently asked questions
     </h1>
     <div className="grid grid-cols-1 md:grid-cols-2 gap-2">
@@ -61,7 +61,7 @@ const Faq = () => {
           <div key={index} className="mb-6">
             <details className="group border-2 border-[#8C52FF] rounded-xl bg-black px-4">
               <summary className="flex justify-between items-center w-full p-4  cursor-pointer list-none bg-black" onClick={()=>handleClick(index)}>
-                <span className={`font-[FK Grotesk Neue Trial] font-semibold text-[16px] md:text-xl ml-6 ${rotations[index]?'text-[#8C52FF]': 'text-white'}`}>
+                <span className={`font-Neue Montreal font-semibold text-[24px] md:text-xl ml-6 ${rotations[index]?'text-[#8C52FF]': 'text-white'}`}>
                   {item.question}
                 </span>
                 <svg

@@ -11,7 +11,7 @@ export default function Trend () {
         "Exploring how WebAssembly is revolutionizing web performance and enabling new possibilities in browser-based applications",
       userImage: "/images/b-19.png",
       userName: "Sarah Johnson",
-      postDate: "Posted on July 12, 2023",
+      postDate: "Posted on April 12, 2025",
     },
 
     {
@@ -23,7 +23,7 @@ export default function Trend () {
         "Deep dive into how neural networks are evolving and their impact on artificial intelligence applications",
       userImage: "/images/b-20.png",
       userName: "Michael chen",
-      postDate: "Posted on July 10, 2023",
+      postDate: "Posted on April 10, 2025",
     },
 
     {
@@ -35,7 +35,7 @@ export default function Trend () {
         "Understanding the implementation and benefits of zero trust architecture in modern security frameworks",
       userImage: "/images/b-21.png",
       userName: "Emily Rodriguez",
-      postDate: "Posted on July 8, 2023",
+      postDate: "Posted on April 8, 2025",
     },
 
     {
@@ -47,7 +47,7 @@ export default function Trend () {
         "New strategies and technologies reshaping the digital marketing landscape",
       userImage: "/images/b-22.png",
       userName: "Alex Turner",
-      postDate: "Posted on July 7, 2023",
+      postDate: "Posted on April 7, 2025",
     },
 
     {
@@ -59,7 +59,7 @@ export default function Trend () {
         "How the Internet of Things is transforming industries and daily life",
       userImage: "/images/b-23.png",
       userName: "David Park",
-      postDate: "Posted on July 5, 2023",
+      postDate: "Posted on April 5, 2025",
     },
 
     {
@@ -71,7 +71,7 @@ export default function Trend () {
         "Latest developments in cloud technologies and their impact on business",
       userImage: "/images/b-24.png",
       userName: "Rachel Wong",
-      postDate: "Posted on July 3, 2023",
+      postDate: "Posted on April 3, 2025",
     },
   ];
 

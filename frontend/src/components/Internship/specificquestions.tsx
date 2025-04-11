@@ -273,7 +273,7 @@ const SpecificQue=()=>{
    };
     return(
       <section className="px-[20px] md:px-[105px] py-20">
-      <h1 className="text-white text-center text-[32px] md:text-4xl  font-bold mb-16">
+      <h1 className="text-white text-center text-[32px] md:text-4xl  font-bold mb-16 font-Neue Montreal">
         For specific questions, get in touch below
       </h1>
       {specificQuestion.map((item, index) => (

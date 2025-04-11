@@ -28,16 +28,17 @@ export default function plan() {
       <h1 className="font-medium text-center pt-[8rem] text-[40px] md:text-6xl md:pl-[5rem] md:pr-[5rem]">
         Mastery Plan
       </h1>
-      <p className="text-center text-xl pt-5 pl-5 pr-5 ">
-        Master web development fundamentals in just 6 months with our intensive, hands-on program designed for beginners. <br />
-        This plan offers a comprehensive curriculum that covers everything from the basics to advanced concepts in web development.<br />
-        You&apos;ll work on complex, real-world projects that help you develop critical problem-solving skills and gain practical experience. <br />
-        With expert mentorship and a structured learning path, you&apos;ll be fully prepared to build professional-grade applications <br />
-        and embark on a successful tech career.
-      </p>
+      <p className="text-justify text-xl pt-5 px-5 md:px-[5rem]">
+  Master web development fundamentals in just 6 months with our intensive, hands-on program designed for beginners.
+  This plan offers a comprehensive curriculum that covers everything from the basics to advanced concepts in web development.
+  You&apos;ll work on complex, real-world projects that help you develop critical problem-solving skills and gain practical experience.
+  With expert mentorship and a structured learning path, you&apos;ll be fully prepared to build professional-grade applications
+  and embark on a successful tech career.
+</p>
+
 
       <div className="main flex justify-center pt-6">
-        <a href="http://localhost:3000/Careers/ApplyNow" target="_blank" rel="noopener noreferrer">
+        <a href="/Careers/ApplyNow" target="_blank" rel="noopener noreferrer">
           <button
             onMouseEnter={handleMouseEnter}
             onMouseLeave={handleMouseLeave}

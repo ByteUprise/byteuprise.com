@@ -120,7 +120,7 @@ export default function Home() {
                   {technologies[currentTech]}
                 </span>
               </h1>
-              <p className="pt-12 text-center md:text-left text-[16px] inter-100 text-gray-400 md:text-lg">
+              <p className="pt-12 text-center md:text-left text-[24px] inter-100 text-gray-400 md:text-lg font-Roboto">
                   Start your journey with ByteUprise and witness the transformation!<br className="hidden md:block"  />
                   Your dreams become life skills, and your aspirations evolve into expertise. <br className="hidden md:block" />
                   Join us to help make your dreams a reality.
