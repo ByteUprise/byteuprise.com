@@ -25,6 +25,7 @@ const Plan = () => {
         'Professional confidence ',
         'Normal Projects',
       ],
+      link: '/Plans/EssentialPlan',
     },
     {
       title: 'Mastery Plan',
@@ -35,7 +36,8 @@ const Plan = () => {
         'Advanced technical expertise',
         ' High employability  ',
         'Live Projects',
-      ],
+      ], 
+      link: '/Plans/MasteryPlan',
     },
     {
       title: 'Growth Plan',
@@ -47,6 +49,7 @@ const Plan = () => {
         'Real project experience',
         'Live Projects',
       ],
+      link: '/Plans/GrowthPlan',
     },
   ];
 
@@ -106,7 +109,7 @@ const Plan = () => {
                     ))}
                   </ul>
                 </div>
-                <Link href='/Careers/ApplyNow'>
+                <Link href={plan.link}>
                 <button
                   className={`w-full py-3 rounded-full font-medium ${index === 1
                     ? "bg-purple-600 text-white border-2 border-[#717171]"

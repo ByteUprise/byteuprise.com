@@ -20,6 +20,7 @@ interface Plan {
   description: string;
   duration: string;
   features: string[];
+  link: string;
 }
 
 const Internship: React.FC = () => {
@@ -45,6 +46,7 @@ const Internship: React.FC = () => {
         "Professional confidence  ",
         "Normal Projects",
       ],
+      link: "/Plans/EssentialPlan",
     },
     {
       title: " Mastery Plan",
@@ -53,10 +55,11 @@ const Internship: React.FC = () => {
       duration: "6 month",
       features: [
         "Advanced technical expertise",
-        "Advanced technical expertise",
+        "Real project experience",
         " High employability",
         "Live Projects", 
       ],
+      link: "/Plans/MasteryPlan",
     },
     {
       title: "Growth Plan",
@@ -69,6 +72,7 @@ const Internship: React.FC = () => {
         "Job-ready confidence",
         "Live Projects",
       ],
+      link: "/Plans/GrowthPlan",
     },
   ];
 
@@ -128,7 +132,7 @@ const Internship: React.FC = () => {
           </div>
 
           {/* Pricing Cards */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 px-4">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-14 px-4">
             {plans.map((plan, index) => (
               <div
                 key={index}
@@ -169,7 +173,7 @@ const Internship: React.FC = () => {
                       ))}
                     </ul>
                   </div>
-                  <Link href='/Careers/ApplyNow'>
+                  <Link href={plan.link}>
                   <button
                     className={`w-full py-3 rounded-full font-medium ${
                       index === 1
