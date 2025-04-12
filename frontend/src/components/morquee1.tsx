@@ -25,7 +25,7 @@ const Morquee1 = () => {
       <div className="my-marquee-content">
         <div className="my-marquee-animate">
           {logos.map((logo, idx) => (
-            <div key={idx} className="my-marquee1-item flex flex-col t gap-[1px]">
+            <div key={idx} className="my-marquee1-item flex flex-col t gap-[1px] ml-20">
               
               <span className="text-[#A4B3C3]  text-[24.72px]   text- font-bold">{logo.name}</span>
             </div>
