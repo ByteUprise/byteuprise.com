@@ -9,13 +9,23 @@
     "lint": "next lint"
   },
   "dependencies": {
+<<<<<<< HEAD
+    "bcryptjs": "^3.0.2",
+    "dotenv": "^16.4.7",
+    "mongoose": "^5.13.23",
+=======
     "mongoose": "^8.13.2",
+>>>>>>> a99ebe2dad3ad5465f8b0e9f6e167209531929ae
     "next": "15.2.4",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",
+<<<<<<< HEAD
+    "@types/mongoose": "^5.11.97",
+=======
+>>>>>>> a99ebe2dad3ad5465f8b0e9f6e167209531929ae
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",

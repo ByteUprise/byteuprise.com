@@ -73,6 +73,9 @@ export interface Config {
     'user-resources': UserResource;
     seo: Seo;
     blogs: Blog;
+    media: Media;
+    webinar: Webinar;
+    ebooks: Ebook;
     'payload-locked-documents': PayloadLockedDocument;
     'payload-preferences': PayloadPreference;
     'payload-migrations': PayloadMigration;
@@ -85,6 +88,9 @@ export interface Config {
     'user-resources': UserResourcesSelect<false> | UserResourcesSelect<true>;
     seo: SeoSelect<false> | SeoSelect<true>;
     blogs: BlogsSelect<false> | BlogsSelect<true>;
+    media: MediaSelect<false> | MediaSelect<true>;
+    webinar: WebinarSelect<false> | WebinarSelect<true>;
+    ebooks: EbooksSelect<false> | EbooksSelect<true>;
     'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
     'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
     'payload-migrations': PayloadMigrationsSelect<false> | PayloadMigrationsSelect<true>;
@@ -206,7 +212,7 @@ export interface ClientResource {
   createdAt: string;
 }
 /**
- * Manage resources like roadmaps and guides for users
+ * Manage resources like roadmaps, guides, tutorials, learning materials, e-books, and webinars for users
  *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "user-resources".
@@ -214,10 +220,46 @@ export interface ClientResource {
 export interface UserResource {
   id: string;
   title: string;
-  type: 'Roadmap' | 'Guide' | 'Tutorial';
-  link: string;
+  type: 'roadmap' | 'guide' | 'tutorial' | 'learning-material' | 'ebook' | 'webinar';
+  description?: string | null;
+  source: 'upload' | 'url';
+  file?: (string | null) | Media;
+  link?: string | null;
+  category?: ('beginner' | 'intermediate' | 'advanced') | null;
+  author?: string | null;
+  webinarDate?: string | null;
+  webinarSlides?: (string | null) | Media;
   updatedAt: string;
   createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "media".
+ */
+export interface Media {
+  id: string;
+  alt?: string | null;
+  updatedAt: string;
+  createdAt: string;
+  url?: string | null;
+  thumbnailURL?: string | null;
+  filename: string;
+  mimeType: string;
+  filesize: number;
+  width?: number | null;
+  height?: number | null;
+  focalX?: number | null;
+  focalY?: number | null;
+  sizes?: {
+    thumbnail?: {
+      url?: string | null;
+      width?: number | null;
+      height?: number | null;
+      mimeType?: string | null;
+      filesize?: number | null;
+      filename?: string | null;
+    };
+  };
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -245,8 +287,17 @@ export interface Seo {
 export interface Blog {
   id: string;
   title: string;
-  category: 'all' | 'career-advice' | 'tech-updates' | 'industry-news' | 'development-tips' | 'resume-tips';
-  featuredImage: string;
+  category:
+    | 'career-advice'
+    | 'tech-updates'
+    | 'industry-news'
+    | 'development-tips'
+    | 'interviews'
+    | 'resume-tips'
+    | 'data-science'
+    | 'ux-design'
+    | 'devops';
+  author: string | Admin;
   readTime: number;
   content: {
     root: {
@@ -263,8 +314,41 @@ export interface Blog {
     };
     [k: string]: unknown;
   };
-  author: string;
+  image: string | Media;
   publishedDate: string;
+  isFeatured?: boolean | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "webinar".
+ */
+export interface Webinar {
+  id: string;
+  title: string;
+  duration: string;
+  description: string;
+  recordedDate: string;
+  presenter: string;
+  thumbnail: string | Media;
+  content?: {
+    url?: string | null;
+    video?: string | null;
+  };
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "ebooks".
+ */
+export interface Ebook {
+  id: string;
+  title: string;
+  author: string;
+  coverImage: string | Media;
+  url: string;
   updatedAt: string;
   createdAt: string;
 }
@@ -298,6 +382,18 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'blogs';
         value: string | Blog;
+      } | null)
+    | ({
+        relationTo: 'media';
+        value: string | Media;
+      } | null)
+    | ({
+        relationTo: 'webinar';
+        value: string | Webinar;
+      } | null)
+    | ({
+        relationTo: 'ebooks';
+        value: string | Ebook;
       } | null);
   globalSlug?: string | null;
   user: {
@@ -403,7 +499,14 @@ export interface ClientResourcesSelect<T extends boolean = true> {
 export interface UserResourcesSelect<T extends boolean = true> {
   title?: T;
   type?: T;
+  description?: T;
+  source?: T;
+  file?: T;
   link?: T;
+  category?: T;
+  author?: T;
+  webinarDate?: T;
+  webinarSlides?: T;
   updatedAt?: T;
   createdAt?: T;
 }
@@ -434,11 +537,76 @@ export interface SeoSelect<T extends boolean = true> {
 export interface BlogsSelect<T extends boolean = true> {
   title?: T;
   category?: T;
-  featuredImage?: T;
+  author?: T;
   readTime?: T;
   content?: T;
-  author?: T;
+  image?: T;
   publishedDate?: T;
+  isFeatured?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "media_select".
+ */
+export interface MediaSelect<T extends boolean = true> {
+  alt?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  url?: T;
+  thumbnailURL?: T;
+  filename?: T;
+  mimeType?: T;
+  filesize?: T;
+  width?: T;
+  height?: T;
+  focalX?: T;
+  focalY?: T;
+  sizes?:
+    | T
+    | {
+        thumbnail?:
+          | T
+          | {
+              url?: T;
+              width?: T;
+              height?: T;
+              mimeType?: T;
+              filesize?: T;
+              filename?: T;
+            };
+      };
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "webinar_select".
+ */
+export interface WebinarSelect<T extends boolean = true> {
+  title?: T;
+  duration?: T;
+  description?: T;
+  recordedDate?: T;
+  presenter?: T;
+  thumbnail?: T;
+  content?:
+    | T
+    | {
+        url?: T;
+        video?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "ebooks_select".
+ */
+export interface EbooksSelect<T extends boolean = true> {
+  title?: T;
+  author?: T;
+  coverImage?: T;
+  url?: T;
   updatedAt?: T;
   createdAt?: T;
 }

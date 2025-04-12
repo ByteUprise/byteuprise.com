@@ -12,7 +12,7 @@ export default function Skills() {
         <h1 className="text-center pt-4 font-medium text-3xl">
           Skills Development
         </h1>
-        <p className="text-center pt-4 pb-4">
+        <p className="text-center text-[16px] pt-4 pb-4">
         Master cutting-edge technologies and tools essential for modern software development. Gain hands-on experience with industry-standard frameworks and best practices. Build a strong technical foundation to stay ahead.
         </p>
 

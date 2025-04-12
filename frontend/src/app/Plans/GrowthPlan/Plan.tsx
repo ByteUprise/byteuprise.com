@@ -28,13 +28,13 @@ export default function Plan() {
             <h1 className="font-medium text-center pt-[8rem] text-[40px] md:text-6xl md:px-[5rem]">
                 Growth Plan
             </h1>
-            <p className="text-justify text-[18px] md:text-xl pt-5 px-5 md:px-24 leading-relaxed">
-                Master web development fundamentals in just 3 months with our intensive, hands-on program designed for beginners.
-                Whether you&apos;re just starting out or looking to sharpen your skills, this plan will equip you with the essential tools to build dynamic,
-                responsive websites and web applications. You&apos;ll learn how to turn your ideas into fully functional, interactive websites while
-                gaining practical experience that sets you apart in the job market. Our structured curriculum ensures you get the foundational
-                knowledge along with real-world applications, preparing you for a successful career in tech.
-            </p>
+            <p className="text-left text-[16px] md:text-xl pt-5 px-5 md:px-24 leading-relaxed">
+  Master web development fundamentals in just 3 months with our intensive, hands-on program designed for beginners.
+  Whether you're just starting out or looking to sharpen your skills, this plan will equip you with the essential tools to build dynamic,
+  responsive websites and web applications. You'll learn how to turn your ideas into fully functional, interactive websites while
+  gaining practical experience that sets you apart in the job market. Our structured curriculum ensures you get the foundational
+  knowledge along with real-world applications, preparing you for a successful career in tech.
+</p>
 
             {/* Enroll Now Button with Link */}
             <div className="main flex justify-center pt-6">

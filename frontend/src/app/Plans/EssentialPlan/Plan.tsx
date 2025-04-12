@@ -11,8 +11,7 @@ export default function plan() {
   const handleMouseEnter = (e: MouseEvent<HTMLButtonElement>) => {
     const button = e.currentTarget;
     const ripple = button.querySelector('.ripple') as HTMLElement;
-    
-    // Center the ripple effect on the button
+
     ripple.style.left = '-5%';
     ripple.style.top = '50%';
     ripple.classList.add('animate-ripple');
@@ -29,9 +28,9 @@ export default function plan() {
       <h1 className="text-[40px] md:text-[70px] text-center">
         Essential Plan
       </h1>
-      
-      <p className="text-center text-[20px] md:text-xl text-justify">
-         web development fundamentals in just one month with our intensive, hands-on program designed for beginners. Gain in-depth knowledge, work on real-world projects, and develop problem-solving skills. Our expert-led curriculum ensures you stay on track with interactive lessons, practical exercises, and personalized mentorship. Whether you&apos;re starting fresh or looking to refine your skills, this program will accelerate your journey. Build confidence, enhance creativity, and open doors to exciting opportunities. Enroll now and take your first step toward a successful tech career!
+
+      <p className="text-left text-[16px] md:text-xl">
+        Web development fundamentals in just one month with our intensive, hands-on program designed for beginners. Gain in-depth knowledge, work on real-world projects, and develop problem-solving skills. Our expert-led curriculum ensures you stay on track with interactive lessons, practical exercises, and personalized mentorship. Whether you're starting fresh or looking to refine your skills, this program will accelerate your journey. Build confidence, enhance creativity, and open doors to exciting opportunities. Enroll now and take your first step toward a successful tech career!
       </p>
 
       <div className="main flex justify-center pt-6">
@@ -42,7 +41,7 @@ export default function plan() {
             className="group relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] px-8 py-3 rounded-s-full rounded-e-full m-2 transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white"
           >
             <span className="ripple absolute w-3 h-3 bg-white/20 rounded-full -translate-x-1/2 -translate-y-1/2"></span>
-            Enroll now 
+            Enroll now
             <FaArrowRightLong className="inline-block pl-1 text-[#8C52FF] group-hover:text-white transition-colors duration-200" />
           </button>
         </Link>
