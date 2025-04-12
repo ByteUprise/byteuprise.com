@@ -118,7 +118,7 @@ export default function Hero() {
                 {technologies[currentTech]}
               </span>
             </h1>
-            <p className="pt-12 inter-100 text-gray-400 text-center sm:text-left text-[24px] md:text-lg">
+            <p className="pt-12 inter-100 text-gray-400 text-center sm:text-left text-[16px] md:text-lg">
               
               Start your journey with ByteUprise and witness the transformation!<br className="hidden md:block"  />
               Your dreams become life skills, and your aspirations evolve into expertise. <br className="hidden md:block" />

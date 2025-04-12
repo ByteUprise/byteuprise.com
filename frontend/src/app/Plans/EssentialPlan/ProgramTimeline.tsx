@@ -35,7 +35,7 @@ export default function ProgramTimeline() {
           </div>
           <p className="text-center pt-2 text-[20px] font-medium">Week 2</p>
           <p className="text-center text-[16px] pt-3">
-           Engage in small tasks designed to apply learned concepts.
+           Engage in small tasks designed to apply learned<br/> concepts.
 
           </p>
         </div>
@@ -51,7 +51,7 @@ export default function ProgramTimeline() {
           </div>
           <p className="text-center pt-2 text-[20px] font-medium">week 3-4</p>
           <p className="text-center text-[16px] pt-3">
-          Work on the final project, applying skills to complete a real-world task.
+          Work on the final project, applying skills to complete<br/> a real-world task.
           </p>
         </div>
       </div>

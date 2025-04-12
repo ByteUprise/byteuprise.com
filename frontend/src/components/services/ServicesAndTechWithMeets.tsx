@@ -179,7 +179,7 @@ function Features() {
           <feature.icon className="w-6 h-6 text-purple-500 flex-shrink-0" />
           <div>
             <h4 className="font-semibold mb-2">{feature.title}</h4>
-            <p className="text-gray-400 text-sm">{feature.description}</p>
+            <p className="  text-[16px]  text-gray-400 text-sm">{feature.description}</p>
           </div>
         </div>
       ))}
@@ -228,7 +228,7 @@ export default function Page() {
                 Stay connected with
                 Our <br></br>cloud software
               </h3>
-              <p className="text-gray-400 text-[18px]  pb-16 text-left">
+              <p className="text-gray-400 text-[16px]  pb-16 text-left">
                 Streamline and manage your department&apos;s service delivery end-to-end, and
                 enable digital transformation in a matter of days, not years.
               </p>

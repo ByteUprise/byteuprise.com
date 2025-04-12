@@ -42,7 +42,7 @@ const Benefits = () => {
                   ? 'User Behavior Tracking'
                   : 'Performance Analytics'}
               </h2>
-              <p className="text-sm md:text-base overflow-hidden text-ellipsis">
+              <p className="text-sm  text-[16px] md:text-base overflow-hidden text-ellipsis">
                 {item === 1
                   ? 'Monitor user activity instantly and make informed decisions with up-to-the-minute updates.'
                   : item === 2

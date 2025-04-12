@@ -77,7 +77,7 @@ const Plan = () => {
         {/* Pricing Cards */}
 
         {/* Pricing Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 px-4">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-14 px-4">
           {plans.map((plan, index) => (
             <div
               key={index}
@@ -91,7 +91,7 @@ const Plan = () => {
                   : ''
               }}
             >
-              <div className="space-y-4">
+              <div className="space-y-4 ">
                 <h3 className="text-xl font-bold text-white">{plan.title}</h3>
                 <p className="text-gray-400 text-sm">{plan.description}</p>
                 <div className="py-4">
@@ -110,15 +110,13 @@ const Plan = () => {
                   </ul>
                 </div>
                 <Link href={plan.link}>
-                <button
-                  className={`w-full py-3 rounded-full font-medium ${index === 1
-                    ? "bg-purple-600 text-white border-2 border-[#717171]"
-                    : "border border-solid border-purple-600 text-purple-400 hover:bg-[#8c52ff]  hover:text-white hover:scale-102 flex flex-row justify-center items-center px-6 py-4 gap-2 isolate w-[300px] h-[40px] rounded-[40px] flex-none order-1 self-stretch flex-grow-0"
-                    }`}
-                >
-                  
-                  Read more
-                </button>
+                {/*read more button  */}
+                    <div className="mt-6 flex justify-center"></div>
+                    <button
+                    className="w-full max-w-[300px] sm:w-[250px] md:w-[300px] h-[40px] py-2 px-4  rounded-full font-medium border border-purple-600 text-purple-400 hover:bg-[#8c52ff] hover:text-white hover:scale-102 flex flex-row justify-center items-center px-6 py-4 gap-2 isolate w-[300px] h-[40px] rounded-[40px] flex-none order-1 self-stretch flex-grow-0"
+                  >
+                    Read more
+                  </button>
                 </Link>
               </div>
             </div>
