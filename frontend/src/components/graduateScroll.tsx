@@ -30,7 +30,7 @@ const Graduates: Graduate[] = [
   },
   {
     name: 'Amit Gupta',
-    profession: 'M.Tech in AI, IISc Bangalore',
+    profession: 'M.Tech in AI, IIS Bangalore',
     description: 'Committed to AI-driven solutions. Specializing in ML and DL algorithms.',
     image: '/images/newgraduate3.png'
   },
@@ -42,13 +42,13 @@ const Graduates: Graduate[] = [
   },
   {
     name: 'Aditya Verma',
-    profession: 'B.Sc in CS, University of Mumbai',
+    profession: 'B.Sc in CS, Uni Mumbai',
     description: 'Strong background in data structures and algorithms. Enjoys coding challenges.',
     image: '/images/newgraduate5.png'
   },
   {
     name: 'Simran Kaur',
-    profession: 'B.Des in Communication Design, NID',
+    profession: 'B.Des in Design, NID',
     description: 'Focused on building visual experiences.Passionate about blending art and tech.',
     image: '/images/newgraduate6.png'
   },
@@ -66,7 +66,7 @@ const Graduates: Graduate[] = [
   },
   {
     name: 'Rohit Sinha',
-    profession: 'M.Tech in Cybersecurity, IIT Kanpur',
+    profession: 'M.Tech in CS, IIT Kanpur',
     description: 'Focused on ethical hacking & security.Contributor to open-source cybersecurity.',
     image: '/images/newgraduate9.png'
   },
