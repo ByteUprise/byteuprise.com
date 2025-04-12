@@ -20,6 +20,7 @@ interface Plan {
   description: string;
   duration: string;
   features: string[];
+  link: string;
 }
 
 const Internship: React.FC = () => {
@@ -35,40 +36,43 @@ const Internship: React.FC = () => {
 
   const plans: Plan[] = [
     {
-      title: "Essentail",
+      title: "Essential Plan  ",
       description:
-        "A short-term program ideal for gaining basic exposure and hands-on experience in specific domains.",
+        " Basic training and practical experience.",
       duration: "1 month",
       features: [
-        "All analytics features",
-        "Up to 250,000 tracked visits",
-        "Normal support",
+        "Basic technical skills ",
+        "Problem-solving",
+        "Professional confidence  ",
         "Normal Projects",
       ],
+      link: "/Plans/EssentialPlan",
     },
     {
-      title: "Mystery",
+      title: " Mastery Plan",
       description:
-        "A comprehensive program designed for those who want to develop significant expertise through long-term projects and mentorship.",
+        "Advanced skills, comprehensive project work, and live projects.",
       duration: "6 month",
       features: [
-        "All analytics features",
-        "Up to 250,000 tracked visits",
-        "Normal support",
-        "Live Projects",
+        "Advanced technical expertise",
+        "Real project experience",
+        " High employability",
+        "Live Projects", 
       ],
+      link: "/Plans/MasteryPlan",
     },
     {
-      title: "Essentail",
+      title: "Growth Plan",
       description:
-        "A medium-term internship offering a more in-depth learning experience, including real-world projects.",
+        " In-depth training, hands-on experience, and live projects.",
       duration: "3 month",
       features: [
-        "All analytics features",
-        "Up to 250,000 tracked visits",
-        "Normal support",
+        "Advanced technical skills",
+        "Real project experience",
+        "Job-ready confidence",
         "Live Projects",
       ],
+      link: "/Plans/GrowthPlan",
     },
   ];
 
@@ -103,7 +107,7 @@ const Internship: React.FC = () => {
           <button className=" border-2 border-solid  border-[#A5A5A5] px-6 py-4 rounded-full  text-white ">
             Internships
           </button>
-          <h1 className="text-white text-[32px] md:text-4xl font-bold mt-10">
+          <h1 className="text-white text-[59px] md:text-4xl font-bold mt-10">
             Internship Durations and Plans
           </h1>
         </div>
@@ -128,7 +132,7 @@ const Internship: React.FC = () => {
           </div>
 
           {/* Pricing Cards */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 px-4">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-14 px-4">
             {plans.map((plan, index) => (
               <div
                 key={index}
@@ -169,7 +173,7 @@ const Internship: React.FC = () => {
                       ))}
                     </ul>
                   </div>
-                  <Link href='/letsConnect'>
+                  <Link href={plan.link}>
                   <button
                     className={`w-full py-3 rounded-full font-medium ${
                       index === 1
@@ -177,7 +181,7 @@ const Internship: React.FC = () => {
                         : "border border-solid border-purple-600 text-[18px] text-purple-400 flex flex-row justify-center items-center px-6 py-4 gap-2 isolate w-[300px] h-[40px] rounded-[40px] flex-none order-1 self-stretch flex-grow-0"
                     }`}
                   >
-                    Let&apos;s Connect
+                    Read more
                   </button>
                   </Link>
                 </div>
@@ -189,7 +193,7 @@ const Internship: React.FC = () => {
 
       {/* student testimonals */}
       <section className="px-[20px] md:px-[105px] mt-16">
-        <h1 className="text-white text-center text-[32px] md:text-4xl font-montreal font-bold pb-16">
+        <h1 className="text-white text-center text-[59px] md:text-4xl font-montreal font-bold pb-16">
           Students Testimonials
         </h1>
         <div className="flex flex-col md:flex-row gap-4">
@@ -308,18 +312,10 @@ const Internship: React.FC = () => {
           Helping and inspiring the next generation of tech leaders.
           </h2>
           <p className=" text-justify text-white  md:text-justify text-[16px] md:text-[20px]">
-             At ByteUprise, we&apos;re a dedicated team with a passion for innovation, providing expert 
-              solutions[core areas/services, e.g.,
-              UX/UI design, software development]. We put in the hard work to
-               understand the clients&apos; goals and effectively get there.
-                Some of our alumni have worked in some of the best tech 
-                companies in the world and even played an active role in 
-                that respect. Our goal is to induce leaders to rise up and
-                 taking full advantage of the incredible learning opportunities
-                  we offer. Thus our mission is to narrow the difference between 
-                  academic knowledge and real-world skills. Join a transformation 
-                  journey which will boost your career and at the same time will be
-                   your invaluable contribution to the tech world.
+          We’re a passionate team offering expert solutions in UX/UI and software
+        development. Our alumni have joined top tech firms, bridging the gap between
+        academics and real-world skills. Join us to elevate your career and make an
+        impact in the tech world.
           </p>
         </div>
       </div>

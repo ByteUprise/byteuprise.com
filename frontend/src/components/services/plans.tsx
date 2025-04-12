@@ -16,37 +16,40 @@ const Plan = () => {
 
   const plans = [
     {
-      title: 'ByteStart Plan',
-      description: 'A short-term program ideal for gaining basic exposure and hands-on experience in specific domains.',
+      title: 'Essential Plan ',
+      description: 'Basic training and practical experience..',
       duration: '1 month',
       features: [
-        'All analytics features',
-        'Up to 250,000 tracked visits',
-        'Normal support',
+        'Basic technical skills ',
+        'Problem-solving',
+        'Professional confidence ',
         'Normal Projects',
       ],
+      link: '/Plans/EssentialPlan',
     },
     {
-      title: 'ByteBoost Plan',
-      description: 'A comprehensive program designed for those who want to develop significant expertise through long-term projects and mentorship.',
+      title: 'Mastery Plan',
+      description: 'Advanced skills, comprehensive project work, and live projects.',
       duration: '6 month',
       features: [
-        'All analytics features',
-        'Up to 250,000 tracked visits',
-        'Normal support',
+        'Advanced technical expertise',
+        'Advanced technical expertise',
+        ' High employability  ',
         'Live Projects',
-      ],
+      ], 
+      link: '/Plans/MasteryPlan',
     },
     {
-      title: 'BytePro Plan',
-      description: 'A medium-term internship offering a more in-depth learning experience, including real-world projects.',
+      title: 'Growth Plan',
+      description: 'In-depth training, hands-on experience, and live projects.',
       duration: '3 month',
       features: [
-        'All analytics features',
-        'Up to 250,000 tracked visits',
-        'Normal support',
+        'Advanced technical skills',
+        'Job-ready confidence',
+        'Real project experience',
         'Live Projects',
       ],
+      link: '/Plans/GrowthPlan',
     },
   ];
 
@@ -106,7 +109,7 @@ const Plan = () => {
                     ))}
                   </ul>
                 </div>
-                <Link href='/letsConnect'>
+                <Link href={plan.link}>
                 <button
                   className={`w-full py-3 rounded-full font-medium ${index === 1
                     ? "bg-purple-600 text-white border-2 border-[#717171]"
@@ -114,7 +117,7 @@ const Plan = () => {
                     }`}
                 >
                   
-                  Let&apos;s Connect
+                  Read more
                 </button>
                 </Link>
               </div>
