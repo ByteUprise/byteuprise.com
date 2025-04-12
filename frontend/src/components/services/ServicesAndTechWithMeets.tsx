@@ -26,7 +26,7 @@ function HeroSection() {
 
   return (
     <section className="max-w-7xl mx-auto text-center mb-16 px-[20px] md:px-[105px]">
-      <h1 className="text-[32px] md:text-5xl font-bold mb-6">Services and Technologies</h1>
+      <h1 className="lg:text-[59px] text-[32px] md:text-5xl font-bold mb-6">Services and Technologies</h1>
       <div className="relative">
         {showSearch ? (
           <div className="relative ">
@@ -37,7 +37,7 @@ function HeroSection() {
             />
           </div>
         ) : (
-          <p className="text-[16px] md:text-lg text-gray-300 mr-12  pr-6">
+          <p className=" lg:text-[30px] text-[16px] md:text-lg text-gray-300 mr-12  pr-6">
             From Next Generation to cutting edge hybrid cloud solutions to the deep expertise of ByteUprise,
             ByteUprise has what it takes to help you reinvent how your business works in all services.
           </p>
@@ -209,7 +209,7 @@ export default function Page() {
       <ServicesGrid />
 
       <section className="max-w-8xl  mx-auto my-24 text-center mb-2">
-        <h2 className="text-[32px] md:text-5xl font-bold mb-16 ">
+        <h2 className="lg:text-[59px] text-[32px] md:text-5xl font-bold mb-16 ">
           Where Technology Meets Business Excellence
         </h2>
         

@@ -83,18 +83,18 @@ const Internship: React.FC = () => {
       <Hero />
 
       <section className="text-center bg-black py-5  md:px-[105px]">
-        <h2 className="text-lg font-bold mb-4 text-white">
+        <h2 className="text-[26px] font-bold mb-4 text-white">
           Our students placed in company
         </h2>
         <Morquee1 />
       </section>
 
       <section className="px-[20px] md:px-[105px]">
-        <div className="text-center mt-[100px]">
+        <div className="text-center mt-[20px]">
           <button className="border-2 border-solid text-[14px] text-center md:text-[22px]  border-[#A5A5A5] px-[16px] py-[18px] rounded-full  text-white">
             Internship Domain
           </button>
-          <h1 className="text-white text-[32px]  md:text-[59.97px] font-bold mt-10">
+          <h1 className="text-white lg:text-[60px] text-[24px]  md:text-[59.97px] font-bold mt-10">
             More About Internships
           </h1>
         </div>
@@ -107,7 +107,7 @@ const Internship: React.FC = () => {
           <button className=" border-2 border-solid  border-[#A5A5A5] px-6 py-4 rounded-full  text-white ">
             Internships
           </button>
-          <h1 className="text-white text-[59px] md:text-4xl font-bold mt-10">
+          <h1 className="text-white lg:text-[59px] text-[32px] md:text-4xl font-bold mt-10">
             Internship Durations and Plans
           </h1>
         </div>
@@ -149,8 +149,8 @@ const Internship: React.FC = () => {
                 }}
               >
                 <div className="space-y-4">
-                  <h3 className="text-[24px] md:text-xl font-bold text-white">{plan.title}</h3>
-                  <p className="text-gray-400 text-[16px] md:text-sm">{plan.description}</p>
+                  <h3 className="lg:text-[32px] text-[24px] md:text-xl font-bold text-white">{plan.title}</h3>
+                  <p className="text-gray-400  text-[16px] md:text-sm">{plan.description}</p>
                   <div className="py-4">
                     <span className="text-[48px] md:text-4xl font-bold text-white">
                       {plan.duration}
@@ -193,7 +193,7 @@ const Internship: React.FC = () => {
 
       {/* student testimonals */}
       <section className="px-[20px] md:px-[105px] mt-16">
-        <h1 className="text-white text-center text-[59px] md:text-4xl font-montreal font-bold pb-16">
+        <h1 className="text-white text-center lg:text-[59px] text-[32px] md:text-4xl font-montreal font-bold pb-16">
           Students Testimonials
         </h1>
         <div className="flex flex-col md:flex-row gap-4">
@@ -219,12 +219,12 @@ const Internship: React.FC = () => {
                 className="mx-auto"
               ></Image>
             </div>
-            <div className="flex flex-row border-2 border-solid border-gray-600 rounded-[30px] px-4">
-              <div className=" flex flex-col justify-center">
+            <div className="flex flex-row border-2 border-solid border-gray-600 rounded-[30px] px-4 py-4 ">
+              <div className=" flex flex-col justify-center ">
                 <p className="text-gray-300 py-4">
                   I constantly try to improve
                 </p>
-                <h1 className="text-white font-bold text-[32px] md:text-4xl">My tech stack</h1>
+                <h1 className="text-white font-bold lg:text-[32px] text-[24px] md:text-4xl">My tech stack</h1>
               </div>
               <div className="flex flex-col-2  md:flex-row gap-2 ml-auto md:p-0">
                 <div className="flex flex-col gap-2 md:gap-6 m-2 md:m-8">
@@ -238,7 +238,7 @@ const Internship: React.FC = () => {
                     React Js
                   </span>
                 </div>
-                <div className="flex flex-col gap-2 md:gap-6 md:m-8">
+                <div className="flex flex-col gap-2 md:gap-6 md:m-8 mt-2">
                   <span className="bg-gray-900 text-white text-[16px] text-center p-2 rounded-xl">
                     web-3
                   </span>
@@ -304,14 +304,14 @@ const Internship: React.FC = () => {
       <div className="grid grid-cols-1 md:grid-cols-2 py-8 px-[20px] md:px-[105px] ">
         <GraduateScroll />
         <div className=" flex flex-col md:justify-start justify-center gap-4 md:pl-[70px]">
-          <p className="text-[#8C52FF] text-center md:text-left text-[32px] md:text-[31.7px] font-bold mt-16 md:mt-0">Achievements</p>
-          <h1 className="text-white text-center md:text-left text-[32px] md:text-4xl font-bold">
+          <p className="text-[#8C52FF] text-center md:text-left lg:text-[32px] md:text-[31.7px] text-[32px] font-bold mt-16 md:mt-0">Achievements</p>
+          <h1 className="text-white  md:text-left lg:text-[50px] text-[24px] md:text-4xl font-bold text-center">
             ByteUprise graduates Powering Top Tech Giants
           </h1>
-          <h2 className="text-gray-400 text-center md:text-left text-[20px] md:text-2xl">
+          <h2 className="text-gray-400 text-center md:text-left text-[16px] md:text-2xl">
           Helping and inspiring the next generation of tech leaders.
           </h2>
-          <p className=" text-justify text-white  md:text-justify text-[16px] md:text-[20px]">
+          <p className=" text-justify text-white  md:text-justify lg:text-[21px] md:text-[20px] text-[16px]">
           We’re a passionate team offering expert solutions in UX/UI and software
         development. Our alumni have joined top tech firms, bridging the gap between
         academics and real-world skills. Join us to elevate your career and make an

@@ -61,7 +61,7 @@ const Faq = () => {
           <div key={index} className="mb-6">
             <details className="group border-2 border-[#8C52FF] rounded-xl bg-black px-4">
               <summary className="flex justify-between items-center w-full p-4  cursor-pointer list-none bg-black" onClick={()=>handleClick(index)}>
-                <span className={`font-Neue Montreal font-semibold text-[24px] md:text-xl ml-6 ${rotations[index]?'text-[#8C52FF]': 'text-white'}`}>
+                <span className={`font-Neue Montreal font-semibold lg:text-[24px] md:text-[24px] text-[16px] md:text-xl ml-6 ${rotations[index]?'text-[#8C52FF]': 'text-white'}`}>
                   {item.question}
                 </span>
                 <svg
