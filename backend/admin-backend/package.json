@@ -22,17 +22,24 @@
     "@payloadcms/richtext-lexical": "^3.28.1",
 =======
     "@payloadcms/db-mongodb": "^3.33.0",
-    "@payloadcms/next": "latest",
+    "@payloadcms/next": "^3.33.0",
     "@payloadcms/payload-cloud": "^3.33.0",
+<<<<<<< HEAD
+    "@payloadcms/plugin-cloud-storage": "^3.33.0",
+    "@payloadcms/richtext-lexical": "^3.33.0",
+    "cloudinary": "^2.6.0",
+=======
     "@payloadcms/richtext-lexical": "latest",
 >>>>>>> 9d6f67c81f0c9d0a3625abc5606df804c55aaefa
+>>>>>>> a99ebe2dad3ad5465f8b0e9f6e167209531929ae
     "cross-env": "^7.0.3",
     "dotenv": "^16.4.7",
     "express": "^4.21.2",
     "graphql": "^16.8.1",
     "jsonwebtoken": "^9.0.2",
     "next": "^15.2.3",
-    "payload": "^3.28.1",
+    "payload": "^3.33.0",
+    "payload-cloudinary-plugin": "^0.1.14",
     "react": "19.0.0",
     "react-dom": "19.0.0",
     "sharp": "0.32.6"
