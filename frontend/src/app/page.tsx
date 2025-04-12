@@ -175,13 +175,9 @@ const Internship: React.FC = () => {
                   </div>
                   <Link href={plan.link}>
                   <div className="mt-6 flex justify-center"></div>
-                  <button
-                  
-                  className={`w-full py-3 rounded-full font-medium ${
-                      index === 1
-                        ? "bg-purple-600 text-white"
-                        : "border border-solid border-purple-600 text-[18px] text-purple-400 flex flex-row justify-center items-center px-6 py-4 gap-2 isolate w-[300px] h-[40px] rounded-[40px] flex-none order-1 self-stretch flex-grow-0"
-                    }`}
+                  <div className="mt-6 flex justify-center"></div>
+                    <button
+                    className="w-full max-w-[300px] sm:w-[250px] md:w-[300px] h-[40px] py-2 px-4  rounded-full font-medium border  border-2 border-purple-600 text-purple-400 hover:bg-[#8c52ff] hover:text-white hover:scale-102 flex flex-row justify-center items-center px-6 py-4 gap-2 isolate w-[300px] h-[40px] rounded-[40px] flex-none order-1 self-stretch flex-grow-0"
                   >
                     Read more
                   </button>
