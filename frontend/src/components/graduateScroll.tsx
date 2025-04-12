@@ -14,7 +14,7 @@ const Graduates: Graduate[] = [
     name: 'Kiran Kumar',
     profession: 'B.E. in IT, BITS Pilani',
     description: 'Dedicated to merging technology and design. Passionate about UI/UX principles.',
-    image: '/images/newgraduate.png'
+    image: '/images/newgraduate1.png'
   },
   {
     name: 'Ravi Sharma',
