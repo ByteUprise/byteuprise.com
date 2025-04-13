@@ -1,6 +1,7 @@
 import React from "react";
 import { GoArrowUpRight } from "react-icons/go";
 import Link from "next/link"; 
+import Image from "next/image";
 
 const QuickLinks = [
   { name: "Home", url: "/" },
@@ -152,7 +153,7 @@ export default function Footer() {
               </button>
             </div>
           </form>
-          <img src="/images/BYTE-1.png" className="h-auto w-full mt-4" />
+          <Image src="/images/BYTE-1.png" className="h-auto w-full mt-4"  alt="image"/>
         </div>
       </section>
     </div>
