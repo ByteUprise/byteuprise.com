@@ -25,7 +25,7 @@ export default function plan() {
 
   return (
     <div className="bg-black text-white px-[20px] md:px-[105px] mt-32">
-      <h1 className="text-[40px] md:text-[70px] text-center">
+      <h1 className="lg:text-[70px] text-[32px] md:text-[70px] text-center font-bold lg:font-semibold">
         Essential Plan
       </h1>
 

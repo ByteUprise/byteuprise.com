@@ -32,10 +32,10 @@ const WebDevelopmentCoursePage: React.FC = () => {
       <div className="flex flex-col md:flex-row items-center justify-between px-[20px] md:px-[105px]">
         {/* Left Side: Text Content */}
         <div className="md:w-1/2 text-center md:text-left text-top mt-16 md:mt-[-128]">
-          <h1 className="text-[40px] text-center md:text-left md:text-6xl font-bold mb-8">
+          <h1 className="lg:text-[60px] text-[32px] text-center md:text-left md:text-6xl font-bold mb-8">
             Become a <span className="text-purple-600"><br />Web Developer</span>
           </h1>
-          <p className="mt-4 mb-4 text-[20px] text-center md:text-left md::text-xl text-gray-300 ">
+          <p className="mt-4 mb-4 lg:text-[24px] text-[16px] text-center md:text-left md::text-xl text-gray-300 ">
             Explore the world of web development and create visually stunning, high-performing websites. Master both front-end and back-end technologies to bring your ideas to life and achieve your goals!
           </p>
           <EnrollNowButton />

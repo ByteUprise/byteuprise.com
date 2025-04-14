@@ -5,13 +5,13 @@ import Image from "next/image";
 const Internship = () => {
   return (
     <div className="container ">
-      <h1 className="text-center text-4xl font-bold my-16">Why ByteUprise Internship</h1>
+      <h1 className="text-center lg:text-4xl  text-[32px] font-bold my-16">Why ByteUprise Internship</h1>
 
       <section className="flex flex-col md:flex-row items-center gap-16 mx-[20px] md:mx-[80px]">
         {/* Left Content */}
         <div className="md:w-1/2">
-          <h2 className="text-3xl text-center md:text-left font-bold mb-4">Why ByteUprise</h2>
-          <p className="text-lg text-center md:text-left">
+          <h2 className="text-[24px] text-center md:text-left font-bold mb-4">Why ByteUprise</h2>
+          <p className="text-[16px] text-center md:text-left">
           Why ByteUprise
 
           Fueling futures, empowering students choose excellence, choose ByteUprise.

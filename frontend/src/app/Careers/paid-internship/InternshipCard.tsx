@@ -190,7 +190,7 @@ const Page = () => {
 
       <div className="w-full mx-auto">
         <div className="bg-black p-4 md:p-8 text-center">
-          <h1 className="text-2xl md:text-5xl font-bold text-[#8C52FF] mb-4 max-w-full">
+          <h1 className="text-[32px] md:text-5xl font-bold text-[#8C52FF] mb-4 max-w-full">
             Browse our internships
           </h1>
           

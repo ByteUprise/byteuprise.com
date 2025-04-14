@@ -65,8 +65,8 @@ const Java: React.FC = () => {
       <Header />
       <section className='px-[20px] md:px-[105px]  grid drid-cols-1 md:grid-cols-2'>
         <div className='mt-20 md:mt-36 flex flex-col gap-8'>
-          <h1 className='text-white font-bold text-center md:text-left text-[40px] md:text-6xl'>Launch Your Career in <span className='text-[#8C52FF]'>Java Programming</span></h1>
-          <p className='text-white text-justify md:text-left text-[24px] md:text-2xl'>Join our Java programming internship program and work on real projects with experienced developers. Learn modern tools and methodologies while building your portfolio.</p>
+          <h1 className='text-white font-bold text-center md:text-left lg:text-[60px] text-[32px] md:text-6xl'>Launch Your Career in <span className='text-[#8C52FF]'>Java Programming</span></h1>
+          <p className='text-white text-justify md:text-left lg:text-[24px] text-[16px] md:text-2xl'>Join our Java programming internship program and work on real projects with experienced developers. Learn modern tools and methodologies while building your portfolio.</p>
           <Startapplicationbutton />
         </div>
         <div className='mx-auto mt-16 md:mt-36'>

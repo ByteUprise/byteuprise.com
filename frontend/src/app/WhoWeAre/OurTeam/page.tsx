@@ -81,7 +81,7 @@ const OurTeam = () => {
     <div className='bg-black text-white overflow-x-hidden'>
         <Header/>
         <section className='mt-16 flex flex-col items-center'>
-            <h1 className='text-white lg:text-[70px] text-[40px] text-center font-bold mb-10 '>Our Team,<br/> Our Strength</h1>
+            <h1 className='text-white lg:text-[70px] text-[32px] text-center font-bold mb-10 '>Our Team,<br/> Our Strength</h1>
             <p className='text-center lg:text-2xl text-[20px] mb-8'>Together, we strive to deliver the best solutions for our clients,<br/> while also supporting each other’s growth and development</p>
             <div className='pl-4 pr-4 lg:p-0'>
             <Image src={'/team1.png'} alt='' width={1000} height={500} className=''></Image>
@@ -126,7 +126,7 @@ const OurTeam = () => {
                     <Image src={'/team2.png'} alt='team' width={200} height={200} className='team' id='team2'></Image>
                 </div>
                 <div className=' md:w-1/3 relative md:left-[-70px] mb-20 mt-20 md:mb-0 md:mt-0 px-2'>
-                    <h1 className='text-white text-justify font-bold lg:text-4xl text-[32px] md:text-4xl mb-4'>Where Creativity meets cutting edge technology</h1>
+                    <h1 className='text-white  font-bold lg:text-4xl text-[32px] md:text-4xl mb-4'>Where Creativity meets cutting edge technology</h1>
                     <p className='lg:text-xl text-[16px] text-justify'>We believe in the power of creativity to transform ideas into impactful digital experiences. Founded with a passion for innovation, we are a team of visionary creators. Strategic thinkers and tech professionals dedicated to bringing your trend’s story.</p>
                 </div>
                 <div className='flex flex-col gap-20  md:w-1/3'>
