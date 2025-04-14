@@ -30,7 +30,7 @@ export default function plan() {
       </h1>
 
       <p className="text-left text-[16px] md:text-xl">
-        Web development fundamentals in just one month with our intensive, hands-on program designed for beginners. Gain in-depth knowledge, work on real-world projects, and develop problem-solving skills. Our expert-led curriculum ensures you stay on track with interactive lessons, practical exercises, and personalized mentorship. Whether you're starting fresh or looking to refine your skills, this program will accelerate your journey. Build confidence, enhance creativity, and open doors to exciting opportunities. Enroll now and take your first step toward a successful tech career!
+        Web development fundamentals in just one month with our intensive, hands-on program designed for beginners. Gain in-depth knowledge, work on real-world projects, and develop problem-solving skills. Our expert-led curriculum ensures you stay on track with interactive lessons, practical exercises, and personalized mentorship. Whether you&apos;re starting fresh or looking to refine your skills, this program will accelerate your journey. Build confidence, enhance creativity, and open doors to exciting opportunities. Enroll now and take your first step toward a successful tech career!
       </p>
 
       <div className="main flex justify-center pt-6">

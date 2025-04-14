@@ -32,8 +32,8 @@ export default function plan() {
       <p className="text-left text-[16px] md:text-xl">
       Master web development fundamentals in just 6 months with our intensive, hands-on program designed for beginners.
   This plan offers a comprehensive curriculum that covers everything from the basics to advanced concepts in web development.
-  You'll work on complex, real-world projects that help you develop critical problem-solving skills and gain practical experience.
-  With expert mentorship and a structured learning path, you'll be fully prepared to build professional-grade applications
+  You&apos;ll work on complex, real-world projects that help you develop critical problem-solving skills and gain practical experience.
+  With expert mentorship and a structured learning path, you&apos;ll be fully prepared to build professional-grade applications
   and embark on a successful tech career.
       </p>
 
