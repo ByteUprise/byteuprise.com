@@ -47,7 +47,7 @@ export default function Update() {
     <div>
       {/* Make sure the black background is applied to the entire section */}
         <div>
-        <h1 className="bg-black text-white sm:pl-20 text-xl font-bold sm:pt-10 text-center sm:text-start pt-5 pb-5">
+        <h1 className="bg-black text-white sm:pl-20 text-[32px] md:text-[60px] font-bold sm:pt-10 text-center sm:text-start pt-5 pb-5">
         Latest Updates
       </h1>
       <div className="flex  flex-wrap bg-black pb-5 gap-10  px-2 md:px-16 justify-center ">
@@ -58,21 +58,21 @@ export default function Update() {
             <Image
               src={item.img}
               alt="Update Image"
-              className="sm:h-[100%] sm:w-[100%] h-[350px] w-[100%]"
-              height={350}
+              className="h-[100%] sm:w-[100%] md:h-[370px] w-[100%]"
+              height={370}
               width={350}
             />
             <div className="flex gap-4 mt-2 ">
               {/* Date and title with proper position */}
-              <p className="text-[10px]  absolute sm:bottom-[60px] bottom-10 sm:left-4 text-white">
+              <p className="text-[16px]  absolute top-[250px] sm:left-4 text-white">
                 {item.date}
               </p>
-              <p className="text-[10px]  absolute sm:bottom-[60px] bottom-10 sm:left-[80px] left-20 text-white ">
+              <p className="text-[18px]  absolute top-[200px] sm:left-[80px] left-20 text-white ">
                 {item.title}
               </p>
             </div>
             {/* Description */}
-            <p className="sm:mt-2 text-white relative bottom-[70px] sm:left-4 text-sm font-bold ">
+            <p className="sm:mt-2 text-white relative bottom-[80px] md:bottom-[120px] sm:left-4 text-[16px] font-bold ">
               {item.description}<span><FaArrowRight className="inline ml-[2px]"/></span>
             </p>
           </div>

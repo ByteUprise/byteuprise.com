@@ -124,7 +124,7 @@ const AboutByteUprise: React.FC = () => {
 
       {/* Certification Section */}
       <div className="py-20 px-[20px]  md:px-[105px] relative text-center">
-        <h2 className="lg:text-[50px] font-bold text-[32px]">
+        <h2 className="lg:text-[60px] font-bold text-[32px]">
           ByteUprise Certification
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-10">

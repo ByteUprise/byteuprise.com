@@ -28,7 +28,7 @@ export default function Hero() {
           <h1 className="text-[32px] sm:text-[40px] md:text-[50px] lg:text-[60px] font-bold leading-tight">
             Our Impact in Numbers
           </h1>
-          <p className="text-[16px] sm:text-[18px] md:text-[20px] lg:text-[22px] mt-4 sm:mt-6 leading-relaxed">
+          <p className="text-[16px] sm:text-[18px] md:text-[20px] lg:text-[24px] mt-4 sm:mt-6 leading-relaxed">
             We take pride in our journey of innovation, growth, <br className="hidden sm:block" /> 
             and excellence. Here&apos;s how Bytuprise is making a difference!
           </p>

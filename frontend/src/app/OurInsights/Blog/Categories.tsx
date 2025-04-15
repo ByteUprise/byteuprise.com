@@ -23,31 +23,26 @@ export default function Categories () {
       title: "Artificial Intelligence",
       description: "Next-gen AI Solutions",
     },
-    {
-      image: "/images/b-12.png",
-      title: "Cybersecurity",
-      description: "Security protocols",
-    },
   ];
 
   return (
     <div className=" bg-black text-white md:px-16">
-      <h1 className="text-center text-xl font-bold pt-20">
+      <h1 className="text-center text-[32px] md:text-[60px] font-bold pt-20">
         Featured Categories
       </h1>
-      <p className="text-center text-[12px] pt-5 pl-1 pr-1 sm:p-0">
+      <p className="text-center text-[16px] md:text-[24px] pt-5 pl-1 pr-1 sm:p-0">
         Explore the latest trend across the across different industires{" "}
       </p>
 
-      <div className="flex  flex-wrap  items-center gap-4 justify-center md:justify-between pb-20 pt-20 px-12 ">
+      <div className="flex  flex-wrap  items-center gap-4 md:justify-between pb-20 pt-20 px-12 ">
         {data.map((item, idx) => (
-          <div className="flex  mt-4 " key={idx} >
+          <div className="flex   mt-4 " key={idx} >
             <div>
               <Image src={item.image} className="h-12 w-12 pt-1" alt="image"  height={48} width={48}/>
             </div>
             <div>
-              <p className="md:pl-3 font-medium ">{item.title}</p>
-              <p className="md:pl-3 text-[11px]">{item.description}</p>
+              <p className="pl-3 font-medium text-[18px] ">{item.title}</p>
+              <p className="pl-3 text-[16px]">{item.description}</p>
             </div>
           </div>
         ))}
