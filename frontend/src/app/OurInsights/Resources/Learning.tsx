@@ -42,7 +42,7 @@ export default function Learning() {
     <div className="bg-black text-white lg:pl-16 lg:pr-16 pb-20 md:pl-16 md:pr-16 sm:pl-16 sm:pr-16 pl-[20px] pr-[20px]">
       <div className="flex flex-wrap justify-center lg:gap-[18rem] gap-8 pt-20 item-center mb-10">
         <div>
-          <h2 className="lg:text-[32px] text-[32px]">Learning Materials</h2>
+          <h2 className="lg:text-[40px] text-[32px]">Learning Materials</h2>
         </div>
 
         <div className="flex gap-4 mt-3 flex-wrap justify-center">

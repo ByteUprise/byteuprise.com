@@ -20,7 +20,7 @@ const FullStackCoursePage: React.FC = () => {
       <div className="flex flex-col md:flex-row items-center justify-between px-[105px]">
         {/* Left Side: Text Content */}
         <div className="md:w-1/2 text-center md:text-left text-top mt-16 md:mt-[-128]">
-          <h1 className="lg:text-[60px] text-[32px] text-center md:text-left md:text-6xl font-bold mb-8">
+          <h1 className=" lg:text-[70px] md:text-[60px] text-[40px] text-center md:text-left md:text-6xl font-bold mb-8">
             Master Full Stack{" "}
             <span className="text-purple-600">
               <br />
@@ -52,7 +52,7 @@ const FullStackCoursePage: React.FC = () => {
 
       {/* Program Highlights Section */}
       <div className="py-16 bg-black px-[20px] md:px-[105px]">
-        <h2 className="text-[32px] md:text-4xl font-bold text-center text-white">
+        <h2 className="lg:text-[60px] md:text-[50px] text-[32px] font-bold text-center text-white">
           Program Highlights
         </h2>
         <p className="mt-6 text-center text-white text-[16px] md:text-lg">

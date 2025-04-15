@@ -6,7 +6,7 @@ export default function Description() {
     <div className="md:px-[40px]">
       <section className="desc-container">
         <hr className="cutom-hr" />
-        <h1 className="desc text-[32px] md:text-4xl">Description</h1>
+        <h1 className="text-white py-1 lg:text-[60px] md:text-[50px] text-[32px] md:text-4xl">Description</h1>
         <p className="desc-para text-center md:text-left ">
           Embark on your online journey with simplicity and impact. Our Starter
           Web Package is perfect for personal portfolios and small businesses

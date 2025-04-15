@@ -18,7 +18,7 @@ function page() {
             <h1 className="font-bold text-[40px] text-center md:text-left md:text-6xl ">
               Website Development <br /> Packages
             </h1>
-            <p className="text-center text-[20px] text-center md:text-left md:text-xl md:text-start pt-4">
+            <p className="text-center text-[20px] md:text-left md:text-xl md:text-start pt-4">
               Are you looking for affordable website development packages in
               India?
             </p>

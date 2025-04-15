@@ -11,7 +11,7 @@ const Benefits = () => {
           Benefits
         </button>
       </div>
-      <h1 className="text-[28px] md:text-5xl font-bold mb-12 text-center">
+      <h1 className="lg:text-[60px] md:text-[50px] text-[32px] font-bold mb-12 text-center">
         Experience the key benefits
       </h1>
 

@@ -66,7 +66,7 @@ const CyberSecurity: React.FC = () => {
       <Header />
       <section className='px-[20px] md:px-[105px] grid grid-cols-1 md:grid-cols-2'>
         <div className='mt-24 md:mt-36 flex flex-col gap-8'>
-          <h1 className='text-white font-bold text-center md:text-left lg:text-[60px] text-[32px] md:text-6xl'>
+          <h1 className='text-white font-bold text-center md:text-left  lg:text-[70px] md:text-[60px] text-[40px]'>
             Launch Your Career in <span className='text-[#8C52FF]'>Cyber Security</span>
           </h1>
           <p className='text-white text-center md:text-left lg:text-[24px] text-[16px] md:text-2xl'>
@@ -140,7 +140,7 @@ const CyberSecurity: React.FC = () => {
       </section>
 
       <section className='px-[20px] md:px-[105px] mt-20'>
-        <h1 className='text-white text-[32px] md:text-4xl text-center font-bold mb-4'>Apply Now</h1>
+        <h1 className='text-white lg:text-[60px] md:text-[50px] text-[32px] text-center font-bold mb-4'>Apply Now</h1>
         <h3 className='text-white text-[20px] md:text-xl text-center mb-16'>Ready to start your journey? Fill out the form below to apply for the UI/UX design internship program</h3>
         <ApplyNow />
       </section>

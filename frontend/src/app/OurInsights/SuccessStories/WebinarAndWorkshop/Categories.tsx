@@ -50,7 +50,7 @@ export default function Categories() {
 
   return (
     <div className="bg-black px-[20px] md:px-[105px]">
-      <h1 className="text-center font-bold text-3xl pt-[25rem] sm:pt-5 text-white">
+      <h1 className="text-center font-bold lg:text-[50px] md:text-[50px] text-[32px] pt-[25rem] sm:pt-5 text-white">
         Upcoming Webinars and Workshops
       </h1>
 

@@ -62,7 +62,8 @@ export default function ProgramFeature() {
   return (
     <div className="text-white bg-black pb-[8rem] mt-5 px-[20px] md:px-[105px]">
       <div>
-        <h1 className="text-center font-bold text-[32px]">Program Features</h1>
+        <h1 className="text-center font-bold  lg:text-[60px] md:text-[50px] text-[32px]
+ ">Program Features</h1>
         <p className="text-left text-[16px] md:text-xl mt-2">
           Discover the comprehensive learning experience and opportunities that
           our internship program offers to enhance your professional journey. Gain hands-on experience, work on

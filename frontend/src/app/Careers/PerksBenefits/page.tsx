@@ -22,10 +22,10 @@ export default function Perks() {
 
       {/* Right Side: Text Content */}
       <div className="md:w-[100%]  ">
-        <h2 className="lg:text-5xl text-[32px] font-bold text-[#8357DA] mt-8 md:mt-0 lg:pl-8 text-center lg:text-start">
+        <h2 className="lg:text-[70px] md:text-[60px] text-[40px] font-bold text-[#8357DA] mt-8 md:mt-0 lg:pl-8 text-center lg:text-start">
           Benefits for the whole<br></br> you
         </h2>
-        <p className="lg:text-2xl text-[16px] mt-8 md:pl-8 text-center lg:text-start ">
+        <p className=" mt-8 md:pl-8 text-center lg:text-start ">
         We offer comprehensive benefits that support your health, financial security, and work-life balance.
         </p>
       </div>
@@ -58,7 +58,7 @@ export default function Perks() {
 
 
 <section className="px-[20px] md:px-[105px]">
-   <h1 className="text-[#8357DA] font-bold  md::text-5xl text-[32px] mt-[80px] text-center lg:text-start">Your time off</h1> 
+   <h1 className="text-[#8357DA] font-bold  lg:text-[60px] md:text-[50px] text-[32px] mt-[80px] text-center lg:text-start">Your time off</h1> 
 
    <div className="flex flex-col lg:flex-row items-center  justify-center gap-16  bg-black text-white mx-auto  mt-[60px]">
       {/* PTO Section */}
@@ -100,7 +100,7 @@ export default function Perks() {
 
 
     <section className="px-[20px] md:px-[105px] ">
-   <h1 className="text-[#8357DA]  lg:text-5xl text-[32px] mt-[80px] text-center lg:text-start">Stay connected</h1> 
+   <h1 className="text-[#8357DA]  lg:text-[60px] md:text-[50px] text-[32px] mt-[80px] text-center lg:text-start">Stay connected</h1> 
 
    <div className="flex flex-col md:flex-row gap-16 bg-black text-white p-10 mx-auto  mt-[60px]">
       {/* PTO Section */}

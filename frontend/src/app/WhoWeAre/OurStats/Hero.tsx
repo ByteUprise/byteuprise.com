@@ -25,10 +25,10 @@ export default function Hero() {
         
         {/* Text Section */}
         <div className="lg:w-[50%] w-full text-center lg:text-left">
-          <h1 className="text-[32px] sm:text-[40px] md:text-[50px] lg:text-[60px] font-bold leading-tight">
+          <h1 className="lg:text-[70px] md:text-[60px] text-[40px] font-bold leading-tight">
             Our Impact in Numbers
           </h1>
-          <p className="text-[16px] sm:text-[18px] md:text-[20px] lg:text-[22px] mt-4 sm:mt-6 leading-relaxed">
+          <p className="lg:text-[24px] md:text-[24px] text-[16px]  mt-4 sm:mt-6 leading-relaxed">
             We take pride in our journey of innovation, growth, <br className="hidden sm:block" /> 
             and excellence. Here&apos;s how Bytuprise is making a difference!
           </p>

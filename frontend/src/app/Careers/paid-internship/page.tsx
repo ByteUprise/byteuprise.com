@@ -41,8 +41,8 @@ export default function InternshipSection() {
           <div className="max-w-[80rem] mx-auto flex flex-col md:flex-row items-center gap-10">
             {/* Text Content */}
             <div className="md:w-1/2 text-center md:text-left">
-              <h2 className="text-[32px] md:text-6xl font-bold text-[#8C52FF]">Internships</h2>
-              <p className="text-[#8C52FF] mt-6 text-[24px] md:text-3xl">
+              <h2 className="lg:text-[70px] md:text-[60px] text-[40px] font-bold text-[#8C52FF]">Internships</h2>
+              <p className="text-[#8C52FF] mt-6 lg:text-[24px] md:text-[24px] text-[16px] ">
                 Internships in business, engineering <br /> and technology, and more
               </p>
               <p className="text-[16px] md:text-xl text-white mt-4">

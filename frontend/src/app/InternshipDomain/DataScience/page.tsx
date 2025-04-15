@@ -67,7 +67,7 @@ const DataScience: React.FC = () => {
       {/* Hero Section */}
       <section className='px-[20px] md:px-[105px] grid grid-cols-1 md:grid-cols-2'>
         <div className='mt-36 flex flex-col gap-8'>
-          <h1 className='text-white font-bold text-center md:text-left lg:text-[60px] text-[32px] md:text-6xl'>
+          <h1 className='text-white font-bold text-center md:text-left lg:text-[70px] md:text-[60px] text-[40px]'>
             Launch Your Career in <span className='text-[#8C52FF]'>Data Science</span>
           </h1>
           <p className='text-white text-justify md:text-left lg:text-[24px] text-[16px] md:text-2xl'>
@@ -136,7 +136,7 @@ const DataScience: React.FC = () => {
 
       {/* Apply Now */}
       <section className='px-[20px] md:px-[105px] mt-20'>
-        <h1 className='text-white text-[32px] md:text-4xl text-center font-bold mb-4'>Apply Now</h1>
+        <h1 className='text-white lg:text-[60px] md:text-[50px] text-[32px] text-center font-bold mb-4'>Apply Now</h1>
         <h3 className='text-white text-[20px] md:text-xl text-center mb-16'>
           Ready to start your journey? Fill out the form below to apply for the Data Science internship program
         </h3>

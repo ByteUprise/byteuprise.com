@@ -42,7 +42,7 @@ export default function Library() {
   return (
     <div className="bg-black text-white pb-20">
       <div className="lg:pl-16 lg:pr-16 md:pl-16 md:pr-16 pt-20 sm:pl-16 sm:pr-16">
-        <h1 className=" lg:text-[32px] mb-4 ml-4">E-Books-Library</h1>
+        <h1 className=" text-[40px] mb-4 ml-4 lg:text-start md:text-start text-center">E-Books-Library</h1>
 
         <div className="flex flex-wrap justify-center gap-8">
           {data.map((item, index) => (

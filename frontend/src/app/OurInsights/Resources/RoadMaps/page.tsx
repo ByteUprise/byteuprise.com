@@ -51,8 +51,9 @@ const RoadMaps = () => {
         <Header/>
         <section>
                 <div className="min-h-screen bg-black text-white px-2 md:px-16 py-24">
-                  <h1 className="text-3xl font-bold text-center">Roadmaps</h1>
-                  <p className="text-center text-[16px]  mt-2 mb-8">
+                  <h1 className=" lg:text-[70px] md:text-[60px] text-[40px] font-bold text-center">Roadmaps</h1>
+                  <p className="text-center 
+lg:text-[24px] md:text-[24px] text-[16px]   mt-2 mb-8">
                     Comprehensive guides that map out the learning path for various
                     fields, such as web development,<br></br> data science, and AI,
                     helping users navigate their career paths effectively.

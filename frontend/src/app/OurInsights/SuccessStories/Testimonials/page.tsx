@@ -99,10 +99,10 @@ const Testimonals = () => {
       {/* Hero Section */}
       <section className="relative flex flex-col md:flex-row items-center justify-between px-[20px] md:px-[105px] py-16 md:py-32">
         <div className="max-w-full md:max-w-3xl mb-12 md:mb-0 ">
-          <h1 className="text-[40px] md:text-3xl font-bold mb-4">
+          <h1 className="lg:text-[70px] md:text-[60px] text-[40px] font-bold mb-4">
           The story of the intern
           </h1>
-          <p className=" mb-10 text-[20px] text-center md:text-left md:text-2xl">
+          <p className=" mb-10 text-[24px] text-center md:text-left md:text-2xl">
         
           The hiring and training of new design professionals <br />is no longer necessary for our expansion.
           </p>

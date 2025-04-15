@@ -59,10 +59,10 @@ const InternshipDurationsAndPlans: React.FC = () => {
     <main className="bg-black text-white min-h-screen overflow-hidden">
       <section>
         <div className="text-center mt-[50px]">
-          <h1 className="text-white text-[32px] md:text-4xl font-bold">
+          <h1 className="text-white lg:text-[60px] md:text-[50px] text-[32px] font-bold">
             Services We Provide
           </h1>
-          <h2 className="text-xl text-purple-500 mb-8">
+          <h2 className="text-[24px] text-purple-500 mb-8">
             WEBSITE DEVELOPMENT PACKAGE
           </h2>
         </div>

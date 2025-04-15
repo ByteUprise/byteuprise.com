@@ -31,7 +31,7 @@ export default function Whyattend() {
 
   return (
     <div className="bg-black py-8 px-[20px] md:px-[105px]">
-      <h1 className="text-center text-white text-4xl font-bold pt-5 mb-[4rem]">
+      <h1 className="text-center text-white lg:text-[50px] md:text-[50px] text-[32px] font-bold pt-5 mb-[4rem]">
         Why Attend?
       </h1>
       <div className=" h-auto w-full flex flex-wrap gap-9 justify-center">

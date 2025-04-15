@@ -27,10 +27,11 @@ const MobileAppDevPage: React.FC = () => {
         <div className=" flex flex-col md:flex-row items-center justify-between px-8">
           {/* Left Side: Text Content */}
           <div className="md:w-1/2 text-center md:text-left text-top mt-16 md:mt-36 md:ml-[80px] p-8 ">
-            <h1 className="text-[32px] md:text-7xl font-bold mb-8">
+            <h1 className="lg:text-[70px] md:text-[60px] text-[40px]
+ font-bold mb-8">
               Mobile Application Development
             </h1>
-            <p className="mt-4 mb-4 text-justify md:text-2xl text-[16px] text-gray-300">
+            <p className="mt-4 mb-4 text-justify lg:text-[24px] md:text-[24px] text-[16px]   text-gray-300">
               Mobile Application Development Create innovative, high-performance
               mobile applications designed to improve the user experience and
               ensure transparent functionality. The development process
@@ -56,7 +57,7 @@ const MobileAppDevPage: React.FC = () => {
         </div>
 
         <div className="text-center mt-16 bg-black py-8 px-[20px] md:px-[105px]">
-          <h2 className="md:text-5xl text-[32px] p-5 mb-16 font-bold text-white">
+          <h2 className="lg:text-[60px] md:text-[50px] text-[32px] p-5 mb-16 font-bold text-white">
             Streamlining the Mobile App Development Journey
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-8 py-4 md:py-16">
@@ -199,13 +200,13 @@ const MobileAppDevPage: React.FC = () => {
 
         {/* Serving Every Industry */}
         <div className="mt-16 bg-black text-white px-[20px] md:px-[105px] py-8 mb-16">
-          <h2 className="text-center md:text-5xl text-[32px] font-bold py-4">
+          <h2 className="text-center lg:text-[60px] md:text-[50px] text-[32px] font-bold py-4">
             Serving Every Industry
           </h2>
-          <p className="text-center text-gray-200 mt-2 py-2 md:text-4xl text-[16px]">
+          <p className="text-center text-gray-200 mt-2 py-2  lg:text-[24px] md:text-[24px] text-[16px]">
             We deliver tailored mobile solutions across diverse industries.
           </p>
-          <p className="text-center text-gray-300 md:text-lg mt-1 text-[16px] py-2">
+          <p className="text-center text-gray-300 lg:text-[24px] md:text-[24px] text-[16px] mt-1  py-2">
             Leverage our expertise to transform your business vision into
             reality with innovative mobile apps.
           </p>
