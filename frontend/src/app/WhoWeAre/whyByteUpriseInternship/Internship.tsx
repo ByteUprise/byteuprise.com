@@ -5,11 +5,7 @@ import Image from "next/image";
 const Internship = () => {
   return (
     <div className="container ">
-<<<<<<< HEAD
       <h1 className="text-center text-[32px] md:text-[60px] font-bold my-16">Why ByteUprise Internship</h1>
-=======
-      <h1 className="text-center  lg:text-[70px] md:text-[60px] text-[40px] font-bold my-16">Why ByteUprise Internship</h1>
->>>>>>> 207dac55a869ba9b1512b60a1a956534aed04c47
 
       <section className="flex flex-col md:flex-row items-center gap-16 mx-[20px] md:mx-[80px]">
         {/* Left Content */}

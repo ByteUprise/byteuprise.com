@@ -77,17 +77,10 @@ const Culture = () => {
       
       {/* Text Section */}
       <div className="px-8 md:w-1/2 order-2 md:order-1 mt-6 md:mt-0">
-<<<<<<< HEAD
         <h1 className="lg:text-[60px] text-[32px] text-white font-bold">
           Our Culture
         </h1>
         <p className="text-white lg:text-[24px] text-[16px] mt-4 text-justify">
-=======
-        <h1 className="lg:text-[70px] md:text-[60px] text-[40px] text-white font-bold">
-          Our Culture
-        </h1>
-        <p className="text-white lg:text-[24px] md:text-[24px] text-[16px]  mt-4 text-justify">
->>>>>>> 207dac55a869ba9b1512b60a1a956534aed04c47
         At ByteUprise, we thrive on determination, collaboration, and continuous growth. Our team embraces challenges with bravery, shaping a bold future together.
         </p>
       </div>
@@ -109,13 +102,8 @@ const Culture = () => {
 <div className="h-[5px] md:h-[200px]"></div> 
 
 <section className='relative md:px-16 mt-12 md:mt-[-80px] pb-16'>
-<<<<<<< HEAD
   <h1 className='lg:text-[60px] text-white text-center font-bold text-[32px]'>Pillars of Strength</h1>
   <p className='text-white lg:text-[24px] text-[16px] text-center mt-4 px-4'>
-=======
-  <h1 className=' text-white text-center font-bold lg:text-[60px] md:text-[50px] text-[32px]'>Pillars of Strength</h1>
-  <p className='text-white lg:text-[24px] md:text-[24px] text-[16px]  text-center mt-4 px-4'>
->>>>>>> 207dac55a869ba9b1512b60a1a956534aed04c47
     Our pillars are the reason we’re shaping the industry. Our pillars are the reason we’re unstoppable.
   </p>
   
@@ -139,17 +127,10 @@ const Culture = () => {
 
          <section className="p-8 md:p-16">
                 <div className="flex flex-col items-center gap-2">
-<<<<<<< HEAD
                   <h1 className="text-white lg:text-[60px]  text-[32px] font-bold mb-4">
                   What we stand for
                   </h1>
                   <p className='text-center  md:text-[24px] text-[16px] mb-16'>To support our goal, we operate under 3 pillars. Each one is integral to our company culture and how we operate.</p>
-=======
-                  <h1 className="text-white lg:text-[60px] md:text-[50px] text-[32px] font-bold mb-4">
-                  What we stand for
-                  </h1>
-                  <p className='text-center lg:text-[24px] md:text-[24px] text-[16px] mb-16'>To support our goal, we operate under 3 pillars. Each one is integral to our company culture and how we operate.</p>
->>>>>>> 207dac55a869ba9b1512b60a1a956534aed04c47
                 </div>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                   {values.map((item, index) => (
@@ -172,11 +153,7 @@ const Culture = () => {
                 </div>
               </section>
               <section className='relative  mb-16 px-4 md:px-16 '>
-<<<<<<< HEAD
                 <h1 className=' md:text-[60px] text-center font-bold mb-16 text-[32px]'>Social Responsibility</h1>
-=======
-                <h1 className='lg:text-[60px] md:text-[50px] text-[32px] text-center font-bold mb-16 '>Social Responsibility</h1>
->>>>>>> 207dac55a869ba9b1512b60a1a956534aed04c47
                 <div className='relative flex flex-col md:flex-row items-center md:px-32'>
                 <div className='bg-[#8C52FF] py-4 md:py-8 pl-4 md:pl-16 pr-4 md:pr-24 rounded-2xl'>
                 <p className='text-white lg:text-[24px] text-[16px]'>
