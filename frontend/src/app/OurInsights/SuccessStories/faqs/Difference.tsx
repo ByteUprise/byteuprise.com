@@ -4,7 +4,7 @@ import Image from "next/image";
 export default function Difference() {
   return (
     <div className="pb-20">
-      <h1 className="text-center mt-[8rem] font-bold text-[32px] md:text-4xl">
+      <h1 className="text-center mt-[8rem] font-bold lg:text-[60px] md:text-[50px] text-[32px]">
         Why ByteUprise is Different
       </h1>
 

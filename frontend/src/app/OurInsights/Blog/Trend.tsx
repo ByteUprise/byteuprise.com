@@ -88,7 +88,11 @@ export default function Trend () {
     <div className="bg-black text-white pb-20 pt-24">
       <div className="flex sm:pl-10 sm:pr-10 sm:justify-between  justify-center flex-wrap">
         <div>
+<<<<<<< HEAD
           <h1 className="text-[32px] md:text-[60px] font-bold mt-4 sm:mt-0 lg:pl-16 lg:pr-16">Latest Trends</h1>
+=======
+          <h1 className="text-[40px] font-bold mt-4 sm:mt-0 lg:pl-16 lg:pr-16">Latest Trends</h1>
+>>>>>>> 207dac55a869ba9b1512b60a1a956534aed04c47
         </div>
         <div className="flex gap-5 flex-wrap justify-center mt-4 lg:pr-16">
           <div className="h-10 w-[160px] bg-white text-black text-center md:text-[18px] text-[14px] p-3">

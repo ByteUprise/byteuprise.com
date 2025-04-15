@@ -9,10 +9,10 @@ export default function Skills() {
       <div
         className="min-h-[550px] overflow-hidden"
       >
-        <h1 className="text-center pt-4 font-medium text-3xl">
+        <h1 className="text-center pt-4 lg:font-semibold font-bold lg:text-[60px] md:text-[50px] text-[32px]">
           Skills Development
         </h1>
-        <p className="text-center pt-4 pb-4">
+        <p className="text-center text-[16px] pt-4 pb-4">
         Master cutting-edge technologies and tools essential for modern software development. Gain hands-on experience with industry-standard frameworks and best practices. Build a strong technical foundation to stay ahead.
         </p>
 
@@ -30,25 +30,29 @@ export default function Skills() {
 
             <div>
               <h1 className="font-medium mt-5 text-[20px] text-center">
-               Technical Skills
+                Technical Skills
               </h1>
               <p className="text-[16px] pt-4 pb-4 text-center ">
-              Gain expertise in essential technologies and tools for modern development. Build a solid foundation in programming, frameworks, and industry best practices.
+                Master cutting-edge technologies and tools
+                <br/> essential for modern software development. <br/>From 
+                programming languages to development
+                <br />
+                frameworks, build a strong technical foundation.
               </p>
 
               <div className="flex justify-center">
                 <div className="gap-[1rem]">
                   <div className="flex items-start gap-[1rem]">
                     <FaCheck className="block text-[16px] mt-1 text-[#8C52FF]" />
-                    <p>Full-Stack Development</p>
+                    <p>Advanced Programming Languages</p>
                   </div>
                   <div className="flex items-start gap-[1rem]">
                     <FaCheck className="block text-[16px] mt-1 text-[#8C52FF]" />
-                    <p>Cloud & DevOps</p>
+                    <p>Cloud computing platforms</p>
                   </div>
                   <div className="flex items-start gap-[1rem]">
                     <FaCheck className="block text-[16px] mt-1 text-[#8C52FF]" />
-                    <p>Software Engineering Principles</p>
+                    <p>DevOps & Automation</p>
                   </div>
                 </div>
               </div>
@@ -67,25 +71,25 @@ export default function Skills() {
             </div>
 
             <h1 className="font-medium mt-5 text-[20px] text-center">
-            Practical Project Application
+              Problem Solving
             </h1>
             <p className="text-[16px] pt-4 pb-4 text-center">
-            Apply your skills to real-world projects, enhancing hands-on experience and problem-solving capabilities. Work on industry-relevant tasks to solidify your expertise.
+              Develop critical thinking and analytical skills<br/> to tackle complex challenges. Learn structured <br/>approaches to efficient problem-solving and decision<br/>-making. Strengthen your ability to adapt and innovate.
             </p>
 
             <div className="flex justify-center">
               <div className="gap-[1rem]">
                 <div className="flex items-start gap-[1rem]">
                   <FaCheck className="block text-[16px] mt-1 text-[#8C52FF]" />
-                  <p>Live Project Experience</p>
+                  <p>Analytical Thinking</p>
                 </div>
                 <div className="flex items-start gap-[1rem]">
                   <FaCheck className="block text-[16px] mt-1 text-[#8C52FF]" />
-                  <p>Agile Development Approach</p>
+                  <p>Strategic Planning</p>
                 </div>
                 <div className="flex items-start gap-[1rem]">
                   <FaCheck className="block text-[16px] mt-1 text-[#8C52FF]" />
-                  <p>Real-World Problem Solving</p>
+                  <p>Creative Solutions</p>
                 </div>
               </div>
             </div>
@@ -103,25 +107,25 @@ export default function Skills() {
             </div>
 
             <h1 className="font-medium mt-5 text-[20px] text-center">
-            Industry Readiness
+              Professional Development
             </h1>
             <p className="text-[16px] pt-4 pb-4 text-center">
-            Prepare for professional success with key workplace skills. Develop technical proficiency, collaboration, and adaptability for a seamless transition into the industry.
+            Enhance your career prospects with essential<br/> workplace skills. Focus on leadership, communication,<br/> collaboration, problem-solving, adaptability, critical thinking, time management, teamwork, decision-making.
             </p>
 
             <div className="flex justify-center">
               <div className="gap-[1rem]">
                 <div className="flex items-start gap-[1rem]">
                   <FaCheck className="block text-[16px] mt-1 text-[#8C52FF]" />
-                  <p>Technical & Soft Skills Training</p>
+                  <p>Leadership Training</p>
                 </div>
                 <div className="flex items-start gap-[1rem]">
                   <FaCheck className="block text-[16px] mt-1 text-[#8C52FF]" />
-                  <p>Resume & Interview Preparation</p>
+                  <p>Communication Skills</p>
                 </div>
                 <div className="flex items-start gap-[1rem]">
                   <FaCheck className="block text-[16px] mt-1 text-[#8C52FF]" />
-                  <p>Career Growth Strategies</p>
+                  <p>Project Management</p>
                 </div>
               </div>
             </div>

@@ -114,7 +114,7 @@ const Featured = () => {
 
   return (
     <div className="flex flex-col gap-4 p-5 bg-black">
-      <h1 className="text-center pt-10 text-3xl font-bold text-white pb-20">
+      <h1 className="text-center pt-10 lg:text-[50px] md:text-[50px] text-[32px] font-bold text-white pb-20">
         Featured Past Webinar
       </h1>
       {/* Scroll Container */}

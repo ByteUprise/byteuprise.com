@@ -17,10 +17,10 @@ const EcommerceSolutionsPage: React.FC = () => {
         <div className=" flex flex-col md:flex-row items-center justify-between px-[20px] md:px-[105px]">
           {/* Left Side: Text Content */}
           <div className="md:w-1/2 text-center md:text-left text-top   mt-16 md:mt-36 ">
-            <h1 className="text-[32px] md:text-6xl font-bold mb-8">
+            <h1 className="lg:text-[70px] md:text-[60px] text-[40px] font-bold mb-8">
               Data Analytics & Power BI
             </h1>
-            <p className="mt-4 mb-4 md:text-2xl text-[16px]  text-gray-300">
+            <p className="mt-4 mb-4 lg:text-[24px] md:text-[24px] text-[16px]   text-gray-300">
               In the digital age, data is the new oil. With our Data Analytics
               expertise and Power BI solutions, we help businesses turn complex
               datasets into powerful insights. Whether it&apos;s improving
@@ -45,7 +45,7 @@ const EcommerceSolutionsPage: React.FC = () => {
         </div>
 
         <div className="text-center mt-16 bg-black py-8 px-[20px] md:px-[105px] md:mt-[300px]">
-          <h2 className="md:text-5xl text-[32px] p-5 mb-16 font-bold text-white">
+          <h2 className=" lg:text-[60px] md:text-[50px] text-[32px] p-5 mb-16 font-bold text-white">
             Optimizing Your Data Analytics & Power BI Journey
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mt-8 py-4 md:py-16">
@@ -191,16 +191,16 @@ const EcommerceSolutionsPage: React.FC = () => {
         </div>
         {/* Serving Every Industry */}
         <div className="mt-16 bg-black text-white py-8 mb-16 px-[20px] md:px-[105px]">
-          <h2 className="text-center md:text-5xl text-[32px] font-bold py-4">
+          <h2 className="text-center  lg:text-[60px] md:text-[50px] text-[32px] font-bold py-4">
             Unlock Efficiency in Your Supply Chain with Data Analytics & Power
             BI
           </h2>
-          <p className="text-center text-gray-200 mt-2 py-2 md:text-2xl text-[16px]">
+          <p className="text-center text-gray-200 mt-2 py-2lg:text-[24px] md:text-[24px] text-[16px]">
             Power BI helps you track inventory, forecast demand, optimize
             logistics, and analyze supplier performance—all and ensure seamless
             operations with data-driven solutions.
           </p>
-          <p className="text-center text-gray-300 md:text-lg text-[16px] mt-1 py-2">
+          <p className="text-center text-gray-300lg:text-[24px] md:text-[24px] text-[16px] mt-1 py-2">
             Transform your supply chain with real-time insights and smarter
             decisions.
           </p>

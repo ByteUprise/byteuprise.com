@@ -32,10 +32,10 @@ const DataScienceAICoursePage: React.FC = () => {
       <div className="flex flex-col md:flex-row items-center justify-between px-[20px] px-[20px] md:px-[105px]">
         {/* Left Side: Text Content */}
         <div className="md:w-1/2 text-top mt-16 md:mt-[-128] md:ml-12">
-          <h1 className="text-[32px] md:text-6xl text-center md:text-left font-bold mb-8">
+          <h1 className="lg:text-[70px] md:text-[60px] text-[40px] text-center md:text-left font-bold mb-8">
             Start Your Career in <span className="text-purple-600">Data Science & AI</span>
           </h1>
-          <p className="mt-4 mb-4 text-justify md:text-left text-[20px] md:text-xl text-gray-300">
+          <p className="mt-4 mb-4 text-justify md:text-left lg:text-[24px] text-[16px] md:text-xl text-gray-300">
             Discover the fascinating world of Data Science and AI, Get practical experience with data processing, machine learning, and AI model deployment to build real-world solutions.
           </p>
           <EnrollNowButton />
@@ -58,7 +58,7 @@ const DataScienceAICoursePage: React.FC = () => {
 
       {/* Program Highlights Section */}
       <div className="px-[20px] md:px-[105px] py-16 bg-black">
-        <h2 className="text-[32px] md:text-4xl font-bold text-center text-white">Program Highlights</h2>
+        <h2 className="lg:text-[60px] md:text-[50px] text-[32px] font-bold text-center text-white">Program Highlights</h2>
         <p className="mt-6 text-center text-white text-[16px] md:text-lg">
           Master Data Science and AI to build intelligent systems and analyze complex datasets.
         </p>
@@ -173,7 +173,7 @@ const DataScienceAICoursePage: React.FC = () => {
 
       {/* Course Details Section */}
       <div className="px-[20px] md:px-[105px] py-16 bg-black">
-        <h2 className="text-[32px] md:text-4xl font-bold text-center text-white">
+        <h2 className="lg:text-[60px] md:text-[50px] text-[32px] font-bold text-center text-white">
           Data Science & AI Course Details
         </h2>
         <p className="mt-4 text-white text-center md:text-left max-w-7xl mx-auto text-[16px] md:text-2xl mb-20">

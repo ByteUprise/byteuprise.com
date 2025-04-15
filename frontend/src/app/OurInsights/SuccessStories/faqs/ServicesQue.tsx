@@ -13,7 +13,7 @@ export default function ServiceQue() {
 
   return (
     <div>
-      <h2 className="text-center md:text-[32px] text-4xl pt-40 pb-4">Services</h2>
+      <h2 className="text-center lg:text-[60px] md:text-[50px] text-[32px] pt-40 pb-4">Services</h2>
 
       {/* DIV1 */}
       <div className="flex justify-center pl-[2rem] pr-[2rem] sm:pl-[5rem] sm:pr-[5rem] lg:pl-[5rem] lg:pr-[5rem] mt-[2rem]">

@@ -93,12 +93,16 @@ export default function Article() {
 
       <div className="flex sm:justify-between item-center flex-wrap justify-center lg:pl-16 lg:pr-16">
         <div>
+<<<<<<< HEAD
       <h1 className=" font-bold text-white text-[32px] md:text-[60px]  pt-20 w-[100%]">
+=======
+      <h1 className=" font-bold text-white text-[40px] pt-20 w-[100%]">
+>>>>>>> 207dac55a869ba9b1512b60a1a956534aed04c47
         Latest Article <br/>
       </h1>
       </div>
       
-      <div className="mt-20">
+      <div className="mt-20 lg:mt-24">
                 <button
                   onMouseEnter={handleMouseEnter}
                   onMouseLeave={handleMouseLeave}

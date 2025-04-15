@@ -6,7 +6,7 @@ import Dashboard from '../Dashboard'
 
 const IndustryTrends = () => {
   return (
-    <div className='bg-black text-white'>
+    <div className='bg-black text-white overflow-x-hidden'>
         <Header/>
         <Trend/>
         <Dashboard/>

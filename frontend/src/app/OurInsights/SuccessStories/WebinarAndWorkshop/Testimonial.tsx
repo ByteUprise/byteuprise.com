@@ -84,7 +84,7 @@ const Testimonial = () => {
 
   return (
     <section className="px-2 md:px-16 py-20 bg-black">
-      <h1 className="text-white text-center text-4xl font-bold mb-16">
+      <h1 className="text-white text-center lg:text-[50px] md:text-[50px] text-[32px] font-bold mb-16">
         Testimonials
       </h1>
       <div className="relative ">

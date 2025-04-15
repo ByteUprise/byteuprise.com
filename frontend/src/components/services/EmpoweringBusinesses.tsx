@@ -38,7 +38,7 @@ const Empowering: React.FC = () => {
 
   return (
     <div className="bg-black text-white py-8 px-[20px] md:px-[105px]">
-      <h1 className="text-[32px] md:text-5xl font-bold mb-6 text-center">Empowering Businesses With ByteUprise Innovation</h1>
+      <h1 className="lg:text-[60px] md:text-[50px] text-[32px] font-bold mb-6 text-center">Empowering Businesses With ByteUprise Innovation</h1>
       <p className="mb-8 text-center  text-[16px]  max-w-2xl mx-auto">
         Discover our cutting-edge solutions designed to streamline operations, enhance customer experiences, and drive growth. 
         From ERP systems to AI-powered support, ByteUprise is your partner in shaping the future of business.

@@ -8,28 +8,35 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
   }
 
   try {
-    // Connect to clientDB
     const clientDB = await connectDB(process.env.MONGODB_URI as string, "clientDB");
 
- // Define the Job model dynamically
-const Job = clientDB.models.Job || clientDB.model("Job", new mongoose.Schema({
-    title: String,
-    description: String,
-    status: String,
-    applications: [String], // Assuming applications are stored as an array of strings
-}));
+    // Job schema with clientId
+    const Job =
+      clientDB.models.Job ||
+      clientDB.model(
+        "Job",
+        new mongoose.Schema({
+          title: String,
+          description: String,
+          status: String,
+          applications: [String],
+          clientId: String, // Add clientId here
+        })
+      );
 
-    const { id, title, description, status } = req.body;
+    const { id, title, description, status, clientId } = req.body;
 
     if (!id) {
       return res.status(400).json({ error: "Job ID is required" });
     }
 
-    const job = await Job.findByIdAndUpdate(
-      id,
-      { title, description, status },
-      { new: true }
-    );
+    const updateData: any = {};
+    if (title) updateData.title = title;
+    if (description) updateData.description = description;
+    if (status) updateData.status = status;
+    if (clientId) updateData.clientId = clientId;
+
+    const job = await Job.findByIdAndUpdate(id, updateData, { new: true });
 
     if (!job) {
       return res.status(404).json({ error: "Job not found" });
@@ -43,6 +50,7 @@ const Job = clientDB.models.Job || clientDB.model("Job", new mongoose.Schema({
         description: job.description,
         applications: job.applications,
         status: job.status,
+        clientId: job.clientId,
         actions: {
           edit: `/Job/editJob`,
           delete: `/Job/deleteJob`,

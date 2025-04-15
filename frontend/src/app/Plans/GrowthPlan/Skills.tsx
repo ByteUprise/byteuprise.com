@@ -9,7 +9,7 @@ export default function Skills() {
       <div
         className="min-h-[550px] overflow-hidden"
       >
-        <h1 className="text-center pt-4 font-medium text-3xl">
+        <h1 className="text-center pt-4 font-bold lg:text-[60px] md:text-[50px] text-[32px] ">
           Skills Development
         </h1>
         <p className="text-center text-[16px] pt-4 pb-4">
@@ -29,7 +29,7 @@ export default function Skills() {
             </div>
 
             <div>
-              <h1 className="font-medium mt-5 text-[20px] text-center">
+              <h1 className="font-bold mt-5 text-[20px] text-center">
                Technical Skills
               </h1>
               <p className="text-[16px] pt-4 pb-4 text-center ">
@@ -66,7 +66,7 @@ export default function Skills() {
               />
             </div>
 
-            <h1 className="font-medium mt-5 text-[20px] text-center">
+            <h1 className="font-bold mt-5 text-[20px] text-center">
             Practical Project Application
             </h1>
             <p className="text-[16px] pt-4 pb-4 text-center">
@@ -102,7 +102,7 @@ export default function Skills() {
               />
             </div>
 
-            <h1 className="font-medium mt-5 text-[20px] text-center">
+            <h1 className=" mt-5 text-[20px] text-center font-bold">
             Industry Readiness
             </h1>
             <p className="text-[16px] pt-4 pb-4 text-center">

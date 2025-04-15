@@ -13,10 +13,10 @@ export default function IntershipQue() {
 
   return (
     <div className="px-[20px] md:px-[105px] mt-16">
-      <h1 className="text-center text-[40px] md:text-5xl pt-20 font-bold">Frequently Asked Questions</h1>
-      <p className="text-center pt-8 text-xl text-gray-500">Answer to your most common queries</p>
+      <h1 className="text-center lg:text-[70px] md:text-[60px] text-[40px] pt-20 font-bold">Frequently Asked Questions</h1>
+      <p className="text-center pt-8 lg:text-[24px] md:text-[24px] text-[16px] text-gray-500">Answer to your most common queries</p>
 
-      <h2 className="text-center text-[32px] md:text-4xl pt-20 pb-4">Internship</h2>
+      <h2 className="text-center lg:text-[60px] md:text-[50px] text-[32px] md:text-4xl pt-20 pb-4">Internship</h2>
 
       {/* DIV1 */}
       <div className="flex justify-center   mt-[2rem]">

@@ -190,11 +190,11 @@ const Page = () => {
 
       <div className="w-full mx-auto">
         <div className="bg-black p-4 md:p-8 text-center">
-          <h1 className="text-2xl md:text-5xl font-bold text-[#8C52FF] mb-4 max-w-full">
+          <h1 className="lg:text-[60px] md:text-[50px] text-[32px] font-bold text-[#8C52FF] mb-4 max-w-full">
             Browse our internships
           </h1>
           
-          <p className="text-center  md:text-lg text-gray-300 mb-12 max-w-2xl mx-auto ">
+          <p className="text-center  lg:text-[24px] md:text-[24px] text-[16px] text-gray-300 mb-12 max-w-2xl mx-auto ">
             The internships below are not exhaustive, and may or may <br/> not be currently available, 
             but provide a <br/> taste of the various internships Google offers.
           </p>

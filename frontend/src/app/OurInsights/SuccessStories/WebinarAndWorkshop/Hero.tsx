@@ -44,7 +44,7 @@ export default function Hero() {
            */}
           <div className="absolute top-[15rem] left-0 lg:top-[25%] md:top-[30%] sm:top-[35%] lg:left-[4%] md:left-[15%] sm:left-[10%] w-full sm:w-auto pl-4 sm:pl-8 z-10 text-center sm:text-left">
           <div className="grid grid-cols-1 gap-4 ">
-            <h1 className="font-inter text-[32px] sm:text-[36px] md:text-5xl lg:text-[40px] leading-tight sm:leading-normal">
+            <h1 className="font-inter text-[40px] leading-tight sm:leading-normal">
               Learn, Upskill, and Network
               <br /> with ByteUprise Webinars
               <br /> and Workshops

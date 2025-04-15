@@ -71,7 +71,7 @@ export default function CaseStudies() {
           className='p-10 fit mt-24'
         />
         <div className="relative z-10 md:mb-80 max-w-2xl mt-16 md:mt-36">
-          <h1 className="md:text-6xl text-[40px] text-center md:text-left  font-bold mt-8">Case Studies</h1>
+          <h1 className="lg:text-[70px] md:text-[60px] text-[40px] text-center md:text-left  font-bold mt-8">Case Studies</h1>
           <h1 className="md:text-2xl text-[24px] font-bold text-[#8C52FF] text-center md:text-left  mt-4">Our Work in Action</h1>
 
           <p className="md:text-2xl text-[20px] text-center font-inter md:text-left  text-gray-300 mt-4">

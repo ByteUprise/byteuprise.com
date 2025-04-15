@@ -27,7 +27,11 @@ export default function Journey() {
 
   return (
     <div className="bg-black text-white lg:pl-28 lg:pr-28 pb-10 h-auto md:pl-16 md:pr-16 px-4">
+<<<<<<< HEAD
       <h1 className="text-center font-bold lg:text-[60px] text-[33px] pb-20 pt-10">
+=======
+      <h1 className="text-center font-bold lg:text-[60px] md:text-[50px] text-[32px] pb-20 pt-10">
+>>>>>>> 207dac55a869ba9b1512b60a1a956534aed04c47
         Our Journey
       </h1>
 

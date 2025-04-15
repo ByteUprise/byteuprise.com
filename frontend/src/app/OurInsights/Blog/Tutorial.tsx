@@ -91,7 +91,11 @@ export default function Tutorial() {
   return (
     <div className="bg-black text-white pb-20  justify-center pl-4 pr-4 lg:pl-16 lg:pr-16  md:pl-16 md:pr-16 sm:pl-16 sm:pr-16">
       {/* HEADING */}
+<<<<<<< HEAD
       <h1 className="text-center font-bold text-white text-[32px] md:text-[60px] pt-20">
+=======
+      <h1 className="text-center font-bold text-white lg:text-[70px] md:text-[60px] text-[40px] pt-20">
+>>>>>>> 207dac55a869ba9b1512b60a1a956534aed04c47
         Top Rated Tutorial
       </h1>
 
