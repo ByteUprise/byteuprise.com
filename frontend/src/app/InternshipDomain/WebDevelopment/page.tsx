@@ -64,8 +64,8 @@ const WebDevelopment = () => {
             <Header />
             <section className='px-[20px] md:px-[105px] grid grid-cols-1 md:grid-cols-2'>
                 <div className=' mt-24 md:mt-32 flex flex-col gap-8'>
-                    <h1 className='text-white font-bold text-center md:text-left text-[40px] md:text-6xl'>Launch Your Career in <span className='text-[#8C52FF]'>Web Development</span></h1>
-                    <p className='text-white text-justify md:text-left text-[24px] md:text-2xl'>Join our Web Development internship program and work on real projects with experienced designers. Learn modern tools and methodologies while building your portfolio.</p>
+                    <h1 className='text-white font-bold text-center md:text-left lg:text-[60px] text-[32px] md:text-6xl'>Launch Your Career in <span className='text-[#8C52FF]'>Web Development</span></h1>
+                    <p className='text-white text-center md:text-left lg:text-[24px] text-[16px] md:text-2xl'>Join our Web Development internship program and work on real projects with experienced designers. Learn modern tools and methodologies while building your portfolio.</p>
                     <Startapplicationbutton />
                 </div>
                 <div className='p-4 mt-16 md:mt-32'>
@@ -98,7 +98,7 @@ const WebDevelopment = () => {
             </section>
             <section className="py-8 px-[20px] md:px-[105px] md:py-16">
                 <div className="flex flex-col items-center gap-2">
-                    <p className='text-center text-[#8C52FF] text-[16px] md:text-2xl mb-4'>Projects</p>
+                    <p className='text-center text-[#8C52FF] lg:text-[32px] text-[16px] md:text-2xl mb-4'>Projects</p>
                     <h1 className="text-white text-[32px] md:text-4xl  font-bold mb-16">
                         Sample Work
                     </h1>

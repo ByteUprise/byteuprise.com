@@ -41,8 +41,8 @@ export default function InternshipSection() {
           <div className="max-w-[80rem] mx-auto flex flex-col md:flex-row items-center gap-10">
             {/* Text Content */}
             <div className="md:w-1/2 text-center md:text-left">
-              <h2 className="text-4xl md:text-6xl font-bold text-[#8C52FF]">Stipend Internship</h2>
-              <p className="text-[#8C52FF] mt-6 text-2xl md:text-3xl">
+              <h2 className="lg:text-4xl text-[32px] md:text-6xl font-bold text-[#8C52FF]">Stipend Internship</h2>
+              <p className="text-[#8C52FF] mt-6 lg:text-2xl text-[24px] md:text-3xl">
                 Internships in business, engineering <br /> and technology, and more
               </p>
               <p className="text-lg md:text-xl text-white mt-4">
@@ -142,7 +142,7 @@ export default function InternshipSection() {
 
           {/* Text Section */}
           <div className="w-full md:w-1/2 text-center md:text-left">
-            <h2 className="text-4xl md:text-6xl font-bold text-[#8C52FF]">Our Paid interns</h2>
+            <h2 className="lg:text-4xl text-[32px] md:text-6xl font-bold text-[#8C52FF]">Our Paid interns</h2>
             <p className="text-gray-300 mt-4 text-xl md:text-2xl leading-relaxed">
               Our benefits support your well-being at work and <br /> at home, so you can achieve your aspirations <br /> personally
               and professionally.

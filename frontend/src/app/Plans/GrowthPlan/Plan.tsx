@@ -25,7 +25,7 @@ export default function Plan() {
 
     return (
         <div className="bg-black text-white w-full">
-            <h1 className="font-medium text-center pt-[8rem] text-[40px] md:text-6xl md:px-[5rem]">
+            <h1 className="font-semibold text-center pt-[8rem] lg:text-[70px] text-[32px] md:text-[70px] md:px-[5rem]">
                 Growth Plan
             </h1>
             <p className="text-left text-[16px] md:text-xl pt-5 px-5 md:px-24 leading-relaxed">

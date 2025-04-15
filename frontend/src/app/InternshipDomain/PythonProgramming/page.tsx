@@ -65,10 +65,10 @@ const Python: React.FC = () => {
       <Header />
       <section className='px-[20px] md:px-[105px] grid grid-cols-1 md:grid-cols-2'>
         <div className='mt-20 md:mt-36 flex flex-col gap-8'>
-          <h1 className='text-white font-bold text-[40px] text-center md:text-left md:text-6xl'>
+          <h1 className='text-white font-bold lg:text-[60px] text-[32px] text-center md:text-left md:text-6xl'>
             Launch Your Career in <span className='text-[#8C52FF]'>Python Programming</span>
           </h1>
-          <p className='text-white text-[24px] text-justify md:text-left md:text-2xl'>
+          <p className='text-white lg:text-[24px] text-[16px] text-justify md:text-left md:text-2xl'>
             Join our Python Programming internship program and work on real projects with experienced professionals. Learn modern tools and methodologies while building your portfolio.
           </p>
           <Startapplicationbutton />

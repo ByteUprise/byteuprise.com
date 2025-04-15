@@ -6,11 +6,11 @@ const WorkCulture = () => {
   return (
     <div className='bg-black text-white overflow-x-hidden'>
         <Header/>
-         <section className='flex flex-col md:flex-row gap-16 items-center mt-16 md:mt-36 px-[20px] lg:px-[105px]'>
+         <section className='flex flex-col md:flex-row gap-16 items-center mt-16  md:mt-36 px-[20px] lg:px-[105px]'>
             <Image src={'/workculture.png'} alt='carreers' width={700} height={600}></Image>
             <div>
-                <h1 className='text-[#8C52FF] font-bold lg:text-6xl text-[40px] mb-6 text-center lg:text-start'>Wherever you are, you’ll work at the heart of change</h1>
-                <p className='text-white font-semi-bold lg:text-2xl text-[20px] text-center lg:text-start'style={{ textAlign: 'justify' }}>We are dedicated to cultivating an exceptional workplace culture that emphasizes connection and community. By offering the flexibility necessary for a balanced work-life experience, we support our employees in thriving both personally and professionally. .</p>
+                <h1 className='text-[#8C52FF] font-bold lg:text-6xl text-[32px] mb-6 text-center lg:text-start'>Wherever you are, you’ll work at the heart of change</h1>
+                <p className='text-white font-semi-bold lg:text-2xl text-[16px] text-center lg:text-start'style={{ textAlign: 'justify' }}>We are dedicated to cultivating an exceptional workplace culture that emphasizes connection and community. By offering the flexibility necessary for a balanced work-life experience, we support our employees in thriving both personally and professionally. .</p>
             </div>
         </section>
         <section className='flex flex-col md:flex-row gap-16 items-center mt-20  px-[20px] lg:px-[105px]'>

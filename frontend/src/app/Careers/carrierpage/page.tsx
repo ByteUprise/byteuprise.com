@@ -28,8 +28,8 @@ export default function Home() {
        {/* ============================== Hero Section ============================== */}
        <div className="flex flex-col md:flex-row items-center gap-6 max-w-6xl mx-auto mt-32">
          <div className="flex-1">
-           <h2 className="text-3xl font-bold TEAMS">Build <br /><span className="text-white">for everyone</span></h2>
-           <p className="my-4">Find your next job at <span className="TEAMS font-bold">ByteUprise</span></p>
+           <h2 className="text-[32px] lg:text-[60px] font-bold TEAMS lg:text-start md:text-start text-center">Build <br /><span className="text-white">for everyone</span></h2>
+           <p className="my-4 lg:text-start md:text-start text-center">Find your next job at <span className="TEAMS font-bold">ByteUprise</span></p>
  
            {/* Search Bar */}
            <div className="p-4 rounded-xl my-4 Search mt-8 ">
@@ -57,7 +57,7 @@ export default function Home() {
  
          {/* Hero Image */}
          <div className="flex-1 relative">
-           <Image src="/imagesss.png" alt="Job Search" className="w-full h-auto object-cover rounded-xl" width={50} height={50} />
+           <Image src="/imagesss.png" alt="Job Search" className="w-full h-auto object-cover rounded-xl" width={500} height={500} />
            <div className="absolute top-10 left-10 w-6 h-6 border border-purple-500 rounded-full -ml-[60px]"></div>
            <div className="absolute bottom-10 right-10 w-6 h-6 border border-yellow-500 rounded-full -mb-[100px]"></div>
          </div>
@@ -67,7 +67,7 @@ export default function Home() {
        <div className="text-center text-white text-2xl pt-8 TEAMS">TEAMS</div>
        <div className="flex flex-col md:flex-row gap-6 max-w-6xl mx-auto py-12">
          <div className="flex-1">
-           <Image src="/imagesss 63.png" alt="Team" className="w-full rounded-lg" width={50} height={50} />
+           <Image src="/imagesss 63.png" alt="Team" className="w-full rounded-lg h-auto" width={500} height={500} />
          </div>
          <div className="flex-1 text-white mt-6">
            <h2 className="text-2xl font-bold">Find your team</h2>
@@ -108,10 +108,10 @@ export default function Home() {
  
        {/* ============================== Image Grid Section ============================== */}
        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-4 max-w-6xl mx-auto mt-8">
-         <Image src="/Gr (8).png" alt="" className="w-full rounded-lg shadow-lg" width={20} height={20} />
-         <Image src="/Gr (9).png" alt="" className="w-full rounded-lg shadow-lg" width={20} height={20} />
-         <Image src="/Gr (10).png" alt="" className="w-full rounded-lg shadow-lg"  width={20} height={20}/>
-         <Image src="/Gr (11).png" alt="" className="w-full rounded-lg shadow-lg" width={20} height={20}/>
+         <Image src="/Gr (8).png" alt="" className="w-full rounded-lg shadow-lg h-auto" width={500} height={500} />
+         <Image src="/Gr (9).png" alt="" className="w-full rounded-lg shadow-lg h-auto" width={500} height={500} />
+         <Image src="/Gr (10).png" alt="" className="w-full rounded-lg shadow-lg h-auto"  width={500} height={500}/>
+         <Image src="/Gr (11).png" alt="" className="w-full rounded-lg shadow-lg h-auto" width={500} height={500}/>
        </div>
 
      </div>
