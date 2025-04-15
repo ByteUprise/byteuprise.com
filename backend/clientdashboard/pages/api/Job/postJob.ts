@@ -11,23 +11,27 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
     // Connect to clientDB
     const clientDB = await connectDB(process.env.MONGODB_URI as string, "clientDB");
 
-   // Define the Job model dynamically
-const Job = clientDB.models.Job || clientDB.model("Job", new mongoose.Schema({
-    title: String,
-    description: String,
-    status: String,
-    applications: [String], // Assuming applications are stored as an array of strings
-}));
-    const { title, description, status } = req.body;
+    // Define the Job model dynamically with clientId
+    const Job = clientDB.models.Job || clientDB.model("Job", new mongoose.Schema({
+      title: String,
+      description: String,
+      status: String,
+      applications: [String], // Assuming application IDs or emails
+      clientId: { type: String, required: true }, // 👈 Add clientId field
+      createdAt: { type: Date, default: Date.now },
+    }));
 
-    if (!title || !description) {
-      return res.status(400).json({ error: "Title and description are required" });
+    const { title, description, status, clientId } = req.body;
+
+    if (!title || !description || !clientId) {
+      return res.status(400).json({ error: "Title, description and clientId are required" });
     }
 
     const newJob = new Job({
       title,
       description,
-      status: status || "Open", // Default status is "Open"
+      status: status || "Open",
+      clientId, // 👈 Save the clientId
     });
 
     await newJob.save();
@@ -40,6 +44,8 @@ const Job = clientDB.models.Job || clientDB.model("Job", new mongoose.Schema({
         description: newJob.description,
         applications: newJob.applications,
         status: newJob.status,
+        clientId: newJob.clientId,
+        createdAt: newJob.createdAt,
         actions: {
           edit: `/Job/editJob`,
           delete: `/Job/deleteJob`,

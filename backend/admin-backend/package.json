@@ -15,23 +15,10 @@
     "start": "cross-env NODE_OPTIONS=--no-deprecation nodemon --exec next start"
   },
   "dependencies": {
-<<<<<<< HEAD
-    "@payloadcms/db-mongodb": "^3.28.1",
-    "@payloadcms/next": "^3.28.1",
-    "@payloadcms/payload-cloud": "^3.29.0",
-    "@payloadcms/richtext-lexical": "^3.28.1",
-=======
     "@payloadcms/db-mongodb": "^3.33.0",
     "@payloadcms/next": "^3.33.0",
     "@payloadcms/payload-cloud": "^3.33.0",
-<<<<<<< HEAD
-    "@payloadcms/plugin-cloud-storage": "^3.33.0",
-    "@payloadcms/richtext-lexical": "^3.33.0",
-    "cloudinary": "^2.6.0",
-=======
     "@payloadcms/richtext-lexical": "latest",
->>>>>>> 9d6f67c81f0c9d0a3625abc5606df804c55aaefa
->>>>>>> a99ebe2dad3ad5465f8b0e9f6e167209531929ae
     "cross-env": "^7.0.3",
     "dotenv": "^16.4.7",
     "express": "^4.21.2",
