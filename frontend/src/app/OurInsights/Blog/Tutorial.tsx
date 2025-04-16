@@ -125,7 +125,8 @@ export default function Tutorial() {
                 <button
                   onMouseEnter={handleMouseEnter}
                   onMouseLeave={handleMouseLeave}
-                  className="group relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] px-5 py-2 rounded-s-full rounded-e-full m-2 transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white bottom-2 "
+                  className="group relative inline-block border border-[#8C52FF] hover:bg-[#8C52FF] px-5 py-2 rounded-s-full rounded-e-full m-2 transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white bottom-2 font-dm-sans font-bold text-[16.01px] leading-[21.35px] tracking-[0%]"
+
                 >
                   <span className="ripple absolute w-3 h-3 bg-white/20 rounded-full -translate-x-1/2 -translate-y-1/2 "></span>
                   Start Learning

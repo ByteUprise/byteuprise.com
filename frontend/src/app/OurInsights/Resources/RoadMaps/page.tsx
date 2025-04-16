@@ -88,9 +88,9 @@ const RoadMaps = () => {
                             <div>
                               <button
                                 onMouseEnter = {handleMouseEnter} onMouseLeave = {handleMouseLeave}
-                                className="group relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] px-8 py-2 rounded-full transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white text-[12px]"
+                                className="group relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] px-8 py-2 rounded-full transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white text-[12px] text-[16px] font-semibold leading-[24px]"
                               >
-                                <span className="ripple absolute w-[100%] h-full bg-white/20 rounded-full -translate-x-[60%] -translate-y-[20%] hover:opacity-0 transition-all duration-300"></span>
+                                <span className="ripple absolute w-[100%] h-full bg-white/20 rounded-full -translate-x-[60%] -translate-y-[20%] hover:opacity-0 transition-all duration-300 "></span>
                                 View Path{" "}
                                 <FaArrowRightLong className="inline-block pl-1 text-[#8C52FF] group-hover:text-white transition-colors duration-200" />
                               </button>
