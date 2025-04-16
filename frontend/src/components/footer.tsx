@@ -1,6 +1,6 @@
 import React from "react";
 import { GoArrowUpRight } from "react-icons/go";
-import Link from "next/link"; 
+import Link from "next/link";
 import Image from "next/image";
 
 const QuickLinks = [
@@ -64,10 +64,15 @@ export default function Footer() {
     <div className="flex flex-wrap w-full lg:px-16 px-4 h-auto">
       {/* Quick Links */}
       <div className="lg:w-1/5 md:w-1/4 sm:w-1/3 w-1/2 p-4 h-[200px]">
-        <h4 className="font-semibold text-lg mb-2 text-[#8B5CF6]">Quick Links</h4>
+        <h4 className="font-semibold text-lg mb-2 text-[#8B5CF6]">
+          Quick Links
+        </h4>
         <ul className="space-y-1">
           {QuickLinks.map((item, idx) => (
-            <li key={idx} className="text-sm text-gray-500 cursor-pointer lg:text-[16px] md:text-[16px]">
+            <li
+              key={idx}
+              className="text-sm text-gray-500 cursor-pointer lg:text-[16px] md:text-[16px]"
+            >
               <Link href={item.url}>{item.name}</Link>
             </li>
           ))}
@@ -79,7 +84,10 @@ export default function Footer() {
         <h4 className="font-semibold text-lg mb-2 text-[#8B5CF6]">Services</h4>
         <ul className="space-y-1">
           {Services.map((item, idx) => (
-            <li key={idx} className="text-sm text-gray-500 cursor-pointer lg:text-[16px] md:text-[16px]">
+            <li
+              key={idx}
+              className="text-sm text-gray-500 cursor-pointer lg:text-[16px] md:text-[16px]"
+            >
               <Link href={item.url}>{item.name}</Link>
             </li>
           ))}
@@ -91,7 +99,10 @@ export default function Footer() {
         <h4 className="font-semibold text-lg mb-2 text-[#8B5CF6]">Company</h4>
         <ul className="space-y-1">
           {Company.map((item, idx) => (
-            <li key={idx} className="text-sm text-gray-500 cursor-pointer lg:text-[16px] md:text-[16px]">
+            <li
+              key={idx}
+              className="text-sm text-gray-500 cursor-pointer lg:text-[16px] md:text-[16px]"
+            >
               <Link href={item.url}>{item.name}</Link>
             </li>
           ))}
@@ -103,7 +114,10 @@ export default function Footer() {
         <h4 className="font-semibold text-lg mb-2 text-[#8B5CF6]">Legal</h4>
         <ul className="space-y-1">
           {Legal.map((item, idx) => (
-            <li key={idx} className="text-sm text-gray-500 cursor-pointer lg:text-[16px] md:text-[16px]">
+            <li
+              key={idx}
+              className="text-sm text-gray-500 cursor-pointer lg:text-[16px] md:text-[16px]"
+            >
               <Link href={item.url}>{item.name}</Link>
             </li>
           ))}
@@ -114,22 +128,32 @@ export default function Footer() {
       <div className="lg:w-1/5 md:w-1/4 sm:w-1/3 w-1/2 p-4">
         <h4 className="font-semibold text-lg mb-2 text-[#8B5CF6]">Address</h4>
         {Contact[0].address && (
-          <div className="text-sm text-white lg:text-[16px] md:text-[16px]">{Contact[0].address}</div>
+          <div className="text-sm text-white lg:text-[16px] md:text-[16px]">
+            {Contact[0].address}
+          </div>
         )}
 
-        <h4 className="font-semibold text-lg mt-4 mb-2 text-[#8B5CF6]">Contact Us</h4>
+        <h4 className="font-semibold text-lg mt-4 mb-2 text-[#8B5CF6]">
+          Contact Us
+        </h4>
         {Contact[1].email && (
-          <div className="text-sm text-white lg:text-[16px] md:text-[16px]">{Contact[1].email}</div>
+          <div className="text-sm text-white lg:text-[16px] md:text-[16px]">
+            {Contact[1].email}
+          </div>
         )}
         {Contact[1].contact && (
-          <div className="text-sm text-white lg:text-[16px] md:text-[16px]">{Contact[1].contact}</div>
+          <div className="text-sm text-white lg:text-[16px] md:text-[16px]">
+            {Contact[1].contact}
+          </div>
         )}
 
         <div className="mt-4 space-y-0">
           {SocialLinks.map((link, idx) => (
             <Link key={idx} href={link.url} passHref>
               <div className="text-sm text-gray-500 flex items-center cursor-pointer">
-                <span className="mr-1 text-[#8B5CF6] lg:text-[16px] md:text-[16px]">{link.name}</span>
+                <span className="mr-1 text-[#8B5CF6] lg:text-[16px] md:text-[16px]">
+                  {link.name}
+                </span>
                 <GoArrowUpRight className="text-[#8B5CF6]" />
               </div>
             </Link>
@@ -141,7 +165,9 @@ export default function Footer() {
       <section className="w-full mt-8">
         <div className="relative">
           <form>
-            <h2 className="text-3xl font-bold pl-4 md:pl-8">ByteUprise Newsletter</h2>
+            <h2 className="text-3xl font-bold pl-4 md:pl-8">
+              ByteUprise Newsletter
+            </h2>
             <div className="flex ml-10 mt-4">
               <input
                 type="email"
@@ -153,13 +179,14 @@ export default function Footer() {
               </button>
             </div>
           </form>
-<<<<<<< HEAD
-          <Image src="/images/BYTE-1.png" width={800} height={400} className="h-auto w-full mt-4"  alt="image"/>
-        </div> 
-=======
-          <Image src="/images/BYTE-1.png" className="h-auto w-full mt-4"  alt="image"  height={500} width={1200}/>
+          <Image
+            src="/images/BYTE-1.png"
+            className="h-auto w-full mt-4"
+            alt="image"
+            height={500}
+            width={1200}
+          />
         </div>
->>>>>>> 207dac55a869ba9b1512b60a1a956534aed04c47
       </section>
     </div>
   );
