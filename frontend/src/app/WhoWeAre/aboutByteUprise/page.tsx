@@ -13,7 +13,7 @@ const AboutByteUprise: React.FC = () => {
 
       {/* Header Section */}
       <div className="text-center py-16">
-        <h1 className="lg:text-[60px] font-bold text-[32px] mt-20">
+        <h1 className="lg:text-[70px] md:text-[60px] text-[40px] font-bold  mt-20">
           About ByteUprise
         </h1>
       </div>
@@ -61,16 +61,16 @@ const AboutByteUprise: React.FC = () => {
 
         {/* Right: Text Content */}
         <div className="lg:w-1/2 text-center md:text-left">
-          <h2 className="lg:text-[40px] text-[24px] font-bold">
+          <h2 className="lg:text-[60px] md:text-[50px] text-[32px] font-bold">
             Welcome to ByteUprise where innovation fuels Aspiration!
           </h2>
-          <p className="mt-4 text-gray-300 leading-relaxed">
+          <p className="mt-4 text-gray-300 leading-relaxed lg:text-[24px] md:text-[24px] text-[16px] ">
             Welcome to ByteUprise, your ultimate destination for innovative tech
             education. We integrate cutting-edge e-learning with practical
             internships, bridging the gap between knowledge and real-world
             experience.
           </p>
-          <p className="mt-4 mb-6 text-gray-300 leading-relaxed">
+          <p className="mt-4 mb-6 text-gray-300 leading-relaxed lg:text-[24px] md:text-[24px] text-[16px] ">
             Our platform is a global community where learners collaborate and
             innovate. With real-world internships, we prepare students for
             professional success.
@@ -84,7 +84,7 @@ const AboutByteUprise: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {/* Left: Text Section */}
           <div>
-            <h2 className="lg:text-[40px] text-[24px] font-medium text-white">
+            <h2 className="lg:text-[60px] md:text-[50px] text-[32px] font-medium text-white">
               Empowering Growth, Igniting Innovation
             </h2>
             <p className="mt-6 text-gray-300">
@@ -124,7 +124,7 @@ const AboutByteUprise: React.FC = () => {
 
       {/* Certification Section */}
       <div className="py-20 px-[20px]  md:px-[105px] relative text-center">
-        <h2 className="lg:text-[50px] font-bold text-[32px]">
+        <h2 className="lg:text-[60px] font-bold text-[32px]">
           ByteUprise Certification
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-10">

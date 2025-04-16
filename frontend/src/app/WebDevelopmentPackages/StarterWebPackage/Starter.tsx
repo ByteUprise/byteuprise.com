@@ -23,11 +23,11 @@ export default function Starter() {
             <h1 className="head-1 text-center md:text-left text-[16px] md:text-lg mt-24">
               Home/Websitedevelopment/Starter Website Development Package
             </h1>
-            <h2 className="head-2 text-center md:text-left text-[16px] md:text-lg">
+            <h2 className="head-2 text-center md:text-left text-[24px] md:text-lg">
               Website development
             </h2>
 
-            <h3 className="head-3 text-center md:text-left text-[40px] md:text-5xl">
+            <h3 className=" text-center md:text-left  lg:text-[70px] md:text-[60px] text-[40px]">
               Starter Web Package
             </h3>
             <div className="amt text-center md:text-left">
@@ -50,25 +50,7 @@ export default function Starter() {
               </button>
             </Link>
 
-            {/* <div className="flex gap-4 items-center">
-              <div className="flex gap-1">
-                <div className="h-8 w-8 bg-white mt-10 text-center text-gray-800">
-                  +
-                </div>
-                <div className="h-8 w-8 bg-white mt-10 text-center text-gray-800">
-                  1
-                </div>
-                <div className="h-8 w-8 bg-white mt-10 text-center text-gray-800">
-                  -
-                </div>
-              </div>
 
-              <div className="flex justify-center mt-10">
-                <button className="border border-white px-3 py-1 rounded-[20px] text-gray-500 hover:pr-7 hover:bg-[#8C52FF] hover:text-white transition-all duration-500 ease-in-out">
-                  Add To Basket
-                </button>
-              </div>
-            </div> */}
           </div>
         </section>
       </div>

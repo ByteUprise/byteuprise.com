@@ -88,17 +88,17 @@ export default function Article() {
   };
 
   return (
-    <div className="bg-black text-white pb-20 lg:pl-16 lg:pr-16 md:pl-16 md:pr-16 sm:pl-16 sm:pr-16 ">
+    <div className="bg-black text-white pb-20 pl-4 pr-4 lg:pl-16 lg:pr-16 md:pl-16 md:pr-16 sm:pl-16 sm:pr-16 ">
       {/* HEADING */}
 
       <div className="flex sm:justify-between item-center flex-wrap justify-center lg:pl-16 lg:pr-16">
         <div>
-      <h1 className=" font-bold text-white text-3xl pt-20 w-[100%]">
+      <h1 className=" font-bold text-white text-[32px] md:text-[60px]  pt-20 w-[100%]">
         Latest Article <br/>
       </h1>
       </div>
       
-      <div className="mt-20">
+      <div className="mt-20 lg:mt-24">
                 <button
                   onMouseEnter={handleMouseEnter}
                   onMouseLeave={handleMouseLeave}
@@ -131,11 +131,11 @@ export default function Article() {
               >
                 {item.Field}
               </p>
-              <p className="text-[12px] pt-1">{item.Time}</p>
+              <p className="text-[16px] pt-1">{item.Time}</p>
             </div>
             <div>
-              <p className="pl-4 pt-2">{item.Title}</p>
-              <p className={`pt-2 pl-4 text-[14px]`}>{item.Description}</p>
+              <p className="pl-4 pt-2 text-[18px]">{item.Title}</p>
+              <p className={`pt-2 pl-4 text-[16px]`}>{item.Description}</p>
             </div>
 
             <div className={`${idx === 0 ? "pt-2" : "pt-[20px]"}`}>

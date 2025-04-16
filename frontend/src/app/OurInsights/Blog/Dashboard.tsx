@@ -85,8 +85,8 @@ export default function Dashboard() {
   return (
     <div className="bg-black text-white pb-20 px-4 lg:px-16">
       <div className="text-center">
-        <h1 className="font-bold text-xl">Industry Insights Dashboard</h1>
-        <p className="pt-4 pb-4">Track Key metrics and industry growth indicators</p>
+        <h1 className="font-bold text-[32px] md:text-[60px]">Industry Insights Dashboard</h1>
+        <p className="pt-4 pb-4 md:text-[24px] text-[16px]">Track Key metrics and industry growth indicators</p>
       </div>
 
       {/* First row */}

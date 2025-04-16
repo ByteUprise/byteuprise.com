@@ -30,7 +30,7 @@ const JoinProcess = () => {
   return (
     <section className="px-[20px] md:px-[105px] my-20">
         <div className="flex flex-col items-center gap-2">
-        <p className='text-center text-[#8C52FF] text-[16px]  md:text-2xl mb-4'>Application Process</p>
+        <p className='text-center text-[#8C52FF] text-[24px]  md:text-2xl mb-4'>Application Process</p>
           <h1 className="text-white text-[32px] md:text-4xl  font-bold mb-16">
             How to Join Us
           </h1>

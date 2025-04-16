@@ -20,8 +20,8 @@ const UIUXDesignPage: React.FC = () => {
       <div className="bg-black text-white font-sans">
         <div className="flex flex-col md:flex-row items-center justify-between px-[20px] md:px-[105px]">
           <div className="md:w-1/2 text-center md:text-left mt-16 md:mt-[-146px] p-8">
-            <h1 className=" text-[32px] md:text-7xl font-bold mb-6">UI/UX Design</h1>
-            <p className="mt-4 mb-4 text-justify md:text-2xl text-[16px] text-gray-300">
+            <h1 className=" lg:text-[70px] md:text-[60px] text-[40px] font-bold mb-6">UI/UX Design</h1>
+            <p className="mt-4 mb-4 text-justify lg:text-[24px] md:text-[24px] text-[16px] text-gray-300">
             ByteUprise offers professional UI/UX design services that boost user engagement, improve conversions, and create seamless digital experiences. Our team designs user-friendly interfaces for websites, mobile apps, and web applications using the latest design trends and tools. As a leading UI/UX design company, we focus on usability, responsiveness, and customer satisfaction to help your brand stand out online. Get high-quality UI/UX solutions tailored to your business goals and audience needs.            </p>
           </div>
 
@@ -39,7 +39,7 @@ const UIUXDesignPage: React.FC = () => {
         </div>
 
         <div className="text-center mt-6 bg-black py-8">
-          <h2 className="text-[32px] md:text-5xl p-5 mb-16 font-bold text-white">Streamlining the Development Journey</h2>
+          <h2 className=" lg:text-[60px] md:text-[50px] text-[32px] p-5 mb-16 font-bold text-white">Streamlining the Development Journey</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-8 px-[20px] md:px-[105px]">
             {/* Card 1 */}
             <div className="p-4 bg-white rounded-lg shadow-2xl hover:bg-gradient-to-br bg-[length:170%] hover:bg-[length:100%] from-white via-white to-[#8357DA] transition-all duration-300 ease-in-out">
@@ -134,11 +134,11 @@ const UIUXDesignPage: React.FC = () => {
 
         {/* Serving Every Industry */}
         <div className="mt-16 bg-black text-white py-8 mb-16">
-  <h2 className="text-center text-[32px] md:text-5xl font-bold py-4">Serving Every Industry</h2>
-  <p className="text-center text-gray-200 mt-2 py-2 text-[16px] md:text-3xl">
+  <h2 className="text-center  lg:text-[60px] md:text-[50px] text-[32px] font-bold py-4">Serving Every Industry</h2>
+  <p className="text-center text-gray-200 mt-2 py-2  lg:text-[24px] md:text-[24px] text-[16px]">
     We have been successfully serving every industry.
   </p>
-  <p className="text-center text-gray-300 md:text-lg text-[16px] mt-1 py-2">
+  <p className="text-center text-gray-300 lg:text-[24px] md:text-[24px] text-[16px] mt-1 py-2">
     Trust our design process to enhance your brand&apos;s perception.
   </p>
   <div className="space-y-8 py-8 px-[20px] md:px-[105px] md:py-32 gap-8">

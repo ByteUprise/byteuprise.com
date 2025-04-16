@@ -68,7 +68,7 @@ export default function Featured() {
 
       <div className="flex  flex-wrap   gap-5 lg:pl-16 lg:pr-16 justify-center pt-10 ">
         <div>
-          <h1 className="text-xl font-bold text-center  sm-pt-0 pt-5 md:text-center sm:text-center">
+          <h1 className="text-[32px] md:text-[60px] font-bold text-center  sm-pt-0 pt-5 md:text-center sm:text-center">
             Featured
           </h1>
           {featuredData.map((item, idx) => (
@@ -86,10 +86,10 @@ export default function Featured() {
                 />
               </div>
               <div className="flex gap-4 pl-4 pt-4">
-                <p className="text-[10px]">{item.date}</p>
-                <p className="text-[10px] text-[#8C52FF]">{item.title}</p>  
+                <p className="text-[16px]">{item.date}</p>
+                <p className="text-[18px] text-[#8C52FF]">{item.title}</p>  
               </div>
-              <p className="pl-4 pt-1 pb-3 text-sm font-bold ">
+              <p className="pl-4 pt-1 pb-3 text-[16px] font-bold ">
                 {item.description}
                 <span>
                   <FaArrowRight className="inline ml-2" />
@@ -102,14 +102,14 @@ export default function Featured() {
         {/* NEWS DIV */}
 
         <div className="">
-          <h1 className="text-xl font-bold text-center sm:text-start sm:mt-5">
+          <h1 className="text-[32px] md:text-[60px] font-bold text-center sm:text-start sm:mt-5">
             More News
           </h1>
 
           {newsData.map((item, idx) => (
             <div
               key={idx}
-              className="h-[250px] w-[375px]  bg-custom-gradient-2 hover:bg-custom-gradient  mt-[13px] ml-5 sm:ml-0  md:w-[500px] md:h-[250px] lg:w-[400px] "
+              className="md:h-[250px] w-[375px]  bg-custom-gradient-2 hover:bg-custom-gradient  mt-[13px] ml-5 sm:ml-0  md:w-[500px] md:h-[250px] lg:w-[400px] "
             >
               <div className="">
                 <Image
@@ -122,11 +122,11 @@ export default function Featured() {
               </div>
               <div className="flex gap-4">
                 <p className="text-[10px] pt-2 pl-2">{item.date}</p>
-                <p className="text-[10px] text-[#8C52FF] pt-2 pl-1">
+                <p className="text-[18px] text-[#8C52FF] pt-2 pl-1">
                   {item.title}
                 </p>
               </div>
-              <p className="pt-3 pl-2 text-sm font-bold">
+              <p className="pt-3 pl-2 text-[16px] font-bold">
                 {item.description}
                 <span>
                   <FaArrowRight className="inline ml-2" />

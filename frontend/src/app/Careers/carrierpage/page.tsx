@@ -28,8 +28,8 @@ export default function Home() {
        {/* ============================== Hero Section ============================== */}
        <div className="flex flex-col md:flex-row items-center gap-6 max-w-6xl mx-auto mt-32">
          <div className="flex-1">
-           <h2 className="text-[32px] lg:text-[60px] font-bold TEAMS lg:text-start md:text-start text-center">Build <br /><span className="text-white">for everyone</span></h2>
-           <p className="my-4 lg:text-start md:text-start text-center">Find your next job at <span className="TEAMS font-bold">ByteUprise</span></p>
+           <h2 className="lg:text-[70px] md:text-[60px] text-[40px] font-bold TEAMS lg:text-start md:text-start text-center">Build <br /><span className="text-white">for everyone</span></h2>
+           <p className="my-4 lg:text-start md:text-start text-center lg:text-[24px] md:text-[24px] text-[16px]  ">Find your next job at <span className="TEAMS font-bold">ByteUprise</span></p>
  
            {/* Search Bar */}
            <div className="p-4 rounded-xl my-4 Search mt-8 ">

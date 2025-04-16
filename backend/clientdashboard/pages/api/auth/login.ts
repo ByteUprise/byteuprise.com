@@ -13,13 +13,21 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
     // Connect to clientDB
     const clientDB = await connectDB(process.env.MONGODB_URI as string, "clientDB");
 
-    // Define the User model
-    const User = clientDB.model("User", new mongoose.Schema({
-      clientId: String,
-      name: String,
-      email: String,
-      password: String,
-    }));
+    // Define or reuse User model
+    const User =
+      clientDB.models.User ||
+      clientDB.model(
+        "User",
+        new mongoose.Schema(
+          {
+            clientId: String,
+            name: String,
+            email: String,
+            password: String,
+          },
+          { collection: "users" }
+        )
+      );
 
     const { email, password } = req.body;
 
@@ -34,13 +42,13 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
       return res.status(401).json({ message: "Invalid credentials" });
     }
 
-    const isMatch = await bcrypt.compare(password, user.password || "");
+    const isMatch = await bcrypt.compare(password, user.password);
 
     if (!isMatch) {
       return res.status(401).json({ message: "Invalid credentials" });
     }
 
-    // Use clientId instead of _id
+    // Generate JWT token with clientId
     const token = jwt.sign(
       { clientId: user.clientId, name: user.name },
       process.env.JWT_SECRET!,
@@ -48,7 +56,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
     );
 
     return res.status(200).json({ clientId: user.clientId, name: user.name, token });
-  } catch (error) {
-    return res.status(500).json({ message: "Error processing request" });
+  } catch (error: any) {
+    return res.status(500).json({ message: error.message });
   }
 }

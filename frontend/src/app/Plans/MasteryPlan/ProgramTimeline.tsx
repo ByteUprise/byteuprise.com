@@ -4,7 +4,7 @@ import Image from "next/image";
 export default function ProgramTimeline() {
   return (
     <div className="bg-black text-white pb-[8rem] px-[20px] md:px-[105px]">
-      <h1 className="text-center font-bold text-3xl">Program Timeline</h1>
+      <h1 className="text-center font-bold lg:text-[60px] md:text-[50px] text-[32px] ">Program Timeline</h1>
 
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
         <div className="rounded-[15px]  mt-[2.5rem] p-8 border  bg-custom-gradient-2 hover:bg-custom-gradient border-[#8C52FF80]">

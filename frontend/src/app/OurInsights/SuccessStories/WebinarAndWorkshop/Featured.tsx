@@ -114,7 +114,7 @@ const Featured = () => {
 
   return (
     <div className="flex flex-col gap-4 p-5 bg-black">
-      <h1 className="text-center pt-10 text-3xl font-bold text-white pb-20">
+      <h1 className="text-center pt-10 lg:text-[50px] md:text-[50px] text-[32px] font-bold text-white pb-20">
         Featured Past Webinar
       </h1>
       {/* Scroll Container */}
@@ -123,24 +123,24 @@ const Featured = () => {
         className="flex overflow-x-auto gap-4 scrollbar-hide scroll-smooth flex-nowrap snap-x w-full h-[auto] sm:pl-16 "
       >
         {webinars.map((webinar) => (
-          <div key={webinar.id} className="flex p-2 m-8  ">
+          <div key={webinar.id} className="flex  p-2 md:m-8  ">
             <div
-              className="  h-auto w-full  flex-shrink-0  sm:w-[600px] md:w-[750px] lg:w-[900px]
-            rounded-lg flex items-center justify-center snap-center shadow-md
+              className="  h-auto w-full  flex-shrink-0  md:w-[750px] lg:w-[900px]
+            rounded-lg flex md:flex-row flex-col-reverse items-center justify-center snap-center shadow-md
             hover:shadow-lg transition-shadow bg-black text-white border border-white pb-5"
             >
-              <div className="h-[100%] w-[50%]">
-                <p className=" pl-8 pt-5 text-sm sm:text-base md:text-xl">
+              <div className=" md:w-[50%] py-2 px-16 md:px-2">
+                <p className=" md:pl-8 pt-2 md:pt-5 text-sm sm:text-base md:text-xl">
                   {webinar.description}
                 </p>
-                <p className="pl-8 pt-5">Guest speaker</p>
-                <p className="pl-8 text-[#8C52FF] text-xl font-bold">
+                <p className="md:pl-8 pt-2 md:pt-5">Guest speaker</p>
+                <p className="md:pl-8 text-[#8C52FF] text-xl font-bold">
                   {webinar.speaker}
                 </p>
 
-                <div className="flex item-center mt-7 gap-5  ">
+                <div className="flex md:flex-row flex-col item-center mt-2 md:mt-7 gap-5  ">
                   <div className="">
-                    <p className="pl-8 flex items-center gap-2">
+                    <p className="md:pl-8 flex items-center gap-2">
                       {webinar.date.split(" ")[0]} {/* "Mon" */}
                       <span className="text-3xl text-white font-bold">
                         {webinar.date.split(" ")[1]} {/* "12" */}
@@ -150,7 +150,7 @@ const Featured = () => {
                       </span>
                     </p>
 
-                    <p className="ml-8 bg-[#8C52FF] px-4 py-1 text-white rounded-md">
+                    <p className="md:ml-8 bg-[#8C52FF] px-4 py-1 text-white rounded-md">
                       {webinar.time}
                     </p>
                   </div>
@@ -161,7 +161,7 @@ const Featured = () => {
                       onMouseLeave={handleMouseLeave}
                       className="group relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] 
                         px-5 py-2 rounded-s-full rounded-e-full m-2 transition-all duration-300 overflow-hidden 
-                        text-[#8C52FF] hover:text-white sm:px-3 sm:py-1 sm:text-sm text-[10px] text-[16px] font-semibold leading-[24px]"
+                        text-[#8C52FF] hover:text-white sm:px-3  sm:text-sm text-[10px]"
                     >
                       <span className="ripple absolute w-3 h-3 bg-white/20 rounded-full -translate-x-1/2 -translate-y-1/2"></span>
                       {webinar.buttonText}
@@ -170,13 +170,13 @@ const Featured = () => {
                   </div>
                 </div>
               </div>
-              <div className="flex justify-center sm:justify-start p-2 sm:p-2 h-100 w-100 ">
+              <div className="flex  justify-center sm:justify-start p-2 sm:p-2 h-100 w-100 ">
                 <Image
                   src={webinar.imageUrl}
                   alt="marketingImg"
                   height={300}
                   width={420}
-                  className="pl-10 pt-1  "
+                  className="md:pl-10 pt-1  "
                 />
               </div>
             </div>

@@ -41,7 +41,7 @@ const Faq = () => {
   };
   return (
     <section className="px-[20px] md:px-[105px] py-20">
-    <p className="text-white  text-center text-[24px] md:text-4xl">
+    <p className="text-white  text-center lg:text-[60px] md:text-[50px] text-[32px]">
       Any Questions? Answered.
     </p>
     <h1 className="text-white text-center text-[32px] md:text-4xl  font-bold mb-16 font-Neue Montreal">

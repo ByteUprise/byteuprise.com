@@ -91,7 +91,7 @@ const OurTeam = () => {
         <section className='px-[20px] md:px-[105px] mb-24'>
             <h1 className='text-white text-center font-bold lg:text-5xl  text-[32px] mb-12 md:mb-24 mt-16'>Our Vision</h1>
             <div className='grid grid-cols-1 md:grid-cols-2 gap-16'>
-                <p className='lg:text-2xl text-justify text-[16px] text-center'>We will empower the brands to create meaningful connections with their
+                <p className='lg:text-2xl text-justify text-[16px]'>We will empower the brands to create meaningful connections with their
                      audiences in the digital world arising now and later. Our sights are aimed at improving brand engagement, digital transformation, and user experience by
                      using advanced technology and original ideas.</p>
                 <div className='flex flex-col md:flex-row gap-20 md:pl-0 md:ml-0 pl-2 ml-16'>

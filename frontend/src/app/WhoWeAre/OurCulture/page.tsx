@@ -77,10 +77,10 @@ const Culture = () => {
       
       {/* Text Section */}
       <div className="px-8 md:w-1/2 order-2 md:order-1 mt-6 md:mt-0">
-        <h1 className="lg:text-6xl text-[32px] text-white font-bold">
+        <h1 className="lg:text-[60px] text-[32px] text-white font-bold">
           Our Culture
         </h1>
-        <p className="text-white lg:text-2xl text-[16px] mt-4 text-justify">
+        <p className="text-white lg:text-[24px] text-[16px] mt-4 text-justify">
         At ByteUprise, we thrive on determination, collaboration, and continuous growth. Our team embraces challenges with bravery, shaping a bold future together.
         </p>
       </div>
@@ -102,8 +102,8 @@ const Culture = () => {
 <div className="h-[5px] md:h-[200px]"></div> 
 
 <section className='relative md:px-16 mt-12 md:mt-[-80px] pb-16'>
-  <h1 className='lg:text-6xl text-white text-center font-bold text-[32px]'>Pillars of Strength</h1>
-  <p className='text-white lg:text-2xl text-[18px] text-center mt-4 px-4'>
+  <h1 className='lg:text-[60px] text-white text-center font-bold text-[32px]'>Pillars of Strength</h1>
+  <p className='text-white lg:text-[24px] text-[16px] text-center mt-4 px-4'>
     Our pillars are the reason we’re shaping the industry. Our pillars are the reason we’re unstoppable.
   </p>
   
@@ -112,13 +112,13 @@ const Culture = () => {
     {pillars.map((pillar, index) => (
       <div
         key={index}
-        className="flex flex-col items-center w-full max-w-[340px] h-[400px] rounded-2xl bg-gradient-to-br from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out border-2 border-gray-400 mx-auto"
+        className="flex flex-col items-center w-full max-w-[340px] h-[300px] md:h-[400px] rounded-2xl bg-gradient-to-br from-black via-black to-[#8357DA] transition-all duration-300 ease-in-out border-2 border-gray-400 mx-auto"
       >
         <div className="text-7xl w-[80px] h-[80px] mb-3 text-[#8C52FF] flex justify-center items-center pt-6">
           {pillar.icon}
         </div>
-        <h3 className="text-lg font-semibold mb-2 pt-6">{pillar.title}</h3>
-        <p className='text-center pt-4 text-[14px] px-4'>{pillar.description}</p>
+        <h3 className="text-[18px] font-semibold mb-2 pt-6">{pillar.title}</h3>
+        <p className='text-center pt-4 text-[16px] px-4'>{pillar.description}</p>
       </div>
     ))}
   </div>
@@ -127,10 +127,10 @@ const Culture = () => {
 
          <section className="p-8 md:p-16">
                 <div className="flex flex-col items-center gap-2">
-                  <h1 className="text-white lg:text-[50px]  text-[32px] font-bold mb-4">
+                  <h1 className="text-white lg:text-[60px]  text-[32px] font-bold mb-4">
                   What we stand for
                   </h1>
-                  <p className='text-center  text-[24px] mb-16'>To support our goal, we operate under 3 pillars. Each one is integral to our company culture and how we operate.</p>
+                  <p className='text-center  md:text-[24px] text-[16px] mb-16'>To support our goal, we operate under 3 pillars. Each one is integral to our company culture and how we operate.</p>
                 </div>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                   {values.map((item, index) => (
@@ -142,7 +142,7 @@ const Culture = () => {
                       <div className="realative z-10 ">
                         <Image src={item.image} alt='work' width={470} height={10} className='h-[200px] rounded-tl-[15px] rounded-tr-[15px] sm:w-[100%] md:h'></Image>
                         <div className='p-6'>
-                        <h1 className="text-white-400  lg:text-[32px] text-[24px]font-bold mb-4 ">
+                        <h1 className="text-white-400  lg:text-[24px] text-[18px] font-bold mb-4 ">
                           {item.title}
                         </h1>
                         <p className="text-white-300 mb-8 text-[16px]">{item.description}</p>
@@ -153,10 +153,10 @@ const Culture = () => {
                 </div>
               </section>
               <section className='relative  mb-16 px-4 md:px-16 '>
-                <h1 className='lg:text-5xl md:text-6xl text-center font-bold mb-16 text-[32px]'>Social Responsibility</h1>
+                <h1 className=' md:text-[60px] text-center font-bold mb-16 text-[32px]'>Social Responsibility</h1>
                 <div className='relative flex flex-col md:flex-row items-center md:px-32'>
                 <div className='bg-[#8C52FF] py-4 md:py-8 pl-4 md:pl-16 pr-4 md:pr-24 rounded-2xl'>
-                <p className='text-white lg:text-xl text-[16px]'>
+                <p className='text-white lg:text-[24px] text-[16px]'>
                      ByteUprise is committed to supporting philanthropic efforts
                     to benefit children and families in both the United States
                      and India, including social programs, medical causes, and
@@ -165,7 +165,7 @@ const Culture = () => {
                      believes in elevating our shared responsibility to give back
                      and benefit our communities:
                   </p>
-                <ul className="list-disc pl-8 lg:text-xl text-16px]">
+                <ul className="list-disc pl-8 lg:text-[24px] text-[16px]">
                      <li>
                        Donated medical equipment, PPE for healthcare personnel,
                        and food for patients to multiple medical facilities in

@@ -26,7 +26,7 @@ function HeroSection() {
 
   return (
     <section className="max-w-7xl mx-auto text-center mb-16 px-[20px] md:px-[105px]">
-      <h1 className="lg:text-[59px] text-[32px] md:text-5xl font-bold mb-6">Services and Technologies</h1>
+      <h1 className="lg:text-[60px] md:text-[50px] text-[32px] font-bold mb-6">Services and Technologies</h1>
       <div className="relative">
         {showSearch ? (
           <div className="relative ">
@@ -209,7 +209,7 @@ export default function Page() {
       <ServicesGrid />
 
       <section className="max-w-8xl  mx-auto my-24 text-center mb-2">
-        <h2 className="lg:text-[59px] text-[32px] md:text-5xl font-bold mb-16 ">
+        <h2 className="lg:text-[60px] md:text-[50px] text-[32px] font-bold mb-16 ">
           Where Technology Meets Business Excellence
         </h2>
         

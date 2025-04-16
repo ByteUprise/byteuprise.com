@@ -23,7 +23,7 @@ export default function Journey() {
   return (
     <div className="bg-black text-white pb-5 pt-[10rem] px-[20px] md:px-[105px]">
       <div className="min-h-[750px] border-2 sm:border-4 md:border-2 border-[#8C52FF] rounded-[50px] py-[6rem] bg-custom-gradient-2 hover:bg-custom-gradient">
-        <h1 className="text-center font-bold text-[32px] md:text-5xl">
+        <h1 className="text-center font-bold lg:text-[60px] md:text-[50px] text-[32px]">
           Start Your Web Development Journey Today
         </h1>
 

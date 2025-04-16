@@ -41,11 +41,11 @@ export default function InternshipSection() {
           <div className="max-w-[80rem] mx-auto flex flex-col md:flex-row items-center gap-10">
             {/* Text Content */}
             <div className="md:w-1/2 text-center md:text-left">
-              <h2 className="lg:text-4xl text-[32px] md:text-6xl font-bold text-[#8C52FF]">Free Internship</h2>
-              <p className="text-[#8C52FF] mt-6 lg:text-2xl text-[24px] md:text-3xl">
+              <h2 className="lg:text-[70px] md:text-[60px] text-[40px] font-bold text-[#8C52FF]">Free Internship</h2>
+              <p className="text-[#8C52FF] mt-6 lg:text-[24px] md:text-[24px] text-[16px]">
                 Internships in business, engineering <br className="hidden md:block" /> and technology, and more
               </p>
-              <p className="text-lg md:text-xl text-white mt-4">
+              <p className="lg:text-[24px] md:text-[24px] text-[16px] text-white mt-4">
                 You can explore all open internships on the Google <br className="hidden md:block" /> Careers site.
               </p>
               <Link href="/internships/all" className="block mt-4">

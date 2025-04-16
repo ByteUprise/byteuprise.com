@@ -40,7 +40,7 @@ export default function Faqs() {
 
   return (
     <div className="bg-black pb-20 px-[20px] md:px-[105px]">
-      <h2 className="text-center text-4xl pt-20 pb-4 text-white">
+      <h2 className="text-center lg:text-[50px] md:text-[50px] text-[32px] pt-20 pb-4 text-white">
         Frequently Asked Question
       </h2>
 

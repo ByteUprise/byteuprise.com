@@ -25,11 +25,11 @@ export default function plan() {
 
   return (
     <div className="bg-black text-white px-[20px] md:px-[105px] mt-32">
-      <h1 className="lg:text-[70px] text-[32px] md:text-[70px] text-center font-bold lg:font-semibold">
+      <h1 className=" lg:text-[70px] md:text-[60px] text-[40px] text-center font-bold lg:font-semibold">
         Mastery Plan
       </h1>
 
-      <p className="text-left text-[16px] md:text-xl">
+      <p className="text-left lg:text-[24px] md:text-[24px] text-[16px] md:text-xl">
       Master web development fundamentals in just 6 months with our intensive, hands-on program designed for beginners.
   This plan offers a comprehensive curriculum that covers everything from the basics to advanced concepts in web development.
   You&apos;ll work on complex, real-world projects that help you develop critical problem-solving skills and gain practical experience.

@@ -83,7 +83,7 @@ const Internship: React.FC = () => {
       <Hero />
 
       <section className="text-center bg-black py-5  md:px-[105px]">
-        <h2 className="text-[26px] font-bold mb-4 text-white">
+        <h2 className=" text-[24px] font-bold mb-4 text-white">
           Our students placed in company
         </h2>
         <Morquee1 />
@@ -94,7 +94,7 @@ const Internship: React.FC = () => {
           <button className="border-2 border-solid text-[14px] text-center md:text-[22px]  border-[#A5A5A5] px-[16px] py-[18px] rounded-full  text-white">
             Internship Domain
           </button>
-          <h1 className="text-white lg:text-[60px] text-[24px]  md:text-[59.97px] font-bold mt-10">
+          <h1 className="text-white lg:text-[60px] md:text-[50px] text-[32px]  font-bold mt-10">
             More About Internships
           </h1>
         </div>
@@ -107,7 +107,7 @@ const Internship: React.FC = () => {
           <button className=" border-2 border-solid  border-[#A5A5A5] px-6 py-4 rounded-full  text-white ">
             Internships
           </button>
-          <h1 className="text-white lg:text-[59px] text-[32px] md:text-4xl font-bold mt-10">
+          <h1 className="text-white lg:text-[60px] md:text-[50px] text-[32px] font-bold mt-10">
             Internship Durations and Plans
           </h1>
         </div>
@@ -191,7 +191,7 @@ const Internship: React.FC = () => {
 
       {/* student testimonals */}
       <section className="px-[20px] md:px-[105px] mt-16">
-        <h1 className="text-white text-center lg:text-[59px] text-[32px] md:text-4xl font-montreal font-bold pb-16">
+        <h1 className="text-white text-center lg:text-[60px] md:text-[50px] text-[32px] font-montreal font-bold pb-16">
           Students Testimonials
         </h1>
         <div className="flex flex-col md:flex-row gap-4">

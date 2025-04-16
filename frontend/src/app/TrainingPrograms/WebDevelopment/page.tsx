@@ -32,7 +32,7 @@ const WebDevelopmentCoursePage: React.FC = () => {
       <div className="flex flex-col md:flex-row items-center justify-between px-[20px] md:px-[105px]">
         {/* Left Side: Text Content */}
         <div className="md:w-1/2 text-center md:text-left text-top mt-16 md:mt-[-128]">
-          <h1 className="lg:text-[60px] text-[32px] text-center md:text-left md:text-6xl font-bold mb-8">
+          <h1 className="lg:text-[70px] md:text-[60px] text-[40px] text-center md:text-left  font-bold mb-8">
             Become a <span className="text-purple-600"><br />Web Developer</span>
           </h1>
           <p className="mt-4 mb-4 lg:text-[24px] text-[16px] text-center md:text-left md::text-xl text-gray-300 ">
@@ -57,7 +57,7 @@ const WebDevelopmentCoursePage: React.FC = () => {
 
       {/* Program Highlights Section */}
       <div className=" px-[20px] md:px-[105px] py-16 bg-black">
-        <h2 className="text-[32px] md:text-4xl font-bold text-center text-white">Program Highlights</h2>
+        <h2 className="lg:text-[60px] md:text-[50px] text-[32px] font-bold text-center text-white">Program Highlights</h2>
         <p className="mt-6 text-center text-white text-[16px] md:text-lg">
           Master both front-end and back-end development to build professional-grade websites.
         </p>
@@ -173,7 +173,7 @@ const WebDevelopmentCoursePage: React.FC = () => {
 
       {/* Course Details Section */}
       <div className="py-16 bg-black px-[20px] md:px-[105px]">
-        <h2 className="text-[32px] md:text-4xl font-bold text-center text-white">
+        <h2 className="lg:text-[60px] md:text-[50px] text-[32px] font-bold text-center text-white">
           Web Development Course Details
         </h2>
         <p className="mt-4 text-white text-center md:text-left max-w-7xl mx-auto md:p-6 text-[16px] md:text-2xl mb-20">

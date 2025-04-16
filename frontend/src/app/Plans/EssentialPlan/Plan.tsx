@@ -25,11 +25,11 @@ export default function plan() {
 
   return (
     <div className="bg-black text-white px-[20px] md:px-[105px] mt-32">
-      <h1 className="lg:text-[70px] text-[32px] md:text-[70px] text-center font-bold lg:font-semibold">
+      <h1 className="lg:text-[70px] md:text-[60px] text-[40px] text-center font-bold lg:font-semibold">
         Essential Plan
       </h1>
 
-      <p className="text-left text-[16px] md:text-xl">
+      <p className="text-left lg:text-[24px] md:text-[24px] text-[16px] md:text-xl">
         Web development fundamentals in just one month with our intensive, hands-on program designed for beginners. Gain in-depth knowledge, work on real-world projects, and develop problem-solving skills. Our expert-led curriculum ensures you stay on track with interactive lessons, practical exercises, and personalized mentorship. Whether you&apos;re starting fresh or looking to refine your skills, this program will accelerate your journey. Build confidence, enhance creativity, and open doors to exciting opportunities. Enroll now and take your first step toward a successful tech career!
       </p>
 

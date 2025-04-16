@@ -9,7 +9,8 @@ export default function Skills() {
       <div
         className="min-h-[550px] overflow-hidden"
       >
-        <h1 className="text-center pt-4 lg:font-semibold font-bold text-[32px]">
+        <h1 className="text-center pt-4 lg:font-semibold font-bold ] lg:text-[60px] md:text-[50px] text-[32px]
+">
           Skills Development
         </h1>
         <p className="text-center text-[16px] pt-4 pb-4">
