@@ -40,7 +40,7 @@ export const EBooks: CollectionConfig = {
       label: 'E-Book URL',
       description: 'Link to read or download the e-book',
     },
-  ],
+  ], 
   hooks: {
     afterChange: [
       ({ doc, req }) => {
