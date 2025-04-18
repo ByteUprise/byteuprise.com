@@ -75,6 +75,8 @@ export interface Config {
     blogs: Blog;
     media: Media;
     webinar: Webinar;
+    'learning-materials': LearningMaterial;
+    ebooks: Ebook;
     'payload-locked-documents': PayloadLockedDocument;
     'payload-preferences': PayloadPreference;
     'payload-migrations': PayloadMigration;
@@ -89,6 +91,8 @@ export interface Config {
     blogs: BlogsSelect<false> | BlogsSelect<true>;
     media: MediaSelect<false> | MediaSelect<true>;
     webinar: WebinarSelect<false> | WebinarSelect<true>;
+    'learning-materials': LearningMaterialsSelect<false> | LearningMaterialsSelect<true>;
+    ebooks: EbooksSelect<false> | EbooksSelect<true>;
     'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
     'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
     'payload-migrations': PayloadMigrationsSelect<false> | PayloadMigrationsSelect<true>;
@@ -339,6 +343,36 @@ export interface Webinar {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "learning-materials".
+ */
+export interface LearningMaterial {
+  id: string;
+  title: string;
+  description: string;
+  format: 'video' | 'article' | 'exercise';
+  level: 'Beginner' | 'Intermediate' | 'Advanced';
+  duration?: string | null;
+  thumbnail: string | Media;
+  ctaText?: string | null;
+  ctaLink?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "ebooks".
+ */
+export interface Ebook {
+  id: string;
+  title: string;
+  author: string;
+  coverImage: string | Media;
+  url: string;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "payload-locked-documents".
  */
 export interface PayloadLockedDocument {
@@ -375,6 +409,14 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'webinar';
         value: string | Webinar;
+      } | null)
+    | ({
+        relationTo: 'learning-materials';
+        value: string | LearningMaterial;
+      } | null)
+    | ({
+        relationTo: 'ebooks';
+        value: string | Ebook;
       } | null);
   globalSlug?: string | null;
   user: {
@@ -576,6 +618,34 @@ export interface WebinarSelect<T extends boolean = true> {
         url?: T;
         video?: T;
       };
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "learning-materials_select".
+ */
+export interface LearningMaterialsSelect<T extends boolean = true> {
+  title?: T;
+  description?: T;
+  format?: T;
+  level?: T;
+  duration?: T;
+  thumbnail?: T;
+  ctaText?: T;
+  ctaLink?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "ebooks_select".
+ */
+export interface EbooksSelect<T extends boolean = true> {
+  title?: T;
+  author?: T;
+  coverImage?: T;
+  url?: T;
   updatedAt?: T;
   createdAt?: T;
 }

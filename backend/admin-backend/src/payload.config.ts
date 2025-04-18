@@ -19,7 +19,8 @@ import { ClientResources } from './collections/Client-Resources';
 import Blogs from './collections/Blogs';
 import { Media } from './collections/Media';
 import Webinars from './collections/webinar';
-
+import LearningMaterial from './collections/learningmaterial';
+import EBooks from './collections/ebooks';
 // Resolve file paths
 const filename = fileURLToPath(import.meta.url);
 const dirname = path.dirname(filename);
@@ -69,7 +70,9 @@ export default buildConfig({
     SEO,
     Blogs,
     Media,
-    Webinars
+    Webinars,
+    LearningMaterial,
+    EBooks,
   ],
   editor: lexicalEditor(),
   secret: process.env.PAYLOAD_SECRET || '',
