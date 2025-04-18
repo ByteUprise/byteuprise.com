@@ -21,6 +21,8 @@ import { Media } from './collections/Media';
 import Webinars from './collections/webinar';
 import LearningMaterial from './collections/learningmaterial';
 import EBooks from './collections/ebooks';
+import Jobs from './collections/Jobs';
+import { runJob } from 'node_modules/payload/dist/queues/operations/runJobs/runJob';
 // Resolve file paths
 const filename = fileURLToPath(import.meta.url);
 const dirname = path.dirname(filename);
@@ -73,6 +75,7 @@ export default buildConfig({
     Webinars,
     LearningMaterial,
     EBooks,
+    Jobs,
   ],
   editor: lexicalEditor(),
   secret: process.env.PAYLOAD_SECRET || '',

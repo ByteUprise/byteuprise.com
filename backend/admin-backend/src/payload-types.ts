@@ -77,6 +77,7 @@ export interface Config {
     webinar: Webinar;
     'learning-materials': LearningMaterial;
     ebooks: Ebook;
+    jobs: Job;
     'payload-locked-documents': PayloadLockedDocument;
     'payload-preferences': PayloadPreference;
     'payload-migrations': PayloadMigration;
@@ -93,6 +94,7 @@ export interface Config {
     webinar: WebinarSelect<false> | WebinarSelect<true>;
     'learning-materials': LearningMaterialsSelect<false> | LearningMaterialsSelect<true>;
     ebooks: EbooksSelect<false> | EbooksSelect<true>;
+    jobs: JobsSelect<false> | JobsSelect<true>;
     'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
     'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
     'payload-migrations': PayloadMigrationsSelect<false> | PayloadMigrationsSelect<true>;
@@ -373,6 +375,24 @@ export interface Ebook {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "jobs".
+ */
+export interface Job {
+  id: string;
+  role: string;
+  location: string;
+  type: 'paid' | 'pending';
+  skills?:
+    | {
+        skill: string;
+        id?: string | null;
+      }[]
+    | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "payload-locked-documents".
  */
 export interface PayloadLockedDocument {
@@ -417,6 +437,10 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'ebooks';
         value: string | Ebook;
+      } | null)
+    | ({
+        relationTo: 'jobs';
+        value: string | Job;
       } | null);
   globalSlug?: string | null;
   user: {
@@ -646,6 +670,23 @@ export interface EbooksSelect<T extends boolean = true> {
   author?: T;
   coverImage?: T;
   url?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "jobs_select".
+ */
+export interface JobsSelect<T extends boolean = true> {
+  role?: T;
+  location?: T;
+  type?: T;
+  skills?:
+    | T
+    | {
+        skill?: T;
+        id?: T;
+      };
   updatedAt?: T;
   createdAt?: T;
 }
