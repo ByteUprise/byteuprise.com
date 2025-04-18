@@ -36,7 +36,7 @@ export const EBooks: CollectionConfig = {
     {
       name: 'url',
       type: 'text',
-      required: true,
+      required: true,  
       label: 'E-Book URL',
       description: 'Link to read or download the e-book',
     },
