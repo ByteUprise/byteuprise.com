@@ -12,6 +12,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
     }, { collection: "users" }));
 
     const totalUsers = await User.countDocuments();
+    
 
     res.status(200).json({ success: true, totalUsers });
   } catch (error) {

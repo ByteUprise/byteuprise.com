@@ -7,6 +7,7 @@ interface Service {
   // Add other fields if needed
 }
 
+
 const serviceSchema = new mongoose.Schema({
   // Define minimal schema; extend as needed
   name: { type: String, required: false }, // Example field, adjust based on your data

@@ -2,6 +2,7 @@ import { NextApiRequest, NextApiResponse } from 'next';
 import connectDB from '../../../../lib/db';
 import mongoose, { Model, Connection } from 'mongoose';
 
+
 interface Resource {
   _id: mongoose.Types.ObjectId;
   title: string;

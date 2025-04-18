@@ -10,6 +10,7 @@ interface Webinar {
   isActive: boolean;
 }
 
+
 const webinarSchema = new mongoose.Schema({
   title: { type: String, required: true },
   startDate: { type: Date, required: true },

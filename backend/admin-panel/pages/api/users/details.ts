@@ -21,3 +21,4 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
     res.status(500).json({ success: false, message: "Error fetching user details" });
   }
 }
+

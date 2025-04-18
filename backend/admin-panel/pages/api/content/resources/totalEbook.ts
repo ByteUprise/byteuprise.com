@@ -2,6 +2,7 @@ import { NextApiRequest, NextApiResponse } from 'next';
 import connectDB from '../../../../lib/db';
 import mongoose, { Model } from 'mongoose';
 
+
 interface Ebook {
   _id: mongoose.Types.ObjectId;
   // Add other fields if needed
