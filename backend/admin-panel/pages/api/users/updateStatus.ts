@@ -3,11 +3,17 @@ import mongoose from 'mongoose';
 import connectDB from '../../../lib/db';
 
 const internshipApplicationSchema = new mongoose.Schema({
+  internshipId: { type: mongoose.Schema.Types.ObjectId, required: true },
+  studentId: { type: mongoose.Schema.Types.ObjectId, required: true },
+  name: { type: String, required: true },
+  email: { type: String, required: true },
+  qualification: { type: String, required: true },
   status: { 
     type: String, 
     enum: ['pending', 'approved', 'rejected'], 
     default: 'pending' 
   },
+  appliedAt: { type: Date, default: Date.now }
 }, { collection: 'internshipapplications' });
 
 export default async function handler(req: NextApiRequest, res: NextApiResponse) {
@@ -33,10 +39,13 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
     ).lean();
 
     if (!updatedApplication) {
-      return res.status(404).json({ error: 'Application not found' });
+      return res.status(404).json({ error: 'Internship application not found' });
     }
 
-    return res.status(200).json(updatedApplication);
+    return res.status(200).json({
+      message: 'Status updated successfully',
+      data: updatedApplication
+    });
   } catch (error) {
     console.error('API error:', error);
     return res.status(500).json({ error: 'Internal Server Error' });
