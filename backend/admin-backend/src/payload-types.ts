@@ -75,7 +75,6 @@ export interface Config {
     blogs: Blog;
     media: Media;
     webinar: Webinar;
-    ebooks: Ebook;
     'payload-locked-documents': PayloadLockedDocument;
     'payload-preferences': PayloadPreference;
     'payload-migrations': PayloadMigration;
@@ -90,7 +89,6 @@ export interface Config {
     blogs: BlogsSelect<false> | BlogsSelect<true>;
     media: MediaSelect<false> | MediaSelect<true>;
     webinar: WebinarSelect<false> | WebinarSelect<true>;
-    ebooks: EbooksSelect<false> | EbooksSelect<true>;
     'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
     'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
     'payload-migrations': PayloadMigrationsSelect<false> | PayloadMigrationsSelect<true>;
@@ -341,19 +339,6 @@ export interface Webinar {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "ebooks".
- */
-export interface Ebook {
-  id: string;
-  title: string;
-  author: string;
-  coverImage: string | Media;
-  url: string;
-  updatedAt: string;
-  createdAt: string;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "payload-locked-documents".
  */
 export interface PayloadLockedDocument {
@@ -390,10 +375,6 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'webinar';
         value: string | Webinar;
-      } | null)
-    | ({
-        relationTo: 'ebooks';
-        value: string | Ebook;
       } | null);
   globalSlug?: string | null;
   user: {
@@ -595,18 +576,6 @@ export interface WebinarSelect<T extends boolean = true> {
         url?: T;
         video?: T;
       };
-  updatedAt?: T;
-  createdAt?: T;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "ebooks_select".
- */
-export interface EbooksSelect<T extends boolean = true> {
-  title?: T;
-  author?: T;
-  coverImage?: T;
-  url?: T;
   updatedAt?: T;
   createdAt?: T;
 }
