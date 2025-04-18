@@ -12,6 +12,7 @@ export const connectDB = async (uri: string, dbName: string) => {
     console.log(`Using existing connection to ${dbName}`);
     return connections[dbName];
   }
+  
 
   try {
     const connection = await mongoose.createConnection(uri).asPromise();

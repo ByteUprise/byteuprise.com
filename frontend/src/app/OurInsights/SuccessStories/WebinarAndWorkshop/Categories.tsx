@@ -119,7 +119,7 @@ export default function Categories() {
                   <button
                     onMouseEnter={handleMouseEnter}
                     onMouseLeave={handleMouseLeave}
-                    className="group relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] px-5 sm:py-2  rounded-s-full rounded-e-full m-2 transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white text-[14px] sm:text-[12px] "
+                    className="group relative inline-block border-[1px] border-[#8C52FF] hover:bg-[#8C52FF] px-5 sm:py-2  rounded-s-full rounded-e-full m-2 transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white text-[14px] sm:text-[12px]  text-[16px] font-semibold leading-[24px]"
                   >
                     <span className="ripple absolute w-3 h-3 bg-white/20 rounded-full -translate-x-1/2 -translate-y-1/2  " ></span>
                     Register now

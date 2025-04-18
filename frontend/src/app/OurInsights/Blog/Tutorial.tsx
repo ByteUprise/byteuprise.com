@@ -91,11 +91,7 @@ export default function Tutorial() {
   return (
     <div className="bg-black text-white pb-20  justify-center pl-4 pr-4 lg:pl-16 lg:pr-16  md:pl-16 md:pr-16 sm:pl-16 sm:pr-16">
       {/* HEADING */}
-<<<<<<< HEAD
       <h1 className="text-center font-bold text-white text-[32px] md:text-[60px] pt-20">
-=======
-      <h1 className="text-center font-bold text-white lg:text-[70px] md:text-[60px] text-[40px] pt-20">
->>>>>>> 207dac55a869ba9b1512b60a1a956534aed04c47
         Top Rated Tutorial
       </h1>
 
@@ -129,7 +125,8 @@ export default function Tutorial() {
                 <button
                   onMouseEnter={handleMouseEnter}
                   onMouseLeave={handleMouseLeave}
-                  className="group relative inline-block border-[1px] text-[14px] md:text-[18px] border-[#8C52FF] hover:bg-[#8C52FF] px-5 py-2 rounded-s-full rounded-e-full m-2 transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white bottom-2 "
+                  className="group relative inline-block border border-[#8C52FF] hover:bg-[#8C52FF] px-5 py-2 rounded-s-full rounded-e-full m-2 transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white bottom-2 font-dm-sans font-bold text-[16.01px] leading-[21.35px] tracking-[0%]"
+
                 >
                   <span className="ripple absolute w-3 h-3 bg-white/20 rounded-full -translate-x-1/2 -translate-y-1/2 "></span>
                   Start Learning

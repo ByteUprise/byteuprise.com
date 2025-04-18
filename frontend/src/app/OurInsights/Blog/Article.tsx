@@ -93,11 +93,7 @@ export default function Article() {
 
       <div className="flex sm:justify-between item-center flex-wrap justify-center lg:pl-16 lg:pr-16">
         <div>
-<<<<<<< HEAD
       <h1 className=" font-bold text-white text-[32px] md:text-[60px]  pt-20 w-[100%]">
-=======
-      <h1 className=" font-bold text-white text-[40px] pt-20 w-[100%]">
->>>>>>> 207dac55a869ba9b1512b60a1a956534aed04c47
         Latest Article <br/>
       </h1>
       </div>
@@ -106,7 +102,8 @@ export default function Article() {
                 <button
                   onMouseEnter={handleMouseEnter}
                   onMouseLeave={handleMouseLeave}
-                  className="group relative inline-block  hover:bg-[#8C52FF] text-[14px] md:text-[18px] px-5 py-2 rounded-s-full border-2 border-gray-500 rounded-e-full m-2 transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white bottom-2 "
+                  className="group relative inline-block hover:bg-[#8C52FF] px-5 py-2 rounded-s-full border-2 border-gray-500 rounded-e-full m-2 transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white bottom-2 font-dm-sans font-bold text-[16.01px] leading-[21.35px] tracking-[0%]"
+
                 >
                   <span className="ripple absolute w-3 h-3 bg-white/20 rounded-full -translate-x-1/2 -translate-y-1/2 "></span>
                   View All Articles
@@ -146,7 +143,8 @@ export default function Article() {
                 <button
                   onMouseEnter={handleMouseEnter}
                   onMouseLeave={handleMouseLeave}
-                  className="group relative inline-block border-[1px] text-[14px] md:text-[18px] border-gray-400 hover:bg-[#8C52FF] px-5 py-2 rounded-s-full rounded-e-full m-2 transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white bottom-2 "
+                  className="group relative inline-block border-[1px] border-gray-400 hover:bg-[#8C52FF] px-5 py-2 rounded-s-full rounded-e-full m-2 transition-all duration-300 overflow-hidden text-[#8C52FF] hover:text-white bottom-2 font-dm-sans font-bold text-[16.01px] leading-[21.35px] tracking-[0%]"
+
                 >
                   <span className="ripple absolute w-3 h-3 bg-white/20 rounded-full -translate-x-1/2 -translate-y-1/2 "></span>
                  Read More

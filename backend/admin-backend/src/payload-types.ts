@@ -75,7 +75,9 @@ export interface Config {
     blogs: Blog;
     media: Media;
     webinar: Webinar;
+    'learning-materials': LearningMaterial;
     ebooks: Ebook;
+    jobs: Job;
     'payload-locked-documents': PayloadLockedDocument;
     'payload-preferences': PayloadPreference;
     'payload-migrations': PayloadMigration;
@@ -90,7 +92,9 @@ export interface Config {
     blogs: BlogsSelect<false> | BlogsSelect<true>;
     media: MediaSelect<false> | MediaSelect<true>;
     webinar: WebinarSelect<false> | WebinarSelect<true>;
+    'learning-materials': LearningMaterialsSelect<false> | LearningMaterialsSelect<true>;
     ebooks: EbooksSelect<false> | EbooksSelect<true>;
+    jobs: JobsSelect<false> | JobsSelect<true>;
     'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
     'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
     'payload-migrations': PayloadMigrationsSelect<false> | PayloadMigrationsSelect<true>;
@@ -341,6 +345,23 @@ export interface Webinar {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "learning-materials".
+ */
+export interface LearningMaterial {
+  id: string;
+  title: string;
+  description: string;
+  format: 'video' | 'article' | 'exercise';
+  level: 'Beginner' | 'Intermediate' | 'Advanced';
+  duration?: string | null;
+  thumbnail: string | Media;
+  ctaText?: string | null;
+  ctaLink?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "ebooks".
  */
 export interface Ebook {
@@ -349,6 +370,24 @@ export interface Ebook {
   author: string;
   coverImage: string | Media;
   url: string;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "jobs".
+ */
+export interface Job {
+  id: string;
+  role: string;
+  location: string;
+  type: 'paid' | 'pending';
+  skills?:
+    | {
+        skill: string;
+        id?: string | null;
+      }[]
+    | null;
   updatedAt: string;
   createdAt: string;
 }
@@ -392,8 +431,16 @@ export interface PayloadLockedDocument {
         value: string | Webinar;
       } | null)
     | ({
+        relationTo: 'learning-materials';
+        value: string | LearningMaterial;
+      } | null)
+    | ({
         relationTo: 'ebooks';
         value: string | Ebook;
+      } | null)
+    | ({
+        relationTo: 'jobs';
+        value: string | Job;
       } | null);
   globalSlug?: string | null;
   user: {
@@ -600,6 +647,22 @@ export interface WebinarSelect<T extends boolean = true> {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "learning-materials_select".
+ */
+export interface LearningMaterialsSelect<T extends boolean = true> {
+  title?: T;
+  description?: T;
+  format?: T;
+  level?: T;
+  duration?: T;
+  thumbnail?: T;
+  ctaText?: T;
+  ctaLink?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "ebooks_select".
  */
 export interface EbooksSelect<T extends boolean = true> {
@@ -607,6 +670,23 @@ export interface EbooksSelect<T extends boolean = true> {
   author?: T;
   coverImage?: T;
   url?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "jobs_select".
+ */
+export interface JobsSelect<T extends boolean = true> {
+  role?: T;
+  location?: T;
+  type?: T;
+  skills?:
+    | T
+    | {
+        skill?: T;
+        id?: T;
+      };
   updatedAt?: T;
   createdAt?: T;
 }
