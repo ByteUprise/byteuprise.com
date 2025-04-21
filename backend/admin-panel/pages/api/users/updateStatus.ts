@@ -29,7 +29,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
   }
 
   try {
-    const connection = await connectDB(process.env.MONGODB_URI_ADMIN || '', 'admin-backend');
+    const connection = await connectDB(process.env.MONGODB_URI_USER || '', 'userDashboard');
     const InternshipApplication = connection.model('InternshipApplication', internshipApplicationSchema);
 
     const updatedApplication = await InternshipApplication.findByIdAndUpdate(

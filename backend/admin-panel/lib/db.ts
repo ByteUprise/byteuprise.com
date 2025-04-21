@@ -7,12 +7,10 @@ export const connectDB = async (uri: string, dbName: string) => {
     throw new Error(`Please provide a valid MongoDB URI for ${dbName}`);
   }
 
-  // Check if the connection already exists and is ready
   if (connections[dbName] && connections[dbName].readyState) {
     console.log(`Using existing connection to ${dbName}`);
     return connections[dbName];
   }
-  
 
   try {
     const connection = await mongoose.createConnection(uri).asPromise();
