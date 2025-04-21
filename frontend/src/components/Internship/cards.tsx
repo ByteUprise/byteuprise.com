@@ -15,6 +15,7 @@ const Card: React.FC = () => {
         "Start your journey in web development with our internship at ByteUprise! Gain hands-on experience working on real-world projects, enhance your skills with industry-standard tools, and receive mentorship from experts. This internship is the perfect opportunity to build your expertise, collaborate with professionals, and kickstart your career in web development.",
       imageSrc: "/code.png",
       altText: "Web Development",
+      link:"/InternshipDomain/web-development"
     },
     {
       title: "Software Development",
@@ -22,6 +23,7 @@ const Card: React.FC = () => {
         "Start your journey in software development with our internship at ByteUprise! Gain hands-on experience working on real-world projects, enhance your skills with industry-standard tools, and receive mentorship from experts. This internship is the perfect opportunity to build your expertise, collaborate with professionals, and kickstart your career in software development.",
       imageSrc: "/software.jpg",
       altText: "Software Development",
+        link:"/InternshipDomain/software-development"
     },
     {
             title: "Android Development",
@@ -29,6 +31,7 @@ const Card: React.FC = () => {
               "Start your journey in android development with our internship at ByteUprise! Gain hands-on experience working on real-world projects, enhance your skills with industry-standard tools, and receive mentorship from experts. This internship is the perfect opportunity to build your expertise, collaborate with professionals, and kickstart your career in android development.",
             imageSrc: "/Android.png", // Add image URL
             altText: "Android Development",
+              link:"/InternshipDomain/android-development"
           },
           {
             title: "Machine Learning",
@@ -36,6 +39,7 @@ const Card: React.FC = () => {
               "Start your journey in machine learning with our internship at ByteUprise! Gain hands-on experience working on real-world projects, enhance your skills with industry-standard tools, and receive mentorship from experts. This internship is the perfect opportunity to build your expertise, collaborate with professionals, and kickstart your career in machine learning.",
             imageSrc: "/machine.jpg", // Add image URL
             altText: "Machine Learning",
+              link:"/InternshipDomain/machinelearning"
           },
           {
             title: "Data Science",
@@ -43,6 +47,7 @@ const Card: React.FC = () => {
               "Start your journey in data science with our internship at ByteUprise! Gain hands-on experience working on real-world projects, enhance your skills with industry-standard tools, and receive mentorship from experts. This internship is the perfect opportunity to build your expertise, collaborate with professionals, and kickstart your career in data science .",
             imageSrc: "/data.jpg", // Add image URL
             altText: "Data Science",
+              link:"/InternshipDomain/datascience"
           },
           {
             title: "Java Programming",
@@ -50,6 +55,7 @@ const Card: React.FC = () => {
               "Start your journey in java programming with our internship at ByteUprise! Gain hands-on experience working on real-world projects, enhance your skills with industry-standard tools, and receive mentorship from experts. This internship is the perfect opportunity to build your expertise, collaborate with professionals, and kickstart your career in java programming .",
             imageSrc: "/java.jpg", // Add image URL
             altText: "Java Programming",
+              link:"/InternshipDomain/java-programing"
           },
           {
             title: "Cyber Security",
@@ -57,6 +63,7 @@ const Card: React.FC = () => {
               "Start your journey in cyber security with our internship at ByteUprise! Gain hands-on experience working on real-world projects, enhance your skills with industry-standard tools, and receive mentorship from experts. This internship is the perfect opportunity to build your expertise, collaborate with professionals, and kickstart your career in cyber security.",
             imageSrc: "/cyber.avif", // Add image URL
             altText: "Cyber Security",
+              link:"/InternshipDomain/cybersecurity"
           },
           {
             title: "Python Programming",
@@ -64,6 +71,7 @@ const Card: React.FC = () => {
               "Start your journey in python programming with our internship at ByteUprise! Gain hands-on experience working on real-world projects, enhance your skills with industry-standard tools, and receive mentorship from experts. This internship is the perfect opportunity to build your expertise, collaborate with professionals, and kickstart your career in python programming.",
             imageSrc: "/python.jpg", // Add image URL
             altText: "Python Programming",
+              link:"/InternshipDomain/python-programing"
           },
           {
             title: "UI/UX Designing",
@@ -71,6 +79,7 @@ const Card: React.FC = () => {
               "Start your journey in UI/UX designing with our internship at ByteUprise! Gain hands-on experience working on real-world projects, enhance your skills with industry-standard tools, and receive mentorship from experts. This internship is the perfect opportunity to build your expertise, collaborate with professionals, and kickstart your career in UI/UX designing.",
             imageSrc: "/UIUX.jpg", // Add image URL
             altText: "UI/UX Designing",
+              link:"/InternshipDomain/uiux-design"
           },
           {
             title: "Artificial Intelligence",
@@ -78,6 +87,7 @@ const Card: React.FC = () => {
               "Start your journey in artificial intelligence with our internship at ByteUprise! Gain hands-on experience working on real-world projects, enhance your skills with industry-standard tools, and receive mentorship from experts. This internship is the perfect opportunity to build your expertise, collaborate with professionals, and kickstart your career in artificial intelligence.",
             imageSrc: "/AI.jpg", // Add image URL
             altText: "Artificial Intelligence",
+              link:"/InternshipDomain/ai"
           },
     // Add more cards as needed
   ];
@@ -134,8 +144,8 @@ const Card: React.FC = () => {
                 <p className="text-white-300 mt-1 sm:mt-2 md:mt-4 text-sm sm:text-base md:text-[16px]">
                   {card.description}
                 </p>
-                <Link href="/Careers/ApplyNow">
-                  <button className="border-[1.5px] border-[#8357DA] border-solid rounded-full text-[#8357DA] px-4 sm:px-5 text-xs sm:text-sm pb-2 mt-2 sm:mt-4 md:mt-16 hover:bg-[#8357DA] hover:text-white transition-all duration-300 text-center">
+                <Link href={card.link}>
+                  <button className="border-[1.5px] border-[#8357DA] border-solid rounded-full text-[#8357DA] px-4 sm:px-5 text-[14px] md:text-[18px] py-1 mt-2 sm:mt-4 md:mt-16 hover:bg-[#8357DA] hover:text-white transition-all duration-300 text-center">
                     Apply Now <span className="ml-1 sm:ml-2 text-base sm:text-xl">&rarr;</span>
                   </button>
                 </Link>
@@ -149,7 +159,7 @@ const Card: React.FC = () => {
                 <Image
                   src={card.imageSrc}
                   alt={card.altText}
-                  className="h-[150px] md:h-[300px] md:w-[500px] md:mt-6 rounded-2xl mr-8 object-cover"
+                  className="h-[150px] md:h-[300px] md:w-[500px]  rounded-2xl mr-8 object-cover"
                   width={800}
                   height={700}  
                 />

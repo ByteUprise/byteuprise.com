@@ -9,23 +9,31 @@ export const internshipPackages = [
     icon: "/images/Group.png",
     description:
       "A short-term program ideal for gaining basic exposure and hands-on experience in specific domains",
-    link: "/Plans/EssentialPlan",
+    link: "/internshipplans/essential-plan",
   },
   {
     id: 2,
+    title: "Basic Plan",
+    icon: "/images/Group 16.png",
+    description:
+      " Build hands-on expertise through projects, workshops, and capstone experiences.",
+    link: "/internshipplans/basic-plan",
+  },
+  {
+    id: 3,
     title: "Growth Plan",
     icon: "/images/Group 16.png",
     description:
       "A medium-term internship offering a more in-depth learning experience, including real-world projects.",
-    link: "/Plans/GrowthPlan",
+    link: "/internshipplans/growth-plan",
   },
   {
-    id: 3,
+    id: 4,
     title: "Mastery Plan",
     icon: "/images/Vector1.png",
     description:
       "A comprehensive program designed for those who want to develop significant expertise through long-term projects and mentorship",
-    link: "/Plans/MasteryPlan",
+    link: "/internshipplans/mastery-plan",
   },
 ];
 
@@ -34,61 +42,61 @@ export const internshipDomains= [
     id: 1,
     icon: "/images/Group (1).png",
     title: "Web Development",
-    link: "/InternshipDomain/WebDevelopment",
+    link: "/InternshipDomain/web-development",
   },
   {
     id: 2,
     icon: "/images/Group 17.png",
     title: "Software Development",
-    link: "/InternshipDomain/SoftwareDevelopment",
+    link: "/InternshipDomain/software-development",
   },
   {
     id: 3,
     icon: "/images/Group 20.png",
     title: "Android Development",
-    link: "/InternshipDomain/AndroidDevelopment",
+    link: "/InternshipDomain/android-development",
   },
   {
     id: 4,
     icon: "/images/Layer 2.png",
     title: "Machine Learning",
-    link: "/InternshipDomain/MachineLearning",
+    link: "/InternshipDomain/machinelearning",
   },
   {
     id: 5,
     icon: "/images/Group 21.png",
     title: "Data Science",
-    link: "/InternshipDomain/DataScience",
+    link: "/InternshipDomain/datascience",
   },
   {
     id: 6,
     icon: "/images/Group (2).png",
     title: "Cyber Security",
-    link: "/InternshipDomain/CyberSecurity",
+    link: "/InternshipDomain/cybersecurity",
   },
   {
     id: 7,
     icon: "/images/Vector4.png",
     title: "Java Programming",
-    link: "/InternshipDomain/JavaProgramming",
+    link: "/InternshipDomain/java-programing",
   },
   {
     id: 8,
     icon: "/images/Vector5.png",
     title: "Python Programming",
-    link: "/InternshipDomain/PythonProgramming",
+    link: "/InternshipDomain/python-programing",
   },
   {
     id: 9,
     icon: "/images/Group (3).png",
     title: "UI/UX Design",
-    link: "/InternshipDomain/UIUX-design",
+    link: "/InternshipDomain/uiux-design",
   },
   {
     id: 10,
     icon: "/images/Page-1.png",
     title: "Artificial Intelligence",
-    link: "/InternshipDomain/AI",
+    link: "/InternshipDomain/ai",
   },
 ];
 
