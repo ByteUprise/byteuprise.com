@@ -4,9 +4,9 @@ import Journey from "./Journey";
 
 import Footer from "@/components/footer";
 import Header from "@/components/Header/Header";
-import ProgramFeature from "../EssentialPlan/ProgramFeature";
-import GrowthmTimeline from "../GrowthPlan/GrowthProgramTimeline";
-import Skills from "../GrowthPlan/Skills";
+import ProgramFeature from "../essential-plan/ProgramFeature";
+import GrowthmTimeline from "./GrowthProgramTimeline";
+import Skills from "./Skills";
 
 const YourComponentName: React.FC = () => {
   return (

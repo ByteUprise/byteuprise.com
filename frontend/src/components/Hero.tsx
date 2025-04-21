@@ -2,6 +2,7 @@
 import { useCallback, useEffect, useRef, useState, MouseEvent } from "react";
 import { useRouter } from "next/navigation";
 import '../styles/floating.css';
+import Link from "next/link";
 
 export default function Hero() {
   const [hover, setHover] = useState(false);
@@ -38,27 +39,27 @@ export default function Hero() {
   }, []);
 
   const internshipButtons = [
-    { name: "Web Development", angle: 600 ,class:'float1'},
-    { name: "python", angle: 14,class:'float2' },
-    { name: "AI Development", angle: 100,class:'float3' },
-    { name: "Cyber Security", angle: 335,class:'float4' },
-    { name: "UI/UX Designer", angle: 175,class:'float5' },
-    { name: "Data Science", angle: 205,class:'float6' },
-    { name: "Graphics Designer", angle: 400 ,class:'float7'},
-    { name: "Machine Learning", angle: 505,class:'float8' },
-    { name: "Software Development", angle: 310,class:'float9' },
+    { name: "Web Development", angle: 600 ,class:'float1',link:'/InternshipDomain/web-development'},
+    { name: "python", angle: 14,class:'float2',link:'/InternshipDomain/python-programing '},
+    { name: "AI Development", angle: 100,class:'float3',link:'/InternshipDomain/ai'},
+    { name: "Cyber Security", angle: 335,class:'float4',link:'/InternshipDomain/cybersecurity' },
+    { name: "UI/UX Designer", angle: 175,class:'float5',link:'/InternshipDomain/uiux-design' },
+    { name: "Data Science", angle: 205,class:'float6',link:'/InternshipDomain/datascience' },
+    { name: "java programing", angle: 400 ,class:'float7',link:'/InternshipDomain/java-programing'},
+    { name: "Machine Learning", angle: 505,class:'float8',link:'/InternshipDomain/machinelearning' },
+    { name: "Software Development", angle: 310,class:'float9',link:'/InternshipDomain/software-development' },
   ];
 
   const serviceButtons = [
-    { name: "UI/UX Designer", angle: 670 ,class:'float1'},
-    { name: "UI/UX Designer", angle: 40 ,class:'float2'},
-    { name: "UI/UX Designer", angle: 150,class:'float3' },
-    { name: "UI/UX Designer", angle: 340,class:'float4' },
-    { name: "UI/UX Designer", angle: 225,class:'float5' },
-    { name: "UI/UX Designer", angle: 260,class:'float6' },
-    { name: "UI/UX Designer", angle: 460,class:'float7' },
-    { name: "UI/UX Designer", angle: 550,class:'float8' },
-    { name: "UI/UX Designer", angle: 370,class:'float9' },
+    { name: "UI/UX Designer", angle: 670 ,class:'float1',link:'/InternshipDomain/web-development'},
+    { name: "UI/UX Designer", angle: 40 ,class:'float2',link:'/InternshipDomain/web-development'},
+    { name: "UI/UX Designer", angle: 150,class:'float3',link:'/InternshipDomain/web-development' },
+    { name: "UI/UX Designer", angle: 340,class:'float4',link:'/InternshipDomain/web-development' },
+    { name: "UI/UX Designer", angle: 225,class:'float5',link:'/InternshipDomain/web-development' },
+    { name: "UI/UX Designer", angle: 260,class:'float6',link:'/InternshipDomain/web-development' },
+    { name: "UI/UX Designer", angle: 460,class:'float7',link:'/InternshipDomain/web-development' },
+    { name: "UI/UX Designer", angle: 550,class:'float8',link:'/InternshipDomain/web-development' },
+    { name: "UI/UX Designer", angle: 370,class:'float9',link:'/InternshipDomain/web-development' },
   ];
 
   const calculatePosition = (angle: number,  radius = 230) => ({
@@ -125,7 +126,8 @@ export default function Hero() {
               Join us to help make your dreams a reality.
             </p>
             <div className="flex  justify-center sm:justify-start  py-8">
-              <button className="border-[1.5px] border-[#8357DA] border-solid rounded-2xl text-[#8357DA] px-5 text-xs py-2 mr-6 hover:bg-[#8357DA] hover:text-white transition-all duration-300"
+              <Link href="/internshipplans">
+              <button className="border-[1.5px] border-[#8357DA] border-solid rounded-full text-[#8357DA] px-5 text-[14px] md:text-[18px] py-2 mr-6 hover:bg-[#8357DA] hover:text-white transition-all duration-300"
                onMouseEnter={() => setHover(true)}
                onMouseLeave={() => setHover(false)}
                >
@@ -136,8 +138,9 @@ export default function Hero() {
                   }`}
                 />
               </button>
+              </Link>
               <button
-                className="transition-all ease-in-out duration-300 border-solid border-[1.5px] border-zinc-500 rounded-2xl px-4 text-xs py-2 hover:px-6 hover:bg-[#8357DA] hover:text-white group text-white"
+                className="transition-all ease-in-out duration-300 border-solid border-[1.5px] border-zinc-500 rounded-full px-4  text-[14px] md:text-[18px] py-2 hover:px-6 hover:bg-[#8357DA] hover:text-white group text-white"
                 onMouseEnter={() => setHover(true)}
                 onMouseLeave={() => setHover(false)}
               >
@@ -159,7 +162,8 @@ export default function Hero() {
                 <div className="rounded-full w-8 h-8 border-[1px] content-center bg-[url('/stud6.jpeg')] bg-cover bg-center absolute left-20 top-[-16px]"></div>
               </section>
               <section className="text-white">
-                <h3>10,000+ Happy Students</h3>
+                <h3>10,000+ Students Nationwide
+                </h3>
               </section>
             </div>
           </section>
@@ -174,8 +178,9 @@ export default function Hero() {
             </button>
 
             {(isInternship ? internshipButtons : serviceButtons).map((button, index) => (
+              <Link href={button.link} key={index}>
               <button
-                key={index}
+                
                 ref={(ref) => {
                   if (ref) {
                     buttonRefs.current[button.name.toLowerCase()] = ref;
@@ -186,6 +191,7 @@ export default function Hero() {
               >
                 {button.name}
               </button>
+              </Link>
             ))}
           </section>
         

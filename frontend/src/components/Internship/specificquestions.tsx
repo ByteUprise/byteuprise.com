@@ -240,20 +240,22 @@ const specificQuestion = [
               </h2>
               <div className="flex flex-col md:flex-row gap-4">
                 <div className="border-2 border-white p-4 rounded-xl">
-                  <h1 className="text-white text-[16px] md:text-xl font-bold">Pratik Dahat</h1>
-                  <p className="text-white text-[16px] md:text-xl">pratikdahat01@gmail.com</p>
+                  <h1 className="text-white text-[16px] md:text-xl font-bold">ByteUprise Media Team</h1>
+                  <p className="text-white text-[16px] md:text-xl"> media@byteuprise.com
+                  </p>
                 </div>
                 <div className="border-2 border-white p-4 rounded-xl">
-                  <h1 className="text-white text-[16px] md:text-xl font-bold">Pratik Dahat</h1>
-                  <p className="text-white text-[16px] md:text-xl">pratikdahat01@gmail.com</p>
+                  <h1 className="text-white text-[16px] md:text-xl font-bold">ByteUprise news Team</h1>
+                  <p className="text-white text-[16px] md:text-xl">news@byteuprise.com
+                  </p>
                 </div>
               </div>
             </div>
             <div>
               <h2 className="text-white font-bold text-[24px] md:text-[30px]">New Queries</h2>
               <div className="border-2 border-white p-4 rounded-xl">
-                <h1 className="text-white text-[16px] md:text-xl font-bold">Pratik Dahat</h1>
-                <p className="text-white text-[16px] md:text-xl">pratikdahat01@gmail.com</p>
+                <h1 className="text-white text-[16px] md:text-xl font-bold">ByteUprise Media Team</h1>
+                <p className="text-white text-[16px] md:text-xl">media@byteuprise.com</p>
               </div>
             </div>
           </div>

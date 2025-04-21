@@ -8,7 +8,7 @@ import Image from 'next/image'
 import { useState, MouseEvent } from 'react'
 import Startapplicationbutton from '@/components/Buttons/Startapplicationbutton'
 import { FaShieldAlt } from "react-icons/fa";
-import ApplyProcess from '@/app/Plans/ApplicationProcess'
+import ApplyProcess from '@/app/internshipplans/ApplicationProcess'
 import ApplyNow from '@/components/internshipDomain/ApplyNow'
 
 const workProcess = [

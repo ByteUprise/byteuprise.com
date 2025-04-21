@@ -13,8 +13,8 @@ import Header from "@/components/Header/Header";
 import GraduateScroll from "@/components/graduateScroll";
 import EmpowerCoders from "@/components/EmpowerCoders";
 import Benefits from "@/components/services/ExperienceKeyBenefits";
-import { MdContentCopy } from "react-icons/md";
 import Link from "next/link";
+import { useEffect,useRef } from "react";
 interface Plan {
   title: string;
   description: string;
@@ -25,7 +25,39 @@ interface Plan {
 
 const Internship: React.FC = () => {
   const [activeTab, setActiveTab] = useState<string>("WEB DEVELOPMENT");
-
+  
+   const containerRef = useRef<HTMLDivElement>(null);
+   
+     useEffect(() => {
+       const container = containerRef.current;
+   
+       if (container) {
+         const animationDuration = 40; // Adjust duration (seconds) for slower/faster scrolling
+   
+         // Add animation styles dynamically
+         const style = document.createElement("style");
+         style.innerHTML = `
+           @keyframes scrollLoop {
+             0% { transform: translateX(0); }
+             100% { transform: translateX(-50%); }
+           }
+           .scroll-container {
+             display: flex;
+             width: max-content;
+             animation: scrollLoop ${animationDuration}s linear infinite;
+             animation-play-state: running; /* Default state */
+           }
+           .scroll-container:hover {
+             animation-play-state: paused; /* Pause animation on hover */
+           }
+         `;
+         document.head.appendChild(style);
+   
+         return () => {
+           document.head.removeChild(style); // Clean up styles on component unmount
+         };
+       }
+     }, []);
   const tabs: string[] = [
     "WEB DEVELOPMENT",
     "SOFTWARE DEVELOPMENT",
@@ -46,7 +78,20 @@ const Internship: React.FC = () => {
         "Professional confidence  ",
         "Normal Projects",
       ],
-      link: "/Plans/EssentialPlan",
+      link: "/internshipplans/essential-plan",
+    },
+    {
+      title: "Basic Plan  ",
+      description:
+        "Build hands-on expertise through projects, workshops, and capstone experiences.",
+      duration: "2 month",
+      features: [
+        "Basic technical skills ",
+        "Problem-solving",
+        "Professional confidence  ",
+        "Normal Projects",
+      ],
+      link: "/internshipplans/basic-plan",
     },
     {
       title: " Mastery Plan",
@@ -59,7 +104,7 @@ const Internship: React.FC = () => {
         " High employability",
         "Live Projects", 
       ],
-      link: "/Plans/MasteryPlan",
+      link: "/internshipplans/mastery-plan",
     },
     {
       title: "Growth Plan",
@@ -72,7 +117,7 @@ const Internship: React.FC = () => {
         "Job-ready confidence",
         "Live Projects",
       ],
-      link: "/Plans/GrowthPlan",
+      link: "/internshipplans/growth-plan",
     },
   ];
 
@@ -83,7 +128,7 @@ const Internship: React.FC = () => {
       <Hero />
 
       <section className="text-center bg-black py-5  md:px-[105px]">
-        <h2 className=" text-[24px] font-bold mb-4 text-white">
+        <h2 className=" md:text-[60px] text-[32px] text-center font-bold mb-4 text-white">
           Our students placed in company
         </h2>
         <Morquee1 />
@@ -132,21 +177,13 @@ const Internship: React.FC = () => {
           </div>
 
           {/* Pricing Cards */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-14 px-4">
+          <div className="relative"  ref={containerRef}>
+          <div className="scroll-container flex flex-row gap-8 md:gap-16 px-4 overflow-x-hidden ">
             {plans.map((plan, index) => (
               <div
                 key={index}
-                className={`rounded-2xl p-6 bg-gray-900/30 border shadow-lg transition-transform ${
-                  index === 1
-                    ? "border-gray-700 shadow-lg transform scale-205 bg-gradient-to-r from-[#000000] via-[#000000] to-[#8C52FF] " // Slight zoom out
-                    : "border-gray-800 scale-95"
-                }`}
-                style={{
-                  background:
-                    index === 1
-                      ? "linear-gradient(155.35deg, transparent 19.47%, transparent 68.78%, #8C52FF 98.36%)"
-                      : "",
-                }}
+                className={`rounded-2xl p-6 bg-gray-900/30 border shadow-lg transition-transform w-[300px] md:w-[350px]`}
+                
               >
                 <div className="space-y-4">
                   <h3 className="lg:text-[32px] text-[24px] md:text-xl font-bold text-white">{plan.title}</h3>
@@ -186,13 +223,14 @@ const Internship: React.FC = () => {
               </div>
             ))}
           </div>
+          </div>
         </div>
       </section>
 
       {/* student testimonals */}
       <section className="px-[20px] md:px-[105px] mt-16">
         <h1 className="text-white text-center lg:text-[60px] md:text-[50px] text-[32px] font-montreal font-bold pb-16">
-          Students Testimonials
+          Projects & Technologies
         </h1>
         <div className="flex flex-col md:flex-row gap-4">
           <div>
@@ -207,7 +245,7 @@ const Internship: React.FC = () => {
           <div className="flex flex-col gap-6">
             <div className=" flex flex-col justify-center md:justify-between border-2  border-gray-600 rounded-[30px]  px-4">
               <h1 className="text-white font-bold text-2xl p-2 md:p-8">
-                I&apos;m very flexible with time zone communications
+              I easily adapted to different time zones, making teamwork smooth and efficient during my remote internship.
               </h1>
               <Image
                 src={"/images/studentpart1.png"}
@@ -219,10 +257,8 @@ const Internship: React.FC = () => {
             </div>
             <div className="flex flex-row border-2 border-solid border-gray-600 rounded-[30px] px-4 py-4 ">
               <div className=" flex flex-col justify-center ">
-                <p className="text-gray-300 py-4">
-                  I constantly try to improve
-                </p>
-                <h1 className="text-white font-bold lg:text-[32px] text-[24px] md:text-4xl">My tech stack</h1>
+                
+                <h1 className="text-white font-bold lg:text-[32px] text-[24px] md:text-4xl"> My Internship Projects at ByteUprise</h1>
               </div>
               <div className="flex flex-col-2  md:flex-row gap-2 ml-auto md:p-0">
                 <div className="flex flex-col gap-2 md:gap-6 m-2 md:m-8">
@@ -259,7 +295,7 @@ const Internship: React.FC = () => {
             <div className="flex md:h-[203px]">
               <div className="relative p-4">
                 <h1 className="bg-transparent text-white font-bold text-[20px] md:text-3xl border-2  border-[#717171] rounded-2xl p-8 mb-auto">
-                  Tech enthusiast with a passion for development
+                Hands-on learning. Real-world impact. 
                 </h1>
                 <Image
                   src={"/images/Frame.png"}
@@ -270,29 +306,31 @@ const Internship: React.FC = () => {
                 ></Image>
               </div>
             </div>
-            <div className="border-2  border-[#717171] rounded-2xl p-6 md:p-16  bg-gradient-to-bl from-purple-900 via-red-700 to-blue">
+            <div className="border-2  border-[#717171] rounded-2xl p-6 md:p-12   bg-gradient-to-bl from-purple-900 via-red-700 to-blue">
               <h1 className="text-white font-bold text-[20px] md:text-3xl md:pb-16">
-                Do you want to project together
+              Let&apos;s Collaborate — Even Without an Internship! 
               </h1>
-              <button className="flex items-center justify-center  md:w-[270px] gap-4 p-2 bg-gray-500 bg-opacity-20 rounded-2xl text-lg md:text-xl md:ml-16 mt-16  hover:bg-[#8C52FF] hover:text-white">
-                Copy my email <MdContentCopy/>
+              <p>Startups, students, freelancers — we&apos;re open for collaboration!</p>
+              <button className="   p-2 bg-gray-500 bg-opacity-20 rounded-2xl text-lg md:text-xl md:ml-16 mt-16  hover:bg-[#8C52FF] hover:text-white">
+                Start your project
               </button>
             </div>
           </div>
           <div className="relative bg-[url('/bgstudent.png')] md:h-[500px] lg:w-[620px] lg:h-[800px] ">
-            <div className=" flex border-2 lg:w-[620px] md:h-[300px] lg:h-[400px] border-solid border-gray-700 rounded-2xl pl-8 md:py-2  flex-col gap-8 md:gap-12 lg:gap-20">
-              <p className="text-gray-400 mt-8 md:mt-16 lg:mt-32">
-                The Inside Scoop
-              </p>
-              <h1 className="text-white font-bold text-2xl mt-2 md:mt-4 lg:mt-8 pr-6">
-                Currently working on a <br /> Delfi protocol
+            <div className=" flex border-2 lg:w-[620px] md:h-[400px] border-solid border-gray-700 rounded-2xl pl-8 md:py-2  flex-col gap-8">
+              <h1 className=" text-white font-bold text-2xl mt-8 ">
+              Web Development Projects
               </h1>
+              <p className="text-gray-400 mt-2 pr-6">
+              Interns are currently building dynamic websites using HTML, CSS, JavaScript, and React. From business landing pages to full-stack web apps — it’s all real, hands-on work.
+              </p>
+              <p className="text-white font-bold text-2xl ">Live projects. Real clients. Industry-ready skills.</p>
               <Image
                 src={"/frame2.png"}
                 alt="frame"
                 width={280}
                 height={280}
-                className="relative ml-auto top-[30px] md:top-[-150px] lg:top-[-210px]"
+                className="relative ml-auto top-[30px] md:top-[-40px]"
               ></Image>
             </div>
           </div>
@@ -304,16 +342,14 @@ const Internship: React.FC = () => {
         <div className=" flex flex-col md:justify-start justify-center gap-4 md:pl-[70px]">
           <p className="text-[#8C52FF] text-center md:text-left lg:text-[32px] md:text-[31.7px] text-[32px] font-bold mt-16 md:mt-0">Achievements</p>
           <h1 className="text-white  md:text-left lg:text-[50px] text-[24px] md:text-4xl font-bold text-center">
-            ByteUprise graduates Powering Top Tech Giants
+          ByteUprise Graduates Fueling the Future of Tech
           </h1>
           <h2 className="text-gray-400 text-center md:text-left text-[16px] md:text-2xl">
-          Helping and inspiring the next generation of tech leaders.
+          Empowering and inspiring the next generation of tech innovators and leaders.
           </h2>
           <p className=" text-justify text-white  md:text-justify lg:text-[21px] md:text-[20px] text-[16px]">
-          We’re a passionate team offering expert solutions in UX/UI and software
-        development. Our alumni have joined top tech firms, bridging the gap between
-        academics and real-world skills. Join us to elevate your career and make an
-        impact in the tech world.
+          At ByteUprise, we&apos;ve successfully trained over 10,000+ interns, empowering them with hands-on experience and industry-ready skills. With real-world projects, mentorship, and flexible learning, our internship programs have launched countless careers, helping students achieve their goals and make an impact in the tech world.
+
           </p>
         </div>
       </div>
