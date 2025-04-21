@@ -179,14 +179,8 @@ export default function Footer() {
               </button>
             </div>
           </form>
-          <Image
-            src="/images/BYTE-1.png"
-            className="h-auto w-full mt-4"
-            alt="image"
-            height={500}
-            width={1200}
-          />
-        </div>
+          <Image src="/images/BYTE-1.png" width={800} height={400} className="h-auto w-full mt-4"  alt="image"/>
+        </div> 
       </section>
     </div>
   );

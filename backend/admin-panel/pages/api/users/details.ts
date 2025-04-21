@@ -4,7 +4,7 @@ import mongoose from "mongoose";
 
 export default async function handler(req: NextApiRequest, res: NextApiResponse) {
   try {
-    const userDB = await connectDB(process.env.USER_DB_URI as string, "userDB");
+    const userDB = await connectDB(process.env.MONGODB_URI as string, "userDB");
 
     const User = userDB.model("User", new mongoose.Schema({
       name: String,
@@ -21,4 +21,3 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
     res.status(500).json({ success: false, message: "Error fetching user details" });
   }
 }
-
