@@ -7,12 +7,12 @@ const internshipApplicationSchema = new mongoose.Schema({
   studentId: { type: mongoose.Schema.Types.ObjectId, required: true },
   name: { type: String, required: true },
   email: { type: String, required: true },
-  qualification: { type: String, required: true },
+  qualification: { type: String, required: true }, 
   status: { 
     type: String, 
     enum: ['pending', 'approved', 'rejected'], 
     default: 'pending' 
-  },
+  }, 
   appliedAt: { type: Date, default: Date.now },
 }, { collection: 'internshipapplications' });
 
