@@ -82,7 +82,7 @@ const Faq = () => {
               </summary>
               <div className="bg-black border-t-2 border-[#8C52FF] p-4">
                 <p className="text-white text-[16px] md:text-xl mb-6">{item.ans}</p>
-                <button className="bg-[#8C52FF] text-white text-[16px] md:text-xl font-bold p-2 md:p-4 rounded-full">
+                <button className="bg-[#8C52FF] text-white text-[14px] md:text-[18px] font-bold p-2  rounded-full">
                   Learn More
                 </button>
               </div>

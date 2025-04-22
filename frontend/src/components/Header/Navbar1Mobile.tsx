@@ -28,7 +28,7 @@ const Navbar1Mobile = () => {
                 Internship Packages<GoChevronDown className={`${rotations1? 'rotate-180' : 'rotate-0'}`}/>
                  </summary>
                  <div>
-                 <Link href='/Plans' className='text-[#8C52FF] text-xl'>Internship Package</Link>
+                 <Link href='/internshipplans' className='text-[#8C52FF] text-xl'>Internship Package</Link>
                    <ul className="flex flex-col gap-4 px-4 mt-2">
                      {
                        internshipPackages.map((subItem1,subindex1)=>(

@@ -1,66 +1,73 @@
-import { NextApiRequest, NextApiResponse } from "next";
+import type { NextApiRequest, NextApiResponse } from "next";
 import bcrypt from "bcryptjs";
-import mongoose from "mongoose";
 import connectDB from "../../../lib/db";
+import mongoose from "mongoose";
 
-// Function to generate Student ID
-const generateStudentId = async (UserModel: mongoose.Model<any>): Promise<string> => {
+// Function to generate STUDENTid like STU2025101
+const generateStudentId = async (User: mongoose.Model<any>) => {
   const year = new Date().getFullYear();
-  let studentId;
-  let existingUser;
-  do {
-    const randomNumber = Math.floor(100 + Math.random() * 900);
-    studentId = `STUD${year}${randomNumber}`;
-    existingUser = await UserModel.findOne({ studentId });
-  } while (existingUser);
-  return studentId;
+  const count = await User.countDocuments();
+  const serial = String(count + 1).padStart(3, "0");
+  return `STU${year}${serial}`;
 };
 
 export default async function handler(req: NextApiRequest, res: NextApiResponse) {
   if (req.method !== "POST") {
-    return res.status(405).json({ message: "Method Not Allowed" });
+    return res.status(405).json({ error: "Method Not Allowed" });
   }
 
   try {
-    // Connect to userDB
-    const userDB = await connectDB(process.env.MONGODB_URI as string, "userDB");
+    const uri = process.env.MONGODB_URI_USER;
+    if (!uri) {
+      throw new Error("Please provide a valid MongoDB URI for userDB");
+    }
 
-    // Check if the User model already exists to prevent overwriting it
-    const UserModel = userDB.models.User || userDB.model("User", new mongoose.Schema({
-      fullName: String,
-      email: String,
-      password: String,
-      studentId: String,
-    }));
+    const userDB = await connectDB(uri, "userDB");
 
-    // Explicitly define req.body type
-    const { fullName, email, password }: { fullName: string; email: string; password: string } = req.body;
+    const User =
+      userDB.models.User ||
+      userDB.model(
+        "User",
+        new mongoose.Schema(
+          {
+            STUDENTid: { type: String, unique: true, required: true },
+            name: { type: String, required: true },
+            email: {
+              type: String,
+              required: true,
+              unique: true,
+              match: /^[^\s@]+@[^\s@]+\.[^\s@]+$/,
+            },
+            password: { type: String, required: true, minlength: 6 },
+          },
+          { collection: "users" }
+        )
+      );
 
-    // Check if user already exists
-    const existingUser = await UserModel.findOne({ email });
+    const { name, email, password } = req.body;
+
+    if (!name || !email || !password) {
+      return res.status(400).json({ error: "Name, email, and password are required" });
+    }
+
+    const existingUser = await User.findOne({ email });
     if (existingUser) {
-      return res.status(400).json({ message: "User already exists" });
+      return res.status(400).json({ error: "User already exists" });
     }
 
-    // Hash password correctly
-    const passwordString = String(password).trim();
-    if (!passwordString) {
-      return res.status(400).json({ message: "Password is required" });
+    const hashedPassword = await bcrypt.hash(password, 10);
+
+    const STUDENTid = await generateStudentId(User);
+    if (!STUDENTid) {
+      return res.status(500).json({ error: "Failed to generate unique student ID" });
     }
 
-    const salt = 10;
-    const hashedPassword = await bcrypt.hash(passwordString, salt);
-
-    // Generate Student ID
-    const studentId = await generateStudentId(UserModel);
-
-    // Create new user
-    const newUser = new UserModel({ fullName, email, password: hashedPassword, studentId });
+    const newUser = new User({ STUDENTid, name, email, password: hashedPassword });
     await newUser.save();
 
-    res.status(201).json({ message: "User registered successfully", studentId });
+    return res.status(201).json({ message: "User registered successfully", STUDENTid });
   } catch (error: any) {
     console.error("Registration error:", error);
-    res.status(500).json({ message: "Server error", error: error.message || error });
+    return res.status(500).json({ error: error.message });
   }
 }

@@ -25,16 +25,12 @@ export default function plan() {
 
   return (
     <div className="bg-black text-white px-[20px] md:px-[105px] mt-32">
-      <h1 className=" lg:text-[70px] md:text-[60px] text-[40px] text-center font-bold lg:font-semibold">
-        Mastery Plan
+      <h1 className="lg:text-[70px] md:text-[60px] text-[40px] text-center font-bold lg:font-semibold">
+        Basic Plan
       </h1>
 
       <p className="text-left lg:text-[24px] md:text-[24px] text-[16px] md:text-xl">
-      Master web development fundamentals in just 6 months with our intensive, hands-on program designed for beginners.
-  This plan offers a comprehensive curriculum that covers everything from the basics to advanced concepts in web development.
-  You&apos;ll work on complex, real-world projects that help you develop critical problem-solving skills and gain practical experience.
-  With expert mentorship and a structured learning path, you&apos;ll be fully prepared to build professional-grade applications
-  and embark on a successful tech career.
+        Web development fundamentals in just one month with our intensive, hands-on program designed for beginners. Gain in-depth knowledge, work on real-world projects, and develop problem-solving skills. Our expert-led curriculum ensures you stay on track with interactive lessons, practical exercises, and personalized mentorship. Whether you&apos;re starting fresh or looking to refine your skills, this program will accelerate your journey. Build confidence, enhance creativity, and open doors to exciting opportunities. Enroll now and take your first step toward a successful tech career!
       </p>
 
       <div className="main flex justify-center pt-6">

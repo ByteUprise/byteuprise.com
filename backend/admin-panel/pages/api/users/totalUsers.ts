@@ -4,7 +4,7 @@ import mongoose from "mongoose";
 
 export default async function handler(req: NextApiRequest, res: NextApiResponse) {
   try {
-    const userDB = await connectDB(process.env.USER_DB_URI as string, "userDB");
+    const userDB = await connectDB(process.env.MONGODB_URI as string, "userDB");
 
     const User = userDB.model("User", new mongoose.Schema({
       name: String,
@@ -12,7 +12,6 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
     }, { collection: "users" }));
 
     const totalUsers = await User.countDocuments();
-    
 
     res.status(200).json({ success: true, totalUsers });
   } catch (error) {
