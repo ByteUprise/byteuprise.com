@@ -1,7 +1,6 @@
 import type { NextApiRequest, NextApiResponse } from 'next';
 import connectDB from '@/lib/db';
 import { getInternshipModel } from '@/models/admin/applyinternship';
-import { getInternshipApplicationModel } from '@/models/admin/internshipapplication';
 import { getStudentModel } from '@/models/user/user';
 import mongoose from 'mongoose';
 
@@ -10,6 +9,7 @@ const userInternshipAppSchema = new mongoose.Schema(
   {
     internshipId: mongoose.Schema.Types.ObjectId,
     studentId: mongoose.Schema.Types.ObjectId,
+    title: String, // <-- Added title here
     name: String,
     email: String,
     qualification: String,
@@ -29,7 +29,11 @@ let UserInternshipAppModel: mongoose.Model<any>;
 
 function getUserInternshipAppModel(conn: mongoose.Connection) {
   if (!conn.models.UserInternshipApplication) {
-    UserInternshipAppModel = conn.model('UserInternshipApplication', userInternshipAppSchema, 'internshipapplications');
+    UserInternshipAppModel = conn.model(
+      'UserInternshipApplication',
+      userInternshipAppSchema,
+      'internshipapplications'
+    );
   } else {
     UserInternshipAppModel = conn.models.UserInternshipApplication;
   }
@@ -50,12 +54,11 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
   const status = 'pending';
 
   try {
-    // Connect to databases
-    const adminConn = await connectDB(process.env.MONGODB_URI_ADMIN!, 'admin');
+    // Connect to user and admin DBs
     const userConn = await connectDB(process.env.MONGODB_URI_USER!, 'user');
+    const adminConn = await connectDB(process.env.MONGODB_URI_ADMIN!, 'admin');
 
     const Internship = getInternshipModel(adminConn);
-    const InternshipApplication = getInternshipApplicationModel(adminConn);
     const Student = getStudentModel(userConn);
     const UserInternshipApplication = getUserInternshipAppModel(userConn);
 
@@ -71,29 +74,11 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
       return res.status(404).json({ message: 'Student not found' });
     }
 
-    // Check for duplicates
-    // const alreadyApplied = student.appliedInternships?.some(app =>
-    //   app.internshipId.toString() === internship._id.toString()
-    // );
-    // if (alreadyApplied) {
-    //   return res.status(409).json({ message: 'Already applied to this internship' });
-    // }
-
-    // Save to admin DB
-   const newApplication = new InternshipApplication({
-      internshipId: internship._id,
-     studentId: student._id,
-     name,
-      email: studentEmail,
-      qualification,
-      status,
-     });
-     await newApplication.save();
-
     // Save to user DB collection: internshipapplications
-    const applicatins =await UserInternshipApplication.create({
+    const application = await UserInternshipApplication.create({
       internshipId: internship._id,
       studentId: student._id,
+      title: internship.title || 'Untitled Internship', // <-- Save internship title
       name,
       email: studentEmail,
       qualification,
@@ -104,13 +89,9 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
     const appliedInternshipData = {
       internshipId: internship._id,
       title: internship.title || 'Untitled Internship',
-      appliedAt: newApplication.appliedAt || new Date(),
+      appliedAt: application.appliedAt || new Date(),
       status,
     };
-
-    // if (!student.appliedInternships) {
-    //   student.appliedInternships = [];
-    // }
 
     student.appliedInternships.push(appliedInternshipData);
     await student.save();
