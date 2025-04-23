@@ -1,26 +1,40 @@
+// pages/api/clients/total.ts
+
 import type { NextApiRequest, NextApiResponse } from "next";
-import connectDB from "../../../lib/db";
 import mongoose from "mongoose";
+import { connectDB, getConnection } from "../../../lib/db";
+
+// Define schema outside the handler to avoid re-defining on each call
+const userSchema = new mongoose.Schema({
+  name: String,
+  email: String,
+  // Add other fields if needed
+}, { collection: "users" });
 
 export default async function handler(req: NextApiRequest, res: NextApiResponse) {
-  try {
-    // Connect to clientDB
-    const clientDB = await connectDB(process.env.CLIENT_DB_URI as string, "clientDB");
+  if (req.method !== "GET") {
+    res.setHeader("Allow", ["GET"]);
+    return res.status(405).json({ success: false, message: `Method ${req.method} Not Allowed` });
+  }
 
-    // Define the User model (replace with your actual User schema if different)
-    const User = clientDB.model("User", new mongoose.Schema({
-      name: String,
-      email: String,
-      // Add other fields if needed
-    }, { collection: "users" }));
+  try {
+    // Connect to the clientDB (maps to clientdashboard database)
+    await connectDB("clientDB");
+    const connection = getConnection("clientDB");
+
+    // Define the User model for the users collection in clientdashboard.test
+    const User = connection.model("User", userSchema, "users");
 
     // Count total users
     const totalClients = await User.countDocuments();
 
-    // Return the count
-    res.status(200).json({ success: true, totalClients });
+    return res.status(200).json({ success: true, totalClients });
   } catch (error) {
     console.error("Error fetching total clients:", error);
-    res.status(500).json({ success: false, message: "Error fetching total clients" });
+    return res.status(500).json({
+      success: false,
+      message: "Error fetching total clients",
+      error: error instanceof Error ? error.message : "Unknown error",
+    });
   }
 }

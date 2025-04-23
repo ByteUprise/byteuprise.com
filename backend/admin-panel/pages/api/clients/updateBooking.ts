@@ -1,6 +1,6 @@
 import type { NextApiRequest, NextApiResponse } from 'next';
 import mongoose from 'mongoose';
-import connectDB from '../../../lib/db'; // Your DB connection utility
+import { connectDB, getConnection } from '../../../lib/db';
 
 // Define the booking schema based on the provided data structure
 const bookingSchema = new mongoose.Schema({
@@ -8,16 +8,16 @@ const bookingSchema = new mongoose.Schema({
   email: { type: String, required: true },
   service: { type: String, required: true },
   date: { type: Date, required: true },
-  status: { 
-    type: String, 
-    enum: ['Approved', 'Rejected', 'Pending', 'Under-Review', 'Ongoing'], 
-    default: 'Pending' 
+  status: {
+    type: String,
+    enum: ['Approved', 'Rejected', 'Pending', 'Under-Review', 'Ongoing'],
+    default: 'Pending',
   },
   srsDocument: { type: String },
   clientId: { type: String, required: true },
   createdAt: { type: Date, default: Date.now },
-  updatedAt: { type: Date, default: Date.now }
-}, { collection: 'bookings' }); // Updated to target the 'bookings' collection
+  updatedAt: { type: Date, default: Date.now },
+}, { collection: 'bookings' });
 
 export default async function handler(req: NextApiRequest, res: NextApiResponse) {
   if (req.method !== 'PUT') {
@@ -36,9 +36,10 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
   }
 
   try {
-    // Connect to the database
-    const connection = await connectDB(process.env.MONGODB_URI_CLIENT || '', 'clientdashboard'); // Updated database name
-    const Booking = connection.model('Booking', bookingSchema);
+    // Connect to the clientDB database
+    await connectDB('clientDB');
+    const connection = getConnection('clientDB');
+    const Booking = connection.model('Booking', bookingSchema, 'bookings');
 
     // Update the booking status
     const updatedBooking = await Booking.findByIdAndUpdate(
@@ -53,7 +54,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
 
     return res.status(200).json({
       message: 'Booking status updated successfully',
-      data: updatedBooking
+      data: updatedBooking,
     });
   } catch (error) {
     console.error('API error:', error);

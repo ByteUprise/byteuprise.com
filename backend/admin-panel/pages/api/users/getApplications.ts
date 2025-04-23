@@ -1,17 +1,18 @@
 import type { NextApiRequest, NextApiResponse } from 'next';
 import mongoose from 'mongoose';
-import connectDB from '../../../lib/db';
+import { connectDB, getConnection } from '../../../lib/db';
 
+// Define the schema for the internship applications
 const internshipApplicationSchema = new mongoose.Schema({
   internshipId: { type: mongoose.Schema.Types.ObjectId, required: true },
   studentId: { type: mongoose.Schema.Types.ObjectId, required: true },
   name: { type: String, required: true },
   email: { type: String, required: true },
   qualification: { type: String, required: true },
-  status: { 
-    type: String, 
-    enum: ['pending', 'approved', 'rejected'], 
-    default: 'pending' 
+  status: {
+    type: String,
+    enum: ['pending', 'approved', 'rejected'],
+    default: 'pending'
   },
   appliedAt: { type: Date, default: Date.now }
 }, { collection: 'internshipapplications' });
@@ -23,9 +24,14 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
   }
 
   try {
-    const connection = await connectDB(process.env.MONGODB_URI_USER || '', 'userDashboard');
-    const InternshipApplication = connection.model('InternshipApplication', internshipApplicationSchema);
+    // Connect to userDB
+    await connectDB("userDB");
+    const connection = getConnection("userDB");
 
+    // Define model from schema
+    const InternshipApplication = connection.model("InternshipApplication", internshipApplicationSchema, "internshipapplications");
+
+    // Optional filter by status
     const query = req.query.status ? { status: req.query.status } : {};
     const applications = await InternshipApplication.find(query).lean();
 

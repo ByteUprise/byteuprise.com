@@ -1,19 +1,21 @@
 import type { NextApiRequest, NextApiResponse } from 'next';
 import mongoose from 'mongoose';
-import connectDB from '../../../lib/db';
+import { connectDB, getConnection } from '../../../lib/db';
 
+// Define the internship application schema
 const internshipApplicationSchema = new mongoose.Schema({
   internshipId: { type: mongoose.Schema.Types.ObjectId, required: true },
   studentId: { type: mongoose.Schema.Types.ObjectId, required: true },
   name: { type: String, required: true },
   email: { type: String, required: true },
-  qualification: { type: String, required: true }, 
-  status: { 
-    type: String, 
-    enum: ['pending', 'approved', 'rejected','under-review'], 
-    default: 'pending' 
-  }, 
+  qualification: { type: String, required: true },
+  status: {
+    type: String,
+    enum: ['pending', 'approved', 'rejected', 'under-review'],
+    default: 'pending',
+  },
   appliedAt: { type: Date, default: Date.now },
+  updatedAt: { type: Date, default: Date.now },
 }, { collection: 'internshipapplications' });
 
 export default async function handler(req: NextApiRequest, res: NextApiResponse) {
@@ -24,23 +26,21 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
 
   const { id, status } = req.body;
 
-<<<<<<< HEAD
-  if (!id || !status || !['pending', 'approved', 'rejected','under-review'].includes(status)) {
-    return res.status(400).json({ error: 'Invalid id or status' });
-=======
-  if (!id || !status) {
-    return res.status(400).json({ error: 'Both id and status are required' });
+  // Validate input
+  if (!id || !mongoose.Types.ObjectId.isValid(id)) {
+    return res.status(400).json({ error: 'Invalid application ID' });
   }
-
-  if (!['pending', 'approved', 'rejected'].includes(status)) {
+  if (!status || !['pending', 'approved', 'rejected', 'under-review'].includes(status)) {
     return res.status(400).json({ error: 'Invalid status value' });
->>>>>>> 46dacd89376b741e29818769e1866a450458a98c
   }
 
   try {
-    const connection = await connectDB(process.env.MONGODB_URI_USER || '', 'userDashboard');
-    const InternshipApplication = connection.model('InternshipApplication', internshipApplicationSchema);
+    // Connect to the userDB database
+    await connectDB('userDB');
+    const connection = getConnection('userDB');
+    const InternshipApplication = connection.model('InternshipApplication', internshipApplicationSchema, 'internshipapplications');
 
+    // Update the application status
     const updatedApp = await InternshipApplication.findByIdAndUpdate(
       id,
       { status, updatedAt: new Date() },
