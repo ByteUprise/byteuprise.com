@@ -15,7 +15,7 @@ const internshipApplicationSchema = new mongoose.Schema({
     default: 'pending',
   },
   appliedAt: { type: Date, default: Date.now },
-  updatedAt: { type: Date, default: Date.now }, // Added updatedAt field
+  updatedAt: { type: Date, default: Date.now },
 }, { collection: 'internshipapplications' });
 
 export default async function handler(req: NextApiRequest, res: NextApiResponse) {
@@ -36,8 +36,8 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
 
   try {
     // Connect to the userDB database
-    await connectDB('userDB'); // Use the dbName from db.ts
-    const connection = getConnection('userDB'); // Get the existing connection
+    await connectDB('userDB');
+    const connection = getConnection('userDB');
     const InternshipApplication = connection.model('InternshipApplication', internshipApplicationSchema, 'internshipapplications');
 
     // Update the application status

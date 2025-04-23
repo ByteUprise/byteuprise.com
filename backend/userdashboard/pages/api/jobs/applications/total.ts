@@ -1,34 +1,50 @@
-import type { NextApiRequest, NextApiResponse } from "next";
-import mongoose from "mongoose";
-import connectDB from "@/lib/db";
+import { NextApiRequest, NextApiResponse } from 'next';
+import mongoose from 'mongoose';
 
-// Schema for job applications collection (admin DB)
-const jobApplicationSchema = new mongoose.Schema({}, { strict: false });
+// Cache connections
+const connections: { [key: string]: mongoose.Connection } = {};
 
-let JobApplicationModel: mongoose.Model<any>;
+// Reuse existing schema only for structure – won't create a new collection
+const JobApplicationSchema = new mongoose.Schema({
+  studentId: mongoose.Schema.Types.ObjectId,
+  jobId: mongoose.Schema.Types.ObjectId,
+  name: String,
+  email: String,
+  qualification: String,
+  skills: [String],
+}, { timestamps: true });
 
-async function initModel(connection: mongoose.Connection) {
-  if (!connection.models.JobApplication) {
-    JobApplicationModel = connection.model("JobApplication", jobApplicationSchema, "jobapplications");
-  } else {
-    JobApplicationModel = connection.models.JobApplication;
-  }
+// Connect to userDB
+async function connectToUserDB() {
+  if (connections.userDB) return connections.userDB;
+  const conn = await mongoose.createConnection(process.env.MONGODB_URI_USER!).asPromise();
+  connections.userDB = conn;
+  return conn;
 }
 
+// API Route
 export default async function handler(req: NextApiRequest, res: NextApiResponse) {
-  if (req.method !== "GET") {
-    return res.status(405).json({ message: "Method not allowed" });
-  }
+  if (req.method !== 'GET') return res.status(405).json({ message: 'Method not allowed' });
 
   try {
-    const adminDB = await connectDB(process.env.MONGODB_URI_ADMIN!, "admin");
-    await initModel(adminDB);
+    const studentId = req.query.studentId as string;
 
-    const totalApplications = await JobApplicationModel.countDocuments();
+    if (!studentId || !mongoose.Types.ObjectId.isValid(studentId)) {
+      return res.status(400).json({ message: 'Missing or invalid studentId' });
+    }
 
-    return res.status(200).json({ success: true, totalApplications });
+    const userDB = await connectToUserDB();
+
+    // 👇 Find the existing collection: 'apply-for-job'
+    const JobApplication = userDB.model('JobApplication', JobApplicationSchema, 'apply for job');
+
+    const count = await JobApplication.countDocuments({
+      studentId: new mongoose.Types.ObjectId(studentId),
+    });
+
+    return res.status(200).json({ count });
   } catch (error) {
-    console.error("❌ Error counting job applications:", error);
-    return res.status(500).json({ success: false, message: "Server error", error });
+    console.error('Job Application Count Error:', error);
+    return res.status(500).json({ message: 'Internal Server Error' });
   }
 }

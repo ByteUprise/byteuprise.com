@@ -1,6 +1,6 @@
 import type { NextApiRequest, NextApiResponse } from 'next';
 import mongoose from 'mongoose';
-import { connectDB, getConnection } from '../../../lib/db'; // Updated import to include getConnection
+import { connectDB, getConnection } from '../../../lib/db';
 
 // Define the booking schema based on the provided data structure
 const bookingSchema = new mongoose.Schema({
@@ -37,8 +37,8 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
 
   try {
     // Connect to the clientDB database
-    await connectDB('clientDB'); // Use the dbName from db.ts
-    const connection = getConnection('clientDB'); // Get the existing connection
+    await connectDB('clientDB');
+    const connection = getConnection('clientDB');
     const Booking = connection.model('Booking', bookingSchema, 'bookings');
 
     // Update the booking status
