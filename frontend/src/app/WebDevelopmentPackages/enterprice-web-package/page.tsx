@@ -3,7 +3,7 @@ import "./style.css";
 import Enterprise from "./Enterprise";
 import Description from "./Description";
 // import RelatedProduct from "./RelatedProduct";
-import StarterWebPackageCards from '../StarterWebPackage/card';
+import StarterWebPackageCards from '../starter-web-package/card';
 import Footer from "@/components/footer";
 
 

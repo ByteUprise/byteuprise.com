@@ -3,7 +3,7 @@ import React from "react";
 import "./style.css";
 
 
-import StarterWebPackageCards from '../StarterWebPackage/card';
+import StarterWebPackageCards from '../starter-web-package/card';
 
 import Business from "./Business";
 import Description from "./Description";
