@@ -1,5 +1,5 @@
 import { NextApiRequest, NextApiResponse } from 'next';
-import connectDB from '../../../../lib/db';
+import { connectDB, getConnection } from '../../../../lib/db';
 import mongoose, { Model } from 'mongoose';
 
 interface Webinar {
@@ -8,6 +8,7 @@ interface Webinar {
   startDate: Date;
   endDate: Date;
   isActive: boolean;
+  description?: string;
 }
 
 const webinarSchema = new mongoose.Schema({
@@ -15,20 +16,41 @@ const webinarSchema = new mongoose.Schema({
   startDate: { type: Date, required: true },
   endDate: { type: Date, required: true },
   isActive: { type: Boolean, default: false },
-});
+  description: { type: String, required: false },
+}, { collection: 'webinars' });
 
 export default async function handler(req: NextApiRequest, res: NextApiResponse) {
   if (req.method !== 'GET') {
-    return res.status(405).json({ message: 'Method not allowed' });
+    res.setHeader('Allow', ['GET']);
+    return res.status(405).json({ message: `Method ${req.method} not allowed` });
   }
 
   try {
-    const connection = await connectDB(process.env.MONGODB_URI_ADMIN || '', 'test');
-    const WebinarModel = connection.model<Webinar>('Webinar', webinarSchema);
-    const totalWebinars = await WebinarModel.countDocuments({});
+    console.log('Starting totalWebinars handler...');
+    // Connect to the adminDB database
+    console.log('Initiating connection to adminDB...');
+    await connectDB('adminDB');
+    const connection = getConnection('adminDB');
+    console.log('Connection to adminDB established successfully.');
+
+    const WebinarModel = connection.model<Webinar>('Webinar', webinarSchema, 'webinars');
+    
+    console.log('Querying total webinars in the webinars collection...');
+    const totalWebinars = await WebinarModel.countDocuments();
+    console.log(`Retrieved ${totalWebinars} webinars from the collection.`);
+
     res.status(200).json({ total: totalWebinars });
-  } catch (error) {
-    console.error('Error fetching total webinars:', error);
-    res.status(500).json({ message: 'Error fetching total webinars', error });
+  } catch (error: any) {
+    console.error('Error in totalWebinars handler:', {
+      message: error.message,
+      code: error.code,
+      syscall: error.syscall,
+      hostname: error.hostname,
+      stack: error.stack,
+    });
+    res.status(500).json({ 
+      message: 'Error fetching total webinars', 
+      error: error.message || 'Internal Server Error' 
+    });
   }
 }
