@@ -54,6 +54,8 @@ export default {
         sans: [
           '"Inter var", sans-serif',
         ],
+        
+        
       },
     },
   },

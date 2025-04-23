@@ -18,6 +18,10 @@ const internshipApplicationSchema = new mongoose.Schema({
     type: Date,
     default: Date.now,
   },
+  status: {  // Added status field
+    type: String,
+    default: 'pending',  // Default value set to 'pending'
+  },
 });
 
 export const getInternshipApplicationModel = (connection: mongoose.Connection) =>

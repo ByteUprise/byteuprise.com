@@ -7,7 +7,7 @@ import EmpowerCoders from '@/components/EmpowerCoders'
 import Image from 'next/image'
 import Startapplicationbutton from '@/components/Buttons/Startapplicationbutton'
 import { SiDatabricks } from "react-icons/si"
-import ApplyProcess from '@/app/internshipplans/ApplicationProcess'
+import ApplyProcess from '@/app/Plans/ApplicationProcess'
 import ApplyNow from '@/components/internshipDomain/ApplyNow'
 
 const workProcess = [

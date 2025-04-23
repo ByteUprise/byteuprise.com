@@ -4,7 +4,6 @@ import mongoose from "mongoose";
 import cloudinary from "../../../lib/cloudinary";
 import formidable from "formidable";
 
-// Disable default body parser
 export const config = {
   api: {
     bodyParser: false,
@@ -29,18 +28,16 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
   const form = formidable({ multiples: false });
 
   form.parse(req, async (err, fields, files) => {
-    if (err) {
-      return res.status(500).json({ error: "File parsing error." });
-    }
+    if (err) return res.status(500).json({ error: "File parsing error." });
 
-    // Convert form fields safely
     const name = Array.isArray(fields.name) ? fields.name[0] : fields.name;
     const email = Array.isArray(fields.email) ? fields.email[0] : fields.email;
     const service = Array.isArray(fields.service) ? fields.service[0] : fields.service;
     const date = Array.isArray(fields.date) ? fields.date[0] : fields.date;
+    const clientId = Array.isArray(fields.clientId) ? fields.clientId[0] : fields.clientId;
 
-    if (!name || !email || !service || !date) {
-      return res.status(400).json({ error: "All fields except SRS document are required." });
+    if (!name || !email || !service || !date || !clientId) {
+      return res.status(400).json({ error: "All fields including clientId are required." });
     }
 
     if (!services.includes(service)) {
@@ -55,13 +52,13 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
         email: String,
         service: String,
         date: Date,
-        status: { type: String, enum: ["Pending", "Confirmed", "Cancelled"], default: "Confirmed" },
+        status: { type: String, enum: ["Pending", "Ongoing", "Completed"], default: "Pending" },
         srsDocument: String,
+        clientId: { type: String, required: true },
       }));
 
       let srsDocumentUrl = "";
 
-      // Handle SRS document upload to Cloudinary
       if (files.srsDocument) {
         const file = Array.isArray(files.srsDocument) ? files.srsDocument[0] : files.srsDocument;
         const result = await cloudinary.uploader.upload(file.filepath, {
@@ -75,8 +72,9 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
         email,
         service,
         date,
-        status: "Confirmed",
+        status: "Pending",
         srsDocument: srsDocumentUrl || null,
+        clientId,
       });
 
       await booking.save();
