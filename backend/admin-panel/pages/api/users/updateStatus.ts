@@ -10,7 +10,7 @@ const internshipApplicationSchema = new mongoose.Schema({
   qualification: { type: String, required: true },
   status: { 
     type: String, 
-    enum: ['pending', 'approved', 'rejected'], 
+    enum: ['pending', 'approved', 'rejected','under-review'], 
     default: 'pending' 
   },
   appliedAt: { type: Date, default: Date.now }
@@ -24,7 +24,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
 
   const { id, status } = req.body;
 
-  if (!id || !status || !['pending', 'approved', 'rejected'].includes(status)) {
+  if (!id || !status || !['pending', 'approved', 'rejected','under-review'].includes(status)) {
     return res.status(400).json({ error: 'Invalid id or status' });
   }
 
