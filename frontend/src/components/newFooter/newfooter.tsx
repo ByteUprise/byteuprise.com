@@ -48,34 +48,26 @@ const Legal = [
 ];
 
 const Contact = [
-  {
-    address: `Headquarter 1: Nagpur - Royal Gayatri Park, Madhav Nagri
-Headquarter 2: Pune - 403, Malhar Heights, Gama Building, Shivnagar, Chirke Colony, Lohegaon`
-  },
-  { email: "byteuprise@gmail.com", contact: "7387943653, 7263020556" },
+  { address: "Nagpur, Maharashtra, India" },
+  { email: "byteuprise@gmail.com", contact: "7263020556" },
 ];
 
 const SocialLinks = [
-  { name: "Twitter", url: "https://twitter.com" },
-  { name: "Facebook", url: "https://facebook.com" },
-  { name: "Instagram", url: "https://instagram.com" },
-  { name: "LinkedIn", url: "https://linkedin.com" },
+  { name: "Twitter", url: "https://twitter.com/byteuprise" },
+  { name: "Facebook", url: "https://facebook.com/byteuprise" },
+  { name: "Instagram", url: "https://instagram.com/byteuprise" },
+  { name: "LinkedIn", url: "https://linkedin.com/company/byteuprise" },
 ];
 
 export default function Footer() {
   return (
-    <div className="flex flex-wrap w-full lg:px-16 px-4 h-auto">
+    <div className="flex flex-wrap w-full lg:px-16 px-4 h-auto text-white bg-black pt-10 pb-4">
       {/* Quick Links */}
-      <div className="lg:w-1/5 md:w-1/4 sm:w-1/3 w-1/2 p-4 h-[200px]">
-        <h4 className="font-semibold text-lg mb-2 text-[#8B5CF6]">
-          Quick Links
-        </h4>
+      <div className="lg:w-1/5 md:w-1/4 sm:w-1/3 w-1/2 p-4">
+        <h4 className="font-semibold text-lg mb-2 text-[#8B5CF6]">Quick Links</h4>
         <ul className="space-y-1">
           {QuickLinks.map((item, idx) => (
-            <li
-              key={idx}
-              className="text-sm text-gray-500 cursor-pointer lg:text-[16px] md:text-[16px]"
-            >
+            <li key={idx} className="text-sm text-gray-400 cursor-pointer">
               <Link href={item.url}>{item.name}</Link>
             </li>
           ))}
@@ -87,10 +79,7 @@ export default function Footer() {
         <h4 className="font-semibold text-lg mb-2 text-[#8B5CF6]">Services</h4>
         <ul className="space-y-1">
           {Services.map((item, idx) => (
-            <li
-              key={idx}
-              className="text-sm text-gray-500 cursor-pointer lg:text-[16px] md:text-[16px]"
-            >
+            <li key={idx} className="text-sm text-gray-400 cursor-pointer">
               <Link href={item.url}>{item.name}</Link>
             </li>
           ))}
@@ -102,10 +91,7 @@ export default function Footer() {
         <h4 className="font-semibold text-lg mb-2 text-[#8B5CF6]">Company</h4>
         <ul className="space-y-1">
           {Company.map((item, idx) => (
-            <li
-              key={idx}
-              className="text-sm text-gray-500 cursor-pointer lg:text-[16px] md:text-[16px]"
-            >
+            <li key={idx} className="text-sm text-gray-400 cursor-pointer">
               <Link href={item.url}>{item.name}</Link>
             </li>
           ))}
@@ -117,47 +103,28 @@ export default function Footer() {
         <h4 className="font-semibold text-lg mb-2 text-[#8B5CF6]">Legal</h4>
         <ul className="space-y-1">
           {Legal.map((item, idx) => (
-            <li
-              key={idx}
-              className="text-sm text-gray-500 cursor-pointer lg:text-[16px] md:text-[16px]"
-            >
+            <li key={idx} className="text-sm text-gray-400 cursor-pointer">
               <Link href={item.url}>{item.name}</Link>
             </li>
           ))}
         </ul>
       </div>
 
-      {/* Contact */}
+      {/* Contact & Social */}
       <div className="lg:w-1/5 md:w-1/4 sm:w-1/3 w-1/2 p-4">
         <h4 className="font-semibold text-lg mb-2 text-[#8B5CF6]">Address</h4>
-        {Contact[0].address && (
-          <div className="text-sm text-white whitespace-pre-line lg:text-[16px] md:text-[16px]">
-            {Contact[0].address}
-          </div>
-        )}
+        <p className="text-sm text-white">{Contact[0].address}</p>
 
-        <h4 className="font-semibold text-lg mt-4 mb-2 text-[#8B5CF6]">
-          Contact Us
-        </h4>
-        {Contact[1].email && (
-          <div className="text-sm text-white lg:text-[16px] md:text-[16px]">
-            {Contact[1].email}
-          </div>
-        )}
-        {Contact[1].contact && (
-          <div className="text-sm text-white lg:text-[16px] md:text-[16px]">
-            {Contact[1].contact}
-          </div>
-        )}
+        <h4 className="font-semibold text-lg mt-4 mb-2 text-[#8B5CF6]">Contact Us</h4>
+        <p className="text-sm text-white">{Contact[1].email}</p>
+        <p className="text-sm text-white">{Contact[1].contact}</p>
 
-        <div className="mt-4 space-y-0">
+        <div className="mt-4 space-y-1">
           {SocialLinks.map((link, idx) => (
             <Link key={idx} href={link.url} passHref>
-              <div className="text-sm text-gray-500 flex items-center cursor-pointer">
-                <span className="mr-1 text-[#8B5CF6] lg:text-[16px] md:text-[16px]">
-                  {link.name}
-                </span>
-                <GoArrowUpRight className="text-[#8B5CF6]" />
+              <div className="text-sm text-gray-400 flex items-center hover:text-[#8B5CF6]">
+                <span className="mr-1">{link.name}</span>
+                <GoArrowUpRight />
               </div>
             </Link>
           ))}
@@ -165,21 +132,17 @@ export default function Footer() {
       </div>
 
       {/* Newsletter */}
-      <section className="w-full mt-8">
+      <section className="w-full mt-10">
         <div className="relative">
           <form>
-            <h2 className="text-3xl font-bold pl-4 md:pl-8">
-              ByteUprise Newsletter
-            </h2>
+            <h2 className="text-3xl font-bold pl-4 md:pl-8 text-white">ByteUprise Newsletter</h2>
             <div className="flex ml-10 mt-4">
               <input
                 type="email"
                 placeholder="Email"
-                className="w-full md:w-[400px] bg-transparent border-b border-purple-500 focus:outline-none focus:border-purple-300 pb-2"
+                className="w-full md:w-[400px] bg-transparent border-b border-purple-500 text-white placeholder-gray-400 focus:outline-none pb-2"
               />
-              <button type="submit" className="text-purple-500">
-                →
-              </button>
+              <button type="submit" className="text-purple-500 ml-2 text-xl">→</button>
             </div>
           </form>
           <Image
@@ -187,10 +150,18 @@ export default function Footer() {
             width={800}
             height={400}
             className="h-auto w-full mt-4"
-            alt="image"
+            alt="ByteUprise Newsletter"
           />
         </div>
       </section>
+
+      {/* Footer bottom */}
+      <div className="w-full text-center mt-8 pt-6 border-t border-gray-700 text-sm text-gray-400">
+        © {new Date().getFullYear()} ByteUprise. All rights reserved. | Powered by{" "}
+        <a href="https://gbjbuzz.com" target="_blank" rel="noopener noreferrer" className="text-[#8B5CF6] hover:underline">
+          gbjbuzz.com
+        </a>
+      </div>
     </div>
   );
 }
