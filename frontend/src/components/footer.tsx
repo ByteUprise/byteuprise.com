@@ -48,7 +48,10 @@ const Legal = [
 ];
 
 const Contact = [
-  { address: "403, Malhar Heights Gama Building Shivnagar Chirke Colony Lohegaon Pune And Nagpur, Maharashtra, India" },
+  {
+    address: `Headquarter 1: Nagpur - Royal Gayatri Park, Madhav Nagri
+Headquarter 2: Pune - 403, Malhar Heights, Gama Building, Shivnagar, Chirke Colony, Lohegaon`
+  },
   { email: "byteuprise@gmail.com", contact: "7387943653, 7263020556" },
 ];
 
@@ -128,7 +131,7 @@ export default function Footer() {
       <div className="lg:w-1/5 md:w-1/4 sm:w-1/3 w-1/2 p-4">
         <h4 className="font-semibold text-lg mb-2 text-[#8B5CF6]">Address</h4>
         {Contact[0].address && (
-          <div className="text-sm text-white lg:text-[16px] md:text-[16px]">
+          <div className="text-sm text-white whitespace-pre-line lg:text-[16px] md:text-[16px]">
             {Contact[0].address}
           </div>
         )}
@@ -179,8 +182,14 @@ export default function Footer() {
               </button>
             </div>
           </form>
-          <Image src="/images/BYTE-1.png" width={800} height={400} className="h-auto w-full mt-4"  alt="image"/>
-        </div> 
+          <Image
+            src="/images/BYTE-1.png"
+            width={800}
+            height={400}
+            className="h-auto w-full mt-4"
+            alt="image"
+          />
+        </div>
       </section>
     </div>
   );
