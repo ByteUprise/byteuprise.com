@@ -120,7 +120,7 @@ export default function Footer() {
         <p className="text-sm text-gray-300 whitespace-pre-line">{Contact[0].address}</p>
 
         <h4 className="font-semibold text-lg mt-4 mb-2 text-[#8B5CF6]">Contact Us</h4>
-        <p className="text-sm text-gray-300">{Contact[1].email}</p>
+        <p className="text-sm text-gray-300">{Contact[1].email}</p></br>
         <p className="text-sm text-gray-300">{Contact[1].contact}</p>
 
         <div className="mt-4 space-y-1">
