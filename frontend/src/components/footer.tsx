@@ -48,8 +48,8 @@ const Legal = [
 ];
 
 const Contact = [
-  { address: "Nagpur, Maharashtra, India" },
-  { email: "byteuprise@gmail.com", contact: "7263020556" },
+  { address: "403, Malhar Heights Gama Building Shivnagar Chirke Colony Lohegaon Pune And Nagpur, Maharashtra, India" },
+  { email: "byteuprise@gmail.com", contact: "7387943653, 7263020556" },
 ];
 
 const SocialLinks = [
