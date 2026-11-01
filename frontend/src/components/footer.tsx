@@ -163,15 +163,7 @@ export default function Footer() {
 
       {/* Footer bottom */}
       <div className="w-full text-center mt-8 pt-6 border-t border-gray-700 text-sm text-gray-400">
-        © {new Date().getFullYear()} ByteUprise. All rights reserved. | Powered by{" "}
-        <a
-          href="https://gbjbuzz.com"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-[#8B5CF6] hover:underline"
-        >
-          gbjbuzz.com
-        </a>
+        © {new Date().getFullYear()} ByteUprise. All rights reserved.
       </div>
     </div>
   );
