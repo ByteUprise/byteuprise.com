@@ -1,9 +1,23 @@
+import type { Metadata } from "next";
 import Header from "@/components/Header/Header";
 import Footer from "@/components/footer";
 import { CONTACT } from "@/lib/site";
 
 // DRAFT (17 Nov 2026): basic privacy policy for form data.
 // DRAFT LEGAL TEXT — founder / legal review required before launch.
+// Step 2 (18 Nov 2026): SEO metadata.
+export const metadata: Metadata = {
+  title: "Privacy Policy",
+  description:
+    "Privacy Policy for byteuprise.org — what information the contact and internship application forms collect and how ByteUprise uses it. Draft legal text.",
+  alternates: { canonical: "/privacy-policy" },
+  openGraph: {
+    title: "Privacy Policy | ByteUprise",
+    description:
+      "How ByteUprise handles information submitted through its forms.",
+    url: "/privacy-policy",
+  },
+};
 export default function PrivacyPolicyPage() {
   return (
     <main className="min-h-screen bg-black text-white">

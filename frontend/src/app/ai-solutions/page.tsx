@@ -1,16 +1,48 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header/Header";
 import Footer from "@/components/footer";
 import { AI_PACKAGES, PROCESS_STEPS } from "@/lib/site";
+import { serviceJsonLd } from "@/lib/seo";
 
 // DRAFT rebuild (17 Nov 2026): AI Solutions page.
 // Three packages as starting scopes — no prices, no "starting from", no
 // currency symbols, no price comparison. Every package has a
 // "Discuss Your Project" button; final scope and timeline are confirmed
 // after discussion.
+// Step 2 (18 Nov 2026): SEO metadata + Service JSON-LD; each package now
+// states the problem it solves and delivery/handover; buttons link to the
+// contact form with the package preselected (?package= slug).
+export const metadata: Metadata = {
+  title: "AI Solutions for Small Businesses in India",
+  description:
+    "Practical AI for Indian small businesses: an AI website assistant that answers customers, business automation that removes repetitive work, and custom AI built around a specific problem. Scope confirmed after discussion — no prices on the page.",
+  alternates: { canonical: "/ai-solutions" },
+  openGraph: {
+    title: "AI Solutions for Small Businesses in India | ByteUprise",
+    description:
+      "AI website assistants, business automation and custom AI for Indian small businesses — scoped after a discussion.",
+    url: "/ai-solutions",
+  },
+};
 export default function AISolutionsPage() {
   return (
     <main className="min-h-screen bg-black text-white">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            serviceJsonLd(
+              "AI Solutions",
+              "Practical AI for small businesses and startups: website assistants, business automation and custom AI.",
+              AI_PACKAGES.map((pkg) => ({
+                name: pkg.name,
+                description: `${pkg.bestFor} ${pkg.problem}`,
+              }))
+            )
+          ),
+        }}
+      />
       <Header />
       <div className="px-4 pb-16 pt-28 md:px-[105px] md:pt-32">
         <div className="mx-auto max-w-7xl">
@@ -39,6 +71,11 @@ export default function AISolutionsPage() {
                   Best for
                 </p>
                 <p className="mt-1 text-gray-300">{pkg.bestFor}</p>
+
+                <p className="mt-6 text-sm font-semibold text-[#A78BFA]">
+                  The problem it solves
+                </p>
+                <p className="mt-1 text-gray-300">{pkg.problem}</p>
 
                 <p className="mt-6 text-sm font-semibold text-[#A78BFA]">
                   What is included
@@ -74,12 +111,17 @@ export default function AISolutionsPage() {
                 </p>
                 <p className="mt-1 text-sm text-gray-400">{pkg.notIncluded}</p>
 
+                <p className="mt-6 text-sm font-semibold text-[#A78BFA]">
+                  Delivery and handover
+                </p>
+                <p className="mt-1 text-sm text-gray-400">{pkg.handover}</p>
+
                 <div className="mt-8">
                   <Link
-                    href="/contact"
+                    href={`/contact?package=${pkg.slug}`}
                     className="inline-block rounded-full bg-[#8C52FF] px-6 py-3 font-semibold text-white hover:bg-[#6D28D9]"
                   >
-                    Discuss Your Project
+                    Discuss This Package
                   </Link>
                 </div>
               </article>

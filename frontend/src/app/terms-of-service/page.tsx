@@ -1,9 +1,23 @@
+import type { Metadata } from "next";
 import Header from "@/components/Header/Header";
 import Footer from "@/components/footer";
 import { CONTACT } from "@/lib/site";
 
 // DRAFT (17 Nov 2026): basic terms of service.
 // DRAFT LEGAL TEXT — founder / legal review required before launch.
+// Step 2 (18 Nov 2026): SEO metadata.
+export const metadata: Metadata = {
+  title: "Website Terms & Conditions",
+  description:
+    "Terms & Conditions for using byteuprise.org and applying for the free AI Full Stack Internship. Draft legal text.",
+  alternates: { canonical: "/terms-of-service" },
+  openGraph: {
+    title: "Website Terms & Conditions | ByteUprise",
+    description:
+      "Terms for using byteuprise.org and applying for the free AI Full Stack Internship.",
+    url: "/terms-of-service",
+  },
+};
 export default function TermsOfServicePage() {
   return (
     <main className="min-h-screen bg-black text-white">

@@ -1,10 +1,13 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import Header from "@/components/Header/Header";
 import Hero from "@/components/Hero";
 import Footer from "@/components/footer";
 import EmpowerCoders from "@/components/EmpowerCoders";
 import Benefits from "@/components/services/ExperienceKeyBenefits";
 import Faq from "@/components/Internship/faq";
+import { organizationJsonLd, websiteJsonLd } from "@/lib/seo";
 import {
   AI_PACKAGES,
   CONTACT,
@@ -17,6 +20,23 @@ import {
 // Removed vs the old homepage: placement-logo marquee, invented graduate
 // testimonials, "10,000+ interns" claim, price-plan cards, placeholder news.
 // No prices, no GBJBuzz, no unverified claims anywhere on this page.
+// Step 2 (18 Nov 2026): SEO metadata + Organization/WebSite JSON-LD,
+// duration cards link to the detail-page anchors, one real photo (Pexels
+// stock, labelled as such — not ByteUprise interns).
+export const metadata: Metadata = {
+  title: {
+    absolute: "ByteUprise | Free Internships, AI & Web Development",
+  },
+  description:
+    "ByteUprise offers a free AI Full Stack Internship for Indian students and AI, website and software development for Indian businesses. Based in Pune, India.",
+  alternates: { canonical: "/" },
+  openGraph: {
+    title: "ByteUprise | Free Internships, AI & Web Development",
+    description:
+      "Free AI Full Stack Internships, AI solutions and website & software development for Indian students and businesses.",
+    url: "/",
+  },
+};
 const SERVICE_CARDS = [
   {
     name: "AI Solutions",
@@ -72,6 +92,15 @@ const TECH_STACK = [
 export default function Home() {
   return (
     <main className="min-h-screen overflow-hidden bg-black text-white">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify([
+            organizationJsonLd(),
+            websiteJsonLd(),
+          ]),
+        }}
+      />
       <Header />
       <Hero />
 
@@ -207,18 +236,36 @@ export default function Home() {
             tasks, feedback, and a certificate on completion. No fee at any
             step. 100% online.
           </p>
+          <figure className="mx-auto mt-8 max-w-3xl">
+            <Image
+              src="https://images.pexels.com/photos/16070143/pexels-photo-16070143.jpeg?auto=compress&cs=tinysrgb&w=1200"
+              alt="Four students working together on a laptop in a classroom"
+              width={1200}
+              height={800}
+              sizes="(max-width: 768px) 100vw, 768px"
+              className="w-full rounded-3xl border border-gray-700"
+            />
+            <figcaption className="mt-2 text-sm text-gray-500">
+              Students learning by building — stock photo, not ByteUprise
+              interns.
+            </figcaption>
+          </figure>
           <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {INTERNSHIP_DURATIONS.map((d) => (
-              <div
+              <Link
                 key={d.id}
-                className="rounded-3xl border border-[#8357DA]/50 bg-black/60 p-6 text-left"
+                href={`/internships/ai-full-stack#duration-${d.id}`}
+                className="rounded-3xl border border-[#8357DA]/50 bg-black/60 p-6 text-left transition-all hover:-translate-y-1 hover:border-[#8C52FF]"
               >
                 <p className="font-display text-2xl font-bold text-white">{d.label}</p>
                 <p className="mt-2 text-sm text-gray-300">{d.scope}</p>
                 <p className="mt-4 text-sm font-semibold text-[#A78BFA]">
                   → {d.outcome}
                 </p>
-              </div>
+                <p className="mt-2 text-xs font-semibold text-gray-400">
+                  Explore the {d.label} internship
+                </p>
+              </Link>
             ))}
           </div>
           <Link

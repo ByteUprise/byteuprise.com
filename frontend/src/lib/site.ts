@@ -72,6 +72,10 @@ export const AI_PACKAGES = [
     name: "AI Website Assistant",
     bestFor:
       "Small businesses, coaching institutes, clinics and local service businesses.",
+    problem:
+      "Customers message outside business hours or ask the same questions again and again, and enquiries get missed while the team is busy.",
+    handover:
+      "Delivery ends with the working assistant live on your website, the FAQ content it uses, and a short handover note on how to update answers and check conversation reports.",
     includes: [
       "AI chatbot for the website",
       "FAQs answered automatically",
@@ -94,6 +98,10 @@ export const AI_PACKAGES = [
     name: "AI Business Automation",
     bestFor:
       "Growing startups and small businesses with repetitive work.",
+    problem:
+      "The same manual work repeats every day — copying data between tools, processing documents, sending follow-ups — and it eats time and introduces errors.",
+    handover:
+      "Delivery ends with the automations running on your existing tools, the process documented, and a handover of how to run and adjust them.",
     includes: [
       "Workflow automation",
       "Document processing",
@@ -114,6 +122,10 @@ export const AI_PACKAGES = [
     slug: "custom-ai-solution",
     name: "Custom AI Solution",
     bestFor: "Businesses with a specific product or data requirement.",
+    problem:
+      "Off-the-shelf tools do not fit a specific product or data problem, and the business needs AI built around its own data and workflow.",
+    handover:
+      "Delivery ends with the working application deployed, the data preparation and model choices documented, and a handover of how to use and maintain it.",
     includes: [
       "Custom AI application",
       "API integration",
@@ -139,6 +151,10 @@ export const DEV_PACKAGES = [
     name: "Business Website",
     bestFor:
       "Local businesses, startups, clinics, institutes and service providers.",
+    problem:
+      "Customers search online first, and a business without a clear, fast website loses enquiries to competitors that have one.",
+    handover:
+      "Delivery ends with the live website, access to update content, and a handover of what was built and how to use it.",
     includes: [
       "Responsive website with a defined number of pages",
       "Contact form",
@@ -158,6 +174,10 @@ export const DEV_PACKAGES = [
     slug: "ecommerce-website",
     name: "E-commerce Website",
     bestFor: "Retailers and small online sellers.",
+    problem:
+      "Selling through messages and phone calls does not scale — orders get mixed up, payments are chased manually, and customers cannot browse and buy on their own.",
+    handover:
+      "Delivery ends with the working store live, order and payment setup documented, and a handover of how to manage products and orders.",
     includes: [
       "Product catalogue",
       "Cart and checkout",
@@ -177,6 +197,10 @@ export const DEV_PACKAGES = [
     slug: "custom-web-software",
     name: "Custom Web / Software Solution",
     bestFor: "Startups and businesses needing a specific system.",
+    problem:
+      "A spreadsheet or a generic tool no longer fits the way the business actually works, and workarounds cost time every day.",
+    handover:
+      "Delivery ends with the working system deployed, user accounts and admin access set up, and a handover of how to use and maintain it.",
     includes: [
       "Custom web application",
       "User accounts",
@@ -206,13 +230,13 @@ export const ALL_SERVICES = [
     name: "UI/UX Design",
     description:
       "Clear, usable interfaces designed around the people who will use them.",
-    url: "/services",
+    url: "/contact",
   },
   {
     name: "Mobile App Development",
     description:
       "Mobile apps for Android and iOS, from idea to store listing.",
-    url: "/services",
+    url: "/contact",
   },
   {
     name: "E-commerce Development",
@@ -230,31 +254,31 @@ export const ALL_SERVICES = [
     name: "Digital Marketing and SEO",
     description:
       "Search visibility and campaigns that bring enquiries, not just traffic.",
-    url: "/services",
+    url: "/contact",
   },
   {
     name: "DevOps and Cloud",
     description:
       "Deployment, hosting and cloud setup that keeps a product running reliably.",
-    url: "/services",
+    url: "/contact",
   },
   {
     name: "API Development",
     description:
       "APIs and integrations that connect systems and products together.",
-    url: "/services",
+    url: "/contact",
   },
   {
     name: "Cybersecurity",
     description:
       "Practical security reviews and hardening for websites and applications.",
-    url: "/services",
+    url: "/contact",
   },
   {
     name: "Data Analytics",
     description:
       "Dashboards and reporting that turn business data into decisions.",
-    url: "/services",
+    url: "/contact",
   },
   {
     name: "Machine Learning and AI",
@@ -266,13 +290,13 @@ export const ALL_SERVICES = [
     name: "Blockchain Development",
     description:
       "Blockchain-based features and applications where they genuinely fit.",
-    url: "/services",
+    url: "/contact",
   },
   {
     name: "IT Support and Maintenance",
     description:
       "Ongoing support, updates and fixes after a product goes live.",
-    url: "/services",
+    url: "/contact",
   },
 ] as const;
 

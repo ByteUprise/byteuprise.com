@@ -1,12 +1,32 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import Header from "@/components/Header/Header";
 import Footer from "@/components/footer";
 import { DEV_PACKAGES, PROCESS_STEPS } from "@/lib/site";
+import { serviceJsonLd } from "@/lib/seo";
 
 // DRAFT rebuild (17 Nov 2026): Web & Software Development page.
 // Three packages as starting scopes — no prices, no price-based comparison,
 // no "most popular" labels. Each package lists deliverables, technology,
 // revisions, testing, launch and after-launch support.
+// Step 2 (18 Nov 2026): SEO metadata + Service JSON-LD; each package now
+// states the problem it solves and delivery/handover; buttons link to the
+// contact form with the package preselected (?package= slug); the
+// "Get a Project Estimate" button was removed (it hinted at pricing);
+// office-team stock photo added (labelled, not the ByteUprise team).
+export const metadata: Metadata = {
+  title: "Website & Software Development in India",
+  description:
+    "Business websites, e-commerce stores and custom web software for Indian businesses — responsive, tested on real devices and supported after launch. Scope confirmed after discussion.",
+  alternates: { canonical: "/web-software-development" },
+  openGraph: {
+    title: "Website & Software Development in India | ByteUprise",
+    description:
+      "Business websites, e-commerce and custom software, built around your business and supported after launch.",
+    url: "/web-software-development",
+  },
+};
 const TECH_BY_PACKAGE: Record<string, string[]> = {
   "business-website": ["Next.js", "React", "Tailwind CSS", "SEO basics"],
   "ecommerce-website": [
@@ -26,6 +46,21 @@ const TECH_BY_PACKAGE: Record<string, string[]> = {
 export default function WebSoftwareDevelopmentPage() {
   return (
     <main className="min-h-screen bg-black text-white">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            serviceJsonLd(
+              "Website & Software Development",
+              "Business websites, e-commerce stores and custom web software for Indian businesses.",
+              DEV_PACKAGES.map((pkg) => ({
+                name: pkg.name,
+                description: `${pkg.bestFor} ${pkg.problem}`,
+              }))
+            )
+          ),
+        }}
+      />
       <Header />
       <div className="px-4 pb-16 pt-28 md:px-[105px] md:pt-32">
         <div className="mx-auto max-w-7xl">
@@ -53,6 +88,11 @@ export default function WebSoftwareDevelopmentPage() {
                   Best for
                 </p>
                 <p className="mt-1 text-gray-300">{pkg.bestFor}</p>
+
+                <p className="mt-6 text-sm font-semibold text-[#A78BFA]">
+                  The problem it solves
+                </p>
+                <p className="mt-1 text-gray-300">{pkg.problem}</p>
 
                 <p className="mt-6 text-sm font-semibold text-[#A78BFA]">
                   What is included
@@ -102,18 +142,17 @@ export default function WebSoftwareDevelopmentPage() {
                   are agreed in the project scope.
                 </p>
 
+                <p className="mt-6 text-sm font-semibold text-[#A78BFA]">
+                  Delivery and handover
+                </p>
+                <p className="mt-1 text-sm text-gray-400">{pkg.handover}</p>
+
                 <div className="mt-8 flex flex-wrap gap-3">
                   <Link
-                    href="/contact"
+                    href={`/contact?package=${pkg.slug}`}
                     className="inline-block rounded-full bg-[#8C52FF] px-6 py-3 font-semibold text-white hover:bg-[#6D28D9]"
                   >
-                    Discuss Your Project
-                  </Link>
-                  <Link
-                    href="/contact"
-                    className="inline-block rounded-full border border-[#8357DA] px-6 py-3 font-semibold text-[#A78BFA] hover:bg-[#8357DA] hover:text-white"
-                  >
-                    Get a Project Estimate
+                    Discuss This Package
                   </Link>
                 </div>
               </article>
@@ -122,6 +161,20 @@ export default function WebSoftwareDevelopmentPage() {
 
           <section className="mt-16">
             <h2 className="font-display text-3xl font-bold">How delivery works</h2>
+            <figure className="mt-8 max-w-3xl">
+              <Image
+                src="https://images.pexels.com/photos/16323438/pexels-photo-16323438.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                alt="A team of professionals working together on laptops around a table in a modern office"
+                width={1200}
+                height={800}
+                sizes="(max-width: 768px) 100vw, 768px"
+                className="w-full rounded-3xl border border-gray-700"
+              />
+              <figcaption className="mt-2 text-sm text-gray-500">
+                A development team collaborating — stock photo, not the
+                ByteUprise team.
+              </figcaption>
+            </figure>
             <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {PROCESS_STEPS.map((step) => (
                 <div

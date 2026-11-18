@@ -1,21 +1,42 @@
 "use client";
 import { useState } from "react";
+import { useSearchParams } from "next/navigation";
+import { AI_PACKAGES, DEV_PACKAGES } from "@/lib/site";
 
 // DRAFT (17 Nov 2026): contact form. There is NO backend wired up yet —
 // submitting shows a confirmation message and the data is NOT sent anywhere.
 // Before launch, wire this to the chosen backend (see DEV-REPORT).
+// Step 2 (18 Nov 2026): ?package=<slug> links from the package pages
+// preselect the package (subject + prefilled message). The parameter is a
+// UI convenience only — it is never listed in the sitemap or indexed.
+const PACKAGE_BY_SLUG: Record<string, { subject: string; name: string }> =
+  Object.fromEntries(
+    [...AI_PACKAGES, ...DEV_PACKAGES].map((pkg) => [
+      pkg.slug,
+      {
+        subject: pkg.slug.startsWith("ai-") || pkg.slug === "custom-ai-solution"
+          ? "AI solutions enquiry"
+          : "Project enquiry",
+        name: pkg.name,
+      },
+    ])
+  );
 const inputClass =
   "w-full rounded-xl border border-gray-700 bg-zinc-950 px-4 py-3 text-white placeholder-gray-500 focus:border-[#8C52FF] focus:outline-none";
 
 export default function ContactForm() {
+  const searchParams = useSearchParams();
+  const preselected = PACKAGE_BY_SLUG[searchParams.get("package") ?? ""] ?? null;
   const [submitted, setSubmitted] = useState(false);
   const [form, setForm] = useState({
     firstName: "",
     lastName: "",
     email: "",
     phone: "",
-    subject: "Project enquiry",
-    message: "",
+    subject: preselected ? preselected.subject : "Project enquiry",
+    message: preselected
+      ? `I'd like to discuss the ${preselected.name} package.`
+      : "",
   });
 
   const update = (
@@ -54,6 +75,11 @@ export default function ContactForm() {
       onSubmit={onSubmit}
       className="grid grid-cols-1 gap-4 rounded-3xl border border-gray-700 bg-zinc-950 p-6 md:grid-cols-2 md:p-8"
     >
+      {preselected && (
+        <p className="rounded-xl border border-[#8C52FF]/50 bg-[#8C52FF]/10 px-4 py-3 text-sm font-semibold text-[#A78BFA] md:col-span-2">
+          Discussing: {preselected.name}
+        </p>
+      )}
       <input
         name="firstName"
         required

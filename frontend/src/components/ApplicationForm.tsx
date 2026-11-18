@@ -46,9 +46,10 @@ export default function ApplicationForm() {
           Thank you, {form.name || "applicant"}!
         </h3>
         <p className="mt-4 text-gray-300">
-          Your application for the {INTERNSHIP_DURATIONS.find((d) => d.id === form.duration)?.label}{" "}
+          Application received. Your application for the {INTERNSHIP_DURATIONS.find((d) => d.id === form.duration)?.label}{" "}
           AI Full Stack Internship has been noted. We will review it and
           contact you at {form.email} about selection and onboarding.
+          Applying does not guarantee selection.
         </p>
         <p className="mt-4 text-sm text-gray-500">
           DRAFT NOTE: this form has no backend connected yet — in this draft

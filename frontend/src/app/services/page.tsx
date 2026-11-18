@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header/Header";
 import Footer from "@/components/footer";
@@ -8,6 +9,20 @@ import { ALL_SERVICES } from "@/lib/site";
 // link. Separate detail pages exist only for AI Solutions and Web & Software
 // Development; the rest stay on this overview until there is enough specific
 // content to justify individual pages. No prices, no invented case studies.
+// Step 2 (18 Nov 2026): SEO metadata; services without a detail page link
+// straight to the contact form (their URL in site.ts is now /contact).
+export const metadata: Metadata = {
+  title: "Technology Services for Indian Businesses",
+  description:
+    "All 13 ByteUprise services for Indian businesses: web development, UI/UX, mobile apps, e-commerce, custom software, digital marketing and SEO, DevOps, APIs, cybersecurity, data analytics, ML/AI, blockchain and IT support.",
+  alternates: { canonical: "/services" },
+  openGraph: {
+    title: "Technology Services for Indian Businesses | ByteUprise",
+    description:
+      "Websites, AI, mobile apps, custom software and more — every engagement starts with a discussion.",
+    url: "/services",
+  },
+};
 export default function ServicesPage() {
   return (
     <main className="min-h-screen bg-black text-white">
@@ -42,7 +57,9 @@ export default function ServicesPage() {
                   href={service.url}
                   className="mt-4 inline-block w-fit rounded-full border border-[#8357DA] px-4 py-2 text-sm font-semibold text-[#A78BFA] hover:bg-[#8357DA] hover:text-white"
                 >
-                  Discuss Your Project →
+                  {service.url === "/contact"
+                    ? "Discuss Your Project →"
+                    : "Learn more →"}
                 </Link>
               </div>
             ))}

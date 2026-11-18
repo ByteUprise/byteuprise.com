@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { Suspense } from "react";
 import Header from "@/components/Header/Header";
 import Footer from "@/components/footer";
 import ContactForm from "@/components/ContactForm";
@@ -5,6 +7,20 @@ import { CONTACT } from "@/lib/site";
 
 // DRAFT rebuild (17 Nov 2026): Contact page — form plus verified details
 // only. The form has no backend connected yet (see ContactForm / DEV-REPORT).
+// Step 2 (18 Nov 2026): SEO metadata; package links (?package=slug) preselect
+// the package in the form (Suspense boundary required for useSearchParams).
+export const metadata: Metadata = {
+  title: "Contact ByteUprise | Projects & Internship Enquiries",
+  description:
+    "Contact ByteUprise about a website, AI feature or full system — or about the free AI Full Stack Internship. Email contact@byteuprise.org / hr@byteuprise.org, or call 73879 43653.",
+  alternates: { canonical: "/contact" },
+  openGraph: {
+    title: "Contact ByteUprise | Projects & Internship Enquiries",
+    description:
+      "Tell us what you need — a website, an AI feature, a full system, or the free internship.",
+    url: "/contact",
+  },
+};
 export default function ContactPage() {
   return (
     <main className="min-h-screen bg-black text-white">
@@ -24,7 +40,9 @@ export default function ContactPage() {
 
           <div className="mt-12 grid grid-cols-1 gap-8 lg:grid-cols-5">
             <div className="lg:col-span-3">
-              <ContactForm />
+              <Suspense>
+                <ContactForm />
+              </Suspense>
             </div>
             <div className="lg:col-span-2">
               <div className="rounded-3xl border border-gray-700 bg-zinc-950 p-8">

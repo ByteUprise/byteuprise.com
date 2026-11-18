@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header/Header";
 import Footer from "@/components/footer";
@@ -7,6 +8,19 @@ import { CONTACT } from "@/lib/site";
 // No team photos (none verified), no invented team members, no numbers,
 // no placement or scale claims. Only what is verifiable: what ByteUprise
 // does, where it is based, and how it works.
+// Step 2 (18 Nov 2026): SEO metadata.
+export const metadata: Metadata = {
+  title: "About ByteUprise | Technology & Learning in India",
+  description:
+    "About ByteUprise: a Pune startup building websites, software and AI for Indian businesses — and running a free AI Full Stack Internship for Indian students.",
+  alternates: { canonical: "/about" },
+  openGraph: {
+    title: "About ByteUprise | Technology & Learning in India",
+    description:
+      "A Pune startup in web development, software and AI — and free hands-on internships for students.",
+    url: "/about",
+  },
+};
 export default function AboutPage() {
   return (
     <main className="min-h-screen bg-black text-white">

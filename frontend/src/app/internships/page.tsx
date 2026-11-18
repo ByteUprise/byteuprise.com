@@ -1,4 +1,6 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import Header from "@/components/Header/Header";
 import Footer from "@/components/footer";
 import Faq from "@/components/Internship/faq";
@@ -7,6 +9,19 @@ import { INTERNSHIP_BATCH, INTERNSHIP_DURATIONS } from "@/lib/site";
 // DRAFT rebuild (17 Nov 2026): Internships overview.
 // One programme only — the Free AI Full Stack Internship. No prices,
 // no stipend or placement promises, no "10,000+" claim, no GBJBuzz.
+// Step 2 (18 Nov 2026): SEO metadata, campus photo (Pexels stock, labelled).
+export const metadata: Metadata = {
+  title: "Free AI Full Stack Internships in India",
+  description:
+    "The free AI Full Stack Internship from ByteUprise: learn frontend, backend, databases, APIs and AI by building real projects. 1 Month, 45 Days, 3 Months and 6 Months, 100% online, certificate on completion.",
+  alternates: { canonical: "/internships" },
+  openGraph: {
+    title: "Free AI Full Stack Internships in India | ByteUprise",
+    description:
+      "Learn AI and full stack development by building real projects — free, 100% online, with a certificate on completion.",
+    url: "/internships",
+  },
+};
 export default function InternshipsPage() {
   return (
     <main className="min-h-screen bg-black text-white">
@@ -24,6 +39,21 @@ export default function InternshipsPage() {
             tasks, feedback, and a certificate on completion. No fee at any
             step.
           </p>
+
+          <figure className="mt-8 max-w-3xl">
+            <Image
+              src="https://images.pexels.com/photos/4622108/pexels-photo-4622108.jpeg?auto=compress&cs=tinysrgb&w=1200"
+              alt="Three students in blazers studying together with a laptop and books on a campus lawn"
+              width={1200}
+              height={800}
+              sizes="(max-width: 768px) 100vw, 768px"
+              className="w-full rounded-3xl border border-gray-700"
+            />
+            <figcaption className="mt-2 text-sm text-gray-500">
+              Students studying together on campus — stock photo, not
+              ByteUprise interns.
+            </figcaption>
+          </figure>
 
           <div className="mt-8 flex flex-wrap gap-3">
             <span className="rounded-full border border-[#8357DA] px-4 py-2 text-sm font-semibold">
@@ -71,16 +101,20 @@ export default function InternshipsPage() {
             </p>
             <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {INTERNSHIP_DURATIONS.map((d) => (
-                <div
+                <Link
                   key={d.id}
-                  className="flex flex-col rounded-3xl border border-gray-700 bg-zinc-950 p-6"
+                  href={`/internships/ai-full-stack#duration-${d.id}`}
+                  className="flex flex-col rounded-3xl border border-gray-700 bg-zinc-950 p-6 transition-all hover:-translate-y-1 hover:border-[#8C52FF]"
                 >
                   <p className="font-display text-2xl font-bold">{d.label}</p>
                   <p className="mt-2 flex-1 text-sm text-gray-300">{d.scope}</p>
                   <p className="mt-4 text-sm font-semibold text-[#A78BFA]">
                     → {d.outcome}
                   </p>
-                </div>
+                  <p className="mt-2 text-xs font-semibold text-gray-400">
+                    Explore the {d.label} internship
+                  </p>
+                </Link>
               ))}
             </div>
             <div className="mt-8">

@@ -31,15 +31,11 @@ export default function Hero() {
             Pune, India · Internships + Services
           </p>
           <h1 className="font-display text-4xl font-bold leading-tight text-white sm:text-5xl lg:text-6xl">
-            AI and software solutions for growing Indian businesses.
+            Build your skills. Bring your business ideas to life.
           </h1>
           <p className="mt-6 text-lg text-gray-400 sm:text-xl">
-            Websites, AI, mobile apps and custom software — built for startups
-            and small businesses. And a{" "}
-            <span className="font-semibold text-white">
-              free AI Full Stack Internship
-            </span>{" "}
-            for Indian students who want real, hands-on skills.
+            Explore free AI Full Stack internships, or work with ByteUprise
+            on websites, software and AI solutions for your business.
           </p>
           <p className="mt-4 text-lg font-semibold text-[#8357DA] transition-all duration-500">
             {TECHNOLOGIES[currentTech]}
