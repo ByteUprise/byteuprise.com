@@ -44,8 +44,8 @@ export default function AISolutionsPage() {
         }}
       />
       <Header />
-      <div className="px-4 pb-16 pt-28 md:px-[105px] md:pt-32">
-        <div className="mx-auto max-w-7xl">
+      <div className="px-5 pb-16 pt-28 md:px-8 md:pt-32">
+        <div className="mx-auto max-w-[1200px]">
           <p className="text-sm font-semibold uppercase tracking-widest text-[#A78BFA]">
             Services · AI Solutions
           </p>
@@ -53,18 +53,60 @@ export default function AISolutionsPage() {
             AI Solutions
           </h1>
           <p className="mt-6 max-w-3xl text-lg text-gray-300">
-            Practical AI for small businesses and startups — chatbots that
-            answer customers, automation that removes repetitive work, and
-            custom AI built around a specific problem. Every business needs a
-            different implementation, so these packages are starting scopes,
-            not fixed products.
+            Customers expect instant answers, and repetitive work eats your
+            team&apos;s day. ByteUprise builds practical AI for small
+            businesses and startups: chatbots that answer customers,
+            automation that removes repetitive work, and custom AI built
+            around a specific problem. Every business needs a different
+            implementation, so these packages are starting scopes, not fixed
+            products — the final scope is confirmed after we discuss your
+            project.
           </p>
+
+          {/* How an AI Website Assistant works — an understandable workflow */}
+          <section className="mt-12 rounded-2xl border border-gray-700 bg-zinc-950 p-6 md:p-8">
+            <h2 className="font-display text-2xl font-bold">
+              How an AI Website Assistant works
+            </h2>
+            <ol className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              {[
+                {
+                  step: "1",
+                  title: "A customer asks",
+                  text: "A visitor asks a question on your website, at any hour.",
+                },
+                {
+                  step: "2",
+                  title: "The assistant answers",
+                  text: "It answers from the FAQs and content you approved — nothing invented.",
+                },
+                {
+                  step: "3",
+                  title: "It hands over",
+                  text: "Enquiries and leads go to your WhatsApp or email for follow-up.",
+                },
+                {
+                  step: "4",
+                  title: "You stay in control",
+                  text: "You review conversations and update answers whenever you want.",
+                },
+              ].map((s) => (
+                <li key={s.step}>
+                  <p className="flex h-10 w-10 items-center justify-center rounded-full bg-[#8C52FF] font-display text-lg font-bold">
+                    {s.step}
+                  </p>
+                  <p className="mt-3 font-display font-semibold">{s.title}</p>
+                  <p className="mt-1 text-sm text-gray-400">{s.text}</p>
+                </li>
+              ))}
+            </ol>
+          </section>
 
           <div className="mt-12 grid grid-cols-1 gap-6 lg:grid-cols-3">
             {AI_PACKAGES.map((pkg) => (
               <article
                 key={pkg.slug}
-                className="flex flex-col rounded-3xl border border-gray-700 bg-zinc-950 p-8"
+                className="flex flex-col rounded-2xl border border-gray-700 bg-zinc-950 p-8"
               >
                 <h2 className="font-display text-2xl font-bold">{pkg.name}</h2>
                 <p className="mt-3 text-sm font-semibold text-[#A78BFA]">
@@ -134,7 +176,7 @@ export default function AISolutionsPage() {
               {PROCESS_STEPS.map((step) => (
                 <div
                   key={step.step}
-                  className="rounded-3xl border border-gray-700 bg-zinc-950 p-6"
+                  className="rounded-2xl border border-gray-700 bg-zinc-950 p-6"
                 >
                   <p className="flex h-12 w-12 items-center justify-center rounded-full bg-[#8C52FF] font-display text-xl font-bold">
                     {step.step}
@@ -151,7 +193,9 @@ export default function AISolutionsPage() {
               problem, prepare data and content, build and test, deploy, and
               hand over with support. Your involvement is needed at the start
               (problem, data, access) and at review points — we handle the
-              building.
+              building. Every assistant is tested against your approved FAQs
+              before launch, and a human reviews handover cases: the assistant
+              answers only from content you approved.
             </p>
           </section>
         </div>

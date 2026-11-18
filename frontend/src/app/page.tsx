@@ -104,55 +104,162 @@ export default function Home() {
       <Header />
       <Hero />
 
-      {/* Trust strip */}
-      <section className="border-y border-gray-800 px-4 py-8 md:px-[105px]">
-        <div className="mx-auto grid max-w-7xl grid-cols-1 gap-4 text-center sm:grid-cols-3">
-          <p className="font-display text-lg font-semibold">
-            🎓 Free AI Full Stack Internship
-          </p>
-          <p className="font-display text-lg font-semibold">
-            📍 Pune-based team
-          </p>
-          <p className="font-display text-lg font-semibold">
-            🏢 Services for startups & small businesses
-          </p>
+      {/* Two journeys — students and businesses, separated */}
+      <section className="border-y border-gray-800 px-5 py-14 md:px-8 md:py-24">
+        <div className="mx-auto grid max-w-[1200px] grid-cols-1 gap-4 md:grid-cols-2">
+          <Link
+            href="/internships"
+            className="rounded-2xl border border-gray-700 bg-zinc-950 p-6 transition-all hover:-translate-y-1 hover:border-[#8C52FF] md:p-8"
+          >
+            <p className="text-sm font-semibold uppercase tracking-widest text-[#A78BFA]">
+              For students
+            </p>
+            <h2 className="mt-2 font-display text-2xl font-bold md:text-4xl">
+              Learn by building, for free
+            </h2>
+            <p className="mt-3 text-gray-400">
+              The free AI Full Stack Internship — 1 Month, 45 Days, 3 Months
+              or 6 Months, 100% online, with tasks, feedback and a
+              certificate on completion. No fee at any step.
+            </p>
+            <span className="mt-4 inline-block text-sm font-semibold text-[#A78BFA]">
+              Explore Free Internships →
+            </span>
+          </Link>
+          <Link
+            href="/ai-solutions"
+            className="rounded-2xl border border-gray-700 bg-zinc-950 p-6 transition-all hover:-translate-y-1 hover:border-[#8C52FF] md:p-8"
+          >
+            <p className="text-sm font-semibold uppercase tracking-widest text-[#A78BFA]">
+              For businesses
+            </p>
+            <h2 className="mt-2 font-display text-2xl font-bold md:text-4xl">
+              Websites, software and AI that work
+            </h2>
+            <p className="mt-3 text-gray-400">
+              Business websites, online stores, custom software and practical
+              AI — scoped after a discussion, built properly, supported after
+              launch.
+            </p>
+            <span className="mt-4 inline-block text-sm font-semibold text-[#A78BFA]">
+              Discuss Your Project →
+            </span>
+          </Link>
         </div>
       </section>
 
-      {/* Services overview */}
-      <section className="px-4 py-16 md:px-[105px]">
-        <div className="mx-auto max-w-7xl">
-          <p className="text-center text-sm font-semibold uppercase tracking-widest text-[#A78BFA]">
-            What we do
+      {/* Internship section */}
+      <section className="bg-gradient-to-br from-black via-black to-[#2a1650] px-5 py-14 md:px-8 md:py-24">
+        <div className="mx-auto max-w-[1200px] text-center">
+          <p className="text-sm font-semibold uppercase tracking-widest text-[#A78BFA]">
+            Internships
           </p>
-          <h2 className="mt-2 text-center font-display text-3xl font-bold md:text-5xl">
-            Services built for growing businesses
+          <h2 className="mt-2 font-display text-3xl font-bold md:text-4xl">
+            Free AI Full Stack Internship
           </h2>
-          <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {SERVICE_CARDS.map((service) => (
+          <p className="mx-auto mt-4 max-w-2xl text-gray-300">
+            Learn AI and full stack development by building real projects, with
+            tasks, feedback, and a certificate on completion. No fee at any
+            step. 100% online.
+          </p>
+          <figure className="mx-auto mt-8 max-w-3xl">
+            <Image
+              src="https://images.pexels.com/photos/16070143/pexels-photo-16070143.jpeg?auto=compress&cs=tinysrgb&w=1200"
+              alt="Four students working together on a laptop in a classroom"
+              width={1200}
+              height={800}
+              sizes="(max-width: 768px) 100vw, 768px"
+              className="w-full rounded-2xl border border-gray-700"
+            />
+            <figcaption className="mt-2 text-sm text-gray-500">
+              Students learning by building — stock photo, not ByteUprise
+              interns.
+            </figcaption>
+          </figure>
+          <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {INTERNSHIP_DURATIONS.map((d) => (
               <Link
-                key={service.name}
-                href={service.url}
-                className="rounded-3xl border border-gray-700 bg-zinc-950 p-6 transition-all hover:-translate-y-1 hover:border-[#8C52FF]"
+                key={d.id}
+                href={`/internships/ai-full-stack#duration-${d.id}`}
+                className="rounded-2xl border border-[#8357DA]/50 bg-black/60 p-6 text-left transition-all hover:-translate-y-1 hover:border-[#8C52FF]"
               >
-                <h3 className="font-display text-xl font-semibold">{service.name}</h3>
-                <p className="mt-2 text-gray-400">{service.description}</p>
-                <span className="mt-4 inline-block text-sm font-semibold text-[#A78BFA]">
-                  Learn more →
-                </span>
+                <p className="font-display text-2xl font-bold text-white">{d.label}</p>
+                <p className="mt-2 text-sm text-gray-300">{d.scope}</p>
+                <p className="mt-4 text-sm font-semibold text-[#A78BFA]">
+                  → {d.outcome}
+                </p>
+                <p className="mt-2 text-xs font-semibold text-gray-400">
+                  Explore the {d.label} internship
+                </p>
               </Link>
             ))}
+          </div>
+          <Link
+            href="/internships"
+            className="mt-10 inline-block rounded-full bg-[#8C52FF] px-8 py-3 font-semibold text-white hover:bg-[#6D28D9]"
+          >
+            Explore Free Internships
+          </Link>
+        </div>
+      </section>
+
+      {/* Sample project brief — what interns actually build (illustrative) */}
+      <section className="px-5 py-14 md:px-8 md:py-24">
+        <div className="mx-auto max-w-[1200px]">
+          <p className="text-sm font-semibold uppercase tracking-widest text-[#A78BFA]">
+            Genuine work
+          </p>
+          <h2 className="mt-2 font-display text-3xl font-bold md:text-4xl">
+            A sample project brief
+          </h2>
+          <p className="mt-4 max-w-3xl text-gray-300">
+            This is an illustrative brief of the kind interns work on — not a
+            client project. The exact project list for each batch is announced
+            with the batch.
+          </p>
+          <div className="mt-8 rounded-2xl border border-gray-700 bg-zinc-950 p-6 md:p-8">
+            <p className="font-display text-xl font-semibold">
+              Sample brief — 45 Days: a website for a local coaching institute
+            </p>
+            <ul className="mt-4 space-y-2 text-gray-300">
+              <li className="flex gap-2">
+                <span className="text-[#8C52FF]">✓</span>
+                A responsive website with course pages, a contact form and a
+                WhatsApp enquiry button.
+              </li>
+              <li className="flex gap-2">
+                <span className="text-[#8C52FF]">✓</span>
+                A small backend that stores enquiries and shows them in a
+                simple admin list.
+              </li>
+              <li className="flex gap-2">
+                <span className="text-[#8C52FF]">✓</span>
+                An AI assistant that answers common questions from the
+                institute&apos;s own FAQ content.
+              </li>
+              <li className="flex gap-2">
+                <span className="text-[#8C52FF]">✓</span>
+                Submitted for review, with mentor feedback and an evaluated
+                final version.
+              </li>
+            </ul>
+            <Link
+              href="/internships/ai-full-stack#duration-45-days"
+              className="mt-6 inline-block font-semibold text-[#A78BFA] hover:text-white"
+            >
+              Explore the 45 Days internship →
+            </Link>
           </div>
         </div>
       </section>
 
       {/* AI packages preview */}
-      <section className="bg-zinc-950 px-4 py-16 md:px-[105px]">
-        <div className="mx-auto max-w-7xl">
+      <section className="bg-zinc-950 px-5 py-14 md:px-8 md:py-24">
+        <div className="mx-auto max-w-[1200px]">
           <p className="text-center text-sm font-semibold uppercase tracking-widest text-[#A78BFA]">
             AI Solutions
           </p>
-          <h2 className="mt-2 text-center font-display text-3xl font-bold md:text-5xl">
+          <h2 className="mt-2 text-center font-display text-3xl font-bold md:text-4xl">
             AI packages, scoped to your business
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-center text-gray-400">
@@ -164,7 +271,7 @@ export default function Home() {
             {AI_PACKAGES.map((pkg) => (
               <div
                 key={pkg.slug}
-                className="rounded-3xl border border-gray-700 bg-black p-6"
+                className="rounded-2xl border border-gray-700 bg-black p-6"
               >
                 <h3 className="font-display text-xl font-semibold">{pkg.name}</h3>
                 <p className="mt-2 text-sm text-gray-400">{pkg.bestFor}</p>
@@ -191,19 +298,19 @@ export default function Home() {
       </section>
 
       {/* Development packages preview */}
-      <section className="px-4 py-16 md:px-[105px]">
-        <div className="mx-auto max-w-7xl">
+      <section className="px-5 py-14 md:px-8 md:py-24">
+        <div className="mx-auto max-w-[1200px]">
           <p className="text-center text-sm font-semibold uppercase tracking-widest text-[#A78BFA]">
             Development Packages
           </p>
-          <h2 className="mt-2 text-center font-display text-3xl font-bold md:text-5xl">
+          <h2 className="mt-2 text-center font-display text-3xl font-bold md:text-4xl">
             Websites and software, built properly
           </h2>
           <div className="mt-10 grid grid-cols-1 gap-4 md:grid-cols-3">
             {DEV_PACKAGES.map((pkg) => (
               <div
                 key={pkg.slug}
-                className="rounded-3xl border border-gray-700 bg-zinc-950 p-6"
+                className="rounded-2xl border border-gray-700 bg-zinc-950 p-6"
               >
                 <h3 className="font-display text-xl font-semibold">{pkg.name}</h3>
                 <p className="mt-2 text-sm text-gray-400">{pkg.bestFor}</p>
@@ -222,65 +329,37 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Internship section */}
-      <section className="bg-gradient-to-br from-black via-black to-[#2a1650] px-4 py-16 md:px-[105px]">
-        <div className="mx-auto max-w-7xl text-center">
-          <p className="text-sm font-semibold uppercase tracking-widest text-[#A78BFA]">
-            Internships
+      {/* Services overview */}
+      <section className="px-5 py-14 md:px-8 md:py-24">
+        <div className="mx-auto max-w-[1200px]">
+          <p className="text-center text-sm font-semibold uppercase tracking-widest text-[#A78BFA]">
+            What we do
           </p>
-          <h2 className="mt-2 font-display text-3xl font-bold md:text-5xl">
-            Free AI Full Stack Internship
+          <h2 className="mt-2 text-center font-display text-3xl font-bold md:text-4xl">
+            Services built for growing businesses
           </h2>
-          <p className="mx-auto mt-4 max-w-2xl text-gray-300">
-            Learn AI and full stack development by building real projects, with
-            tasks, feedback, and a certificate on completion. No fee at any
-            step. 100% online.
-          </p>
-          <figure className="mx-auto mt-8 max-w-3xl">
-            <Image
-              src="https://images.pexels.com/photos/16070143/pexels-photo-16070143.jpeg?auto=compress&cs=tinysrgb&w=1200"
-              alt="Four students working together on a laptop in a classroom"
-              width={1200}
-              height={800}
-              sizes="(max-width: 768px) 100vw, 768px"
-              className="w-full rounded-3xl border border-gray-700"
-            />
-            <figcaption className="mt-2 text-sm text-gray-500">
-              Students learning by building — stock photo, not ByteUprise
-              interns.
-            </figcaption>
-          </figure>
-          <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {INTERNSHIP_DURATIONS.map((d) => (
+          <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {SERVICE_CARDS.map((service) => (
               <Link
-                key={d.id}
-                href={`/internships/ai-full-stack#duration-${d.id}`}
-                className="rounded-3xl border border-[#8357DA]/50 bg-black/60 p-6 text-left transition-all hover:-translate-y-1 hover:border-[#8C52FF]"
+                key={service.name}
+                href={service.url}
+                className="rounded-2xl border border-gray-700 bg-zinc-950 p-6 transition-all hover:-translate-y-1 hover:border-[#8C52FF]"
               >
-                <p className="font-display text-2xl font-bold text-white">{d.label}</p>
-                <p className="mt-2 text-sm text-gray-300">{d.scope}</p>
-                <p className="mt-4 text-sm font-semibold text-[#A78BFA]">
-                  → {d.outcome}
-                </p>
-                <p className="mt-2 text-xs font-semibold text-gray-400">
-                  Explore the {d.label} internship
-                </p>
+                <h3 className="font-display text-xl font-semibold">{service.name}</h3>
+                <p className="mt-2 text-gray-400">{service.description}</p>
+                <span className="mt-4 inline-block text-sm font-semibold text-[#A78BFA]">
+                  Learn more →
+                </span>
               </Link>
             ))}
           </div>
-          <Link
-            href="/internships"
-            className="mt-10 inline-block rounded-full bg-[#8C52FF] px-8 py-3 font-semibold text-white hover:bg-[#6D28D9]"
-          >
-            Explore Free Internships
-          </Link>
         </div>
       </section>
 
       {/* Technologies */}
-      <section className="px-4 py-16 md:px-[105px]">
-        <div className="mx-auto max-w-7xl">
-          <h2 className="text-center font-display text-3xl font-bold md:text-5xl">
+      <section className="px-5 py-14 md:px-8 md:py-24">
+        <div className="mx-auto max-w-[1200px]">
+          <h2 className="text-center font-display text-3xl font-bold md:text-4xl">
             Technologies you will work with
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-center text-gray-400">
@@ -298,7 +377,7 @@ export default function Home() {
             ))}
           </div>
           <div className="mt-10 grid grid-cols-1 gap-4 lg:grid-cols-2">
-            <div className="rounded-3xl border border-gray-700 bg-zinc-950 p-8">
+            <div className="rounded-2xl border border-gray-700 bg-zinc-950 p-8">
               <h3 className="font-display text-2xl font-bold">
                 Hands-on learning. Real-world impact.
               </h3>
@@ -308,7 +387,7 @@ export default function Home() {
                 It is all real, hands-on work.
               </p>
             </div>
-            <div className="rounded-3xl border border-gray-700 bg-gradient-to-bl from-purple-900 via-red-700 to-blue-900 p-8">
+            <div className="rounded-2xl border border-gray-700 bg-gradient-to-bl from-purple-900 via-red-700 to-blue-900 p-8">
               <h3 className="font-display text-2xl font-bold">
                 Let&apos;s Collaborate — Even Without an Internship!
               </h3>
@@ -331,16 +410,16 @@ export default function Home() {
       <Benefits />
 
       {/* Process */}
-      <section className="px-4 py-16 md:px-[105px]">
-        <div className="mx-auto max-w-7xl">
-          <h2 className="text-center font-display text-3xl font-bold md:text-5xl">
+      <section className="px-5 py-14 md:px-8 md:py-24">
+        <div className="mx-auto max-w-[1200px]">
+          <h2 className="text-center font-display text-3xl font-bold md:text-4xl">
             How we work
           </h2>
           <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {PROCESS_STEPS.map((step) => (
               <div
                 key={step.step}
-                className="rounded-3xl border border-gray-700 bg-zinc-950 p-6"
+                className="rounded-2xl border border-gray-700 bg-zinc-950 p-6"
               >
                 <p className="flex h-12 w-12 items-center justify-center rounded-full bg-[#8C52FF] font-display text-xl font-bold">
                   {step.step}
@@ -355,9 +434,10 @@ export default function Home() {
         </div>
       </section>
 
+      <Faq />
       {/* Contact preview */}
-      <section className="border-t border-gray-800 px-4 py-16 text-center md:px-[105px]">
-        <h2 className="font-display text-3xl font-bold md:text-5xl">
+      <section className="border-t border-gray-800 px-5 py-14 text-center md:px-8 md:py-24">
+        <h2 className="font-display text-3xl font-bold md:text-4xl">
           Have a project in mind?
         </h2>
         <p className="mx-auto mt-4 max-w-xl text-gray-400">
@@ -391,7 +471,6 @@ export default function Home() {
         </Link>
       </section>
 
-      <Faq />
       <Footer />
     </main>
   );

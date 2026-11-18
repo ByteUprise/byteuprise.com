@@ -25,7 +25,7 @@ export default function AboutPage() {
   return (
     <main className="min-h-screen bg-black text-white">
       <Header />
-      <div className="px-4 pb-16 pt-28 md:px-[105px] md:pt-32">
+      <div className="px-5 pb-16 pt-28 md:px-8 md:pt-32">
         <div className="mx-auto max-w-4xl">
           <p className="text-sm font-semibold uppercase tracking-widest text-[#A78BFA]">
             About
@@ -100,7 +100,7 @@ export default function AboutPage() {
             </p>
           </section>
 
-          <section className="mt-12 rounded-3xl border border-gray-700 bg-zinc-950 p-8">
+          <section className="mt-12 rounded-2xl border border-gray-700 bg-zinc-950 p-8">
             <h2 className="font-display text-2xl font-bold">Based in Pune</h2>
             <p className="mt-4 whitespace-pre-line text-gray-300">
               {CONTACT.addressPune}

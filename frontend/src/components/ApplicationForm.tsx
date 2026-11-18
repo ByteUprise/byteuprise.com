@@ -7,8 +7,11 @@ import { INTERNSHIP_DURATIONS } from "@/lib/site";
 // no payment details. There is NO backend wired up yet — submitting shows a
 // confirmation message and the data is NOT sent anywhere. Before launch, wire
 // this to the chosen backend (see DEV-REPORT).
+// Screenshot feedback (18 Nov 2026): every field now has a visible label
+// (placeholders alone are not enough on mobile).
 const inputClass =
   "w-full rounded-xl border border-gray-700 bg-zinc-950 px-4 py-3 text-white placeholder-gray-500 focus:border-[#8C52FF] focus:outline-none";
+const labelClass = "mb-1 block text-sm font-semibold text-gray-200";
 
 export default function ApplicationForm() {
   const [submitted, setSubmitted] = useState(false);
@@ -40,7 +43,7 @@ export default function ApplicationForm() {
     return (
       <div
         id="apply"
-        className="rounded-3xl border border-[#8C52FF] bg-[#8C52FF]/10 p-8 text-center"
+        className="rounded-2xl border border-[#8C52FF] bg-[#8C52FF]/10 p-8 text-center"
       >
         <h3 className="font-display text-2xl font-bold text-white">
           Thank you, {form.name || "applicant"}!
@@ -64,7 +67,7 @@ export default function ApplicationForm() {
     <form
       id="apply"
       onSubmit={onSubmit}
-      className="grid grid-cols-1 gap-4 rounded-3xl border border-gray-700 bg-zinc-950 p-6 md:grid-cols-2 md:p-8"
+      className="grid grid-cols-1 gap-4 rounded-2xl border border-gray-700 bg-zinc-950 p-6 md:grid-cols-2 md:p-8"
     >
       <div className="md:col-span-2">
         <h3 className="font-display text-2xl font-bold text-white">
@@ -75,90 +78,128 @@ export default function ApplicationForm() {
           this internship.
         </p>
       </div>
-      <input
-        name="name"
-        required
-        value={form.name}
-        onChange={update}
-        placeholder="Full name *"
-        className={inputClass}
-      />
-      <input
-        name="email"
-        type="email"
-        required
-        value={form.email}
-        onChange={update}
-        placeholder="Email address *"
-        className={inputClass}
-      />
-      <input
-        name="phone"
-        type="tel"
-        value={form.phone}
-        onChange={update}
-        placeholder="Phone (optional)"
-        className={inputClass}
-      />
-      <input
-        name="college"
-        value={form.college}
-        onChange={update}
-        placeholder="College / institution"
-        className={inputClass}
-      />
-      <input
-        name="courseYear"
-        value={form.courseYear}
-        onChange={update}
-        placeholder="Course and year (e.g. B.Tech CSE, 2nd year)"
-        className={inputClass}
-      />
-      <select
-        name="duration"
-        required
-        value={form.duration}
-        onChange={update}
-        className={inputClass}
-        aria-label="Preferred duration"
-      >
-        {INTERNSHIP_DURATIONS.map((d) => (
-          <option key={d.id} value={d.id}>
-            {d.label} — {d.outcome}
-          </option>
-        ))}
-      </select>
-      <textarea
-        name="skills"
-        rows={3}
-        value={form.skills}
-        onChange={update}
-        placeholder="Current skills (e.g. HTML, CSS, JavaScript, Python)"
-        className={`${inputClass} md:col-span-2`}
-      />
-      <input
-        name="availability"
-        value={form.availability}
-        onChange={update}
-        placeholder="Availability (e.g. 2 hours a day, weekdays)"
-        className={inputClass}
-      />
-      <input
-        name="portfolio"
-        type="url"
-        value={form.portfolio}
-        onChange={update}
-        placeholder="Portfolio link (optional)"
-        className={inputClass}
-      />
-      <textarea
-        name="why"
-        rows={3}
-        value={form.why}
-        onChange={update}
-        placeholder="Why do you want to join the AI Full Stack Internship?"
-        className={`${inputClass} md:col-span-2`}
-      />
+      <label className="block">
+        <span className={labelClass}>Full name *</span>
+        <input
+          name="name"
+          required
+          value={form.name}
+          onChange={update}
+          placeholder="Your full name"
+          autoComplete="name"
+          className={inputClass}
+        />
+      </label>
+      <label className="block">
+        <span className={labelClass}>Email address *</span>
+        <input
+          name="email"
+          type="email"
+          required
+          value={form.email}
+          onChange={update}
+          placeholder="you@example.com"
+          autoComplete="email"
+          inputMode="email"
+          className={inputClass}
+        />
+      </label>
+      <label className="block">
+        <span className={labelClass}>Phone (optional)</span>
+        <input
+          name="phone"
+          type="tel"
+          value={form.phone}
+          onChange={update}
+          placeholder="10-digit mobile number"
+          autoComplete="tel"
+          inputMode="tel"
+          className={inputClass}
+        />
+      </label>
+      <label className="block">
+        <span className={labelClass}>College / institution</span>
+        <input
+          name="college"
+          value={form.college}
+          onChange={update}
+          placeholder="Your college or institution"
+          autoComplete="organization"
+          className={inputClass}
+        />
+      </label>
+      <label className="block">
+        <span className={labelClass}>Course and year</span>
+        <input
+          name="courseYear"
+          value={form.courseYear}
+          onChange={update}
+          placeholder="e.g. B.Tech CSE, 2nd year"
+          className={inputClass}
+        />
+      </label>
+      <label className="block">
+        <span className={labelClass}>Preferred duration *</span>
+        <select
+          name="duration"
+          required
+          value={form.duration}
+          onChange={update}
+          className={inputClass}
+        >
+          {INTERNSHIP_DURATIONS.map((d) => (
+            <option key={d.id} value={d.id}>
+              {d.label} — {d.outcome}
+            </option>
+          ))}
+        </select>
+      </label>
+      <label className="block md:col-span-2">
+        <span className={labelClass}>Current skills</span>
+        <textarea
+          name="skills"
+          rows={3}
+          value={form.skills}
+          onChange={update}
+          placeholder="e.g. HTML, CSS, JavaScript, Python"
+          className={inputClass}
+        />
+      </label>
+      <label className="block">
+        <span className={labelClass}>Availability</span>
+        <input
+          name="availability"
+          value={form.availability}
+          onChange={update}
+          placeholder="e.g. 2 hours a day, weekdays"
+          className={inputClass}
+        />
+      </label>
+      <label className="block">
+        <span className={labelClass}>Portfolio link (optional)</span>
+        <input
+          name="portfolio"
+          type="url"
+          value={form.portfolio}
+          onChange={update}
+          placeholder="https://…"
+          inputMode="url"
+          className={inputClass}
+        />
+      </label>
+      <label className="block md:col-span-2">
+        <span className={labelClass}>
+          Why do you want to join the AI Full Stack Internship?
+        </span>
+        <textarea
+          name="why"
+          rows={3}
+          value={form.why}
+          onChange={update}
+          placeholder="A few lines about what you want to learn and build."
+          className={inputClass}
+        />
+      </label>
       <label className="flex items-start gap-3 text-sm text-gray-400 md:col-span-2">
         <input type="checkbox" required className="mt-1 accent-[#8C52FF]" />
         I agree to be contacted about this internship only.

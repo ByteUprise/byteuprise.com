@@ -26,8 +26,8 @@ export default function InternshipsPage() {
   return (
     <main className="min-h-screen bg-black text-white">
       <Header />
-      <div className="px-4 pb-16 pt-28 md:px-[105px] md:pt-32">
-        <div className="mx-auto max-w-7xl">
+      <div className="px-5 pb-16 pt-28 md:px-8 md:pt-32">
+        <div className="mx-auto max-w-[1200px]">
           <p className="text-sm font-semibold uppercase tracking-widest text-[#A78BFA]">
             Internships
           </p>
@@ -47,7 +47,7 @@ export default function InternshipsPage() {
               width={1200}
               height={800}
               sizes="(max-width: 768px) 100vw, 768px"
-              className="w-full rounded-3xl border border-gray-700"
+              className="w-full rounded-2xl border border-gray-700"
             />
             <figcaption className="mt-2 text-sm text-gray-500">
               Students studying together on campus — stock photo, not
@@ -104,15 +104,31 @@ export default function InternshipsPage() {
                 <Link
                   key={d.id}
                   href={`/internships/ai-full-stack#duration-${d.id}`}
-                  className="flex flex-col rounded-3xl border border-gray-700 bg-zinc-950 p-6 transition-all hover:-translate-y-1 hover:border-[#8C52FF]"
+                  className="flex flex-col rounded-2xl border border-gray-700 bg-zinc-950 p-6 transition-all hover:-translate-y-1 hover:border-[#8C52FF]"
                 >
                   <p className="font-display text-2xl font-bold">{d.label}</p>
-                  <p className="mt-2 flex-1 text-sm text-gray-300">{d.scope}</p>
-                  <p className="mt-4 text-sm font-semibold text-[#A78BFA]">
-                    → {d.outcome}
+                  <p className="mt-2 text-sm font-semibold text-[#A78BFA]">
+                    Who it suits
                   </p>
-                  <p className="mt-2 text-xs font-semibold text-gray-400">
-                    Explore the {d.label} internship
+                  <p className="mt-1 flex-1 text-sm text-gray-300">{d.whoSuits}</p>
+                  <p className="mt-4 text-sm font-semibold text-[#A78BFA]">
+                    What you learn
+                  </p>
+                  <p className="mt-1 text-sm text-gray-300">{d.scope}</p>
+                  <p className="mt-4 text-sm font-semibold text-[#A78BFA]">
+                    Example project
+                  </p>
+                  <p className="mt-1 text-sm text-gray-300">
+                    Sample outcome: {d.outcome}
+                  </p>
+                  <p className="mt-4 text-sm text-gray-400">
+                    Prerequisites: {d.prerequisites}
+                  </p>
+                  <p className="mt-2 text-sm text-gray-400">
+                    Commitment: weekly schedule shared with selected interns.
+                  </p>
+                  <p className="mt-4 text-sm font-semibold text-[#A78BFA]">
+                    View Programme →
                   </p>
                 </Link>
               ))}
@@ -170,7 +186,7 @@ export default function InternshipsPage() {
               ].map((s) => (
                 <div
                   key={s.step}
-                  className="rounded-3xl border border-gray-700 bg-zinc-950 p-6"
+                  className="rounded-2xl border border-gray-700 bg-zinc-950 p-6"
                 >
                   <p className="flex h-12 w-12 items-center justify-center rounded-full bg-[#8C52FF] font-display text-xl font-bold">
                     {s.step}
@@ -184,7 +200,7 @@ export default function InternshipsPage() {
             </div>
           </section>
 
-          <section className="mt-16 rounded-3xl border border-[#8357DA]/50 bg-zinc-950 p-8">
+          <section className="mt-16 rounded-2xl border border-[#8357DA]/50 bg-zinc-950 p-8">
             <h2 className="font-display text-2xl font-bold">
               What participants receive
             </h2>

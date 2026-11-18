@@ -1,8 +1,13 @@
 import type { Metadata } from "next";
 import { Space_Grotesk, Inter } from "next/font/google";
 import "./globals.css";
-import IntercomComponent from "@/components/Intercom";
 import { SITE_URL } from "@/lib/seo";
+
+// Step 2 (18 Nov 2026): Intercom removed — no record Pratik actively uses
+// it (the $65 Intercom billing question from 15 Nov 2026 is still
+// unanswered), and the chat bubble overlapped the page corner. The
+// Intercom component and /api/intercom-hash route were deleted with it.
+// Re-add only if Intercom is confirmed as actively supported.
 
 const spaceGrotesk = Space_Grotesk({
   variable: "--font-space-grotesk",
@@ -64,7 +69,6 @@ export default function RootLayout({
       <body
         className={`${spaceGrotesk.variable} ${inter.variable} font-sans antialiased`}
       >
-        <IntercomComponent />
         {children}
       </body>
     </html>

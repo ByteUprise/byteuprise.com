@@ -17,7 +17,7 @@ const EmpowerCoders = () => {
     });
   };
   return (
-    <section className="mb-16 px-[20px] md:px-[105px] md:my-10">
+    <section className="mb-16 px-5 md:px-8 md:my-10">
       <div
         className="max-w-8xl  lg:h-[600px] text-2xl bg-zinc-950 flex flex-col lg:flex-row  items-center rounded-[35px]  border-2 border-solid border-purple-800 shadow-lg  p-2 md:p-16 relative mt-[100px] "
         style={{

@@ -25,8 +25,8 @@ export default function ContactPage() {
   return (
     <main className="min-h-screen bg-black text-white">
       <Header />
-      <div className="px-4 pb-16 pt-28 md:px-[105px] md:pt-32">
-        <div className="mx-auto max-w-7xl">
+      <div className="px-5 pb-16 pt-28 md:px-8 md:pt-32">
+        <div className="mx-auto max-w-[1200px]">
           <p className="text-sm font-semibold uppercase tracking-widest text-[#A78BFA]">
             Contact
           </p>
@@ -45,7 +45,7 @@ export default function ContactPage() {
               </Suspense>
             </div>
             <div className="lg:col-span-2">
-              <div className="rounded-3xl border border-gray-700 bg-zinc-950 p-8">
+              <div className="rounded-2xl border border-gray-700 bg-zinc-950 p-8">
                 <h2 className="font-display text-2xl font-bold">Reach us directly</h2>
                 <div className="mt-6 space-y-5 text-gray-300">
                   <div>

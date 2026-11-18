@@ -62,8 +62,8 @@ export default function WebSoftwareDevelopmentPage() {
         }}
       />
       <Header />
-      <div className="px-4 pb-16 pt-28 md:px-[105px] md:pt-32">
-        <div className="mx-auto max-w-7xl">
+      <div className="px-5 pb-16 pt-28 md:px-8 md:pt-32">
+        <div className="mx-auto max-w-[1200px]">
           <p className="text-sm font-semibold uppercase tracking-widest text-[#A78BFA]">
             Services · Development
           </p>
@@ -81,7 +81,7 @@ export default function WebSoftwareDevelopmentPage() {
             {DEV_PACKAGES.map((pkg) => (
               <article
                 key={pkg.slug}
-                className="flex flex-col rounded-3xl border border-gray-700 bg-zinc-950 p-8"
+                className="flex flex-col rounded-2xl border border-gray-700 bg-zinc-950 p-8"
               >
                 <h2 className="font-display text-2xl font-bold">{pkg.name}</h2>
                 <p className="mt-3 text-sm font-semibold text-[#A78BFA]">
@@ -168,7 +168,7 @@ export default function WebSoftwareDevelopmentPage() {
                 width={1200}
                 height={800}
                 sizes="(max-width: 768px) 100vw, 768px"
-                className="w-full rounded-3xl border border-gray-700"
+                className="w-full rounded-2xl border border-gray-700"
               />
               <figcaption className="mt-2 text-sm text-gray-500">
                 A development team collaborating — stock photo, not the
@@ -179,7 +179,7 @@ export default function WebSoftwareDevelopmentPage() {
               {PROCESS_STEPS.map((step) => (
                 <div
                   key={step.step}
-                  className="rounded-3xl border border-gray-700 bg-zinc-950 p-6"
+                  className="rounded-2xl border border-gray-700 bg-zinc-950 p-6"
                 >
                   <p className="flex h-12 w-12 items-center justify-center rounded-full bg-[#8C52FF] font-display text-xl font-bold">
                     {step.step}
@@ -193,7 +193,23 @@ export default function WebSoftwareDevelopmentPage() {
             </div>
           </section>
 
-          <section className="mt-16 rounded-3xl border border-[#8357DA]/50 bg-zinc-950 p-8">
+          <section className="mt-16 rounded-2xl border border-[#8357DA]/50 bg-zinc-950 p-8">
+            <h2 className="font-display text-2xl font-bold">
+              What you provide, what we handle
+            </h2>
+            <p className="mt-3 max-w-3xl text-gray-300">
+              You provide the content — text, photos, logo, product details
+              and business policies — and access to the accounts integrations
+              need (for example payment gateway, WhatsApp or maps, all set up
+              in accounts you own). We handle structure, design, building,
+              testing on real devices, launch and handover. Review stages are
+              agreed in the scope: you approve the design and the content
+              before anything goes live, and support after launch covers fixes
+              and small updates for the agreed period.
+            </p>
+          </section>
+
+          <section className="mt-16 rounded-2xl border border-[#8357DA]/50 bg-zinc-950 p-8">
             <h2 className="font-display text-2xl font-bold">
               Not sure which package fits?
             </h2>

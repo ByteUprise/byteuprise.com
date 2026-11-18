@@ -4,7 +4,7 @@ import Header from "@/components/Header/Header";
 import Footer from "@/components/footer";
 import Faq from "@/components/Internship/faq";
 import ApplicationForm from "@/components/ApplicationForm";
-import { INTERNSHIP_BATCH, INTERNSHIP_DURATIONS } from "@/lib/site";
+import { INTERNSHIP_BATCH } from "@/lib/site";
 import { internshipProgramJsonLd } from "@/lib/seo";
 
 // DRAFT rebuild (17 Nov 2026): Internship detail page.
@@ -108,8 +108,8 @@ export default function InternshipDetailPage() {
         }}
       />
       <Header />
-      <div className="px-4 pb-16 pt-28 md:px-[105px] md:pt-32">
-        <div className="mx-auto max-w-7xl">
+      <div className="px-5 pb-16 pt-28 md:px-8 md:pt-32">
+        <div className="mx-auto max-w-[1200px]">
           <p className="text-sm font-semibold uppercase tracking-widest text-[#A78BFA]">
             Internships · AI Full Stack
           </p>
@@ -150,32 +150,37 @@ export default function InternshipDetailPage() {
             the announcement goes live.
           </p>
 
-          <section className="mt-16">
-            <h2 className="font-display text-3xl font-bold">
-              Duration comparison
-            </h2>
-            <div className="mt-8 overflow-x-auto">
-              <table className="w-full min-w-[720px] border-collapse text-left">
-                <thead>
-                  <tr className="border-b border-gray-700 text-sm uppercase tracking-wide text-gray-400">
-                    <th className="py-3 pr-4">Duration</th>
-                    <th className="py-3 pr-4">What you learn</th>
-                    <th className="py-3">What you ship</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {INTERNSHIP_DURATIONS.map((d) => (
-                    <tr key={d.id} className="border-b border-gray-800 align-top">
-                      <td className="py-4 pr-4 font-display font-semibold">
-                        {d.label}
-                      </td>
-                      <td className="py-4 pr-4 text-gray-300">{d.scope}</td>
-                      <td className="py-4 font-semibold text-[#A78BFA]">{d.outcome}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
+          {/* Summary panel — only confirmed information */}
+          <section
+            aria-label="Programme summary"
+            className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4"
+          >
+            {[
+              {
+                label: "Duration",
+                value: "1 Month · 45 Days · 3 Months · 6 Months",
+              },
+              { label: "Mode", value: "100% online" },
+              {
+                label: "Commitment",
+                value: "Weekly schedule shared with selected interns",
+              },
+              {
+                label: "Prerequisites",
+                value:
+                  "Basic familiarity with HTML, CSS and JavaScript helps — not a barrier",
+              },
+            ].map((item) => (
+              <div
+                key={item.label}
+                className="rounded-2xl border border-gray-700 bg-zinc-950 p-5"
+              >
+                <p className="text-sm text-gray-400">{item.label}</p>
+                <p className="mt-1 font-display text-base font-semibold">
+                  {item.value}
+                </p>
+              </div>
+            ))}
           </section>
 
           <section className="mt-16">
@@ -191,7 +196,7 @@ export default function InternshipDetailPage() {
                 <div
                   key={c.duration}
                   id={`duration-${c.id}`}
-                  className="scroll-mt-32 rounded-3xl border border-gray-700 bg-zinc-950 p-6"
+                  className="scroll-mt-32 rounded-2xl border border-gray-700 bg-zinc-950 p-6"
                 >
                   <h3 className="font-display text-xl font-semibold">
                     {c.duration}
@@ -252,7 +257,7 @@ export default function InternshipDetailPage() {
           </section>
 
           <section className="mt-16 grid grid-cols-1 gap-4 md:grid-cols-2">
-            <div className="rounded-3xl border border-gray-700 bg-zinc-950 p-8">
+            <div className="rounded-2xl border border-gray-700 bg-zinc-950 p-8">
               <h2 className="font-display text-2xl font-bold">How it works</h2>
               <ul className="mt-4 space-y-3 text-gray-300">
                 <li>
@@ -274,7 +279,7 @@ export default function InternshipDetailPage() {
                 </li>
               </ul>
             </div>
-            <div className="rounded-3xl border border-gray-700 bg-zinc-950 p-8">
+            <div className="rounded-2xl border border-gray-700 bg-zinc-950 p-8">
               <h2 className="font-display text-2xl font-bold">
                 What you receive
               </h2>

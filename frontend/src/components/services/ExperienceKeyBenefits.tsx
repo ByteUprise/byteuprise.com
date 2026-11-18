@@ -36,7 +36,7 @@ const WHY_POINTS = [
 
 const Benefits = () => {
   return (
-    <div className="flex min-h-screen flex-col items-center justify-center bg-black px-[20px] text-white md:px-[105px]">
+    <div className="flex flex-col items-center justify-center bg-black px-5 py-14 text-white md:px-8 md:py-24">
       <div className="mb-8">
         <span className="rounded-full border border-gray-700 bg-transparent px-6 py-2 text-lg">
           Why ByteUprise
@@ -50,13 +50,13 @@ const Benefits = () => {
         {WHY_POINTS.map((point) => (
           <div
             key={point.title}
-            className="flex flex-col gap-4 rounded-3xl border border-gray-600 bg-gradient-to-br from-black via-black to-purple-950 p-8 transition-all duration-300 hover:to-purple-800"
+            className="flex flex-col gap-4 rounded-2xl border border-gray-600 bg-gradient-to-br from-black via-black to-purple-950 p-8 transition-all duration-300 hover:to-purple-800"
           >
             <h3 className="text-lg font-semibold md:text-xl">{point.title}</h3>
             <p className="text-[16px] text-gray-300">{point.description}</p>
           </div>
         ))}
-        <div className="flex flex-col justify-center gap-4 rounded-3xl border border-[#8C52FF] bg-[#8C52FF]/10 p-8">
+        <div className="flex flex-col justify-center gap-4 rounded-2xl border border-[#8C52FF] bg-[#8C52FF]/10 p-8">
           <h3 className="text-lg font-semibold md:text-xl">
             Free AI Full Stack Internship
           </h3>

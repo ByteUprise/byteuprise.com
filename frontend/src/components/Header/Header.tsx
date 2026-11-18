@@ -15,7 +15,7 @@ const Header: React.FC = () => {
 
   return (
     <header className="fixed top-0 left-0 z-20 w-full border-b border-[#9161f1] bg-black">
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-8">
+      <div className="mx-auto flex max-w-[1200px] items-center justify-between px-4 py-3 sm:px-8">
         <Link href="/">
           <span className="cursor-pointer font-display text-2xl font-bold text-[#9161f1] sm:text-3xl">
             ByteUprise

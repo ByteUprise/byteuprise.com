@@ -1,10 +1,14 @@
 "use client";
 import { useEffect, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 
 // DRAFT rebuild (17 Nov 2026): two-journey hero.
 // No "10,000+ students" claim, no avatar strip of unverified people,
 // no links to the old price plans or InternshipDomain pages.
+// Step 2 (18 Nov 2026): hero no longer fills the screen; right column is
+// one strong photo (Pexels stock, labelled) instead of a checklist card —
+// the checklist facts live in the internship section below.
 const TECHNOLOGIES: string[] = [
   "WEB DEVELOPMENT",
   "PYTHON",
@@ -24,8 +28,8 @@ export default function Hero() {
   }, []);
 
   return (
-    <main className="min-h-[85vh] px-4 pb-16 pt-28 sm:px-8 md:px-[95px] md:pt-32">
-      <div className="mx-auto flex max-w-7xl flex-col items-center gap-10 text-center lg:flex-row lg:text-left">
+    <main className="px-5 pb-16 pt-28 sm:px-8 md:px-8 md:pt-32">
+      <div className="mx-auto flex max-w-[1200px] flex-col items-center gap-10 text-center lg:flex-row lg:text-left">
         <section className="flex-1">
           <p className="mb-6 inline-block rounded-full border border-[#8357DA] px-4 py-1 text-xs font-semibold uppercase tracking-widest text-[#A78BFA] sm:text-sm">
             Pune, India · Internships + Services
@@ -56,42 +60,21 @@ export default function Hero() {
           </div>
         </section>
 
-        <section
-          aria-hidden="true"
-          className="w-full max-w-md flex-1 rounded-3xl border border-[#8357DA]/40 bg-gradient-to-br from-black via-black to-[#2a1650] p-8 text-left"
-        >
-          <p className="text-sm font-semibold uppercase tracking-widest text-[#A78BFA]">
-            Free AI Full Stack Internship
-          </p>
-          <ul className="mt-6 space-y-4 text-gray-200">
-            <li className="flex gap-3">
-              <span className="text-[#8C52FF]">✓</span>
-              <span>Frontend, backend, databases, APIs and AI integration</span>
-            </li>
-            <li className="flex gap-3">
-              <span className="text-[#8C52FF]">✓</span>
-              <span>1 Month · 45 Days · 3 Months · 6 Months</span>
-            </li>
-            <li className="flex gap-3">
-              <span className="text-[#8C52FF]">✓</span>
-              <span>100% online — learn from anywhere in India</span>
-            </li>
-            <li className="flex gap-3">
-              <span className="text-[#8C52FF]">✓</span>
-              <span>Certificate on successful completion</span>
-            </li>
-            <li className="flex gap-3">
-              <span className="text-[#8C52FF]">✓</span>
-              <span>No fee at any step</span>
-            </li>
-          </ul>
-          <Link
-            href="/internships/ai-full-stack"
-            className="mt-8 inline-block rounded-full border border-[#8357DA] px-5 py-2 text-sm font-semibold text-white transition-all hover:bg-[#8357DA]"
-          >
-            See the programme →
-          </Link>
-        </section>
+        <figure className="w-full max-w-md flex-1">
+          <Image
+            src="https://images.pexels.com/photos/4622108/pexels-photo-4622108.jpeg?auto=compress&cs=tinysrgb&w=1200"
+            alt="Three students in blazers studying together with a laptop and books on a campus lawn"
+            width={1200}
+            height={800}
+            priority
+            sizes="(max-width: 1024px) 100vw, 448px"
+            className="w-full rounded-2xl border border-[#8357DA]/40"
+          />
+          <figcaption className="mt-2 text-sm text-gray-500">
+            Students studying together on campus — stock photo, not
+            ByteUprise interns.
+          </figcaption>
+        </figure>
       </div>
     </main>
   );

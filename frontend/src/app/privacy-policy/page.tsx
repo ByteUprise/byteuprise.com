@@ -22,16 +22,16 @@ export default function PrivacyPolicyPage() {
   return (
     <main className="min-h-screen bg-black text-white">
       <Header />
-      <div className="px-4 pb-16 pt-28 md:px-[105px] md:pt-32">
+      <div className="px-5 pb-16 pt-28 md:px-8 md:pt-32">
         <div className="mx-auto max-w-4xl">
           <p className="text-sm font-semibold uppercase tracking-widest text-[#A78BFA]">
             Legal
           </p>
-          <h1 className="mt-2 font-display text-4xl font-bold md:text-5xl">
+          <h1 className="mt-2 font-display text-4xl font-bold md:text-4xl">
             Privacy Policy
           </h1>
           <p className="mt-4 text-sm text-gray-500">
-            Draft — last updated 17 November 2026. This is draft legal text
+            Draft — last updated 18 November 2026. This is draft legal text
             and needs founder / legal review before launch.
           </p>
 

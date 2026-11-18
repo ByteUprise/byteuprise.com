@@ -9,7 +9,8 @@ import type { NextConfig } from "next";
 // matches redirect sources case-insensitively, so those rules self-redirect
 // the new lowercase /services page into a loop (caught in smoke test, 18 Nov).
 // Old capitalised /Services and /Service URLs will 404; the canonical page
-// is /services.
+// is /services. The :path+ wildcards below need at least one segment —
+// :path* (zero or more) also matched the bare /services route.
 const nextConfig: NextConfig = {
   images: {
     // Pexels CDN is the only remote image host used. Photos are served
@@ -37,12 +38,16 @@ const nextConfig: NextConfig = {
       { source: "/InternshipDomain", destination: "/internships", permanent: true },
       { source: "/InternshipDomain/:path*", destination: "/internships", permanent: true },
       { source: "/WhoWeAre", destination: "/about", permanent: true },
+      { source: "/WhoWeAre/:path*", destination: "/about", permanent: true },
+      { source: "/Services/:path+", destination: "/services", permanent: true },
+      { source: "/Service/:path+", destination: "/services", permanent: true },
       { source: "/Careers", destination: "/internships", permanent: true },
       { source: "/Careers/:path*", destination: "/internships", permanent: true },
       { source: "/HomeServices", destination: "/services", permanent: true },
       { source: "/OurInsights", destination: "/", permanent: true },
       { source: "/OurInsights/:path*", destination: "/", permanent: true },
       { source: "/WebDevRoadmap", destination: "/internships", permanent: true },
+      { source: "/WebDevRoadmap/:path*", destination: "/internships", permanent: true },
       { source: "/Refund", destination: "/terms-of-service", permanent: true },
       { source: "/TermsCondition", destination: "/terms-of-service", permanent: true },
     ];

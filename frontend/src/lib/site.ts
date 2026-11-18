@@ -39,6 +39,9 @@ export const INTERNSHIP_DURATIONS = [
   {
     id: "1-month",
     label: "1 Month",
+    whoSuits: "Students starting out, or building a first project.",
+    prerequisites:
+      "No prior knowledge required — curiosity and commitment to finish the work.",
     scope:
       "Foundations, Git, responsive frontend and introductory API use.",
     outcome: "Portfolio-ready website",
@@ -46,6 +49,9 @@ export const INTERNSHIP_DURATIONS = [
   {
     id: "45-days",
     label: "45 Days",
+    whoSuits: "Students with basic HTML, CSS and JavaScript.",
+    prerequisites:
+      "Comfort with basic HTML, CSS and JavaScript helps, but is not a barrier to applying.",
     scope:
       "Frontend, backend basics, database introduction and AI API integration.",
     outcome: "Small working full-stack application",
@@ -53,6 +59,9 @@ export const INTERNSHIP_DURATIONS = [
   {
     id: "3-months",
     label: "3 Months",
+    whoSuits: "Students ready for full-stack depth and a deployed project.",
+    prerequisites:
+      "Comfort with the 45 Days topics is expected — each duration builds on the one before it.",
     scope:
       "Full-stack workflows, authentication, AI features, testing and deployment.",
     outcome: "Deployed capstone application",
@@ -60,6 +69,9 @@ export const INTERNSHIP_DURATIONS = [
   {
     id: "6-months",
     label: "6 Months",
+    whoSuits: "Students wanting an extended, documented project.",
+    prerequisites:
+      "Comfort with the 3 Months topics is expected — each duration builds on the one before it.",
     scope:
       "Larger project scope, collaboration, documentation and iterative development.",
     outcome: "Substantial application with documented contributions",
@@ -222,78 +234,91 @@ export const DEV_PACKAGES = [
 export const ALL_SERVICES = [
   {
     name: "Web Development",
+    group: "Build",
     description:
       "Responsive, fast websites and web applications built with modern frameworks.",
     url: "/web-software-development",
   },
   {
     name: "UI/UX Design",
+    group: "Build",
     description:
       "Clear, usable interfaces designed around the people who will use them.",
     url: "/contact",
   },
   {
     name: "Mobile App Development",
+    group: "Build",
     description:
       "Mobile apps for Android and iOS, from idea to store listing.",
     url: "/contact",
   },
   {
     name: "E-commerce Development",
+    group: "Build",
     description:
       "Online stores with catalogue, cart, checkout and payment integration.",
     url: "/web-software-development",
   },
   {
     name: "Custom Software Development",
+    group: "Build",
     description:
       "Software built around a specific business process, not a generic template.",
     url: "/web-software-development",
   },
   {
     name: "Digital Marketing and SEO",
+    group: "Grow",
     description:
       "Search visibility and campaigns that bring enquiries, not just traffic.",
     url: "/contact",
   },
   {
     name: "DevOps and Cloud",
+    group: "Run",
     description:
       "Deployment, hosting and cloud setup that keeps a product running reliably.",
     url: "/contact",
   },
   {
     name: "API Development",
+    group: "Run",
     description:
       "APIs and integrations that connect systems and products together.",
     url: "/contact",
   },
   {
     name: "Cybersecurity",
+    group: "Run",
     description:
       "Practical security reviews and hardening for websites and applications.",
     url: "/contact",
   },
   {
     name: "Data Analytics",
+    group: "Grow",
     description:
       "Dashboards and reporting that turn business data into decisions.",
     url: "/contact",
   },
   {
     name: "Machine Learning and AI",
+    group: "Emerging",
     description:
       "AI features and automation, from chatbots to custom applications.",
     url: "/ai-solutions",
   },
   {
     name: "Blockchain Development",
+    group: "Emerging",
     description:
       "Blockchain-based features and applications where they genuinely fit.",
     url: "/contact",
   },
   {
     name: "IT Support and Maintenance",
+    group: "Run",
     description:
       "Ongoing support, updates and fixes after a product goes live.",
     url: "/contact",
