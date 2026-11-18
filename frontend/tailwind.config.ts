@@ -1,5 +1,11 @@
 import type { Config } from "tailwindcss";
 
+// MERGED 18 Nov 2026 (draft rebuild): main's config (animations, keyframes,
+// custom gradients) + the rebuild's brand tokens (hsl() background/foreground
+// matching globals.css HSL channels, primary, brand purple, Space Grotesk/Inter).
+// The rebuild's leaner config dropped main's animation utilities, which kept
+// marquee components still use — so main's theme is preserved here.
+
 export default {
   content: [
     "./src/pages/**/*.{js,ts,jsx,tsx,mdx}",
@@ -9,8 +15,17 @@ export default {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        background: "hsl(var(--background))",
+        foreground: "hsl(var(--foreground))",
+        primary: {
+          DEFAULT: "hsl(var(--primary))",
+          foreground: "hsl(var(--primary-foreground))",
+        },
+        brand: {
+          DEFAULT: "#8C52FF",
+          dark: "#6D28D9",
+          light: "#A78BFA",
+        },
       },
 
       animation: {
@@ -51,11 +66,8 @@ export default {
         'custom-gradient-2': 'linear-gradient(127.46deg, #000000 2.36%, #000000 74.42%, rgba(140, 82, 255, 0.5) 104.87%)',
       },
       fontFamily: {
-        sans: [
-          '"Inter var", sans-serif',
-        ],
-        
-        
+        display: ["var(--font-space-grotesk)", "sans-serif"],
+        sans: ["var(--font-inter)", "sans-serif"],
       },
     },
   },

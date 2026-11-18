@@ -44,7 +44,7 @@ const EmpowerCoders = () => {
             platform purpose-built for coders of every level to come together
             and build a community.
           </p>
-          <Link href="/letsConnect">
+          <Link href="/contact">
             <button
               className="border-[1.5px] border-[#8357DA] border-solid  ml-16 md:ml-0 rounded-full text-white px-5 text-lg md:text-xl font-bold py-2 mr-6  mt-12 hover:bg-[#8357DA] hover:text-white transition-all duration-300  bg-[#8357DA]"
               onMouseEnter={() => setHover(true)}
