@@ -1,57 +1,76 @@
-'use client';
+"use client";
 
-import React from 'react';
-import Image from 'next/image';
+import React from "react";
+
+// DRAFT rebuild (17 Nov 2026): "Why ByteUprise" per the rebuild plan.
+// The old section ("Real-Time Data Insights / User Behavior Tracking /
+// Performance Analytics") described an analytics product ByteUprise does
+// not sell, so it is replaced with honest, verifiable points.
+const WHY_POINTS = [
+  {
+    title: "Transparent process",
+    description:
+      "Scope, timeline and what is included are agreed before work starts — no hidden steps.",
+  },
+  {
+    title: "Responsive websites",
+    description:
+      "Every site is built mobile-first and tested on real phones, not just desktops.",
+  },
+  {
+    title: "Modern technology",
+    description:
+      "Next.js, React, Tailwind and current AI tooling — the same stack our interns learn.",
+  },
+  {
+    title: "Focus on Indian students and small businesses",
+    description:
+      "Affordable, practical work for the people who need it most — students learning skills and small businesses getting online.",
+  },
+  {
+    title: "Post-launch support",
+    description:
+      "Launch is not the end. We stay available for fixes, updates and questions after go-live.",
+  },
+];
 
 const Benefits = () => {
   return (
-    <div className="bg-black min-h-screen flex flex-col items-center justify-center text-white px-[20px] md:px-[105px]">
+    <div className="flex flex-col items-center justify-center bg-black px-5 py-14 text-white md:px-8 md:py-24">
       <div className="mb-8">
-        <button className="bg-transparent border border-gray-700 rounded-full px-6 py-2 text-lg">
-          Benefits
-        </button>
+        <span className="rounded-full border border-gray-700 bg-transparent px-6 py-2 text-lg">
+          Why ByteUprise
+        </span>
       </div>
-      <h1 className="lg:text-[60px] md:text-[50px] text-[32px] font-bold mb-12 text-center">
-        Experience the key benefits
-      </h1>
+      <h2 className="mb-12 text-center font-display text-[32px] font-bold md:text-[50px] lg:text-[60px]">
+        Built for students and small businesses
+      </h2>
 
-      <div className="flex flex-col md:h-[355px] md:flex-row space-y-4 md:space-y-0 my-4 md:space-x-6">
-        {[1, 2, 3].map((item) => (
+      <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
+        {WHY_POINTS.map((point) => (
           <div
-            key={item}
-            className="flex flex-col justify-center items-center p-6 md:p-10 gap-6 w-full bg-gradient-to-br from-black via-black to-purple-950 hover:bg-gradient-to-br hover:from-black hover:via-black hover:to-purple-800 rounded-3xl border border-gray-600 transition-all duration-300"
+            key={point.title}
+            className="flex flex-col gap-4 rounded-2xl border border-gray-600 bg-gradient-to-br from-black via-black to-purple-950 p-8 transition-all duration-300 hover:to-purple-800"
           >
-            <div className="flex flex-col items-center gap-4 w-full text-center">
-              <Image
-                src={
-                  item === 1
-                    ? '/images/experience.png' // Image for item 1
-                    : item === 2
-                    ? '/images/behavior.png' // Image for item 2
-                    : '/images/performance.png' // Image for item 3
-                }
-                alt="Icon"
-                width={60}
-                height={60}
-                className="w-16 h-16 md:w-24 md:h-24" // Adjust size for responsiveness
-              />
-              <h2 className="text-lg md:text-xl font-semibold overflow-hidden text-ellipsis whitespace-nowrap">
-                {item === 1
-                  ? 'Real-Time Data Insights'
-                  : item === 2 
-                  ? 'User Behavior Tracking'
-                  : 'Performance Analytics'}
-              </h2>
-              <p className="text-sm  text-[16px] md:text-base overflow-hidden text-ellipsis">
-                {item === 1
-                  ? 'Monitor user activity instantly and make informed decisions with up-to-the-minute updates.'
-                  : item === 2
-                  ? 'Track user behavior patterns in real-time for better decision-making.'
-                  : 'Analyze system performance and user interactions with detailed insights.'}
-              </p>
-            </div>
+            <h3 className="text-lg font-semibold md:text-xl">{point.title}</h3>
+            <p className="text-[16px] text-gray-300">{point.description}</p>
           </div>
         ))}
+        <div className="flex flex-col justify-center gap-4 rounded-2xl border border-[#8C52FF] bg-[#8C52FF]/10 p-8">
+          <h3 className="text-lg font-semibold md:text-xl">
+            Free AI Full Stack Internship
+          </h3>
+          <p className="text-[16px] text-gray-300">
+            Learn by building real projects — 1 Month, 45 Days, 3 Months or 6
+            Months, 100% online, no fee at any step.
+          </p>
+          <a
+            href="/internships"
+            className="mt-2 inline-block w-fit rounded-full bg-[#8C52FF] px-5 py-2 text-sm font-semibold text-white hover:bg-[#6D28D9]"
+          >
+            Explore the internship →
+          </a>
+        </div>
       </div>
     </div>
   );

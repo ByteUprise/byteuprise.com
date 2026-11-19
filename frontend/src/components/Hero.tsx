@@ -1,227 +1,81 @@
 "use client";
-import { useCallback, useEffect, useRef, useState, MouseEvent } from "react";
-import { useRouter } from "next/navigation";
-import '../styles/floating.css';
+import { useEffect, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 
-export default function Hero() {
-  const [hover, setHover] = useState(false);
-  const [isInternship, setIsInternship] = useState(true);
-  const [currentTech, setCurrentTech] = useState(0);
-  const router = useRouter(); 
-  const buttonRefs = useRef<{ [key: string]: HTMLButtonElement | null }>({});
+// DRAFT rebuild (17 Nov 2026): two-journey hero.
+// No "10,000+ students" claim, no avatar strip of unverified people,
+// no links to the old price plans or InternshipDomain pages.
+// Step 2 (18 Nov 2026): hero no longer fills the screen; right column is
+// one strong photo (Pexels stock, labelled) instead of a checklist card —
+// the checklist facts live in the internship section below.
+const TECHNOLOGIES: string[] = [
+  "WEB DEVELOPMENT",
+  "PYTHON",
+  "ARTIFICIAL INTELLIGENCE",
+  "CYBER SECURITY",
+  "MACHINE LEARNING",
+];
 
-  const technologies: string[] = [
-    "WEB DEVELOPMENT",
-    "PYTHON",
-    "ARTIFICIAL INTELLIGENCE",
-    "CYBER SECURITY",
-    "MACHINE LEARNING",
-  ];
+export default function Hero() {
+  const [currentTech, setCurrentTech] = useState(0);
 
   useEffect(() => {
     const interval = setInterval(() => {
-      setCurrentTech((prev) => (prev + 1) % technologies.length);
+      setCurrentTech((prev) => (prev + 1) % TECHNOLOGIES.length);
     }, 3000);
-
     return () => clearInterval(interval);
-  }, [technologies.length]);
-
-   useCallback((e: MouseEvent) => {
-    const buttons = Object.values(buttonRefs.current);
-    buttons.forEach((button) => {
-      if (button) {
-        const x = (e.clientX / window.innerWidth) * 100 / 2;
-        const y = (e.clientY / window.innerHeight) * 100 / 2;
-        button.style.transform = `translate3d(${x}px, ${y}px, 0)`;
-      }
-    });
   }, []);
 
-  const internshipButtons = [
-    { name: "Web Development", angle: 600 ,class:'float1',link:'/InternshipDomain/web-development'},
-    { name: "python", angle: 14,class:'float2',link:'/InternshipDomain/python-programing '},
-    { name: "AI Development", angle: 100,class:'float3',link:'/InternshipDomain/ai'},
-    { name: "Cyber Security", angle: 335,class:'float4',link:'/InternshipDomain/cybersecurity' },
-    { name: "UI/UX Designer", angle: 175,class:'float5',link:'/InternshipDomain/uiux-design' },
-    { name: "Data Science", angle: 205,class:'float6',link:'/InternshipDomain/datascience' },
-    { name: "java programing", angle: 400 ,class:'float7',link:'/InternshipDomain/java-programing'},
-    { name: "Machine Learning", angle: 505,class:'float8',link:'/InternshipDomain/machinelearning' },
-    { name: "Software Development", angle: 310,class:'float9',link:'/InternshipDomain/software-development' },
-  ];
-
-  const serviceButtons = [
-    { name: "UI/UX Designer", angle: 670 ,class:'float1',link:'/InternshipDomain/web-development'},
-    { name: "UI/UX Designer", angle: 40 ,class:'float2',link:'/InternshipDomain/web-development'},
-    { name: "UI/UX Designer", angle: 150,class:'float3',link:'/InternshipDomain/web-development' },
-    { name: "UI/UX Designer", angle: 340,class:'float4',link:'/InternshipDomain/web-development' },
-    { name: "UI/UX Designer", angle: 225,class:'float5',link:'/InternshipDomain/web-development' },
-    { name: "UI/UX Designer", angle: 260,class:'float6',link:'/InternshipDomain/web-development' },
-    { name: "UI/UX Designer", angle: 460,class:'float7',link:'/InternshipDomain/web-development' },
-    { name: "UI/UX Designer", angle: 550,class:'float8',link:'/InternshipDomain/web-development' },
-    { name: "UI/UX Designer", angle: 370,class:'float9',link:'/InternshipDomain/web-development' },
-  ];
-
-  const calculatePosition = (angle: number,  radius = 230) => ({
-    left: `calc(45% + ${Math.cos((angle * Math.PI) / 180) * radius}px)`,
-    top: `calc(50% + ${Math.sin((angle * Math.PI) / 180) * radius}px)`,
-    transform: "translate(-50%, -50%)",
-  })
-
-
-  const handleNavigation = (page: string) => {
-    setIsInternship(page === '');
-    router.push(`/${page}`);
-  };
-
   return (
+    <main className="px-5 pb-16 pt-28 sm:px-8 md:px-8 md:pt-32">
+      <div className="mx-auto flex max-w-[1200px] flex-col items-center gap-10 text-center lg:flex-row lg:text-left">
+        <section className="flex-1">
+          <p className="mb-6 inline-block rounded-full border border-[#8357DA] px-4 py-1 text-xs font-semibold uppercase tracking-widest text-[#A78BFA] sm:text-sm">
+            Pune, India · Internships + Services
+          </p>
+          <h1 className="font-display text-4xl font-bold leading-tight text-white sm:text-5xl lg:text-6xl">
+            Build your skills. Bring your business ideas to life.
+          </h1>
+          <p className="mt-6 text-lg text-gray-400 sm:text-xl">
+            Explore free AI Full Stack internships, or work with ByteUprise
+            on websites, software and AI solutions for your business.
+          </p>
+          <p className="mt-4 text-lg font-semibold text-[#8357DA] transition-all duration-500">
+            {TECHNOLOGIES[currentTech]}
+          </p>
+          <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:justify-center lg:justify-start">
+            <Link
+              href="/internships"
+              className="rounded-full bg-[#8C52FF] px-6 py-3 text-center text-base font-semibold text-white transition-all hover:bg-[#6D28D9]"
+            >
+              Explore Free Internships
+            </Link>
+            <Link
+              href="/contact"
+              className="rounded-full border border-[#8357DA] px-6 py-3 text-center text-base font-semibold text-[#A78BFA] transition-all hover:bg-[#8357DA] hover:text-white"
+            >
+              Discuss Your Project
+            </Link>
+          </div>
+        </section>
 
-  <div>
-    <main className="min-h-screen md:pl-12 md:pr-12 mt-16"
-    style={{
-      backgroundImage: "url('/images/Property 1=Variant2.png')",
-      
-    }}>
-      <div className="flex justify-center pt-4">
-        <div className="relative inline-flex w-[249px] md:w-[278px] h-[45px] md:h-[61px] bg-zinc-900 rounded-full p-1 shadow-lg">
-          <button
-            className={`px-6 text-center py-2 rounded-full text-[10px] md:text-sm font-medium relative z-10 ${
-              isInternship ? "text-white" : "text-gray-400"
-            }`}
-            onClick={() => handleNavigation('')}
-          >
-            INTERNSHIPS
-          </button>
-          <button
-            className={`px-10 py-2 rounded-full text-[10px] sm:text-sm font-medium transition-all duration-200 relative z-10 ${
-              !isInternship ? "text-white" : "text-gray-400"
-            }`}
-            onClick={() => handleNavigation('Service')}
-          >
-            SERVICES
-          </button>
-
-          <div
-            className="absolute inset-0 w-[120px] md:w-[132px] ml-[6px] h-[35px] md:h-[51px] my-auto pd-[5px]  pt-[5px] px-[6px]  bg-[#8357DA] rounded-full transition-transform duration-200"
-            style={{ transform: `translateX(${isInternship ? "0%" : "100%"})` }}
+        <figure className="w-full max-w-md flex-1">
+          <Image
+            src="https://images.pexels.com/photos/4622108/pexels-photo-4622108.jpeg?auto=compress&cs=tinysrgb&w=1200"
+            alt="Three students in blazers studying together with a laptop and books on a campus lawn"
+            width={1200}
+            height={800}
+            priority
+            sizes="(max-width: 1024px) 100vw, 448px"
+            className="w-full rounded-2xl border border-[#8357DA]/40"
           />
-        </div>
-      </div>   
-
-      {/* Hero Section */}
-      <div className="container   px-[20px] md:px-[95px] ">
-        <div className="flex  flex-col-reverse md:grid md:grid-cols-2 gap-4 items-center">
-        {/* Left Column */}
-        <section className="md:relative md:left-[-30px] pt-2 lg:pt-0 pb-14 md:w-[1134px]">
-            <h1 className="uppercase text-[40px] text-center sm:text-left leading-tight lg:text-[70px] font-bold inter-800 text-white italic  pt-2">
-            Discover,<span className=" font-normal"> <i>Explore,</i></span> and Experience More < br/>{" "}
-              <span className="text-[#8357DA] transition-all duration-500   font-normal">
-                {technologies[currentTech]}
-              </span>
-            </h1>
-            <p className="pt-12 inter-100 text-gray-400 text-center sm:text-left text-[24px] md:text-lg">
-              
-              Start your journey with ByteUprise and witness the transformation!<br className="hidden md:block"  />
-              Your dreams become life skills, and your aspirations evolve into expertise. <br className="hidden md:block" />
-              Join us to help make your dreams a reality.
-            </p>
-            <div className="flex  justify-center sm:justify-start  py-8">
-              <Link href="/internshipplans">
-              <button className="border-[1.5px] border-[#8357DA] border-solid rounded-full text-[#8357DA] px-5 text-[14px] md:text-[18px] py-2 mr-6 hover:bg-[#8357DA] hover:text-white transition-all duration-300"
-               onMouseEnter={() => setHover(true)}
-               onMouseLeave={() => setHover(false)}
-               >
-                Read More
-                <i
-                  className={`bi bi-arrow-right ml-1 transition-all ease-in-out duration-300 transform ${
-                    hover ? "translate-x-0 inline-block" : "-translate-x-2 hidden"
-                  }`}
-                />
-              </button>
-              </Link>
-              <button
-                className="transition-all ease-in-out duration-300 border-solid border-[1.5px] border-zinc-500 rounded-full px-4  text-[14px] md:text-[18px] py-2 hover:px-6 hover:bg-[#8357DA] hover:text-white group text-white"
-                onMouseEnter={() => setHover(true)}
-                onMouseLeave={() => setHover(false)}
-              >
-                Contact Us
-                <i
-                  className={`bi bi-arrow-right ml-1 transition-all ease-in-out duration-300 transform ${
-                    hover ? "translate-x-0 inline-block" : "-translate-x-2 hidden"
-                  }`}
-                />
-              </button>
-            </div>
-            <div className="hidden  md:flex items-center  border-[1.5px] border-[#8357DA] rounded-s-full rounded-e-full md:w-[26rem] h-[60px] py-3 mt-6">
-              <section className="relative w-36 ms-3">
-                <div className="rounded-full w-8 h-8 border-[1px] content-center bg-[url('/stud1.jpeg')] bg-cover bg-center absolute left-0 top-[-16px]"></div>
-                <div className="rounded-full w-8 h-8 border-[1px] content-center bg-[url('/stud2.jpeg')] bg-cover bg-center absolute left-4 top-[-16px]"></div>
-                <div className="rounded-full w-8 h-8 border-[1px] content-center bg-[url('/stud3.jpeg')] bg-cover bg-center absolute left-8 top-[-16px]"></div>
-                <div className="rounded-full w-8 h-8 border-[1px] content-center bg-[url('/stud4.jpeg')] bg-cover bg-center absolute left-12 top-[-16px]"></div>
-                <div className="rounded-full w-8 h-8 border-[1px] content-center bg-[url('/stud5.jpeg')] bg-cover bg-center absolute left-16 top-[-16px]"></div>
-                <div className="rounded-full w-8 h-8 border-[1px] content-center bg-[url('/stud6.jpeg')] bg-cover bg-center absolute left-20 top-[-16px]"></div>
-              </section>
-              <section className="text-white">
-                <h3>10,000+ Students Nationwide
-                </h3>
-              </section>
-            </div>
-          </section>
-
-          {/* Right Column */}
-          <section className="hidden md:block right-[-100px] relative md:h-[600px] pb-6 md:mb-[100px] ">
-            <button
-              onClick={() => setIsInternship(!isInternship)}
-              className="absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2 text-4xl py-4 px-10  border-2 rounded-s-[40px] rounded-e-[40px] border-dashed text-white border-white font-bold cursor-pointer mt-6"
-            >
-              {isInternship ? "Internships" : "Services"}
-            </button>
-
-            {(isInternship ? internshipButtons : serviceButtons).map((button, index) => (
-              <Link href={button.link} key={index}>
-              <button
-                
-                ref={(ref) => {
-                  if (ref) {
-                    buttonRefs.current[button.name.toLowerCase()] = ref;
-                  }
-                }}
-                className={` ${button.class} floating animated-button absolute border-[1.2px] w-[220px] text-m border-gray-600 text-white hover:text-xl hover:bg-purple-400 hover:w-[300px] hover:h-[50px] hover:border-[#8357DA] hover:border-[3px] shadow-md hover:shadow-lg hover:shadow-purple-500/30 hover:px-6 px-4 py-3 rounded-s-3xl rounded-e-3xl mr-4 transition-all duration-500 overflow-hidden mt-12`}
-                style={calculatePosition(button.angle)}
-              >
-                {button.name}
-              </button>
-              </Link>
-            ))}
-          </section>
-        
-          <section className="block md:hidden  relative md:h-[500px]  pb-6 md:mb-[100px] md:mr-[100px] mt-36">
-            <h1 className="relative top-[-100px] text-white text-center font-bold text-[42px]">We Offers</h1>
-            <button
-              onClick={() => setIsInternship(!isInternship)}
-              className="absolute left-1/2 top-[-30px]  transform -translate-x-1/2 -translate-y-1/2 text-[42px] px-6  border-2 rounded-s-[40px] rounded-e-[40px] border-dashed text-white border-white font-bold cursor-pointer mt-6"
-            >
-              {isInternship ? "Internships" : "Services"}
-            </button>
-           <div className="flex flex-wrap flex-shrink-0 justify-center gap-2 ">
-            {(isInternship ? internshipButtons : serviceButtons).map((button, index) => (
-              <button
-                key={index}
-                ref={(ref) => {
-                  if (ref) {
-                    buttonRefs.current[button.name.toLowerCase()] = ref;
-                  }
-                }}
-                className={` ${button.class}  animated-button hover:scale-150  border-[1.2px]  text-[14px] border-gray-600 text-white hover:text-xl hover:bg-purple-400  hover:border-[#8357DA] hover:border-[3px] shadow-md hover:shadow-lg hover:shadow-purple-500/30  px-2 py-2 rounded-s-3xl rounded-e-3xl  transition-all duration-500 overflow-hidden`}
-              >
-                {button.name}
-              </button>
-            ))}
-            </div>
-          </section>
-        </div>
+          <figcaption className="mt-2 text-sm text-gray-500">
+            Students studying together on campus — stock photo, not
+            ByteUprise interns.
+          </figcaption>
+        </figure>
       </div>
     </main>
-    </div>
   );
-};
+}

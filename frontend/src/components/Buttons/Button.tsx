@@ -23,7 +23,7 @@ const Button: React.FC = () => {
 
   return (
     <div className="main inline-block">
-      <Link href="/letsConnect">
+      <Link href="/contact">
         <button
           onMouseEnter={handleMouseEnter}
           onMouseLeave={handleMouseLeave}
