@@ -10,7 +10,6 @@ const QuickLinks = [
   { name: "Training", url: "#" },
   { name: "Resources", url: "#" },
   { name: "Our Blog", url: "#" },
-  { name: "Pricing", url: "#" },
 ];
 
 const Services = [

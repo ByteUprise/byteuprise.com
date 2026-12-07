@@ -15,7 +15,6 @@ const programs = [
   {
     name: "Essential Plan",
     description: "Perfect for beginners looking to start their journey",
-    price: 199,
     duration: "1 Month Duration",
     features: ["Basic HTML, CSS, JavaScript", "Weekly Mentorship Sessions", "2 Real Projects","mentorship"],
    
@@ -23,21 +22,18 @@ const programs = [
   {
     name: "Basic Plan",
     description: "Build a strong foundation in web development",
-    price: 299,
     duration: "2 Month Duration",
     features: ["Advanced Frontend Development", "React.js Framework", "5 Real Projects", "1-on-1 Mentorship"],
   },
   {
     name: "Web Development Plan",
     description: "Comprehensive learning with hands-on experience",
-    price: 399,
     duration: "3 Month Duration",
     features: ["Full Stack Development", "Node.js & Database", "10 Real Projects", "Job Placement Support"],
   },
   {
     name: "Mastery Plan",
     description: "Complete full-stack development",
-    price: 999,
     duration: "6 Month Duration",
     features: ["Basic HTML, CSS, JavaScript", "Weekly Mentorship Sessions", "2 Real Projects","Job Placement support" ],
   },
@@ -106,7 +102,6 @@ const InternshipPackages = () => {
             <div className="flex flex-col gap-4">
               <p className="text-white font-bold text-md">{program.name}</p>
               <p className='text-white text-[16px]'>{program.description}</p>
-              <p className="text-white text-xl font-bold">${program.price}<span className="month">/month</span></p>
               <button className="py-2 w-1/2 bg-[#8357DA] rounded-xl">{program.duration}</button>
               {program.features.map((feature, i) => (
                 <p key={i} className=" flex gap-[2px]">
