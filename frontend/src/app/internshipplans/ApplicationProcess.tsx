@@ -15,9 +15,9 @@ const joinProcess = [
     },
     {
       number:'3',
-      title: "Package Selection",
+      title: "Program Selection",
       description:
-        "Select the package that aligns perfectly with your career goals.",
+        "Select the program that aligns perfectly with your career goals.",
     },
     {
         number:'4',

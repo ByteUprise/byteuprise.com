@@ -33,10 +33,6 @@ export default function Journey() {
         <h3 className="text-center font-medium text-[24px] md:text-4xl pt-[2rem]">
           Essential Plan
         </h3>
-        <p className="text-center mt-8">
-          <span className="text-center font-bold text-5xl">&#8377;999</span>
-          /month
-        </p>
 
         <div className="main flex justify-center pt-6">
           <button
