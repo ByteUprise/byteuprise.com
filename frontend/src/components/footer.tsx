@@ -6,60 +6,50 @@ import Image from "next/image";
 // Data Arrays
 const QuickLinks = [
   { name: "Home", url: "/" },
-  { name: "Internships", url: "#" },
-  { name: "Training", url: "#" },
-  { name: "Resources", url: "#" },
-  { name: "Our Blog", url: "#" },
+  { name: "Internships", url: "/internshipplans" },
+  { name: "Training", url: "/TrainingPrograms" },
 ];
 
 const Services = [
-  { name: "UI/UX Design", url: "#" },
-  { name: "Web App Development", url: "#" },
-  { name: "Mobile App Development", url: "#" },
-  { name: "E-Commerce Solution", url: "#" },
-  { name: "Custom Software Development", url: "#" },
-  { name: "Digital Marketing and SEO", url: "#" },
-  { name: "DevOps Services", url: "#" },
-  { name: "Cloud Solution & Hosting", url: "#" },
-  { name: "API Development & Integration", url: "#" },
-  { name: "CyberSecurity", url: "#" },
-  { name: "Data Analytics & Power Bi", url: "#" },
-  { name: "Machine Learning & AI", url: "#" },
-  { name: "Block Chain Development", url: "#" },
-  { name: "IT Support & Maintenance", url: "#" },
-  { name: "Consulting", url: "#" },
+  { name: "UI/UX Design", url: "/Services" },
+  { name: "Web App Development", url: "/Services" },
+  { name: "Mobile App Development", url: "/Services" },
+  { name: "E-Commerce Solution", url: "/Services" },
+  { name: "Custom Software Development", url: "/Services" },
+  { name: "Digital Marketing and SEO", url: "/Services" },
+  { name: "DevOps Services", url: "/Services" },
+  { name: "Cloud Solution & Hosting", url: "/Services" },
+  { name: "API Development & Integration", url: "/Services" },
+  { name: "CyberSecurity", url: "/Services" },
+  { name: "Data Analytics & Power Bi", url: "/Services" },
+  { name: "Machine Learning & AI", url: "/Services" },
+  { name: "Block Chain Development", url: "/Services" },
+  { name: "IT Support & Maintenance", url: "/Services" },
+  { name: "Consulting", url: "/Services" },
 ];
 
 const Company = [
-  { name: "About ByteUprise", url: "#" },
-  { name: "Departments", url: "#" },
-  { name: "Meet Our Team", url: "#" },
-  { name: "Careers", url: "#" },
-  { name: "FAQ's", url: "#" },
-  { name: "Contact Us", url: "#" },
+  { name: "About ByteUprise", url: "/WhoWeAre" },
+  { name: "Meet Our Team", url: "/WhoWeAre/OurTeam" },
+  { name: "Careers", url: "/Careers" },
+  { name: "Contact Us", url: "/letsConnect" },
 ];
 
 const Legal = [
-  { name: "Privacy Policy", url: "#" },
-  { name: "Terms & Condition", url: "#" },
-  { name: "Refund", url: "#" },
-  { name: "Cancellation Policy", url: "#" },
-  { name: "Support", url: "#" },
+  { name: "Terms & Condition", url: "/TermsCondition" },
+  { name: "Refund", url: "/Refund" },
+  { name: "Support", url: "/letsConnect" },
 ];
 
 const Contact = [
   {
-    address: `Headquarter 1: GBJBuzz Private Limited, Royal Gayatri Park, Madhav Nagri, Nagpur, Maharashtra - 440027
-Headquarter 2: Pune - 403, Malhar Heights, Gama Building, Shivnagar, Chirke Colony, Lohegaon`,
+    address: `403, Malhar Heights, Gama Building, Shivnagar, Chirke Colony, Lohegaon, Pune, Maharashtra`,
   },
-  { email: "byteuprise@gmail.com", contact: "7387943653, 7263020556" },
+  { email: "contact@byteuprise.org", contact: "7387943653, 7263020556" },
 ];
 
 const SocialLinks = [
-  { name: "Twitter", url: "https://twitter.com" },
-  { name: "Facebook", url: "https://facebook.com" },
-  { name: "Instagram", url: "https://instagram.com" },
-  { name: "LinkedIn", url: "https://linkedin.com" },
+  { name: "Instagram", url: "https://www.instagram.com/byteuprise" },
 ];
 
 export default function Footer() {
