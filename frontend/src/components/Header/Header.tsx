@@ -7,6 +7,7 @@ import Navbar3 from "./Navbar3";
 import Navbar4 from "./Navbar4";
 import Navbar5 from "./Navbar5";
 import Link from 'next/link';
+import Image from 'next/image';
 import { IoClose, IoMenu } from "react-icons/io5";
 import { GoChevronLeft,GoChevronRight } from "react-icons/go";
 import Navbar1Mobile from "./Navbar1Mobile";
@@ -44,12 +45,10 @@ const Header: React.FC = () => {
     };
     
   return (
-    <header className=" fixed flex flex-row-reverse md:flex-row bg-black items-center justify-between  px-4 sm:px-8 w-full z-20 border-b-[1px] pb-2 border-[#9161f1] py-2  md:py-0">
+    <header className="fixed flex flex-row bg-white text-gray-900 shadow-sm items-center justify-between px-4 sm:px-8 w-full max-w-full z-20 border-b border-gray-200 py-2">
       <div>
-        <Link href="/">
-          <h2 className="relative  left-[-100px] md:left-0 text-[#9161f1] text-2xl sm:text-3xl font-bold cursor-pointer">
-            ByteUprise
-          </h2>
+        <Link href="/" aria-label="ByteUprise home" className="shrink-0 rounded-lg bg-[#0A0A0A] px-2 py-1">
+          <Image src="/images/newLogo.png" width={126} height={100} alt="ByteUprise logo" className="h-10 w-auto object-contain sm:h-11" priority />
         </Link>
       </div>
       <nav className="w-full sm:w-auto flex justify-center ">
@@ -74,10 +73,13 @@ const Header: React.FC = () => {
             <Navbar5 />
           </li>
           <li className="px-2">
-            <div className="flex flex-col md:flex-row space-x-4 md:pl-16">
+            <Link href="https://learn.byteuprise.org" className="font-medium text-gray-900 hover:text-[#6D28D9]">Courses</Link>
+          </li>
+          <li className="px-2">
+            <div className="flex flex-col md:flex-row space-x-4 md:pl-8">
               <Button />
               <Link href={'/SignIn'}>
-              <button className="dm-sans px-5 py-2 rounded-s-full rounded-e-full bg-[#8C52FF] border-[1px] border-[#8C52FF] hover:bg-transparent hover:border-white transition-all duration-300 m-2">
+              <button className="dm-sans px-5 py-2 rounded-s-full rounded-e-full bg-[#8C52FF] border-[1px] border-[#8C52FF] hover:bg-transparent hover:text-[#8C52FF] transition-all duration-300 m-2">
                 LogIn
               </button>
               </Link>
@@ -91,7 +93,7 @@ const Header: React.FC = () => {
               {isMenuOpen ? <IoClose /> : <IoMenu />}
             </button>
       <div
-        className={`fixed top-0 right-0 h-full w-full bg-black shadow-lg transform ${isMenuOpen ? "translate-x-0" : "translate-x-full"} transition-transform duration-300 ease-in-out sm:hidden z-50 p-5`}
+        className={`fixed top-0 right-0 h-full w-full bg-white text-gray-900 shadow-lg transform ${isMenuOpen ? "translate-x-0" : "translate-x-full"} transition-transform duration-300 ease-in-out sm:hidden z-50 p-5`}
       >
         <button className="absolute top-4  text-3xl text-[#8C52FF]" onClick={toggleMenu}>
           <IoClose />
@@ -102,6 +104,7 @@ const Header: React.FC = () => {
           <Link href=" " onClick={() => toggleItem3()} className="flex flex-row items-center justify-between text-xl">Our Insights <GoChevronRight/></Link>
           <Link href=" " onClick={() => toggleItem4()} className="flex flex-row items-center justify-between text-xl">Who We Are <GoChevronRight/></Link>
           <Link href=" " onClick={() => toggleItem5()} className="flex flex-row items-center justify-between text-xl">Careers <GoChevronRight/></Link>
+          <Link href="https://learn.byteuprise.org" className="flex flex-row items-center justify-between text-xl">Courses <GoChevronRight/></Link>
           
           <Button />
           <Link href={'/SignIn'}>
@@ -112,7 +115,7 @@ const Header: React.FC = () => {
         </nav>
       </div>
       <div
-        className={`fixed top-0 right-0 h-full w-full bg-black shadow-lg transform ${isItem1Open ? "translate-x-0" : "translate-x-full"} transition-transform duration-300 ease-in-out sm:hidden z-50 p-5`}
+        className={`fixed top-0 right-0 h-full w-full bg-white text-gray-900 shadow-lg transform ${isItem1Open ? "translate-x-0" : "translate-x-full"} transition-transform duration-300 ease-in-out sm:hidden z-50 p-5`}
       >
         <button className="absolute top-4 flex flex-row items-center  text-xl text-[#8C52FF]" onClick={toggleItem1}>
         <GoChevronLeft/> Back
@@ -120,7 +123,7 @@ const Header: React.FC = () => {
         <Navbar1Mobile/>
       </div>
       <div
-        className={`fixed top-0 right-0 h-full w-full bg-black shadow-lg transform ${isItem2Open ? "translate-x-0" : "translate-x-full"} transition-transform duration-300 ease-in-out sm:hidden z-50 p-5`}
+        className={`fixed top-0 right-0 h-full w-full bg-white text-gray-900 shadow-lg transform ${isItem2Open ? "translate-x-0" : "translate-x-full"} transition-transform duration-300 ease-in-out sm:hidden z-50 p-5`}
       >
         <button className="absolute top-4 flex flex-row items-center text-xl text-[#8C52FF]" onClick={toggleItem2}>
         <GoChevronLeft/> Back
@@ -128,7 +131,7 @@ const Header: React.FC = () => {
         <Navbar2Mobile/>
       </div>
       <div
-        className={`fixed top-0 right-0 h-full w-full bg-black shadow-lg transform ${isItem3Open ? "translate-x-0" : "translate-x-full"} transition-transform duration-300 ease-in-out sm:hidden z-50 p-5`}
+        className={`fixed top-0 right-0 h-full w-full bg-white text-gray-900 shadow-lg transform ${isItem3Open ? "translate-x-0" : "translate-x-full"} transition-transform duration-300 ease-in-out sm:hidden z-50 p-5`}
       >
         <button className="absolute top-4 flex flex-row items-center text-xl text-[#8C52FF]" onClick={toggleItem3}>
         <GoChevronLeft/> Back
@@ -136,7 +139,7 @@ const Header: React.FC = () => {
         <Navbar3Mobile/>
       </div>
       <div
-        className={`fixed top-0 right-0 h-full w-full bg-black shadow-lg transform ${isItem4Open ? "translate-x-0" : "translate-x-full"} transition-transform duration-300 ease-in-out sm:hidden z-50 p-5`}
+        className={`fixed top-0 right-0 h-full w-full bg-white text-gray-900 shadow-lg transform ${isItem4Open ? "translate-x-0" : "translate-x-full"} transition-transform duration-300 ease-in-out sm:hidden z-50 p-5`}
       >
         <button className="absolute top-4 flex flex-row items-center  text-xl text-[#8C52FF]" onClick={toggleItem4}>
         <GoChevronLeft/> Back
@@ -144,7 +147,7 @@ const Header: React.FC = () => {
         <Navbar4Mobile/>
       </div>
       <div
-        className={`fixed top-0 right-0 h-full w-full bg-black shadow-lg transform ${isItem5Open ? "translate-x-0" : "translate-x-full"} transition-transform duration-300 ease-in-out sm:hidden z-50 p-5`}
+        className={`fixed top-0 right-0 h-full w-full bg-white text-gray-900 shadow-lg transform ${isItem5Open ? "translate-x-0" : "translate-x-full"} transition-transform duration-300 ease-in-out sm:hidden z-50 p-5`}
       >
         <button className="absolute top-4 flex flex-row items-center  text-xl text-[#8C52FF]" onClick={toggleItem5}>
         <GoChevronLeft/> Back

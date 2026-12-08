@@ -77,16 +77,12 @@ export default function Hero() {
   return (
 
   <div>
-    <main className="min-h-screen md:pl-12 md:pr-12 mt-16"
-    style={{
-      backgroundImage: "url('/images/Property 1=Variant2.png')",
-      
-    }}>
+    <main className="min-h-screen bg-white text-gray-900 md:pl-12 md:pr-12 mt-16 overflow-x-hidden">
       <div className="flex justify-center pt-4">
-        <div className="relative inline-flex w-[249px] md:w-[278px] h-[45px] md:h-[61px] bg-zinc-900 rounded-full p-1 shadow-lg">
+        <div className="relative inline-flex w-[249px] md:w-[278px] h-[45px] md:h-[61px] bg-gray-100 rounded-full p-1 shadow-lg">
           <button
             className={`px-6 text-center py-2 rounded-full text-[10px] md:text-sm font-medium relative z-10 ${
-              isInternship ? "text-white" : "text-gray-400"
+              isInternship ? "text-white" : "text-gray-600"
             }`}
             onClick={() => handleNavigation('')}
           >
@@ -94,7 +90,7 @@ export default function Hero() {
           </button>
           <button
             className={`px-10 py-2 rounded-full text-[10px] sm:text-sm font-medium transition-all duration-200 relative z-10 ${
-              !isInternship ? "text-white" : "text-gray-400"
+              !isInternship ? "text-white" : "text-gray-600"
             }`}
             onClick={() => handleNavigation('Service')}
           >
@@ -112,14 +108,14 @@ export default function Hero() {
       <div className="container   px-[20px] md:px-[95px] ">
         <div className="flex  flex-col-reverse md:grid md:grid-cols-2 gap-4 items-center">
         {/* Left Column */}
-        <section className="md:relative md:left-[-30px] pt-2 lg:pt-0 pb-14 md:w-[1134px]">
-            <h1 className="uppercase text-[40px] text-center sm:text-left leading-tight lg:text-[70px] font-bold inter-800 text-white italic  pt-2">
+        <section className="md:relative md:left-[-30px] pt-2 lg:pt-0 pb-14 md:w-full max-w-2xl">
+            <h1 className="uppercase text-[40px] text-center sm:text-left leading-tight lg:text-[70px] font-bold inter-800 text-gray-900 italic  pt-2">
             Discover,<span className=" font-normal"> <i>Explore,</i></span> and Experience More < br/>{" "}
               <span className="text-[#8357DA] transition-all duration-500   font-normal">
                 {technologies[currentTech]}
               </span>
             </h1>
-            <p className="pt-12 inter-100 text-gray-400 text-center sm:text-left text-[24px] md:text-lg">
+            <p className="pt-12 inter-100 text-gray-600 text-center sm:text-left text-[18px] md:text-lg">
               
               Start your journey with ByteUprise and witness the transformation!<br className="hidden md:block"  />
               Your dreams become life skills, and your aspirations evolve into expertise. <br className="hidden md:block" />
@@ -131,7 +127,7 @@ export default function Hero() {
                onMouseEnter={() => setHover(true)}
                onMouseLeave={() => setHover(false)}
                >
-                Read More
+                Explore Internships
                 <i
                   className={`bi bi-arrow-right ml-1 transition-all ease-in-out duration-300 transform ${
                     hover ? "translate-x-0 inline-block" : "-translate-x-2 hidden"
@@ -139,18 +135,20 @@ export default function Hero() {
                 />
               </button>
               </Link>
+              <Link href="https://learn.byteuprise.org">
               <button
-                className="transition-all ease-in-out duration-300 border-solid border-[1.5px] border-zinc-500 rounded-full px-4  text-[14px] md:text-[18px] py-2 hover:px-6 hover:bg-[#8357DA] hover:text-white group text-white"
+                className="transition-all ease-in-out duration-300 border-solid border-[1.5px] border-zinc-500 rounded-full px-4  text-[14px] md:text-[18px] py-2 hover:px-6 hover:bg-[#8357DA] hover:text-white group text-gray-900"
                 onMouseEnter={() => setHover(true)}
                 onMouseLeave={() => setHover(false)}
               >
-                Contact Us
+                Courses
                 <i
                   className={`bi bi-arrow-right ml-1 transition-all ease-in-out duration-300 transform ${
                     hover ? "translate-x-0 inline-block" : "-translate-x-2 hidden"
                   }`}
                 />
               </button>
+              </Link>
             </div>
             <div className="hidden  md:flex items-center  border-[1.5px] border-[#8357DA] rounded-s-full rounded-e-full md:w-[26rem] h-[60px] py-3 mt-6">
               <section className="relative w-36 ms-3">
@@ -161,18 +159,18 @@ export default function Hero() {
                 <div className="rounded-full w-8 h-8 border-[1px] content-center bg-[url('/stud5.jpeg')] bg-cover bg-center absolute left-16 top-[-16px]"></div>
                 <div className="rounded-full w-8 h-8 border-[1px] content-center bg-[url('/stud6.jpeg')] bg-cover bg-center absolute left-20 top-[-16px]"></div>
               </section>
-              <section className="text-white">
-                <h3>10,000+ Students Nationwide
+              <section className="text-gray-900">
+                <h3>Students across India
                 </h3>
               </section>
             </div>
           </section>
 
           {/* Right Column */}
-          <section className="hidden md:block right-[-100px] relative md:h-[600px] pb-6 md:mb-[100px] ">
+          <section className="hidden md:block right-0 relative md:h-[600px] pb-6 md:mb-[100px] ">
             <button
               onClick={() => setIsInternship(!isInternship)}
-              className="absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2 text-4xl py-4 px-10  border-2 rounded-s-[40px] rounded-e-[40px] border-dashed text-white border-white font-bold cursor-pointer mt-6"
+              className="absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2 text-4xl py-4 px-10  border-2 rounded-s-[40px] rounded-e-[40px] border-dashed text-[#6D28D9] border-[#8C52FF] bg-white font-bold cursor-pointer mt-6"
             >
               {isInternship ? "Internships" : "Services"}
             </button>
@@ -186,7 +184,7 @@ export default function Hero() {
                     buttonRefs.current[button.name.toLowerCase()] = ref;
                   }
                 }}
-                className={` ${button.class} floating animated-button absolute border-[1.2px] w-[220px] text-m border-gray-600 text-white hover:text-xl hover:bg-purple-400 hover:w-[300px] hover:h-[50px] hover:border-[#8357DA] hover:border-[3px] shadow-md hover:shadow-lg hover:shadow-purple-500/30 hover:px-6 px-4 py-3 rounded-s-3xl rounded-e-3xl mr-4 transition-all duration-500 overflow-hidden mt-12`}
+                className={` ${button.class} floating animated-button absolute border-[1.2px] w-[220px] text-m border-gray-300 bg-white text-gray-900 hover:text-xl hover:bg-purple-400 hover:w-[300px] hover:h-[50px] hover:border-[#8357DA] hover:border-[3px] shadow-md hover:shadow-lg hover:shadow-purple-500/30 hover:px-6 px-4 py-3 rounded-s-3xl rounded-e-3xl mr-4 transition-all duration-500 overflow-hidden mt-12`}
                 style={calculatePosition(button.angle)}
               >
                 {button.name}
@@ -196,10 +194,10 @@ export default function Hero() {
           </section>
         
           <section className="block md:hidden  relative md:h-[500px]  pb-6 md:mb-[100px] md:mr-[100px] mt-36">
-            <h1 className="relative top-[-100px] text-white text-center font-bold text-[42px]">We Offers</h1>
+            <h1 className="relative top-[-100px] text-gray-900 text-center font-bold text-[42px]">What We Offer</h1>
             <button
               onClick={() => setIsInternship(!isInternship)}
-              className="absolute left-1/2 top-[-30px]  transform -translate-x-1/2 -translate-y-1/2 text-[42px] px-6  border-2 rounded-s-[40px] rounded-e-[40px] border-dashed text-white border-white font-bold cursor-pointer mt-6"
+              className="absolute left-1/2 top-[-30px]  transform -translate-x-1/2 -translate-y-1/2 text-[42px] px-6  border-2 rounded-s-[40px] rounded-e-[40px] border-dashed text-[#6D28D9] border-[#8C52FF] bg-white font-bold cursor-pointer mt-6"
             >
               {isInternship ? "Internships" : "Services"}
             </button>
@@ -212,7 +210,7 @@ export default function Hero() {
                     buttonRefs.current[button.name.toLowerCase()] = ref;
                   }
                 }}
-                className={` ${button.class}  animated-button hover:scale-150  border-[1.2px]  text-[14px] border-gray-600 text-white hover:text-xl hover:bg-purple-400  hover:border-[#8357DA] hover:border-[3px] shadow-md hover:shadow-lg hover:shadow-purple-500/30  px-2 py-2 rounded-s-3xl rounded-e-3xl  transition-all duration-500 overflow-hidden`}
+                className={` ${button.class}  animated-button hover:scale-150  border-[1.2px]  text-[14px] border-gray-300 bg-white text-gray-900 hover:text-xl hover:bg-purple-400  hover:border-[#8357DA] hover:border-[3px] shadow-md hover:shadow-lg hover:shadow-purple-500/30  px-2 py-2 rounded-s-3xl rounded-e-3xl  transition-all duration-500 overflow-hidden`}
               >
                 {button.name}
               </button>
