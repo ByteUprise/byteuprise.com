@@ -141,10 +141,7 @@ export default function Footer() {
             </div>
           </form>
           <div className="mt-8 px-4">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/images/byteuprise-logo.svg" alt="ByteUprise" className="bu-logo-light h-16 w-auto object-contain" />
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/images/byteuprise-logo-reversed.svg" alt="" aria-hidden="true" className="bu-logo-dark h-16 w-auto object-contain" />
+            <p className="text-3xl font-extrabold tracking-tight text-gray-900">ByteUprise</p>
           </div>
         </div>
       </section>

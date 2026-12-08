@@ -118,7 +118,7 @@ html.dark .bu-logo-dark { display: block; }
 html.dark .bu-logo-light { display: none; }
 html { scroll-behavior: smooth; }
 body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
-section { scroll-margin-top: 88px; }
+section { scroll-margin-top: 104px; }
 html.dark .text-gray-700, html.dark .text-gray-800 { color: #e5e7eb !important; }
 html.dark .bg-gray-50 { background-color: #111827 !important; }
 html.dark header, html.dark footer { border-color: #374151 !important; }
