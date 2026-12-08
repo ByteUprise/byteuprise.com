@@ -12,26 +12,23 @@ const Future: React.FC = () => {
     {
       image: '/images/hand_man.png',
       title: 'How Did ByteUprise Start?',
+      href: '/WhoWeAre/aboutByteUprise',
       description:
         'Companies are investing in strategic skills training and workforce initiatives to find, attract, and train young people for the jobs of tomorrow.',
     },
     {
       image: '/images/ArtStation - Explore.png',
       title: 'Our Industry Focus',
+      href: '/Services',
       description:
         'Companies are investing in strategic skills training and workforce initiatives to find, attract, and train young people for the jobs of tomorrow.',
     },
     {
       image: '/images/instagram.png',
       title: 'Our Services',
+      href: '/Services',
       description:
         'Companies are investing in strategic initiatives to find, attract, and train young people for the jobs of tomorrow.',
-    },
-    {
-      image: '/images/hand_man.png', // Add your new image path here
-      title: 'New Story Title',
-      description:
-        'Description for the new story card.',
     },
   ];
 
@@ -90,7 +87,7 @@ const Future: React.FC = () => {
                giving you the perfect balance of knowledge and real-world experience.
                 
           </p>
-          <a href="#" className="text-[#8C52FF] font-bold text-lg">Read more →</a>
+          <a href="/WhoWeAre/aboutByteUprise" className="text-[#8C52FF] font-bold text-lg">Read more →</a>
         </div>
       </div>
 
@@ -122,7 +119,7 @@ const Future: React.FC = () => {
                 <p className="text-lg font-roboto">{story.description}</p>
               </div>
 
-              <a href="#" className="absolute bottom-0 mb-4 left-8 text-[#8C52FF] font-bold text-lg ">Read more →</a>
+              <a href={story.href} className="absolute bottom-0 mb-4 left-8 text-[#8C52FF] font-bold text-lg ">Read more →</a>
             </div>
           </div>
         ))}
