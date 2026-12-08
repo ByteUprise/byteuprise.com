@@ -7,7 +7,6 @@ import Navbar3 from "./Navbar3";
 import Navbar4 from "./Navbar4";
 import Navbar5 from "./Navbar5";
 import Link from 'next/link';
-import Image from 'next/image';
 import { IoClose, IoMenu, IoMoon, IoSunny } from "react-icons/io5";
 import { GoChevronLeft,GoChevronRight } from "react-icons/go";
 import Navbar1Mobile from "./Navbar1Mobile";
@@ -53,10 +52,14 @@ const Header: React.FC = () => {
     };
     
   return (
-    <header className="fixed flex flex-row bg-white text-gray-900 shadow-sm items-center justify-between px-4 sm:px-8 w-full max-w-full z-20 border-b border-gray-200 py-2">
+    <header className="fixed inset-x-0 top-0 z-20 w-full border-b border-gray-200 bg-white/95 text-gray-900 shadow-sm backdrop-blur">
+      <div className="mx-auto flex h-[72px] w-full max-w-[1400px] items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">
       <div>
-        <Link href="/" aria-label="ByteUprise home" className="inline-flex shrink-0 items-center rounded-xl bg-[#0A0A0A] px-3 py-2">
-          <Image src="/images/newLogo.png" width={126} height={100} alt="ByteUprise logo" className="h-11 w-auto max-w-[150px] object-contain sm:h-12" priority />
+        <Link href="/" aria-label="ByteUprise home" className="inline-flex shrink-0 items-center">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/images/byteuprise-logo.svg" alt="ByteUprise" className="bu-logo-light h-12 w-auto object-contain sm:h-14" />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/images/byteuprise-logo-reversed.svg" alt="" aria-hidden="true" className="bu-logo-dark h-12 w-auto object-contain sm:h-14" />
         </Link>
       </div>
       <nav className="w-full sm:w-auto flex justify-center ">
@@ -110,11 +113,11 @@ const Header: React.FC = () => {
           <IoClose />
         </button>
         <nav className="flex flex-col space-y-4 mt-10 text-lg">
-          <Link href=" " onClick={() => toggleItem1()} className="flex flex-row items-center justify-between text-xl">Programs We Offer <GoChevronRight/></Link>
-          <Link href=" " onClick={() => toggleItem2()} className="flex flex-row items-center justify-between text-xl">Services<GoChevronRight/></Link>
-          <Link href=" " onClick={() => toggleItem3()} className="flex flex-row items-center justify-between text-xl">Our Insights <GoChevronRight/></Link>
-          <Link href=" " onClick={() => toggleItem4()} className="flex flex-row items-center justify-between text-xl">Who We Are <GoChevronRight/></Link>
-          <Link href=" " onClick={() => toggleItem5()} className="flex flex-row items-center justify-between text-xl">Careers <GoChevronRight/></Link>
+          <button type="button" onClick={() => toggleItem1()} className="flex w-full flex-row items-center justify-between text-left text-xl">Programs We Offer <GoChevronRight/></button>
+          <button type="button" onClick={() => toggleItem2()} className="flex w-full flex-row items-center justify-between text-left text-xl">Services<GoChevronRight/></button>
+          <button type="button" onClick={() => toggleItem3()} className="flex w-full flex-row items-center justify-between text-left text-xl">Our Insights <GoChevronRight/></button>
+          <button type="button" onClick={() => toggleItem4()} className="flex w-full flex-row items-center justify-between text-left text-xl">Who We Are <GoChevronRight/></button>
+          <button type="button" onClick={() => toggleItem5()} className="flex w-full flex-row items-center justify-between text-left text-xl">Careers <GoChevronRight/></button>
           <Link href="https://learn.byteuprise.org" className="flex flex-row items-center justify-between text-xl">Courses <GoChevronRight/></Link>
           
           <Button />
@@ -164,6 +167,7 @@ const Header: React.FC = () => {
         <GoChevronLeft/> Back
         </button>
        <Navbar5Mobile/>
+      </div>
       </div>
     </header>
   );

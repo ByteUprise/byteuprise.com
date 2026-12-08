@@ -77,7 +77,7 @@ export default function Hero() {
   return (
 
   <div>
-    <main className="min-h-screen bg-white text-gray-900 md:pl-12 md:pr-12 mt-16 overflow-x-hidden">
+    <main className="mx-auto min-h-screen w-full max-w-[1400px] overflow-x-hidden bg-white px-4 text-gray-900 sm:px-6 lg:px-8 mt-[72px]">
       <div className="flex justify-center pt-4">
         <div className="relative inline-flex w-[249px] md:w-[278px] h-[45px] md:h-[61px] bg-gray-100 rounded-full p-1 shadow-lg">
           <button
@@ -105,10 +105,10 @@ export default function Hero() {
       </div>   
 
       {/* Hero Section */}
-      <div className="container   px-[20px] md:px-[95px] ">
+      <div className="mx-auto w-full max-w-[1240px] px-0 sm:px-4">
         <div className="flex  flex-col-reverse md:grid md:grid-cols-2 gap-4 items-center">
         {/* Left Column */}
-        <section className="md:relative md:left-[-30px] pt-2 lg:pt-0 pb-14 md:w-full max-w-2xl">
+        <section className="w-full max-w-2xl pb-14 pt-2 lg:pt-0">
             <h1 className="uppercase text-[clamp(1.75rem,9vw,2.5rem)] break-words text-center sm:text-left leading-tight lg:text-[70px] font-bold inter-800 text-gray-900 italic  pt-2">
             Discover,<span className=" font-normal"> <i>Explore,</i></span> and Experience More < br/>{" "}
               <span className="text-[#8357DA] transition-all duration-500   font-normal">

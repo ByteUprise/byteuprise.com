@@ -28,10 +28,10 @@ export default function SignIn() {
                 </div>
                 <div>
                   <h4 className="font-bold">{name}</h4>
-                  <p className="text-sm text-gray-300">web developer</p>
+                  <p className="text-sm text-gray-300">ByteUprise</p>
                 </div>
               </div>
-              <p className="text-sm text-gray-200 ml-6 mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+              <p className="text-sm text-gray-200 ml-6 mb-4">Internships, courses and AI/software services from Nagpur, Maharashtra.</p>
               <p className="text-sm text-gray-400">⭐ ⭐ ⭐ ⭐ ⭐</p>
             </div>
           ))}
@@ -52,7 +52,7 @@ export default function SignIn() {
                     <p className='text-[14px]'>Use 8 or more characters with a mix of letters, numbers & symbols</p>
                     <div className="flex items-center mt-[32px]">
                       <input type="checkbox" id="terms" className="mr-2" />
-                      <label htmlFor="terms" className="text-sm">By creating an account, I agree to our <a href="#" className="text-blue-500">Terms of Use</a> and <a href="#" className="text-blue-500">Privacy Policy</a>.</label>
+                      <label htmlFor="terms" className="text-sm">By creating an account, I agree to our <a href="/TermsCondition" className="text-[#6D28D9] underline">Terms of Use</a> and <a href="/Refund" className="text-[#6D28D9] underline">Refund Policy</a>.</label>
                     </div>
                     <p className='text-[16px] mt-[32px] '>New to ByteUprise?<a href='/Signup'><u>Sign Up</u></a></p>
                     <div className='flex flex-col'>

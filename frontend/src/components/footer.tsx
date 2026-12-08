@@ -1,7 +1,6 @@
 import React from "react";
 import { GoArrowUpRight } from "react-icons/go";
 import Link from "next/link";
-import Image from "next/image";
 
 // Data Arrays
 const QuickLinks = [
@@ -55,7 +54,8 @@ const SocialLinks = [
 
 export default function Footer() {
   return (
-    <div className="flex flex-wrap w-full max-w-full overflow-x-hidden lg:px-16 px-4 h-auto bg-white text-gray-900 pt-10 border-t border-gray-200">
+    <footer className="w-full overflow-x-hidden border-t border-gray-200 bg-white text-gray-900">
+      <div className="mx-auto flex w-full max-w-[1400px] flex-wrap px-4 pt-12 sm:px-6 lg:px-8">
       {/* Quick Links */}
       <div className="lg:w-1/5 md:w-1/4 sm:w-1/3 w-full min-[420px]:w-1/2 p-4">
         <h4 className="font-semibold text-lg mb-2 text-[#8B5CF6]">Quick Links</h4>
@@ -129,7 +129,7 @@ export default function Footer() {
       {/* Newsletter */}
       <section className="w-full mt-8">
         <div className="relative">
-          <form className="px-4 md:px-8">
+          <form className="px-4">
             <h2 className="text-2xl sm:text-3xl font-bold text-gray-900">ByteUprise Newsletter</h2>
             <div className="flex mt-4">
               <input
@@ -140,16 +140,11 @@ export default function Footer() {
               <button type="submit" className="text-purple-500 text-2xl">→</button>
             </div>
           </form>
-          <div className="mt-6">
-            <div className="inline-block rounded-xl bg-[#0A0A0A] px-4 py-3">
-              <Image
-                src="/images/BYTE-1.png"
-                width={364}
-                height={83}
-                alt="ByteUprise logo"
-                className="h-auto w-full max-w-[260px] object-contain"
-              />
-            </div>
+          <div className="mt-8 px-4">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/images/byteuprise-logo.svg" alt="ByteUprise" className="bu-logo-light h-16 w-auto object-contain" />
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/images/byteuprise-logo-reversed.svg" alt="" aria-hidden="true" className="bu-logo-dark h-16 w-auto object-contain" />
           </div>
         </div>
       </section>
@@ -158,7 +153,7 @@ export default function Footer() {
       <div className="w-full text-center mt-8 py-6 border-t border-gray-200 text-sm text-gray-600">
         © {new Date().getFullYear()} ByteUprise. All rights reserved.
       </div>
-    </div>
+      </div>
+    </footer>
   );
 }
-

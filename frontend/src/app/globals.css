@@ -111,3 +111,14 @@ html.dark div.bg-gray-900, html.dark section.bg-gray-900, html.dark main.bg-gray
 html.dark div.bg-black .text-white, html.dark section.bg-black .text-white, html.dark main.bg-black .text-white { color: #f9fafb !important; }
 html.dark .from-black { --tw-gradient-from: #0a0a0a var(--tw-gradient-from-position) !important; }
 html.dark .via-black { --tw-gradient-via: #0a0a0a var(--tw-gradient-via-position) !important; }
+
+/* Logo theme swap + alignment polish */
+.bu-logo-dark { display: none; }
+html.dark .bu-logo-dark { display: block; }
+html.dark .bu-logo-light { display: none; }
+html { scroll-behavior: smooth; }
+body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+section { scroll-margin-top: 88px; }
+html.dark .text-gray-700, html.dark .text-gray-800 { color: #e5e7eb !important; }
+html.dark .bg-gray-50 { background-color: #111827 !important; }
+html.dark header, html.dark footer { border-color: #374151 !important; }
