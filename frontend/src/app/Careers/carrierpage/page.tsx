@@ -23,31 +23,31 @@ export default function Home() {
  
    <>
    <Header/>
-   <div className="bg-black text-white min-h-screen overflow-x-hidden p-4 ">
+   <div className="bg-white text-gray-900 min-h-screen overflow-x-hidden p-4 ">
        
        {/* ============================== Hero Section ============================== */}
        <div className="flex flex-col md:flex-row items-center gap-6 max-w-6xl mx-auto mt-32">
          <div className="flex-1">
-           <h2 className="lg:text-[70px] md:text-[60px] text-[40px] font-bold TEAMS lg:text-start md:text-start text-center">Build <br /><span className="text-white">for everyone</span></h2>
+           <h2 className="lg:text-[70px] md:text-[60px] text-[40px] font-bold TEAMS lg:text-start md:text-start text-center">Build <br /><span className="text-gray-900">for everyone</span></h2>
            <p className="my-4 lg:text-start md:text-start text-center lg:text-[24px] md:text-[24px] text-[16px]  ">Find your next job at <span className="TEAMS font-bold">ByteUprise</span></p>
  
            {/* Search Bar */}
            <div className="p-4 rounded-xl my-4 Search mt-8 ">
              <div className="flex flex-col md:flex-row gap-4">
-               <Link href="#" className="flex items-center px-6 py-2 rounded-lg w-full md:w-auto ">
+               <Link href="/Careers/SearchJob" className="flex items-center px-6 py-2 rounded-lg w-full md:w-auto ">
                  <Search size={20}  className="TEAMS"/>
                  <span className="ml-2 ">Software Engineer</span>
                </Link>
-               <Link href="#" className="flex items-center px-6 py-2 rounded-lg w-full md:w-auto ">
+               <Link href="/Careers/SearchJob" className="flex items-center px-6 py-2 rounded-lg w-full md:w-auto ">
                  <MapPin size={20} className="TEAMS" />
-                 <span className="ml-2">Los Angeles</span>
+                 <span className="ml-2">Nagpur, Maharashtra</span>
                </Link>
-               <Link href="#" className="px-6 py-2 rounded-full text-white text-center md:text-left TEAMS border-[1px] border-[#8357DA] border-solid   text-2xs   md:mt- hover:bg-[#8357DA] hover:text-white transition-all duration-300  ">Search</Link>
+               <Link href="/Careers/SearchJob" className="px-6 py-2 rounded-full text-gray-900 text-center md:text-left TEAMS border-[1px] border-[#8357DA] border-solid   text-2xs   md:mt- hover:bg-[#8357DA] hover:text-white transition-all duration-300  ">Search</Link>
              </div>
            </div>
  
            {/* Popular Searches */}
-           <div className="flex flex-wrap  mt-2 text-white">
+           <div className="flex flex-wrap  mt-2 text-gray-900">
              <span className="px-2 py-1 rounded-lg">Popular search</span>
              <span className="px-2 py-1 rounded-lg">UI Designer</span>
              <span className="px-2 py-1 rounded-lg">Product Designer</span>
@@ -64,12 +64,12 @@ export default function Home() {
        </div>
  
        {/* ============================== Teams Section ============================== */}
-       <div className="text-center text-white text-2xl pt-8 TEAMS">TEAMS</div>
+       <div className="text-center text-gray-900 text-2xl pt-8 TEAMS">TEAMS</div>
        <div className="flex flex-col md:flex-row gap-6 max-w-6xl mx-auto py-12">
          <div className="flex-1">
            <Image src="/imagesss 63.png" alt="Team" className="w-full rounded-lg h-auto" width={500} height={500} />
          </div>
-         <div className="flex-1 text-white mt-6">
+         <div className="flex-1 text-gray-900 mt-6">
            <h2 className="text-2xl font-bold">Find your team</h2>
            <ul className="space-y-3 text-lg">
              <li>🔹 Together, we create access to information and build products for everyone.</li>

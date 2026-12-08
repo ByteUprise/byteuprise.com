@@ -104,7 +104,7 @@ export default function WhoWeAre() {
   const [openPopover, setOpenPopover] = useState<string | null>(null);
 
   return (
-    <div className="min-h-screen bg-black text-white  ">
+    <div className="min-h-screen bg-white text-gray-900  ">
       {/* Header Section start Here  */}
       <div>
         <Header />
@@ -118,7 +118,7 @@ export default function WhoWeAre() {
         >
           <div className=" md:mx-20">
             <motion.h1
-              className="text-4xl md:text-5xl lg:text-7xl font-bold text-white/90 mt-24 "
+              className="text-4xl md:text-5xl lg:text-7xl font-bold text-gray-900/90 mt-24 "
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.2 }}
@@ -145,7 +145,7 @@ export default function WhoWeAre() {
 
       {/* Who Are You Section  Start Here  */}
 
-      <main className="w-full  bg-black text-white ">
+      <main className="w-full  bg-white text-gray-900 ">
         <div className="container mx-auto px-4 py-16 md:py-24">
           <motion.h1
             className="text-4xl md:text-6xl  font-bold text-center mb-16 mt-20"
@@ -215,7 +215,7 @@ export default function WhoWeAre() {
 
       {/* What are You Looking for Section Start Here  */}
       <div className="">
-        <main className="min-h-screen bg-black text-white flex items-center justify-center py-20 mt-8">
+        <main className="min-h-screen bg-white text-gray-900 flex items-center justify-center py-20 mt-8">
           <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl">
             <h1 className="text-4xl font-bold text-center mb-16 mt-20">
               What Are You Looking For?
@@ -250,7 +250,7 @@ export default function WhoWeAre() {
 
       {/* When Do You need it by  Section Start Here  */}
 
-      <div className="w-full bg-black text-white py-16 px-4 sm:px-6 lg:px-8">
+      <div className="w-full bg-white text-gray-900 py-16 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto">
           <h1 className="text-4xl md:text-4xl font-bold text-center mb-16">
             When Do you need it by?
@@ -264,7 +264,7 @@ export default function WhoWeAre() {
                 onMouseEnter={() => setHoveredIndex(index)}
                 onMouseLeave={() => setHoveredIndex(null)}
               >
-                <div className="relative z-10 h-full from-black via-zinc-900 to-[#8C52FF]">
+                <div className="relative z-10 h-full from-white via-zinc-900 to-[#8C52FF]">
                   <div
                     className={`
                   rounded-xl   p-8 h-full min-h-[300px]
@@ -272,19 +272,19 @@ export default function WhoWeAre() {
                   bg-gradient-to-br  border outline-yellow-50
                   ${
                     hoveredIndex === index
-                      ? "from-black via-[#9D6BFF] to-[#8C52FF]"
-                      : "from-black via-black  to-[#8C52FF]"
+                      ? "from-white via-[#9D6BFF] to-[#8C52FF]"
+                      : "from-white via-white  to-[#8C52FF]"
                   }
                 `}
                   >
                     <div className="flex flex-col h-full">
                       <div className="mb-4">
-                        <FileText className="w-8 h-8 text-white" />
+                        <FileText className="w-8 h-8 text-gray-900" />
                       </div>
                       <h2 className="text-xl font-semibold mb-4">
                         {card.title}
                       </h2>
-                      <p className="text-white text-sm flex-grow">
+                      <p className="text-gray-900 text-sm flex-grow">
                         {card.description}
                       </p>
                     </div>

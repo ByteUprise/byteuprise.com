@@ -83,20 +83,20 @@ export default function Home() {
   };
 
   return (
-    <div className=' bg-black text-white  min-h-screen overflow-hidden'>
+    <div className=' bg-white text-gray-900  min-h-screen overflow-hidden'>
       <Header />
       <div>
       <main className="min-h-screen mt-16 " style={{ backgroundImage: "url('/images/Property 1=Variant2.png')" }}>
         <div className="flex justify-center pt-4">
           <div className="relative inline-flex w-[248px] md:w-[276px] h-[45px] md:h-[61px] bg-zinc-900 rounded-full p-1  shadow-lg">
             <button
-              className={`px-6 text-center py-2 rounded-full text-[10px] md:text-sm  relative z-10 ${isInternship ? "text-white" : "text-gray-400"}`}
+              className={`px-6 text-center py-2 rounded-full text-[10px] md:text-sm  relative z-10 ${isInternship ? "text-gray-900" : "text-gray-400"}`}
               onClick={() => handleNavigation('')}
             >
               INTERNSHIPS
             </button>
             <button
-              className={`px-6 text-center py-2 rounded-full text-[10px] md:text-sm  transition-all duration-200 relative z-10 ${!isInternship ? "text-white" : "text-gray-400"}`}
+              className={`px-6 text-center py-2 rounded-full text-[10px] md:text-sm  transition-all duration-200 relative z-10 ${!isInternship ? "text-gray-900" : "text-gray-400"}`}
               onClick={() => handleNavigation('Service')}
             >
               SERVICES
@@ -112,9 +112,9 @@ export default function Home() {
           <div className="flex  flex-col-reverse md:grid grid-cols-1 lg:grid-cols-2 gap-4 items-center">
             {/* Left Column */}
             <section className="md:relative  pt-2 lg:pt-0 pb-14 md:w-[1134px]">
-              <h1 className="uppercase  text-center sm:text-left text-[40px] md:text-[70px] leading-tight font-bold inter-800 text-white italic pt-2">
+              <h1 className="uppercase  text-center sm:text-left text-[40px] md:text-[70px] leading-tight font-bold inter-800 text-gray-900 italic pt-2">
               DISCOVER, EXPLORE, AND {" "}
-                <span className="inter-100-italic text-white font-normal">EXPERIENCE </span>
+                <span className="inter-100-italic text-gray-900 font-normal">EXPERIENCE </span>
                 MORE <br />{" "}
                 <span className="text-[#8357DA] transition-all duration-500   font-normal">
                   {technologies[currentTech]}
@@ -137,7 +137,7 @@ export default function Home() {
                   />
                 </button>
                 <button
-                  className="transition-all ease-in-out duration-300 border-solid border-[1.5px] border-zinc-500 rounded-2xl px-4 text-xs py-2 hover:px-6 hover:bg-[#8357DA] hover:text-white group text-white"
+                  className="transition-all ease-in-out duration-300 border-solid border-[1.5px] border-zinc-500 rounded-2xl px-4 text-xs py-2 hover:px-6 hover:bg-[#8357DA] hover:text-white group text-gray-900"
                   onMouseEnter={() => setHover(true)}
                   onMouseLeave={() => setHover(false)}
                 >
@@ -157,8 +157,8 @@ export default function Home() {
                   <div className="rounded-full w-8 h-8 border-[1px] content-center bg-[url('/stud5.jpeg')] bg-cover bg-center absolute left-16 top-[-16px]"></div>
                   <div className="rounded-full w-8 h-8 border-[1px] content-center bg-[url('/stud6.jpeg')] bg-cover bg-center absolute left-20 top-[-16px]"></div>
                 </section>
-                <section className="text-white">
-                  <h3>10,000+ Happy Clients</h3>
+                <section className="text-gray-900">
+                  <h3>Internships and services, Nagpur, Maharashtra</h3>
                 </section>
               </div>
             </section>
@@ -167,7 +167,7 @@ export default function Home() {
             <section className="md:block hidden relative right-[-100px] h-[00px] pb-6 md:mb-[100px] ">
               <button
                 onClick={() => setIsInternship(!isInternship)}
-                className="absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2 text-4xl py-4 px-10  border-2 rounded-s-[40px] rounded-e-[40px] border-dashed text-white border-white font-bold cursor-pointer mt-6"
+                className="absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2 text-4xl py-4 px-10  border-2 rounded-s-[40px] rounded-e-[40px] border-dashed text-gray-900 border-gray-300 font-bold cursor-pointer mt-6"
               >
                 {isInternship ? "Internships" : "Services"}
               </button>
@@ -180,7 +180,7 @@ export default function Home() {
                       buttonRefs.current[button.name.toLowerCase()] = ref;
                     }
                   }}
-                  className={` ${button.class} floating animated-button absolute border-[1.2px] w-[220px] text-m border-gray-600 text-white hover:text-xl hover:bg-purple-400 hover:w-[300px] hover:h-[50px] hover:border-[#8357DA] hover:border-[3px] shadow-md hover:shadow-lg hover:shadow-purple-500/30 hover:px-8 px-6 py-3 rounded-s-3xl rounded-e-3xl mr-4 transition-all duration-500 overflow-hidden mt-12`}
+                  className={` ${button.class} floating animated-button absolute border-[1.2px] w-[220px] text-m border-gray-600 text-gray-900 hover:text-xl hover:bg-purple-400 hover:w-[300px] hover:h-[50px] hover:border-[#8357DA] hover:border-[3px] shadow-md hover:shadow-lg hover:shadow-purple-500/30 hover:px-8 px-6 py-3 rounded-s-3xl rounded-e-3xl mr-4 transition-all duration-500 overflow-hidden mt-12`}
                   style={calculatePosition(button.angle)}
                 >
                   {button.name}
@@ -189,10 +189,10 @@ export default function Home() {
             </section>
 
             <section className="block md:hidden  relative md:h-[500px]  pb-6 md:mb-[100px] md:mr-[100px] mt-36">
-            <h1 className="relative top-[-100px] text-white text-center font-bold text-[42px]">We Offers</h1>
+            <h1 className="relative top-[-100px] text-gray-900 text-center font-bold text-[42px]">We Offers</h1>
             <button
               onClick={() => setIsInternship(!isInternship)}
-              className="absolute left-1/2 top-[-30px]  transform -translate-x-1/2 -translate-y-1/2 text-[42px] px-6  border-2 rounded-s-[40px] rounded-e-[40px] border-dashed text-white border-white font-bold cursor-pointer mt-6"
+              className="absolute left-1/2 top-[-30px]  transform -translate-x-1/2 -translate-y-1/2 text-[42px] px-6  border-2 rounded-s-[40px] rounded-e-[40px] border-dashed text-gray-900 border-gray-300 font-bold cursor-pointer mt-6"
             >
               {isInternship ? "Internships" : "Services"}
             </button>
@@ -205,7 +205,7 @@ export default function Home() {
                     buttonRefs.current[button.name.toLowerCase()] = ref;
                   }
                 }}
-                className={` ${button.class}  animated-button hover:scale-100  border-[1.2px]  text-[14px] border-gray-600 text-white hover:text-[20px] hover:bg-purple-400  hover:border-[#8357DA] hover:border-[3px] shadow-md hover:shadow-lg hover:shadow-purple-500/30  px-2 py-2 rounded-s-3xl rounded-e-3xl  transition-all duration-500 overflow-hidden`}
+                className={` ${button.class}  animated-button hover:scale-100  border-[1.2px]  text-[14px] border-gray-600 text-gray-900 hover:text-[20px] hover:bg-purple-400  hover:border-[#8357DA] hover:border-[3px] shadow-md hover:shadow-lg hover:shadow-purple-500/30  px-2 py-2 rounded-s-3xl rounded-e-3xl  transition-all duration-500 overflow-hidden`}
               >
                 {button.name}
               </button>

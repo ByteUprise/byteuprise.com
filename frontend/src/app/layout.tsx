@@ -14,7 +14,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "ByteUprise",
+  metadataBase: new URL("https://byteuprise.org"),
+  title: { default: "ByteUprise", template: "%s | ByteUprise" },
+  alternates: { canonical: "/" },
   description: "ByteUprise — internships, courses and AI/software services from Nagpur, Maharashtra.",
   icons:{
     icon:['/favicon.ico?v=4'],
