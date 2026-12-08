@@ -62,3 +62,30 @@
 
 
 
+
+/* White theme: flip hardcoded dark page/section surfaces sitewide.
+   Buttons/links keep their own dark/purple fills for contrast. */
+div.bg-black, section.bg-black, main.bg-black, article.bg-black,
+div.bg-gray-900, section.bg-gray-900, main.bg-gray-900,
+div.bg-neutral-900, section.bg-neutral-900, main.bg-neutral-900,
+div.bg-zinc-900, section.bg-zinc-900, main.bg-zinc-900,
+div.bg-slate-900, section.bg-slate-900, main.bg-slate-900 {
+  background-color: #ffffff !important;
+  color: #111827;
+}
+div.bg-black .text-white, section.bg-black .text-white, main.bg-black .text-white,
+div.bg-gray-900 .text-white, section.bg-gray-900 .text-white, main.bg-gray-900 .text-white,
+div.bg-neutral-900 .text-white, main.bg-neutral-900 .text-white,
+div.bg-zinc-900 .text-white, main.bg-zinc-900 .text-white {
+  color: #111827 !important;
+}
+div.bg-black .text-gray-300, main.bg-black .text-gray-300,
+div.bg-black .text-gray-400, main.bg-black .text-gray-400,
+section.bg-black .text-gray-300, section.bg-black .text-gray-400 {
+  color: #4b5563 !important;
+}
+div.bg-black .border-white, main.bg-black .border-white, section.bg-black .border-white {
+  border-color: #d1d5db !important;
+}
+.from-black { --tw-gradient-from: #ffffff var(--tw-gradient-from-position) !important; --tw-gradient-to: rgb(255 255 255 / 0) var(--tw-gradient-to-position) !important; }
+.via-black { --tw-gradient-via: #ffffff var(--tw-gradient-via-position) !important; }

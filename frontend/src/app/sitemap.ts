@@ -15,7 +15,6 @@ const routes = [
   "/WhoWeAre/OurCulture",
   "/WhoWeAre/whyByteUpriseInternship",
   "/Careers",
-  "/OurInsights",
   "/letsConnect",
   "/TermsCondition",
   "/Refund",
