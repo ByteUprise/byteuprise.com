@@ -40,12 +40,12 @@ export default function Hero() {
 
   const internshipButtons = [
     { name: "Web Development", angle: 600 ,class:'float1',link:'/InternshipDomain/web-development'},
-    { name: "python", angle: 14,class:'float2',link:'/InternshipDomain/python-programing '},
+    { name: "Python", angle: 14,class:'float2',link:'/InternshipDomain/python-programing'},
     { name: "AI Development", angle: 100,class:'float3',link:'/InternshipDomain/ai'},
     { name: "Cyber Security", angle: 335,class:'float4',link:'/InternshipDomain/cybersecurity' },
     { name: "UI/UX Designer", angle: 175,class:'float5',link:'/InternshipDomain/uiux-design' },
     { name: "Data Science", angle: 205,class:'float6',link:'/InternshipDomain/datascience' },
-    { name: "java programing", angle: 400 ,class:'float7',link:'/InternshipDomain/java-programing'},
+    { name: "Java Programming", angle: 400 ,class:'float7',link:'/InternshipDomain/java-programing'},
     { name: "Machine Learning", angle: 505,class:'float8',link:'/InternshipDomain/machinelearning' },
     { name: "Software Development", angle: 310,class:'float9',link:'/InternshipDomain/software-development' },
   ];
@@ -109,7 +109,7 @@ export default function Hero() {
         <div className="flex  flex-col-reverse md:grid md:grid-cols-2 gap-4 items-center">
         {/* Left Column */}
         <section className="md:relative md:left-[-30px] pt-2 lg:pt-0 pb-14 md:w-full max-w-2xl">
-            <h1 className="uppercase text-[40px] text-center sm:text-left leading-tight lg:text-[70px] font-bold inter-800 text-gray-900 italic  pt-2">
+            <h1 className="uppercase text-[clamp(1.75rem,9vw,2.5rem)] break-words text-center sm:text-left leading-tight lg:text-[70px] font-bold inter-800 text-gray-900 italic  pt-2">
             Discover,<span className=" font-normal"> <i>Explore,</i></span> and Experience More < br/>{" "}
               <span className="text-[#8357DA] transition-all duration-500   font-normal">
                 {technologies[currentTech]}
@@ -194,10 +194,10 @@ export default function Hero() {
           </section>
         
           <section className="block md:hidden  relative md:h-[500px]  pb-6 md:mb-[100px] md:mr-[100px] mt-36">
-            <h1 className="relative top-[-100px] text-gray-900 text-center font-bold text-[42px]">What We Offer</h1>
+            <h1 className="relative top-[-100px] text-gray-900 text-center font-bold text-[clamp(1.75rem,9vw,2.625rem)]">What We Offer</h1>
             <button
               onClick={() => setIsInternship(!isInternship)}
-              className="absolute left-1/2 top-[-30px]  transform -translate-x-1/2 -translate-y-1/2 text-[42px] px-6  border-2 rounded-s-[40px] rounded-e-[40px] border-dashed text-[#6D28D9] border-[#8C52FF] bg-white font-bold cursor-pointer mt-6"
+              className="absolute left-1/2 top-[-30px]  transform -translate-x-1/2 -translate-y-1/2 text-[clamp(1.5rem,8vw,2.625rem)] px-6  border-2 rounded-s-[40px] rounded-e-[40px] border-dashed text-[#6D28D9] border-[#8C52FF] bg-white font-bold cursor-pointer mt-6"
             >
               {isInternship ? "Internships" : "Services"}
             </button>

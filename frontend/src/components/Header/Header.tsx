@@ -1,5 +1,5 @@
 "use client";
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import Button from "../Buttons/Button";
 import Navbar1 from "./Navbar1";
 import Navbar2 from "../../app/Services/Navbar2";
@@ -8,7 +8,7 @@ import Navbar4 from "./Navbar4";
 import Navbar5 from "./Navbar5";
 import Link from 'next/link';
 import Image from 'next/image';
-import { IoClose, IoMenu } from "react-icons/io5";
+import { IoClose, IoMenu, IoMoon, IoSunny } from "react-icons/io5";
 import { GoChevronLeft,GoChevronRight } from "react-icons/go";
 import Navbar1Mobile from "./Navbar1Mobile";
 import Navbar2Mobile from "./Navbar2Mobile";
@@ -24,6 +24,14 @@ const Header: React.FC = () => {
    const [isItem3Open, setIsItem3Open] = useState<boolean>(false);
    const [isItem4Open, setIsItem4Open] = useState<boolean>(false);
    const [isItem5Open, setIsItem5Open] = useState<boolean>(false);
+   const [isDark, setIsDark] = useState<boolean>(false);
+   useEffect(() => { setIsDark(document.documentElement.classList.contains("dark")); }, []);
+   const toggleTheme = () => {
+     const next = !document.documentElement.classList.contains("dark");
+     document.documentElement.classList.toggle("dark", next);
+     try { localStorage.setItem("byteuprise-theme", next ? "dark" : "light"); } catch {}
+     setIsDark(next);
+   };
   
     const toggleMenu = () => {
       setIsMenuOpen(!isMenuOpen);
@@ -47,8 +55,8 @@ const Header: React.FC = () => {
   return (
     <header className="fixed flex flex-row bg-white text-gray-900 shadow-sm items-center justify-between px-4 sm:px-8 w-full max-w-full z-20 border-b border-gray-200 py-2">
       <div>
-        <Link href="/" aria-label="ByteUprise home" className="shrink-0 rounded-lg bg-[#0A0A0A] px-2 py-1">
-          <Image src="/images/newLogo.png" width={126} height={100} alt="ByteUprise logo" className="h-10 w-auto object-contain sm:h-11" priority />
+        <Link href="/" aria-label="ByteUprise home" className="inline-flex shrink-0 items-center rounded-xl bg-[#0A0A0A] px-3 py-2">
+          <Image src="/images/newLogo.png" width={126} height={100} alt="ByteUprise logo" className="h-11 w-auto max-w-[150px] object-contain sm:h-12" priority />
         </Link>
       </div>
       <nav className="w-full sm:w-auto flex justify-center ">
@@ -88,6 +96,9 @@ const Header: React.FC = () => {
         </ul>
       </nav>
 
+       <button type="button" onClick={toggleTheme} aria-label={isDark ? "Switch to light theme" : "Switch to dark theme"} title={isDark ? "Light theme" : "Dark theme"} className="ml-2 shrink-0 rounded-full border border-gray-300 p-2 text-xl text-[#8C52FF]">
+              {isDark ? <IoSunny /> : <IoMoon />}
+            </button>
        {/* Mobile Menu Button */}
             <button className="sm:hidden text-[#8C52FF] text-3xl" onClick={toggleMenu}>
               {isMenuOpen ? <IoClose /> : <IoMenu />}
