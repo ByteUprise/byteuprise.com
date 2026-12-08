@@ -53,13 +53,13 @@ const Header: React.FC = () => {
     
   return (
     <header className="fixed inset-x-0 top-0 z-20 w-full border-b border-gray-200 bg-white/95 text-gray-900 shadow-sm backdrop-blur">
-      <div className="mx-auto flex h-[72px] w-full max-w-[1400px] items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto flex h-[88px] sm:h-[96px] w-full max-w-[1400px] items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">
       <div>
         <Link href="/" aria-label="ByteUprise home" className="inline-flex shrink-0 items-center">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/images/byteuprise-logo.svg" alt="ByteUprise" className="bu-logo-light h-12 w-auto object-contain sm:h-14" />
+          <img src="/images/byteuprise-logo.svg" alt="ByteUprise" className="bu-logo-light h-16 w-auto object-contain sm:h-[76px]" />
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/images/byteuprise-logo-reversed.svg" alt="" aria-hidden="true" className="bu-logo-dark h-12 w-auto object-contain sm:h-14" />
+          <img src="/images/byteuprise-logo-reversed.svg" alt="" aria-hidden="true" className="bu-logo-dark h-16 w-auto object-contain sm:h-[76px]" />
         </Link>
       </div>
       <nav className="w-full sm:w-auto flex justify-center ">

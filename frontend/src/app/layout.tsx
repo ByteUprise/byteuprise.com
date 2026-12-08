@@ -19,8 +19,8 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
   description: "ByteUprise — internships, courses and AI/software services from Nagpur, Maharashtra.",
   icons:{
-    icon:['/images/byteuprise-logo.svg'],
-    apple:['/images/byteuprise-logo.svg'],
+    icon:[{url:'/images/byteuprise-icon.svg',type:'image/svg+xml',sizes:'512x512'}],
+    apple:[{url:'/images/byteuprise-icon.svg',sizes:'512x512'}],
   }
 };
 

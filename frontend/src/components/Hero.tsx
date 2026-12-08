@@ -77,7 +77,7 @@ export default function Hero() {
   return (
 
   <div>
-    <main className="mx-auto min-h-screen w-full max-w-[1400px] overflow-x-hidden bg-white px-4 text-gray-900 sm:px-6 lg:px-8 mt-[72px]">
+    <main className="mx-auto min-h-screen w-full max-w-[1400px] overflow-x-hidden bg-white px-4 text-gray-900 sm:px-6 lg:px-8 mt-[88px] sm:mt-[96px]">
       <div className="flex justify-center pt-4">
         <div className="relative inline-flex w-[249px] md:w-[278px] h-[45px] md:h-[61px] bg-gray-100 rounded-full p-1 shadow-lg">
           <button
