@@ -8,7 +8,7 @@ import Image from "next/image";
 
 const AboutByteUprise: React.FC = () => {
   return (
-    <div className="bg-black text-white">
+    <div className="bg-white text-gray-900">
       <Header />
 
       {/* Header Section */}
@@ -64,13 +64,13 @@ const AboutByteUprise: React.FC = () => {
           <h2 className="lg:text-[60px] md:text-[50px] text-[32px] font-bold">
             Welcome to ByteUprise where innovation fuels Aspiration!
           </h2>
-          <p className="mt-4 text-gray-300 leading-relaxed lg:text-[24px] md:text-[24px] text-[16px] ">
+          <p className="mt-4 text-gray-700 leading-relaxed lg:text-[24px] md:text-[24px] text-[16px] ">
             Welcome to ByteUprise, your ultimate destination for innovative tech
             education. We integrate cutting-edge e-learning with practical
             internships, bridging the gap between knowledge and real-world
             experience.
           </p>
-          <p className="mt-4 mb-6 text-gray-300 leading-relaxed lg:text-[24px] md:text-[24px] text-[16px] ">
+          <p className="mt-4 mb-6 text-gray-700 leading-relaxed lg:text-[24px] md:text-[24px] text-[16px] ">
             Our platform is a global community where learners collaborate and
             innovate. With real-world internships, we prepare students for
             professional success.
@@ -84,19 +84,18 @@ const AboutByteUprise: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {/* Left: Text Section */}
           <div>
-            <h2 className="lg:text-[60px] md:text-[50px] text-[32px] font-medium text-white">
+            <h2 className="lg:text-[60px] md:text-[50px] text-[32px] font-medium text-gray-900">
               Empowering Growth, Igniting Innovation
             </h2>
-            <p className="mt-6 text-gray-300">
+            <p className="mt-6 text-gray-700">
               At ByteUprise, we provide accessible, engaging, and transformative
               learning experiences that prepare individuals for success.
             </p>
-            <h5 className="mt-8 font-semibold text-white text-[24px]">
+            <h5 className="mt-8 font-semibold text-gray-900 text-[24px]">
               Why ByteUprise?
             </h5>
-            <ul className="mt-4 space-y-2 text-gray-300">
+            <ul className="mt-4 space-y-2 text-gray-700">
               {[
-                "MSME Certified",
                 "Engaging Experiences",
                 "Expert Guidance",
                 "Community-Centric Approach",
@@ -122,46 +121,6 @@ const AboutByteUprise: React.FC = () => {
         </div>
       </div>
 
-      {/* Certification Section */}
-      <div className="py-20 px-[20px]  md:px-[105px] relative text-center">
-        <h2 className="lg:text-[60px] font-bold text-[32px]">
-          ByteUprise Certification
-        </h2>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-10">
-          {[1, 2, 3].map((_, index) => (
-            <div key={index} className="rounded-md">
-              <Image
-                src="/images/msmeimage.png"
-                alt="MSME"
-                className="w-full h-auto"
-                width={300}
-                height={352}
-              />
-              <div className="bg-white relative top-[-20px]  text-black text-center py-6">MSME</div>
-            </div>
-          ))}
-        </div>
-      </div>
-
-      {/* Stats Section */}
-      <div className="py-10 px-8 md:px-32 lg:px-40 bg-purple-600 text-white">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          {[
-            { count: "299", text: "Success in getting happy customer" },
-            { count: "25", text: "Thousands of successful business" },
-            { count: "120", text: "Total clients who love ByteUprise" },
-            { count: "5", text: "Stars reviews given by satisfied clients" },
-          ].map((item, index) => (
-            <div
-              key={index}
-              className="p-8 bg-white text-black rounded-lg shadow-md text-center"
-            >
-              <h3 className="text-4xl font-bold">{item.count}</h3>
-              <p className="text-gray-700 mt-2">{item.text}</p>
-            </div>
-          ))}
-        </div>
-      </div>
 
       <Footer />
     </div>

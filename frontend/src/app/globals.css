@@ -3,15 +3,19 @@
 @tailwind utilities;
 
 :root {
-  --background: 0 0% 0%;
-  --foreground: 0 0% 100%;
-  --primary: 267 100% 70%;
+  --background: 0 0% 100%;
+  --foreground: 222 47% 11%;
+  --primary: 262 83% 58%;
   --primary-foreground: 0 0% 100%;
 }
 
 @layer base {
   body {
     @apply bg-background text-foreground;
+    overflow-x: hidden;
+  }
+  img {
+    max-width: 100%;
   }
 }
 
